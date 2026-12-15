@@ -1,0 +1,45 @@
+{
+  "stage": "Step4C4B-3 historical gradient conflict synthesis",
+  "mode": "CPU read-only historical analysis",
+  "training_started": false,
+  "optimizer_step_executed": false,
+  "gpu_used": false,
+  "test_data_used": false,
+  "three_dgs_run": false,
+  "comparability": {
+    "status": "directly_comparable",
+    "parameter_scope": "six shared Encoder parameter tensors",
+    "fixed_batches": 6,
+    "batch_source": "train-only original schedule rows 94-99, scene-specific merged diagnostics",
+    "step100_crosscheck_max_abs_difference": "<1e-14"
+  },
+  "metric_equivariance_timeline": [
+    {"condition": "C0", "step": 100, "mean_cosine": -0.7067868812, "conflict_batches": 6, "total_batches": 6},
+    {"condition": "C0", "step": 200, "mean_cosine": -0.2952384540, "conflict_batches": 5, "total_batches": 6},
+    {"condition": "C0", "step": 300, "mean_cosine": -0.1722006692, "conflict_batches": 5, "total_batches": 6},
+    {"condition": "C0", "step": 400, "mean_cosine": -0.0031423257, "conflict_batches": 2, "total_batches": 6},
+    {"condition": "Treatment", "step": 200, "mean_cosine": -0.2088233747, "conflict_batches": 4, "total_batches": 6}
+  ],
+  "core_findings": [
+    "Metric-Equivariance conflict weakens naturally with C0 training, but Reconstruction-Equivariance remains negative in 5/6 batches at step400.",
+    "Effective rank and conflict improve together over the C0 timeline, but the changes are not proportional and cannot establish causality.",
+    "Large-angle Treatment reduces conflict and equivariance error while effective rank decreases in both scenes, disproving a simple monotonic conflict-to-rank explanation.",
+    "The implemented variance term is a trace/16 floor and cannot mathematically guarantee effective rank >= 2."
+  ],
+  "hypothesis_judgements": {
+    "H1_training_time_insufficient": "partially_supported",
+    "H2_replica_motion_coverage_insufficient": "partially_supported",
+    "H3_metric_equivariance_optimization_competition": "partially_supported",
+    "H4_total_variance_floor_does_not_guarantee_effective_rank": "supported",
+    "H5_reconstruction_equivariance_tradeoff": "partially_supported"
+  },
+  "decision": {
+    "loss_coordination_pilot_warranted": true,
+    "scope": "minimal single-seed falsifiable pilot only",
+    "primary_loss_pair": "Metric versus Equivariance on shared Encoder",
+    "secondary_monitor": "Reconstruction versus Equivariance",
+    "modify_variance_simultaneously": false,
+    "use_large_angle_treatment_in_next_pilot": false,
+    "experiment_executed_in_this_stage": false
+  }
+}

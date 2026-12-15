@@ -1,0 +1,55 @@
+{
+  "H1_training_time_insufficient": {
+    "judgement": "partially_supported",
+    "evidence": [
+      "C0 office_0 val effective rank increased 1.6705 -> 2.2659 from step100 to400.",
+      "C0 office_1 val effective rank increased 1.3137 -> 1.6835 but still failed the rank>=2 gate.",
+      "Equivariance and translation reconstruction improved strongly over the same interval, while rotation reconstruction rose again from step300 to400."
+    ],
+    "limitation": "One seed and four checkpoints; longer training helps but does not solve office_1 and creates late objective tradeoffs."
+  },
+  "H2_replica_motion_coverage_insufficient": {
+    "judgement": "partially_supported",
+    "evidence": [
+      "B1 found nearly all >=60 degree exposure was Y-dominant; large-angle X/Z/Composite exposure was absent or nearly absent.",
+      "B2 added fixed large-angle non-Y support and improved val frozen-pair equivariance by 7.20%/5.93% and large-angle non-Y probe error by 5.82%/5.55%."
+    ],
+    "limitation": "B2 effective rank decreased in both scenes and pose reconstruction did not improve consistently, so coverage is not a sufficient explanation for low rank."
+  },
+  "H3_metric_equivariance_optimization_competition": {
+    "judgement": "partially_supported",
+    "evidence": [
+      "At step100 Metric-Eq cosine was -0.706787 with conflict in 6/6 fixed batches on shared Encoder parameters.",
+      "The conflict naturally weakened to -0.003142 and 2/6 at step400 while both scene ranks rose.",
+      "Treatment step200 reduced conflict relative to Baseline (-0.295238,5/6 -> -0.208823,4/6), showing data distribution can change the conflict."
+    ],
+    "limitation": "Treatment reduced conflict and equivariance error while rank decreased, so conflict is neither a sufficient cause nor a monotonic predictor of rank. Six fixed batches and one seed cannot establish causality."
+  },
+  "H4_total_variance_floor_does_not_guarantee_effective_rank": {
+    "judgement": "supported",
+    "evidence": [
+      "The implemented loss is ReLU(0.01 - mean over 16 per-dimension variances), equivalent to a trace/16 floor.",
+      "It was inactive in all observed B0 fixed batches, all 300 C0 continuation steps, and all 100 Treatment steps while effective rank could remain below2.",
+      "A trace floor permits one component to hold most variance and therefore does not mathematically bound PC1 fraction or effective rank."
+    ],
+    "limitation": "This establishes structural insufficiency for guaranteeing rank, not that the variance term caused the observed low-rank solution or was inactive before step100."
+  },
+  "H5_pose_reconstruction_and_geometric_equivariance_tradeoff": {
+    "judgement": "partially_supported",
+    "evidence": [
+      "C0 equivariance improved continuously through step400, but val rotation reconstruction improved to step300 then worsened at step400 in both scenes.",
+      "Treatment improved equivariance in both scenes, while office_0 translation and rotation reconstruction worsened and office_1 improvements were negligible.",
+      "Reconstruction-Eq conflict remained negative in 5/6 batches at step300 and step400 even after Metric-Eq mean conflict approached zero."
+    ],
+    "limitation": "These are local gradient and checkpoint observations, not a controlled intervention on the reconstruction-equivalence relationship."
+  },
+  "research_decision": {
+    "study_loss_coordination": true,
+    "primary_pair": "Metric versus Equivariance on shared Encoder parameters",
+    "secondary_monitor": "Reconstruction versus Equivariance",
+    "modify_variance_loss_now": false,
+    "variance_loss_future_status": "Current trace floor cannot guarantee effective rank; test a spectral anti-collapse term later as a separate single-factor experiment.",
+    "retain_large_angle_treatment": "Retain as a diagnostic asset and evidence that coverage affects equivariance; do not use it as the default in the next loss-coordination experiment because rank did not improve.",
+    "next_experiment": "Original-data 100->200 paired Control versus shared-Encoder Metric-Eq PCGrad Pilot; no other change."
+  }
+}

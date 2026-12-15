@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-15",
+  "repository_head": "f6329613428e5a191682392ad0cfa22a5d6a1ae0",
+  "CPU_read_only": true,
+  "GPU_used": false,
+  "optimizer_step_calls": 0,
+  "test_used": false,
+  "sources": [
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/diagnosis.md",
+      "exists": true,
+      "sha256": "26ef20ba349be53dd39688c623c8c537a2278f1d72cc15843c81a11b52c22422",
+      "bytes": 7631
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/gradient_rank_analysis.md",
+      "exists": true,
+      "sha256": "6bd3099e75e3ce9c7c9bf9e68a2bf4442848d5755145f08a0a8ccb489409a9e3",
+      "bytes": 4764
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/gradient_cosine_matrix.csv",
+      "exists": true,
+      "sha256": "96c9d759390ef23edc6aa5fe60d4fb0bf9f78c743b5477a5230597d484c5112c",
+      "bytes": 156267
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/gradient_cosine_statistics.csv",
+      "exists": true,
+      "sha256": "799fbce48fd18d91edeaf6149962ed1da810d182abdd74a915ce533853229785",
+      "bytes": 90932
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/gradient_norms.csv",
+      "exists": true,
+      "sha256": "bba487f0266fb55e6bdc2ef2259bd9ce4614d60415c21d6796061fc936fdda3f",
+      "bytes": 94647
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/fixed_batch_manifest.json",
+      "exists": true,
+      "sha256": "281daaeb8522f33a8d941aa597c13240d933088a64aaaf4187f803860022a301",
+      "bytes": 324538
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/loss_definition_audit.md",
+      "exists": true,
+      "sha256": "7de7dbf8d54a02b9d82ecda4fe86216b67e2a0656fa6a6a91990f450d1f9ed1c",
+      "bytes": 3414
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/audit/protocol.json",
+      "exists": true,
+      "sha256": "01d135a82f68a99eaea7f307543ca8d01d7765e41a20d0ea4e7ac74cf57a2b60",
+      "bytes": 1667
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/audit/numerical_summary.json",
+      "exists": true,
+      "sha256": "70271372c147d6a332aa3715e54cda08ac0f8673d5934783c4d5a615b3e301b6",
+      "bytes": 458
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4B0_loss_gradient_audit/scripts/run_audit.py",
+      "exists": true,
+      "sha256": "7692536d16f566cb9ce5571845ab0a9a58a0f5e5d270ae69f4eb1203b48216cf",
+      "bytes": 25528
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/diagnosis.md",
+      "exists": true,
+      "sha256": "0a573af52acf13bc0c2999fe2b8a3c4a640068ac30ea67d9b67304940ec3aa5a",
+      "bytes": 9785
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/summary.json",
+      "exists": true,
+      "sha256": "64bcf777bce8e7aed47e446ea372dd4ad1df9b4ff4953145db2ba635814a30f3",
+      "bytes": 147380
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/rank_progression.csv",
+      "exists": true,
+      "sha256": "42b932d8464fb0b978e1fae83d3cb5acd5a1f054d337f3f6edafa8807b36b87f",
+      "bytes": 2800
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/equivariance_progression.csv",
+      "exists": true,
+      "sha256": "b3094101a7afe2494325aa6c6b3b7236c344215bfb4f412b6552e398f1733be7",
+      "bytes": 171665
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/pose_reconstruction_progression.csv",
+      "exists": true,
+      "sha256": "be0b96f2f5a30075dbd546e32851e0f0e259330f56991b3dcb1037591c0b7348",
+      "bytes": 3527
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/jacobian_progression.csv",
+      "exists": true,
+      "sha256": "495e3a9203958e17a3dfe0c4c6c466e65adc62c31e71d90bbd32a4673b2fae7a",
+      "bytes": 5665
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/training_log.csv",
+      "exists": true,
+      "sha256": "0ecce64c0fac6c52169d94bf1a16359b5e8901586fbdc4899a2d5c1a3f9308d2",
+      "bytes": 74840
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/training_config.json",
+      "exists": true,
+      "sha256": "24927b4787d43782ac12ea1ceff4b3e9bb5990897607eefbe553e86190f925f3",
+      "bytes": 4643
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/checkpoint_manifest.json",
+      "exists": true,
+      "sha256": "c914d48f19f0b2be418334aeaa5013bb4ed92379cf063a2962497abaa167f4f7",
+      "bytes": 1957
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/resume_audit.md",
+      "exists": true,
+      "sha256": "4a8bbe73b466b522cfd0d66edf5a708de896bbaafece5250ed0d77e3eeb64890",
+      "bytes": 1287
+    },
+    {
+      "path": "6dof/results/step4C4A_time_diagnostic_v1/figures/conditioning_and_conflict.png",
+      "exists": true,
+      "sha256": "c168c082b4831a2610fbcdfa280448d0ce5f92c7ddc042e398a1ed5087edb47b",
+      "bytes": 113145
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/scripts/run.py",
+      "exists": true,
+      "sha256": "754e91100f0cfbddd6cadef3ae0a8fbae0f7ad3ecdc62f61fc26ce7688f756cc",
+      "bytes": 27847
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/gradient_conflict_progression.csv",
+      "exists": true,
+      "sha256": "a09902a803b74ff046e806d5607ac6246dc0ebf0bcf249c12939571a55cc878c",
+      "bytes": 11924
+    },
+    {
+      "path": "6dof/results/step4C4B1_rotation_coverage_audit/diagnosis.md",
+      "exists": true,
+      "sha256": "255742491f758a2ccb0ba3efee0b2d6a2435b11bc5de6db85a5d190bd5f9950d",
+      "bytes": 9054
+    },
+    {
+      "path": "6dof/results/step4C4B1_rotation_coverage_audit/summary.json",
+      "exists": true,
+      "sha256": "ea6c802dad0e0d1466b2f2bd11ec0a499f21baa784f82f1db9e44e53b5f56f74",
+      "bytes": 7746
+    },
+    {
+      "path": "6dof/results/step4C4B1_rotation_coverage_audit/rotation_direction_statistics.csv",
+      "exists": true,
+      "sha256": "3744ed277df705d1902b99e91005b1e774e929d63aceb147c0d596d822483829",
+      "bytes": 68452
+    },
+    {
+      "path": "6dof/results/step4C4B1_rotation_coverage_audit/rotation_magnitude_statistics.csv",
+      "exists": true,
+      "sha256": "bccb7ac9932537b97d242db13cd43aed9408cbd1d4b96e4a9183ffe990e5d9a7",
+      "bytes": 143925
+    },
+    {
+      "path": "6dof/results/step4C4B1_rotation_coverage_audit/training_exposure_by_stage.csv",
+      "exists": true,
+      "sha256": "fc1c0ec34da721c0e1244dafae25281f1ecdd3979f3baa75c94f3bb4e3b1d0de",
+      "bytes": 22813
+    },
+    {
+      "path": "6dof/results/step4C4B1_rotation_coverage_audit/trajectory_rotation_statistics.csv",
+      "exists": true,
+      "sha256": "73a6737281a2164e67cfaba261bf1acd08dcedd489eb5f21d100469cb35bdb88",
+      "bytes": 209834
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/diagnosis.md",
+      "exists": true,
+      "sha256": "a8fe676d7bde14be9f1973c43ba5756a0895003d9090d36d024e00e86a284d41",
+      "bytes": 4117
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/summary.json",
+      "exists": true,
+      "sha256": "a2af44b3a1a25a1bbde6319c22991aa8d83f6790a8e6bcae89ffd0a2005e483e",
+      "bytes": 5402
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/baseline_vs_treatment.csv",
+      "exists": true,
+      "sha256": "cd6d752fc9b7f883ced73922274ae6aea4680b5219c7048c95dd4aa4b16b05cd",
+      "bytes": 107036
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/raw/gradient_conflict_step200.csv",
+      "exists": true,
+      "sha256": "e238ef6fce8f9ce691dd866f5b457cf22a118f18f26e4142181a75eb787b509e",
+      "bytes": 3038
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/rank_comparison.csv",
+      "exists": true,
+      "sha256": "e0e1a8ce82cd7acb2510f23028a63d03f2e07e10447327ca607c84da286d2d03",
+      "bytes": 1982
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/equivariance_comparison.csv",
+      "exists": true,
+      "sha256": "50e48a300642792a7d897a146426f27def0a9401b89f4cc2acece4d648e66f75",
+      "bytes": 100474
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/rotation_bucket_comparison.csv",
+      "exists": true,
+      "sha256": "27bb3ae78bb06267548365ca190e4e2f802ab8cc0f52b7a30033bbd767b2bfeb",
+      "bytes": 10509
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/exposure_statistics.csv",
+      "exists": true,
+      "sha256": "b934c5a36d8fb06a71dac83b4cdfcdf1ccce26ba48ad4b6b06a6f728b73b3228",
+      "bytes": 8866
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/treatment_training_config.json",
+      "exists": true,
+      "sha256": "f445eac32cef2405e4c28c02209ca6229d60f123512ab78ae13c5ede2a0f9fa9",
+      "bytes": 6360
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/treatment_checkpoint_manifest.json",
+      "exists": true,
+      "sha256": "bd0a9f4abba354dfff221e863657ba19fd66e295f3b25335b30bd3978cae71f8",
+      "bytes": 1014
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/preflight/synthetic_pair_manifest.json",
+      "exists": true,
+      "sha256": "08b068c31b5b8d48f2b9930e2ced43c5735fb3425b8655af501d06d118ba4c61",
+      "bytes": 267867
+    },
+    {
+      "path": "6dof/src/se3_deeplie_v1/losses.py",
+      "exists": true,
+      "sha256": "6b65dbb40400b3e2154b3223706f9ff51eaf63f3243cef9497818b4dd7e24945",
+      "bytes": 1428
+    },
+    {
+      "path": "6dof/src/se3_deeplie_v1/representation.py",
+      "exists": true,
+      "sha256": "e8a166eb0332f78b207041301d6aa39170016e85da30807435300a9783ff1d67",
+      "bytes": 4585
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/gradient_conflict_step100.csv",
+      "exists": true,
+      "sha256": "1c409faf1213715a32e6561bab4d09c7e36b73aa3ca75fb65b28258a1110fe3e",
+      "bytes": 3055
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/rank_step100.csv",
+      "exists": true,
+      "sha256": "66abd53ababf0457bc535849d66006441f1371e992676c3edd18105634cbaf62",
+      "bytes": 790
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/spectrum_step100.csv",
+      "exists": true,
+      "sha256": "e31b9d5e626eaa5f9d192323aaac81ed8ea3c776cbc2a79dddaffcd3b3d02331",
+      "bytes": 5338
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/pose_step100.csv",
+      "exists": true,
+      "sha256": "68fef611844b9096742ff4c2b526781049b6ddaa7ca80f87e7f0b712c7d288b6",
+      "bytes": 1048
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/jacobian_summary_step100.csv",
+      "exists": true,
+      "sha256": "6a5a37598d93ea71b10998d388aa308e6a13a6f95dda35951424f4ede66dfe18",
+      "bytes": 1699
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/equivariance_step100.csv",
+      "exists": true,
+      "sha256": "5e72117666edd140f868f20c496b66966f0516d9d5e006a329bef4499a962c53",
+      "bytes": 42921
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/gradient_conflict_step200.csv",
+      "exists": true,
+      "sha256": "18d36e586339570c2d0add4a4d73bec2a8acc5e5c60433f8f378b7937f104115",
+      "bytes": 3061
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/rank_step200.csv",
+      "exists": true,
+      "sha256": "50f9c7e0908718edbd5934d4af45c98e19c93c3d6d04888b8d0686d71241d8f3",
+      "bytes": 786
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/spectrum_step200.csv",
+      "exists": true,
+      "sha256": "9b8cd54c29ce316fd8f427357052f5e89bc9ebcea2e13fc17aba809be6eded55",
+      "bytes": 5240
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/pose_step200.csv",
+      "exists": true,
+      "sha256": "f9c95526045b3cf16daca60f3db60fdff271c428171b5cf28df128454fea8bd0",
+      "bytes": 1073
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/jacobian_summary_step200.csv",
+      "exists": true,
+      "sha256": "2d0310a4ad21840bf1d387518bb250c44fd5603d165329a2099ea5afcb276d33",
+      "bytes": 1703
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/equivariance_step200.csv",
+      "exists": true,
+      "sha256": "d793ed543b6d15904ca5fde8fd4dc3b960bf9818e5158404072f7df582ecbb18",
+      "bytes": 42957
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/gradient_conflict_step300.csv",
+      "exists": true,
+      "sha256": "be9785e5b8d6528db55b042a3cb14c04696d337b9fc01c5993bf62fb83c2a0ef",
+      "bytes": 3073
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/rank_step300.csv",
+      "exists": true,
+      "sha256": "dd5bdf648b2d599599c9e96e5fe3b37868df02edb77507f12fc74853cc7ce86b",
+      "bytes": 790
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/spectrum_step300.csv",
+      "exists": true,
+      "sha256": "e912c649213a970472326668130fd4ef6f19103a273209a7528571d6cfd578e9",
+      "bytes": 5109
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/pose_step300.csv",
+      "exists": true,
+      "sha256": "dd570639fccd1fcfe0202b5f0d5c24c4e657133fc97e4c97411c5309195b5642",
+      "bytes": 1069
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/jacobian_summary_step300.csv",
+      "exists": true,
+      "sha256": "c0219aeddae83823996abdf111fb055b005723041c605c4a5e67115f81c21ad2",
+      "bytes": 1679
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/equivariance_step300.csv",
+      "exists": true,
+      "sha256": "8316dd5ba462596a2a5088e9f23436897edcd89cb74ea5f1d673825cb992b55a",
+      "bytes": 43091
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/gradient_conflict_step400.csv",
+      "exists": true,
+      "sha256": "14fcc9d6c284cd42d5ffa9c3aab202c16daa7852a6710c7db2a42af4aa73948a",
+      "bytes": 3086
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/rank_step400.csv",
+      "exists": true,
+      "sha256": "0a85ea740c1c3b92a49c9e235d51932db5439c76ab40753cbfc285aff8976053",
+      "bytes": 785
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/spectrum_step400.csv",
+      "exists": true,
+      "sha256": "f58a4554c53da14d73e9323417129f8b974c834ddfa198d273bc13e193f94fed",
+      "bytes": 5232
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/pose_step400.csv",
+      "exists": true,
+      "sha256": "8ce731a9f5ddff51402a273f381063c754fa34718d2e13fde9e9f8b0e5ef9972",
+      "bytes": 1081
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/jacobian_summary_step400.csv",
+      "exists": true,
+      "sha256": "1324a70483377e9c3c7fdc80f6f11e3d573fea5574b9635fde66aefaebd70282",
+      "bytes": 1691
+    },
+    {
+      "path": "6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/raw/equivariance_step400.csv",
+      "exists": true,
+      "sha256": "82a304a540d7c6064e25bcbac05ff6867c51a4939a2e9dc3829eb782b725f8a0",
+      "bytes": 43182
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/raw/rank_step200.csv",
+      "exists": true,
+      "sha256": "16c288f9670e9586a5ef282366a4f428f8330bad7f2366ff0b6c5d39f81fea5c",
+      "bytes": 783
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/raw/spectrum_step200.csv",
+      "exists": true,
+      "sha256": "e86f43ef2ca7f747a0ea01ba31e35d180240543684491236a07a1ad85034b512",
+      "bytes": 5180
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/raw/pose_step200.csv",
+      "exists": true,
+      "sha256": "4127c3d6d785fafa065097b7b0fb6b660fb847221139ea42d3e3b1aa2cec25b8",
+      "bytes": 1061
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/raw/jacobian_summary_step200.csv",
+      "exists": true,
+      "sha256": "f89d6847963ec2169ae46b871384d3d1cef7325c1e33baa7a352cb21f5f46a9f",
+      "bytes": 1690
+    },
+    {
+      "path": "6dof/results/step4C4B2_synthetic_angle_support_pilot/raw/equivariance_step200.csv",
+      "exists": true,
+      "sha256": "b89600ad357c72cbc51d5bb6594e7ce710152e5d971fe1b723eb2293c8ea9f96",
+      "bytes": 42755
+    }
+  ],
+  "missing": []
+}
