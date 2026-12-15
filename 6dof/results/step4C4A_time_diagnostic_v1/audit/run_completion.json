@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "start_step": 100,
+  "global_step": 400,
+  "optimizer_updates": 300,
+  "pair_exposures": 28800,
+  "endpoint_exposures": 57600,
+  "CPU_update_seconds": 2.5914085153490305,
+  "elapsed_seconds": 51.987121185753495,
+  "GPU_used": false,
+  "peak_GPU_memory_bytes": 0,
+  "rank_threshold": 2,
+  "test_evaluation": false,
+  "script_sha256": "754e91100f0cfbddd6cadef3ae0a8fbae0f7ad3ecdc62f61fc26ce7688f756cc",
+  "no_post400_updates": true
+}

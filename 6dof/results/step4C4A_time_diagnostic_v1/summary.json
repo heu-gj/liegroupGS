@@ -1,0 +1,4926 @@
+{
+  "experiment": "Step4C4A_C0_time_diagnostic",
+  "status": "completed_stopped_at400",
+  "conclusion": "\u5355\u7eaf\u589e\u52a0300\u6b65\u6709\u660e\u786e\u5e2e\u52a9\uff1a\u5168\u5c40\u80fd\u91cf\u5206\u5e03\u3001\u5c40\u90e8\u6761\u4ef6\u6570\u3001\u7b49\u53d8\u8bef\u5dee\u3001\u91cd\u5efa\u663e\u8457\u6539\u5584\uff1b\u4f46office_1\u9a8c\u8bc1\u6709\u6548\u79e9\u4ecd\u4f4e\u4e8e2\uff0c\u65cb\u8f6c\u6cdb\u5316\u540e\u671f\u56de\u5347\uff0c\u4e0d\u80fd\u5ba3\u79f0\u6574\u4f53\u95e8\u69db\u901a\u8fc7\u6216\u6279\u51c6\u6b63\u5f0f\u957f\u8bad\u3002",
+  "start_step": 100,
+  "end_step": 400,
+  "new_updates": 300,
+  "seed": 401,
+  "CPU_only": true,
+  "counts": {
+    "office_0": {
+      "train": 210,
+      "val": 45,
+      "test_frozen": 45
+    },
+    "office_1": {
+      "train": 210,
+      "val": 45,
+      "test_frozen": 45
+    }
+  },
+  "rank_gate": 2,
+  "overall_validation_rank_gate_pass": false,
+  "all_checkpoints_Jacobian_510_rank6": true,
+  "rank_progression": [
+    {
+      "step": "100",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "2.001518726348877",
+      "PC1_fraction": "0.7139880657196045",
+      "PC12_fraction": "0.9750053882598877",
+      "total_variance": "2.3566150665283203",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "100",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "1.8323919773101807",
+      "PC1_fraction": "0.8222716450691223",
+      "PC12_fraction": "0.9330881834030151",
+      "total_variance": "1.215948224067688",
+      "rank_gate": "2",
+      "rank_pass": "False",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "100",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "1.6704976558685303",
+      "PC1_fraction": "0.8363775610923767",
+      "PC12_fraction": "0.9806534051895142",
+      "total_variance": "1.3107458353042603",
+      "rank_gate": "2",
+      "rank_pass": "False",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "100",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "1.313736915588379",
+      "PC1_fraction": "0.9332357048988342",
+      "PC12_fraction": "0.9921448826789856",
+      "total_variance": "0.978950023651123",
+      "rank_gate": "2",
+      "rank_pass": "False",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "200",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "2.810605764389038",
+      "PC1_fraction": "0.6048159599304199",
+      "PC12_fraction": "0.8294094204902649",
+      "total_variance": "2.752305269241333",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "200",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "2.734591007232666",
+      "PC1_fraction": "0.549329400062561",
+      "PC12_fraction": "0.8882653713226318",
+      "total_variance": "2.0832483768463135",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "200",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "2.186309814453125",
+      "PC1_fraction": "0.7666693925857544",
+      "PC12_fraction": "0.8811829090118408",
+      "total_variance": "1.7341190576553345",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "200",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "1.621766209602356",
+      "PC1_fraction": "0.8697751760482788",
+      "PC12_fraction": "0.9641885757446289",
+      "total_variance": "1.3111934661865234",
+      "rank_gate": "2",
+      "rank_pass": "False",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "300",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "2.9088847637176514",
+      "PC1_fraction": "0.5895219445228577",
+      "PC12_fraction": "0.8293783068656921",
+      "total_variance": "2.6820476055145264",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "300",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "2.8314895629882812",
+      "PC1_fraction": "0.541937530040741",
+      "PC12_fraction": "0.8852863311767578",
+      "total_variance": "2.0622096061706543",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "300",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "2.2498269081115723",
+      "PC1_fraction": "0.760262668132782",
+      "PC12_fraction": "0.8822727203369141",
+      "total_variance": "1.7350138425827026",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "300",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "1.6519757509231567",
+      "PC1_fraction": "0.8645083904266357",
+      "PC12_fraction": "0.9659885168075562",
+      "total_variance": "1.3105177879333496",
+      "rank_gate": "2",
+      "rank_pass": "False",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "400",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "3.0453438758850098",
+      "PC1_fraction": "0.5553853511810303",
+      "PC12_fraction": "0.81255042552948",
+      "total_variance": "2.8677141666412354",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "400",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "effective_rank": "2.92427921295166",
+      "PC1_fraction": "0.531147301197052",
+      "PC12_fraction": "0.8666026592254639",
+      "total_variance": "2.176438808441162",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "400",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "2.265934467315674",
+      "PC1_fraction": "0.7607969641685486",
+      "PC12_fraction": "0.8695565462112427",
+      "total_variance": "1.9078880548477173",
+      "rank_gate": "2",
+      "rank_pass": "True",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    },
+    {
+      "step": "400",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "effective_rank": "1.6835376024246216",
+      "PC1_fraction": "0.8555719256401062",
+      "PC12_fraction": "0.9617635607719421",
+      "total_variance": "1.4108054637908936",
+      "rank_gate": "2",
+      "rank_pass": "False",
+      "dtype": "float32 historical primary",
+      "normalization": "checkpoint c/s; latent unnormalized"
+    }
+  ],
+  "pose_reconstruction_progression": [
+    {
+      "step": "100",
+      "scene": "office_0",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.10478347539901733",
+      "historical_selection_reconstruction_including_synthetic": "0.1924670934677124",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.3949454426765442",
+      "rotation_RMSE_deg": "36.58979415893555",
+      "translation_MAE_m": "0.3454817533493042",
+      "rotation_MAE_deg": "32.487674713134766",
+      "x_RMSE_m": "0.3491475284099579",
+      "y_RMSE_m": "0.140720933675766",
+      "z_RMSE_m": "0.11948022246360779"
+    },
+    {
+      "step": "100",
+      "scene": "office_1",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.13318336009979248",
+      "historical_selection_reconstruction_including_synthetic": "0.21224108338356018",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.45163971185684204",
+      "rotation_RMSE_deg": "42.66255569458008",
+      "translation_MAE_m": "0.3790299892425537",
+      "rotation_MAE_deg": "39.82126998901367",
+      "x_RMSE_m": "0.4030075669288635",
+      "y_RMSE_m": "0.1413743942975998",
+      "z_RMSE_m": "0.14688976109027863"
+    },
+    {
+      "step": "100",
+      "scene": "office_0",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.1950744241476059",
+      "historical_selection_reconstruction_including_synthetic": "0.29770195484161377",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.45756110548973083",
+      "rotation_RMSE_deg": "77.96819305419922",
+      "translation_MAE_m": "0.37778815627098083",
+      "rotation_MAE_deg": "67.31246948242188",
+      "x_RMSE_m": "0.3993823826313019",
+      "y_RMSE_m": "0.12391292303800583",
+      "z_RMSE_m": "0.18574567139148712"
+    },
+    {
+      "step": "100",
+      "scene": "office_1",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.12698741257190704",
+      "historical_selection_reconstruction_including_synthetic": "0.20267559587955475",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.4444310963153839",
+      "rotation_RMSE_deg": "48.16836929321289",
+      "translation_MAE_m": "0.38965362310409546",
+      "rotation_MAE_deg": "38.62417984008789",
+      "x_RMSE_m": "0.40381893515586853",
+      "y_RMSE_m": "0.1197018101811409",
+      "z_RMSE_m": "0.14184769988059998"
+    },
+    {
+      "step": "200",
+      "scene": "office_0",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.02165895141661167",
+      "historical_selection_reconstruction_including_synthetic": "0.07576161623001099",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.14475630223751068",
+      "rotation_RMSE_deg": "14.798957824707031",
+      "translation_MAE_m": "0.12862832844257355",
+      "rotation_MAE_deg": "13.7931547164917",
+      "x_RMSE_m": "0.03583907335996628",
+      "y_RMSE_m": "0.13690628111362457",
+      "z_RMSE_m": "0.030440399423241615"
+    },
+    {
+      "step": "200",
+      "scene": "office_1",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.021074891090393066",
+      "historical_selection_reconstruction_including_synthetic": "0.06674233824014664",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.13199731707572937",
+      "rotation_RMSE_deg": "15.239871978759766",
+      "translation_MAE_m": "0.11462787538766861",
+      "rotation_MAE_deg": "14.478062629699707",
+      "x_RMSE_m": "0.030035175383090973",
+      "y_RMSE_m": "0.12582066655158997",
+      "z_RMSE_m": "0.026274342089891434"
+    },
+    {
+      "step": "200",
+      "scene": "office_0",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.026911523193120956",
+      "historical_selection_reconstruction_including_synthetic": "0.08777901530265808",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.12431996315717697",
+      "rotation_RMSE_deg": "18.629552841186523",
+      "translation_MAE_m": "0.11075656861066818",
+      "rotation_MAE_deg": "17.383712768554688",
+      "x_RMSE_m": "0.05587170273065567",
+      "y_RMSE_m": "0.10870970785617828",
+      "z_RMSE_m": "0.022715745493769646"
+    },
+    {
+      "step": "200",
+      "scene": "office_1",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.023462388664484024",
+      "historical_selection_reconstruction_including_synthetic": "0.06348124891519547",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.12537169456481934",
+      "rotation_RMSE_deg": "16.992786407470703",
+      "translation_MAE_m": "0.10560181736946106",
+      "rotation_MAE_deg": "15.75362777709961",
+      "x_RMSE_m": "0.03666727617383003",
+      "y_RMSE_m": "0.11755484342575073",
+      "z_RMSE_m": "0.023546354845166206"
+    },
+    {
+      "step": "300",
+      "scene": "office_0",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.01626187562942505",
+      "historical_selection_reconstruction_including_synthetic": "0.03617235645651817",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.08704769611358643",
+      "rotation_RMSE_deg": "14.120457649230957",
+      "translation_MAE_m": "0.07514450699090958",
+      "rotation_MAE_deg": "13.104351043701172",
+      "x_RMSE_m": "0.01545759942382574",
+      "y_RMSE_m": "0.08379168063402176",
+      "z_RMSE_m": "0.017813431099057198"
+    },
+    {
+      "step": "300",
+      "scene": "office_1",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.016438879072666168",
+      "historical_selection_reconstruction_including_synthetic": "0.033781953155994415",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.08309711515903473",
+      "rotation_RMSE_deg": "14.458889961242676",
+      "translation_MAE_m": "0.07168599963188171",
+      "rotation_MAE_deg": "13.596242904663086",
+      "x_RMSE_m": "0.018307261168956757",
+      "y_RMSE_m": "0.07911018282175064",
+      "z_RMSE_m": "0.017650892958045006"
+    },
+    {
+      "step": "300",
+      "scene": "office_0",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.02445415034890175",
+      "historical_selection_reconstruction_including_synthetic": "0.0489380806684494",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.11336396634578705",
+      "rotation_RMSE_deg": "17.371667861938477",
+      "translation_MAE_m": "0.10128648579120636",
+      "rotation_MAE_deg": "15.89842414855957",
+      "x_RMSE_m": "0.025622598826885223",
+      "y_RMSE_m": "0.1084933653473854",
+      "z_RMSE_m": "0.02059275284409523"
+    },
+    {
+      "step": "300",
+      "scene": "office_1",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.0214749313890934",
+      "historical_selection_reconstruction_including_synthetic": "0.03778478503227234",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.0926399901509285",
+      "rotation_RMSE_deg": "17.52318000793457",
+      "translation_MAE_m": "0.07601241022348404",
+      "rotation_MAE_deg": "16.05657196044922",
+      "x_RMSE_m": "0.019799374043941498",
+      "y_RMSE_m": "0.08961275964975357",
+      "z_RMSE_m": "0.012637455016374588"
+    },
+    {
+      "step": "400",
+      "scene": "office_0",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.013447573408484459",
+      "historical_selection_reconstruction_including_synthetic": "0.0257622841745615",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.038409389555454254",
+      "rotation_RMSE_deg": "13.499857902526855",
+      "translation_MAE_m": "0.03440248221158981",
+      "rotation_MAE_deg": "12.572193145751953",
+      "x_RMSE_m": "0.014281187206506729",
+      "y_RMSE_m": "0.033265385776758194",
+      "z_RMSE_m": "0.01283522043377161"
+    },
+    {
+      "step": "400",
+      "scene": "office_1",
+      "split": "train",
+      "n_original_poses": "210",
+      "reconstruction_loss_original_poses": "0.014474166557192802",
+      "historical_selection_reconstruction_including_synthetic": "0.025705931708216667",
+      "selection_sample_count": "1362",
+      "translation_RMSE_m": "0.037429019808769226",
+      "rotation_RMSE_deg": "14.155900955200195",
+      "translation_MAE_m": "0.033076465129852295",
+      "rotation_MAE_deg": "13.34862232208252",
+      "x_RMSE_m": "0.014044350944459438",
+      "y_RMSE_m": "0.032033562660217285",
+      "z_RMSE_m": "0.01332435104995966"
+    },
+    {
+      "step": "400",
+      "scene": "office_0",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.026619059965014458",
+      "historical_selection_reconstruction_including_synthetic": "0.042644303292036057",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.062045712023973465",
+      "rotation_RMSE_deg": "19.461740493774414",
+      "translation_MAE_m": "0.05637620389461517",
+      "rotation_MAE_deg": "17.923627853393555",
+      "x_RMSE_m": "0.014817383140325546",
+      "y_RMSE_m": "0.05780385807156563",
+      "z_RMSE_m": "0.016994990408420563"
+    },
+    {
+      "step": "400",
+      "scene": "office_1",
+      "split": "val",
+      "n_original_poses": "45",
+      "reconstruction_loss_original_poses": "0.020511748269200325",
+      "historical_selection_reconstruction_including_synthetic": "0.03177988529205322",
+      "selection_sample_count": "333",
+      "translation_RMSE_m": "0.04545070603489876",
+      "rotation_RMSE_deg": "17.7702579498291",
+      "translation_MAE_m": "0.04262479767203331",
+      "rotation_MAE_deg": "16.33141326904297",
+      "x_RMSE_m": "0.019138414412736893",
+      "y_RMSE_m": "0.03978533297777176",
+      "z_RMSE_m": "0.010798863135278225"
+    }
+  ],
+  "jacobian_progression": [
+    {
+      "step": "100",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.0020107547629879437",
+      "condition_median": "26.602914812491107",
+      "condition_max": "47.984902949353966",
+      "rho_x_sensitivity_min": "0.009640432245962994",
+      "rho_y_sensitivity_min": "0.0080706265411285",
+      "rho_z_sensitivity_min": "0.008125815060841146",
+      "phi_x_sensitivity_min": "0.009238389725138086",
+      "phi_y_sensitivity_min": "0.034690495027271555",
+      "phi_z_sensitivity_min": "0.006965734278311895",
+      "rho_x_sensitivity_mean": "0.02977411398860356",
+      "rho_y_sensitivity_mean": "0.014930300052906971",
+      "rho_z_sensitivity_mean": "0.03189416233366941",
+      "phi_x_sensitivity_mean": "0.022300170631133272",
+      "phi_y_sensitivity_mean": "0.07752951486597405",
+      "phi_z_sensitivity_mean": "0.018193336723132114"
+    },
+    {
+      "step": "100",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.0021633351129510497",
+      "condition_median": "30.736779308313892",
+      "condition_max": "52.8467465953843",
+      "rho_x_sensitivity_min": "0.008561030937193117",
+      "rho_y_sensitivity_min": "0.007431872738611022",
+      "rho_z_sensitivity_min": "0.009158899956438748",
+      "phi_x_sensitivity_min": "0.009489536855445044",
+      "phi_y_sensitivity_min": "0.037441810264742206",
+      "phi_z_sensitivity_min": "0.008248977417055093",
+      "rho_x_sensitivity_mean": "0.027099246355681273",
+      "rho_y_sensitivity_mean": "0.01440211725142946",
+      "rho_z_sensitivity_mean": "0.03313146380287451",
+      "phi_x_sensitivity_mean": "0.02313492953294228",
+      "phi_y_sensitivity_mean": "0.084258693267103",
+      "phi_z_sensitivity_mean": "0.01863323733897943"
+    },
+    {
+      "step": "100",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.002383076797691758",
+      "condition_median": "42.65244311296245",
+      "condition_max": "50.221654950074885",
+      "rho_x_sensitivity_min": "0.008318920657170421",
+      "rho_y_sensitivity_min": "0.012302628778844627",
+      "rho_z_sensitivity_min": "0.026600156214735698",
+      "phi_x_sensitivity_min": "0.011357151786038017",
+      "phi_y_sensitivity_min": "0.04865360506526795",
+      "phi_z_sensitivity_min": "0.007382297093511833",
+      "rho_x_sensitivity_mean": "0.024048059968623824",
+      "rho_y_sensitivity_mean": "0.017661899367071777",
+      "rho_z_sensitivity_mean": "0.03526948371339054",
+      "phi_x_sensitivity_mean": "0.02218064258095454",
+      "phi_y_sensitivity_mean": "0.0956592591001931",
+      "phi_z_sensitivity_mean": "0.022015683414652834"
+    },
+    {
+      "step": "100",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.002272925450288195",
+      "condition_median": "21.914550478751963",
+      "condition_max": "48.64681950980051",
+      "rho_x_sensitivity_min": "0.02761577915588513",
+      "rho_y_sensitivity_min": "0.011641151560714092",
+      "rho_z_sensitivity_min": "0.017680239728109927",
+      "phi_x_sensitivity_min": "0.00867854561975966",
+      "phi_y_sensitivity_min": "0.036082057112967365",
+      "phi_z_sensitivity_min": "0.008558848067935278",
+      "rho_x_sensitivity_mean": "0.03643955582592029",
+      "rho_y_sensitivity_mean": "0.013977535548145235",
+      "rho_z_sensitivity_mean": "0.02543535743950222",
+      "phi_x_sensitivity_mean": "0.02097880967068166",
+      "phi_y_sensitivity_mean": "0.0694361000504881",
+      "phi_z_sensitivity_mean": "0.023773792740279135"
+    },
+    {
+      "step": "200",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.0030389750846921636",
+      "condition_median": "24.894022284880542",
+      "condition_max": "43.336300540781714",
+      "rho_x_sensitivity_min": "0.03873082483208074",
+      "rho_y_sensitivity_min": "0.012152669271674564",
+      "rho_z_sensitivity_min": "0.038143312015210415",
+      "phi_x_sensitivity_min": "0.007662489855575991",
+      "phi_y_sensitivity_min": "0.09707146795855442",
+      "phi_z_sensitivity_min": "0.012498887790404542",
+      "rho_x_sensitivity_mean": "0.04298430122731725",
+      "rho_y_sensitivity_mean": "0.01884575896334171",
+      "rho_z_sensitivity_mean": "0.04276168660511078",
+      "phi_x_sensitivity_mean": "0.025543563236103097",
+      "phi_y_sensitivity_mean": "0.11630184326949389",
+      "phi_z_sensitivity_mean": "0.02345010621431093"
+    },
+    {
+      "step": "200",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.003035389573220067",
+      "condition_median": "24.550644871705956",
+      "condition_max": "42.661499797748476",
+      "rho_x_sensitivity_min": "0.03893847351182047",
+      "rho_y_sensitivity_min": "0.013524503200167012",
+      "rho_z_sensitivity_min": "0.037273544818379044",
+      "phi_x_sensitivity_min": "0.0059592134066170244",
+      "phi_y_sensitivity_min": "0.10448485369243968",
+      "phi_z_sensitivity_min": "0.011042218894197587",
+      "rho_x_sensitivity_mean": "0.04419105610870065",
+      "rho_y_sensitivity_mean": "0.018895992192778068",
+      "rho_z_sensitivity_mean": "0.04177665573219404",
+      "phi_x_sensitivity_mean": "0.027921403701549854",
+      "phi_y_sensitivity_mean": "0.11957585871915218",
+      "phi_z_sensitivity_mean": "0.022178312514707015"
+    },
+    {
+      "step": "200",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.0037690541545458544",
+      "condition_median": "26.798614783767587",
+      "condition_max": "30.735153456946865",
+      "rho_x_sensitivity_min": "0.038949822924109645",
+      "rho_y_sensitivity_min": "0.014004516717916644",
+      "rho_z_sensitivity_min": "0.03627611177020251",
+      "phi_x_sensitivity_min": "0.01280138462962536",
+      "phi_y_sensitivity_min": "0.10734012938476126",
+      "phi_z_sensitivity_min": "0.016158318769895527",
+      "rho_x_sensitivity_mean": "0.04187084330124456",
+      "rho_y_sensitivity_mean": "0.019710098507320712",
+      "rho_z_sensitivity_mean": "0.041995372896512166",
+      "phi_x_sensitivity_mean": "0.02867958331074548",
+      "phi_y_sensitivity_mean": "0.11773326941014073",
+      "phi_z_sensitivity_mean": "0.027707778993373525"
+    },
+    {
+      "step": "200",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.002926091286045161",
+      "condition_median": "32.662281861564864",
+      "condition_max": "45.77151597325617",
+      "rho_x_sensitivity_min": "0.03839792527991293",
+      "rho_y_sensitivity_min": "0.014749329702782839",
+      "rho_z_sensitivity_min": "0.03873750500105572",
+      "phi_x_sensitivity_min": "0.013186708555282688",
+      "phi_y_sensitivity_min": "0.12232828089569785",
+      "phi_z_sensitivity_min": "0.016205404088432036",
+      "rho_x_sensitivity_mean": "0.041464414121337674",
+      "rho_y_sensitivity_mean": "0.01904914016890414",
+      "rho_z_sensitivity_mean": "0.04225784425448393",
+      "phi_x_sensitivity_mean": "0.026925344307868727",
+      "phi_y_sensitivity_mean": "0.13000829652705545",
+      "phi_z_sensitivity_mean": "0.027438991324670613"
+    },
+    {
+      "step": "300",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.003714547919409346",
+      "condition_median": "16.93449127239859",
+      "condition_max": "31.678231252382204",
+      "rho_x_sensitivity_min": "0.03692627986339083",
+      "rho_y_sensitivity_min": "0.04491407582851226",
+      "rho_z_sensitivity_min": "0.03599288835163366",
+      "phi_x_sensitivity_min": "0.010024792156471927",
+      "phi_y_sensitivity_min": "0.10519494983230218",
+      "phi_z_sensitivity_min": "0.03076333182885238",
+      "rho_x_sensitivity_mean": "0.0409892750635579",
+      "rho_y_sensitivity_mean": "0.050162356103184855",
+      "rho_z_sensitivity_mean": "0.04266243235415178",
+      "phi_x_sensitivity_mean": "0.028066774012780134",
+      "phi_y_sensitivity_mean": "0.11870077931956124",
+      "phi_z_sensitivity_mean": "0.046125757010600225"
+    },
+    {
+      "step": "300",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.0037626359353833813",
+      "condition_median": "17.1172836258591",
+      "condition_max": "32.02470038441607",
+      "rho_x_sensitivity_min": "0.03740836136528188",
+      "rho_y_sensitivity_min": "0.045416930783178676",
+      "rho_z_sensitivity_min": "0.03653379526852952",
+      "phi_x_sensitivity_min": "0.009852287650624207",
+      "phi_y_sensitivity_min": "0.10648014364395333",
+      "phi_z_sensitivity_min": "0.02872350818216106",
+      "rho_x_sensitivity_mean": "0.041455612374108324",
+      "rho_y_sensitivity_mean": "0.0509888059347773",
+      "rho_z_sensitivity_mean": "0.04180214319182415",
+      "phi_x_sensitivity_mean": "0.02856143780912242",
+      "phi_y_sensitivity_mean": "0.11995103464532249",
+      "phi_z_sensitivity_mean": "0.04615412579427867"
+    },
+    {
+      "step": "300",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.004815069951039441",
+      "condition_median": "20.35577097851946",
+      "condition_max": "25.01107417532384",
+      "rho_x_sensitivity_min": "0.03691617241723171",
+      "rho_y_sensitivity_min": "0.04776348637098437",
+      "rho_z_sensitivity_min": "0.03639219043165738",
+      "phi_x_sensitivity_min": "0.020040408794436245",
+      "phi_y_sensitivity_min": "0.11514934665053543",
+      "phi_z_sensitivity_min": "0.04360349655131979",
+      "rho_x_sensitivity_mean": "0.0401556239789459",
+      "rho_y_sensitivity_mean": "0.050972347664718566",
+      "rho_z_sensitivity_mean": "0.04224675627030355",
+      "phi_x_sensitivity_mean": "0.03553592558503619",
+      "phi_y_sensitivity_mean": "0.11982328417489368",
+      "phi_z_sensitivity_mean": "0.05571442049737255"
+    },
+    {
+      "step": "300",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.004682720689251392",
+      "condition_median": "22.74253237523328",
+      "condition_max": "26.79199290812208",
+      "rho_x_sensitivity_min": "0.03893426127782495",
+      "rho_y_sensitivity_min": "0.04527078216736163",
+      "rho_z_sensitivity_min": "0.03964070576630107",
+      "phi_x_sensitivity_min": "0.028429249421968283",
+      "phi_y_sensitivity_min": "0.11560968433231066",
+      "phi_z_sensitivity_min": "0.028706301730174685",
+      "rho_x_sensitivity_mean": "0.04079458829081588",
+      "rho_y_sensitivity_mean": "0.049004472509299055",
+      "rho_z_sensitivity_mean": "0.04186515851728188",
+      "phi_x_sensitivity_mean": "0.03577138660419171",
+      "phi_y_sensitivity_mean": "0.12779846978535395",
+      "phi_z_sensitivity_mean": "0.04374562500164048"
+    },
+    {
+      "step": "400",
+      "scene": "office_0",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.0066459331858883365",
+      "condition_median": "11.233882674075534",
+      "condition_max": "19.119462114200385",
+      "rho_x_sensitivity_min": "0.04098279846669812",
+      "rho_y_sensitivity_min": "0.043457841029360386",
+      "rho_z_sensitivity_min": "0.04297077388130434",
+      "phi_x_sensitivity_min": "0.009202611349519666",
+      "phi_y_sensitivity_min": "0.1096164890924033",
+      "phi_z_sensitivity_min": "0.017649556605240462",
+      "rho_x_sensitivity_mean": "0.04473384828863039",
+      "rho_y_sensitivity_mean": "0.046224364971601074",
+      "rho_z_sensitivity_mean": "0.04512900318498091",
+      "phi_x_sensitivity_mean": "0.027974030988876252",
+      "phi_y_sensitivity_mean": "0.1213970086796757",
+      "phi_z_sensitivity_mean": "0.03616737833425311"
+    },
+    {
+      "step": "400",
+      "scene": "office_1",
+      "split": "train",
+      "n": "210",
+      "rank6_count": "210",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.006401206074219468",
+      "condition_median": "10.748751047172844",
+      "condition_max": "19.214101681136796",
+      "rho_x_sensitivity_min": "0.04148053772637647",
+      "rho_y_sensitivity_min": "0.04401007379146482",
+      "rho_z_sensitivity_min": "0.039965363342910246",
+      "phi_x_sensitivity_min": "0.008814464444089483",
+      "phi_y_sensitivity_min": "0.109869300480478",
+      "phi_z_sensitivity_min": "0.018303353504499895",
+      "rho_x_sensitivity_mean": "0.04508629605338133",
+      "rho_y_sensitivity_mean": "0.04666513046587384",
+      "rho_z_sensitivity_mean": "0.044724988347922386",
+      "phi_x_sensitivity_mean": "0.028219472245681863",
+      "phi_y_sensitivity_mean": "0.1226233670649574",
+      "phi_z_sensitivity_mean": "0.035772213192547475"
+    },
+    {
+      "step": "400",
+      "scene": "office_0",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.006505406500612757",
+      "condition_median": "12.530725691342292",
+      "condition_max": "20.53694807750024",
+      "rho_x_sensitivity_min": "0.040380472009247874",
+      "rho_y_sensitivity_min": "0.04426107934321166",
+      "rho_z_sensitivity_min": "0.042445030653314994",
+      "phi_x_sensitivity_min": "0.01891700358271683",
+      "phi_y_sensitivity_min": "0.1203963452935858",
+      "phi_z_sensitivity_min": "0.0255536575128982",
+      "rho_x_sensitivity_mean": "0.043748802278153996",
+      "rho_y_sensitivity_mean": "0.046509162033233714",
+      "rho_z_sensitivity_mean": "0.04486030757904484",
+      "phi_x_sensitivity_mean": "0.028220976215801906",
+      "phi_y_sensitivity_mean": "0.12355553476439786",
+      "phi_z_sensitivity_mean": "0.040140774438700746"
+    },
+    {
+      "step": "400",
+      "scene": "office_1",
+      "split": "val",
+      "n": "45",
+      "rank6_count": "45",
+      "min_rank": "6",
+      "minimum_singular_value_min": "0.007191729344691868",
+      "condition_median": "12.77512662218436",
+      "condition_max": "18.107035879752818",
+      "rho_x_sensitivity_min": "0.041446495116609014",
+      "rho_y_sensitivity_min": "0.043280206847412704",
+      "rho_z_sensitivity_min": "0.0427189713459176",
+      "phi_x_sensitivity_min": "0.018375342038617515",
+      "phi_y_sensitivity_min": "0.11954140803116708",
+      "phi_z_sensitivity_min": "0.016958947606721873",
+      "rho_x_sensitivity_mean": "0.0443039272323019",
+      "rho_y_sensitivity_mean": "0.045399893619472685",
+      "rho_z_sensitivity_mean": "0.044293896303992775",
+      "phi_x_sensitivity_mean": "0.03019711563584239",
+      "phi_y_sensitivity_mean": "0.12805603217820394",
+      "phi_z_sensitivity_mean": "0.030793503635773656"
+    }
+  ],
+  "equivariance_macro": [
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 90084,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6763974931755229
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6759632286056547
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6672387260320118
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7071618171578935
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7213684898459822
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8524044103607303
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.847944354792062
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8619287977201764
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8643360728009803
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6314475804253519
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6303996539156899
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6381248296768092
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6199642006801758
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 87780,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6763536886345691
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 82142,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6762804041682527
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 3626,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7134178377283682
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 2012,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6960281507189547
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 3,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.5984795105393892
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7073501391948913
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7060069227503285
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.704182868226771
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 39,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7092841721325437
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 5,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.6619714605207807
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6439129146158709
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6503682749227604
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6376480357302243
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6424904986371989
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 5,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6686321442932013
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6331851850802384
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6377336175408344
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6331851850802384
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 6,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6031790895529805
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5996374123838206
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5985247416381572
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6839244119505783
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5996374123838206
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.6453163628991748
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6465615647461082
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6472141412348524
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6425236676722053
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6397167095052492
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.625688277565523
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.625688277565523
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.626530010139948
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.626093235105222
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 51,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.730349900775878
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7250474788012651
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7274008516078412
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7250474788012651
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 4536,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7754156121877966
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7032968388394429
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7027907891079537
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7106033222629001
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6887082214010997
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8690435429191665
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8600941297530558
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8959282217129958
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.8312773408285921
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6154720792525672
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.618140495789355
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6053540909889845
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.61018192743171
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 3960,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7771563278687562
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 3098,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7784320908728787
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 432,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6714575998949195
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 430,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6774280761997445
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 2,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.7235731546764599
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.695496964674043
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6953011987045352
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6880258585268944
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 41,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.658599447609352
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 4,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7333778951383007
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.650153309223495
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6557566783362415
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7952032391393025
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6468806037926216
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 3,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5697171170785164
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6026338202075977
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6025521223057448
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6026338202075977
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 9,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5720084203349205
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.7205548543905929
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5915016367421956
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.593410999813947
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 11,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4997976916935676
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.591069958609763
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6494556510940708
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6494556510940708
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6534828651256566
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6199835124239257
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6610873182412639
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6610873182412639
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6606616771991949
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6610873182412639
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 46,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6963664832155205
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 18,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6282114148260705
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6813758846453892
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5810188782496583
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 8,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6981956216022659
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 71,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6373045096668339
+    },
+    {
+      "step": 100,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 377,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6372309425754414
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7180359806531493
+    },
+    {
+      "step": 100,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 392,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6452625235900658
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 90084,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.533966606981122
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6354371373860943
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6336965775599586
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6413563245345291
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6573873964364989
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7525366353280042
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7449192349856879
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7700777776495749
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7734664184293405
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6031657308891277
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6031393757566277
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6054326531331837
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5857558421714575
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 87780,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5336113908585691
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 82142,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5332101023693301
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 3626,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6503710989570493
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 2012,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6453348685443774
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 3,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.5742808272656298
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.678530821239522
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6776446431118576
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.677887948206471
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 39,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6797385673721776
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 5,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.5786112216367527
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6200062568804321
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6180689179760237
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6534913481786082
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6205559809751098
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 5,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5902514667625862
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6020454772889607
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5992240566940317
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6020454772889607
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 6,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4892776610763039
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5650602105940941
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5590831862258359
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5800600072621447
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5650602105940941
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.43047324747956994
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5960196865201481
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5942833062995644
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5917449779386916
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.59538561845597
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5857033521638347
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5857033521638347
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5858648695094404
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5844577683203219
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 51,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.684128091133502
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7280809216019568
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6935509695031392
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7280809216019568
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 4536,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6132970930217936
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6818996043311654
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6893092913617391
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6572841096563932
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6495386387771035
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7792780660406078
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7810539721438347
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7696997589691055
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7937913185663183
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5975159706581576
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5955635575693937
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6096079528650609
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5866265828166217
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 3960,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6121213163169845
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 3098,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6110507623653276
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 432,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6880026147446971
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 430,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6850311665481521
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 2,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.5874106273170101
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6555830293587639
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6547172758954873
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6516975133050968
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 41,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6609276688622641
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 4,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5628637441743142
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6187242744816017
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6153712806564848
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6502327486951952
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6162534260465753
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 3,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7764815231846187
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6190092805984386
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6252800692757536
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6190092805984386
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 9,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.691703029017081
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.4553311931436098
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5736284498484205
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5713502844283075
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 11,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6721255446307268
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5694310560975242
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6456675372600349
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6456675372600349
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.645668774326733
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6360890453864696
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6073197005692343
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6073197005692343
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6079501908420375
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6073197005692343
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 46,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.668055672185361
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 18,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6307365290274001
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6566825723439509
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5571449312395917
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 8,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.7026390772680267
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 71,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5341339569538754
+    },
+    {
+      "step": 200,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 377,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6000428560130677
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5805500332068788
+    },
+    {
+      "step": 200,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 392,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6162981589249741
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 90084,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.31711144978195294
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.45978018497039197
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4568989709213289
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4727269706914944
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46753893415972336
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5349322581723501
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5323261355205973
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5404185040385214
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5474253104561531
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42403421564401256
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4244941234843618
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42272491346199526
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42326603643111604
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 87780,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3165998247658296
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 82142,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3160987805087716
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 3626,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.44347545766288043
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 2012,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4376859285963466
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 3,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.37870897203231313
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4915269989610247
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4907670503328233
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49307021148808133
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 39,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5112275867936833
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 5,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.36871300513925814
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5047531219701153
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49516039818459756
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5205649888320205
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5046512808469004
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 5,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.39042786759378
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42845333890531423
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4249413464118066
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42845333890531423
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 6,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3052014928667202
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4851443681214709
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47087460242105744
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47727893584536674
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4851443681214709
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.25047040675224336
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47126051792542345
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4689909909368083
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46700955053338566
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47597758293478887
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4536848815009466
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4536848815009466
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4543186567311538
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4551236718293269
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 51,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46504775523521624
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4876904024098896
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47128588091983786
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4876904024098896
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 4536,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3753988464687499
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4889171929049963
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49066231464677723
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4781061772160183
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49774356926382635
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5547480550704457
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5547535546544459
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5454200614264084
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.6033755647783539
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4247990920721536
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42638654919389074
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4172685196293293
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.43275322721390896
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 3960,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.37285255933288874
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 3098,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3713528334612234
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 432,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47103289631071416
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 430,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47365098535682376
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 2,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.38561800033567406
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47519548362136815
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47366833175771317
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47169149641460706
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 41,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49359189001554504
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 4,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.36100225564328675
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5059344333568188
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4982159981105654
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46121735337130076
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.507240949128387
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 3,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4756836233456798
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.43604949994279163
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4375093441718254
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.43604949994279163
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 9,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49566258817995446
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.3415063870831826
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4832993155328211
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4813769548680351
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 11,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5510643998115141
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4863174545514556
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5016511858064276
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5016511858064276
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49986647568985243
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5053799578810314
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46125203269915444
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46125203269915444
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4616218617025252
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46125203269915444
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 46,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.474258352344087
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 18,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46634931220620945
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4729025704478831
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4542951985519577
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 8,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4532930365441153
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 71,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3296737660761394
+    },
+    {
+      "step": 300,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 377,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47418979622853225
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.37831744659926536
+    },
+    {
+      "step": 300,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 392,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4804762090329836
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 90084,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.21506398411323674
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3468579168746815
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3420451605023711
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3668133531049443
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.360734352950978
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5259590239488035
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5239125713612446
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5312164411526898
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5299897353473776
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 768,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.23620025886503668
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.23698716807571274
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.23457242791757643
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 256,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.23020346546990156
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 87780,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.21455836823214797
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 82142,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.21387630953440154
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 3626,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.36738192285262117
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 2012,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3603686508230394
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 3,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.34155062571206163
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.429792606640822
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42921590271252763
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4287568972514564
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 39,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4742271068282574
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 5,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.29590682890246706
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.49559617977522435
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4821042991692862
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.498151321405667
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4959784538204094
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 5,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24680180884313618
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24062849922671964
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.23981948209815357
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24062849922671964
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 6,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24888794669995007
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4777968167291571
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4605646679917509
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 17,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4517913745677358
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4777968167291571
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.23294918482444055
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4235444828714175
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42143289198502276
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 58,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4186534036007871
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4337372089038637
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4006295866531411
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4006295866531411
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3987919408616616
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.40414004615783417
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 51,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.35498279296973356
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.38058846640192673
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.36357925235747035
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 13,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.38058846640192673
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 4536,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2610872164964301
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3795775472791603
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3778447426461843
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.38343258452937157
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "coupled/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3890948645217809
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.557914303649101
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5604178531617915
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.5448388153993288
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_rotation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.601785256934382
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/all",
+      "n": 192,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24265422775827158
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/large",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24520223676055553
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/medium",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.23254392814703878
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "pure_translation/small",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2421217679190195
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/all",
+      "n": 3960,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2581489517566358
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/large",
+      "n": 3098,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2554964301222299
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/medium",
+      "n": 432,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.403064568978898
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "real_trajectory/small",
+      "n": 430,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.40781165649269435
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/ID",
+      "n": 2,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.24899291635733667
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.42095010297242386
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4186686225108356
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/position_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4151467320452533
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "coupled/rotation_OOD",
+      "n": 41,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4578869855376312
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/ID",
+      "n": 4,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.26254056595702296
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.48527393646522476
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47442828833898604
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.41088902377813596
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/rotation_OOD",
+      "n": 59,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4879151956718224
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/ID",
+      "n": 3,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2829699650661285
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24615683307792696
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2474453845818414
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/position_OOD",
+      "n": 61,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.24615683307792696
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_translation/rotation_OOD",
+      "n": 9,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2884915767622593
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/ID",
+      "n": 1,
+      "scene_count_nonempty": 1,
+      "scene_macro_normalized_eq_RMSE": 0.2509439161869554
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/OOD",
+      "n": 63,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4646885642315274
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.46216856864650563
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/position_OOD",
+      "n": 11,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4910072154294236
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "near_pi/rotation_OOD",
+      "n": 60,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.47056709722077944
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.43801665070608337
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.43801665070608337
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4351450773996154
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting2/rotation_OOD",
+      "n": 54,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.45449510195043524
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/ID",
+      "n": 0,
+      "scene_count_nonempty": 0,
+      "scene_macro_normalized_eq_RMSE": null
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3884366985421614
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3884366985421614
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/position_OOD",
+      "n": 62,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.38751394707345443
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "noncommuting3/rotation_OOD",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3884366985421614
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/ID",
+      "n": 46,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3663655157369595
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/OOD",
+      "n": 18,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.34565217046181845
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/all",
+      "n": 64,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3614914139284505
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/position_OOD",
+      "n": 12,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.32910892490797944
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "small/rotation_OOD",
+      "n": 8,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.3352315076079587
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 71,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2547472399542766
+    },
+    {
+      "step": 400,
+      "split": "train",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 377,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4341413569955954
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "ID",
+      "n": 56,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.2664700977994035
+    },
+    {
+      "step": 400,
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe_pooled",
+      "motion_group": "OOD",
+      "n": 392,
+      "scene_count_nonempty": 2,
+      "scene_macro_normalized_eq_RMSE": 0.4265040335487679
+    }
+  ],
+  "fixed_batch_loss_conflict": [
+    {
+      "step": 100,
+      "loss_a": "reconstruction",
+      "loss_b": "metric",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": 0.14119383466349536,
+      "std_population": 0.1250361523219612,
+      "negative_count": 1
+    },
+    {
+      "step": 100,
+      "loss_a": "reconstruction",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.25870813481561894,
+      "std_population": 0.10936125269665094,
+      "negative_count": 6
+    },
+    {
+      "step": 100,
+      "loss_a": "metric",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.7067868812111066,
+      "std_population": 0.03157166195918749,
+      "negative_count": 6
+    },
+    {
+      "step": 200,
+      "loss_a": "reconstruction",
+      "loss_b": "metric",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.039616257448160795,
+      "std_population": 0.13659960110084862,
+      "negative_count": 4
+    },
+    {
+      "step": 200,
+      "loss_a": "reconstruction",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.11318741206142202,
+      "std_population": 0.1464851665524594,
+      "negative_count": 4
+    },
+    {
+      "step": 200,
+      "loss_a": "metric",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.29523845399553184,
+      "std_population": 0.24104341582833355,
+      "negative_count": 5
+    },
+    {
+      "step": 300,
+      "loss_a": "reconstruction",
+      "loss_b": "metric",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.19471533947483335,
+      "std_population": 0.2347235939550364,
+      "negative_count": 4
+    },
+    {
+      "step": 300,
+      "loss_a": "reconstruction",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.11789676514042922,
+      "std_population": 0.13360999299188842,
+      "negative_count": 5
+    },
+    {
+      "step": 300,
+      "loss_a": "metric",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.17220066920923727,
+      "std_population": 0.17054653033433184,
+      "negative_count": 5
+    },
+    {
+      "step": 400,
+      "loss_a": "reconstruction",
+      "loss_b": "metric",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.09550512834460623,
+      "std_population": 0.16624332944265297,
+      "negative_count": 3
+    },
+    {
+      "step": 400,
+      "loss_a": "reconstruction",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.10854948932533211,
+      "std_population": 0.10852209577279462,
+      "negative_count": 5
+    },
+    {
+      "step": 400,
+      "loss_a": "metric",
+      "loss_b": "equivariance",
+      "n_fixed_train_batches": 6,
+      "mean_cosine": -0.003142325696608378,
+      "std_population": 0.18024361173216175,
+      "negative_count": 2
+    }
+  ],
+  "time_budget": {
+    "completed": true,
+    "start_step": 100,
+    "global_step": 400,
+    "optimizer_updates": 300,
+    "pair_exposures": 28800,
+    "endpoint_exposures": 57600,
+    "CPU_update_seconds": 2.5914085153490305,
+    "elapsed_seconds": 51.987121185753495,
+    "GPU_used": false,
+    "peak_GPU_memory_bytes": 0,
+    "rank_threshold": 2,
+    "test_evaluation": false,
+    "script_sha256": "754e91100f0cfbddd6cadef3ae0a8fbae0f7ad3ecdc62f61fc26ce7688f756cc",
+    "no_post400_updates": true
+  },
+  "checkpoint_manifest": "checkpoint_manifest.json",
+  "all_checkpoint_reload_passed": true,
+  "variance_floor_active_training_steps": 0,
+  "monitoring": {
+    "NaN_Inf": false,
+    "total_gradient_norm_min": 0.03635551780462265,
+    "total_gradient_norm_max": 0.15671949088573456,
+    "clip_triggered_steps": 0,
+    "parameter_update_norm_min": 0.015417739748954773,
+    "parameter_update_norm_max": 0.06301809102296829
+  },
+  "classification": {
+    "A_partial_support": "\u65f6\u95f4\u4e0d\u8db3\u662f100\u6b65\u5dee\u8868\u73b0\u7684\u4e00\u4e2a\u56e0\u7d20\uff0c\u4f46\u6574\u4f53rank\u95e8\u69db\u672a\u901a\u8fc7\u3002",
+    "B_not_literal": "\u4e24\u4e2a\u573a\u666fval rank\u5747\u63d0\u5347\uff0c\u4e0d\u80fd\u58f0\u79f0\u53ea\u6709train\u63d0\u5347\uff1boffice_1\u4ecd\u6709\u5206\u5e03\u5dee\u8ddd\u3002",
+    "C_not_supported_as_main": "rank\u660e\u663e\u63d0\u5347\u4e14metric-eq\u51b2\u7a81\u5927\u5e45\u51cf\u5f31\uff0c\u4e0d\u7b26\u5408\u5b8c\u5168\u4e0d\u53d8\u4e14\u6301\u7eed\u5f3a\u51b2\u7a81\u3002",
+    "D_local_late_tradeoff": "300\u2192400\u65cb\u8f6c\u9a8c\u8bc1\u8bef\u5dee\u56de\u5347\uff0c\u5927\u89d2\u5ea6\u7eaf\u65cb\u8f6ceq\u4e5f\u6709\u5c0f\u5e45\u56de\u5347\uff1b100\u2192400\u603b\u4f53\u6539\u5584\u3002"
+  },
+  "recommendation": "\u5148\u505a\u73b0\u6709checkpoint\u7684train-only\u65b9\u5411/\u8f68\u8ff9\u8986\u76d6\u4e0e\u65cb\u8f6c\u8bef\u5dee\u5173\u8054\u5206\u6790\uff0c\u518d\u9884\u6ce8\u518c\u5355\u56e0\u7d20Pair\u91c7\u6837\u5bf9\u7167\uff1b\u4fdd\u7559\u672c\u6b21\u65f6\u95f4\u5bf9\u7167\u3002\u4e0d\u81ea\u52a8\u5ef6\u957f\u3001\u4e0d\u540c\u65f6\u6539\u635f\u5931\u548c\u91c7\u6837\u3001\u4e0d\u8fdb\u51653DGS\u3002",
+  "limitations": [
+    "\u5355\u4e2aseed\u3001100\u2192400\u7684\u56fa\u5b9a\u9884\u7b97\u65f6\u95f4\u8bca\u65ad\uff1b\u65e0\u591a\u79cd\u5b50\u56e0\u679c\u666e\u9002\u6027\u7ed3\u8bba\u3002",
+    "\u5386\u53f2RNG\u7f3a\u5931\u4e14GPU\u6539CPU\uff0c\u56e0\u6b64\u662f\u52a0\u8f7d\u540c\u4e00\u6a21\u578b/Adam\u5e76\u63a5\u7eed\u540c\u4e00Pair\u5e8f\u5217\u7684\u53d7\u63a7\u7eed\u8bad\uff0c\u4e0d\u662f\u9010\u4f4d\u5386\u53f2\u6062\u590d\u3002",
+    "\u6709\u6548\u79e9\u7531\u6709\u9650\u5206\u5e03\u51b3\u5b9a\uff0c\u6ee1\u79e9\u5c40\u90e8Jacobian\u4e0d\u4fdd\u8bc1\u5168\u5c40\u8c31\u5747\u8861\uff1boffice_1\u4f4e\u6709\u6548\u79e9\u4e0d\u7b49\u540c\u4e8e\u5b8c\u5168\u8868\u793a\u584c\u7f29\u3002",
+    "\u672a\u4f7f\u7528\u6d4b\u8bd5\u6307\u6807\u3001\u672a\u9009\u62e9\u6700\u4f73checkpoint\uff1b200/300/400\u5747\u62a5\u544a\uff0c400\u4e3a\u9884\u6ce8\u518c\u7ec8\u70b9\u3002",
+    "\u5408\u6210ID/OOD\u7528\u4e8e\u51e0\u4f55\u8bca\u65ad\uff0c\u4e0d\u80fd\u5192\u5145RGB\u89c2\u6d4b\u6216\u771f\u5b9e\u8f68\u8ff9\u5b9a\u4f4d\uff1bID/OOD\u6807\u7b7e\u4e0e\u9608\u503c\u7ee7\u627f4C3\uff0c\u4e0d\u91cd\u8c03\u3002",
+    "\u672a\u6bd4\u8f83\u65b0P/B\u65b9\u6cd5\uff0c\u4e0d\u80fd\u636e\u6b64\u8bc1\u660eDeep Lie\u4f18\u4e8e\u7269\u7406\u7ea6\u675f\u6216\u6539\u55843DGS\u76f8\u673a\u4f18\u5316\u3002",
+    "\u516d\u8f74\u4e3a\u53f3\u5c40\u90e8rho/phi\uff0c\u4e0d\u5c06phi\u4e09\u8f74\u5f53\u4f5c\u5168\u5c40Euler\u89d2\uff1b\u8fde\u7eed\u65cb\u8f6c\u8f93\u5165\u4fdd\u6301\u539f\u5b8c\u6574SO(3)\u3002"
+  ],
+  "historical_protection_result": "audit/protection_verification.json (delivery verifier checks after hash completion)",
+  "training_started_only_authorized300_steps": true,
+  "formal5000_training_started": false,
+  "new_stage_started": false
+}

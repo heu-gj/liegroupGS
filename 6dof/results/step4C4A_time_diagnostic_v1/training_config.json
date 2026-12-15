@@ -1,0 +1,122 @@
+{
+  "experiment": "Step4C4A_time_only_C0_seed401",
+  "seed": 401,
+  "device": "cpu",
+  "threads": 2,
+  "dtype_training": "float32",
+  "resume_mode": "controlled continuation, not bitwise historical RNG/device restoration",
+  "historical_checkpoint": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt",
+  "historical_checkpoint_sha256": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+  "start_step": 100,
+  "stop_step": 400,
+  "additional_updates": 300,
+  "checkpoints": [
+    100,
+    200,
+    300,
+    400
+  ],
+  "learning_rate": 0.001,
+  "batch_size": 96,
+  "gradient_clip_norm": 10.0,
+  "optimizer": "Adam restored complete",
+  "optimizer_parameters": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null
+  },
+  "scheduler": null,
+  "model": {
+    "kind": "C",
+    "width": 64,
+    "latent_dim": 16,
+    "parameters": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    }
+  },
+  "normalization": {
+    "center": [
+      0.95206679298232,
+      0.4815872794460683,
+      -0.027165629222456897
+    ],
+    "scale": 1.126619759550174
+  },
+  "loss_weights": {
+    "reconstruction": 1.0,
+    "metric": 0.1,
+    "variance_floor": 0.1,
+    "lie_equivariance_C_only": 1.0
+  },
+  "variance_floor": 0.01,
+  "extra_lambda": 0.0,
+  "sampler": "unchanged original_schedule; frozen indices rows100:400",
+  "sample_exposures_new_pairs": 28800,
+  "sample_exposures_new_endpoints": 57600,
+  "scenes": {
+    "office_0": {
+      "metadata": "/shares2/zhangqun/LiePoseGS/6dof/data/processed/replica_office0_6dof_v2/transforms.json",
+      "sha256": "c9c73779728903c986a9e92fdb186e96f86fd1da9e841896edb7fac030bbfb7d",
+      "counts": {
+        "train": 210,
+        "val": 45,
+        "test": 45
+      },
+      "test_policy": "metadata split counts only, no test pose computation or evaluation"
+    },
+    "office_1": {
+      "metadata": "/shares2/zhangqun/LiePoseGS/6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/transforms.json",
+      "sha256": "65e30b047680b76fdef6ab7f14a745297e93598c4a0c80c3003110b9111bbdef",
+      "counts": {
+        "train": 210,
+        "val": 45,
+        "test": 45
+      },
+      "test_policy": "metadata split counts only, no test pose computation or evaluation"
+    }
+  },
+  "rank_gate": 2,
+  "rank_gate_scope": "45 original val poses per scene; low rank does not terminate authorized fixed-time diagnostic",
+  "selection": "none; report all fixed checkpoints and stop400",
+  "historical_protocol_path": "/shares2/zhangqun/LiePoseGS/6dof/configs/se3_deeplie_equivariance_improve_v1/protocol.json",
+  "historical_protocol_sha256": "0f10c64cae9af7a76b9b938ebc0230c9c55a5b54a3cad52e9a868a8461aa831d",
+  "source_hashes": {
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_pretrain_v1/frozen_data.pt": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/original_pool.pt": "3382e80e014129247b080bd5f4c506615b2971d59670d68017caad1d48d97ab3",
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/schedule_seed401.pt": "810a00c3cf7e9738c35a868cf6e934db954fe22808cfdc2ffc8a8f8e2433b7de",
+    "/shares2/zhangqun/LiePoseGS/6dof/configs/se3_deeplie_equivariance_improve_v1/protocol.json": "0f10c64cae9af7a76b9b938ebc0230c9c55a5b54a3cad52e9a868a8461aa831d"
+  },
+  "probe_sha256": "d81ba655694adbf8d8cd5359fd963d2030f35f8b39d8b7fb97e8e78c325d3260",
+  "evaluation_protocol": "reuse eval_core pose_stats, gradient_rank and existing frozen probes; exact same normalization, scales and split scope",
+  "FD_epsilons": [
+    0.0001,
+    1e-05,
+    1e-06
+  ],
+  "FD_tolerance": "abs error <=1e-7+1e-4*abs(AD)",
+  "loss_conflict": "same six train-only batches as Step4C4B0, encoder cosine<0; no optimizer step",
+  "versions": {
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  },
+  "no_test": true,
+  "no_3DGS": true,
+  "original_GPU_to_CPU_disclosure": true,
+  "script_sha256": "754e91100f0cfbddd6cadef3ae0a8fbae0f7ad3ecdc62f61fc26ce7688f756cc"
+}

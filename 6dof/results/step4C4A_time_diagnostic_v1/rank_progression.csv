@@ -1,0 +1,17 @@
+step,scene,split,n,effective_rank,PC1_fraction,PC12_fraction,total_variance,rank_gate,rank_pass,dtype,normalization
+100,office_0,train,210,2.001518726348877,0.7139880657196045,0.9750053882598877,2.3566150665283203,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+100,office_1,train,210,1.8323919773101807,0.8222716450691223,0.9330881834030151,1.215948224067688,2,False,float32 historical primary,checkpoint c/s; latent unnormalized
+100,office_0,val,45,1.6704976558685303,0.8363775610923767,0.9806534051895142,1.3107458353042603,2,False,float32 historical primary,checkpoint c/s; latent unnormalized
+100,office_1,val,45,1.313736915588379,0.9332357048988342,0.9921448826789856,0.978950023651123,2,False,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_0,train,210,2.810605764389038,0.6048159599304199,0.8294094204902649,2.752305269241333,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_1,train,210,2.734591007232666,0.549329400062561,0.8882653713226318,2.0832483768463135,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_0,val,45,2.186309814453125,0.7666693925857544,0.8811829090118408,1.7341190576553345,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_1,val,45,1.621766209602356,0.8697751760482788,0.9641885757446289,1.3111934661865234,2,False,float32 historical primary,checkpoint c/s; latent unnormalized
+300,office_0,train,210,2.9088847637176514,0.5895219445228577,0.8293783068656921,2.6820476055145264,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+300,office_1,train,210,2.8314895629882812,0.541937530040741,0.8852863311767578,2.0622096061706543,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+300,office_0,val,45,2.2498269081115723,0.760262668132782,0.8822727203369141,1.7350138425827026,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+300,office_1,val,45,1.6519757509231567,0.8645083904266357,0.9659885168075562,1.3105177879333496,2,False,float32 historical primary,checkpoint c/s; latent unnormalized
+400,office_0,train,210,3.0453438758850098,0.5553853511810303,0.81255042552948,2.8677141666412354,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+400,office_1,train,210,2.92427921295166,0.531147301197052,0.8666026592254639,2.176438808441162,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+400,office_0,val,45,2.265934467315674,0.7607969641685486,0.8695565462112427,1.9078880548477173,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+400,office_1,val,45,1.6835376024246216,0.8555719256401062,0.9617635607719421,1.4108054637908936,2,False,float32 historical primary,checkpoint c/s; latent unnormalized

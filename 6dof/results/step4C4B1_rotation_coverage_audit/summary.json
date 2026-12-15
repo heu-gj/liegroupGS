@@ -1,0 +1,105 @@
+{
+  "stage": "Step4C4B-1",
+  "status": "completed_CPU_readonly",
+  "classification": "E",
+  "conclusion": "E\uff1a\u65b9\u5411\u4e0e\u5e45\u5ea6\u7684\u8054\u5408\u8986\u76d6\u4e0d\u5747\u8861\u3002\u771f\u5b9e\u5019\u9009\u6c60\u5f3aY\u504f\u7f6e\uff0c\u4f46\u5b9e\u9645\u66dd\u5149\u7684\u603b\u4f53\u8f74\u5206\u5e03\u5df2\u660e\u663e\u6539\u5584\uff1b\u6838\u5fc3\u7f3a\u53e3\u662f\u5927\u89d2\u5ea6\u975eY/\u590d\u5408\u65cb\u8f6c\uff0c\u4e0d\u662f\u6240\u6709\u5e45\u5ea6\u4e0b\u90fdY\u8fc7\u591a\u3002",
+  "answers_to_five_questions": [
+    "\u4e0d\u5b8c\u5168\u5747\u8861\u3002\u771f\u5b9e\u5019\u9009\u6c60Y\u4e3b\u5bfc\u7ea680.32%/77.94%\uff1b\u5b9e\u9645\u975e\u96f6\u65cb\u8f6c\u66dd\u5149\u7684X/Y/Z/Composite\u5206\u522b20.57/23.09/16.51/39.82%\u548c18.73/24.83/18.18/38.26%\u3002",
+    "\u5b58\u5728\u5dee\u5f02\uff0c\u4f46\u5b9e\u9645\u66dd\u5149\u8fdc\u5c0f\u4e8e\u5019\u9009\u6c60\u7684\u504f\u5dee\u3002office_0 Z\u8f83\u5c11\uff0coffice_1 Y\u8f83\u591a\uff1b\u4e0d\u80fd\u628a\u771f\u5b9e\u5019\u9009\u6c60\u5206\u5e03\u76f4\u63a5\u5f53\u8bad\u7ec3\u66dd\u5149\u3002",
+    "\u6574\u4f53Composite\u4e0d\u7f3a\uff08\u7ea638%\u201340%\uff0c\u4e0e\u5404\u5411\u540c\u6027\u8f74\u53c2\u800340%\u63a5\u8fd1\uff09\uff0c\u5927\u89d2\u5ea6Composite\u548cX/Z\u660e\u663e\u7f3a\u3002>=60\u00b0\u5b9e\u9645859/804\u6b21\u4e2d\u975eY\u4ec54/5\u6b21\uff0cX/Z\u4e3a0\uff1b\u5408\u6210\u65cb\u8f6c/\u8026\u5408\u5168\u90e8\u5c0f\u4e8e48\u00b0\u3002",
+    "\u8f68\u8ff9\u66dd\u5149\u6709\u504f\u5dee\uff0c\u4f46\u6ca1\u6709\u5c11\u6570\u8f68\u8ff9\u8d21\u732e\u5927\u591a\u6570\u6574\u4f53\u6837\u672c\u300214\u6761train\u8f68\u8ff9\u7684Top1\u4e3a9.34%/7.93%\uff0cTop3\u4e3a25.65%/23.31%\uff0c\u6574\u4f53CV\u4e3a0.133/0.066\u3002\u5206\u6765\u6e90\u7684\u504f\u5dee\u66f4\u660e\u663e\uff0c\u5c24\u5176office_0 synthetic_coupled\uff1b\u4e0d\u80fd\u5c06\u5176\u8ba4\u5b9a\u4e3a\u4e3b\u56e0\u3002",
+    "\u4e0d\u80fd\u5224\u5b9aoffice_1\u6574\u4f53\u66f4\u5dee\uff1a\u4e24\u573a\u666f\u5171\u4eab\u5927\u89d2\u5ea6\u975eY\u7f3a\u53e3\uff1boffice_1\u5927\u89d2\u5ea6\u66dd\u5149\u7565\u5c11\u3001Y\u6bd4\u4f8b\u7565\u9ad8\uff0c\u4f46\u8f68\u8ff9\u66dd\u5149\u66f4\u5747\u5300\u3001Z\u8986\u76d6\u66f4\u597d\u3002\u771f\u5b9e\u5019\u9009\u6c60\u5bf9val\u65b9\u5411\u5dee\u8dddoffice_1\u66f4\u5927\uff0c\u5b9e\u9645real\u66dd\u5149\u5bf9val\u5dee\u8ddd\u53cd\u800c\u66f4\u5c0f\u3002\u4e0d\u80fd\u636e\u6b64\u89e3\u91caoffice_1\u7684\u6709\u6548\u79e9\u672a\u8fc72\u3002"
+  ],
+  "scenes": {
+    "office_0": {
+      "recorded_pair_exposures": 14400,
+      "nonzero_rotation_exposures": 10800,
+      "zero_rotation_exposures": 3600,
+      "directions": {
+        "X": 2222,
+        "Y": 2494,
+        "Z": 1783,
+        "Composite": 4301
+      },
+      "direction_percent_nonzero": {
+        "X": 20.574074074074076,
+        "Y": 23.09259259259259,
+        "Z": 16.50925925925926,
+        "Composite": 39.824074074074076
+      },
+      "candidate_real_Y_percent": 80.3235361130098,
+      "ge60deg_count": 859,
+      "ge60deg_fraction_all": 0.05965277777777778,
+      "ge60deg_nonY_count": 4,
+      "ge60deg_X_count": 0,
+      "ge60deg_Z_count": 0,
+      "near_pi_signed_ambiguous_exposures": 5,
+      "trajectory_count_CV": 0.1330741114409653,
+      "top1_trajectory_percent": 9.34027777777777,
+      "top3_trajectory_percent": 25.64583333333333,
+      "synthetic_rotation_max_angle_deg": 45.38410916789145,
+      "synthetic_coupled_max_angle_deg": 42.886701424732536,
+      "max_stage_direction_total_variation_distance": 0.025000000000000036,
+      "real_axis_pool_vs_val_TV": 0.1270221007063112,
+      "real_axis_exposure_vs_val_TV": 0.37196969696969695
+    },
+    "office_1": {
+      "recorded_pair_exposures": 14400,
+      "nonzero_rotation_exposures": 10800,
+      "zero_rotation_exposures": 3600,
+      "directions": {
+        "X": 2023,
+        "Y": 2682,
+        "Z": 1963,
+        "Composite": 4132
+      },
+      "direction_percent_nonzero": {
+        "X": 18.73148148148148,
+        "Y": 24.833333333333332,
+        "Z": 18.175925925925927,
+        "Composite": 38.25925925925926
+      },
+      "candidate_real_Y_percent": 77.94030530872637,
+      "ge60deg_count": 804,
+      "ge60deg_fraction_all": 0.05583333333333333,
+      "ge60deg_nonY_count": 5,
+      "ge60deg_X_count": 0,
+      "ge60deg_Z_count": 0,
+      "near_pi_signed_ambiguous_exposures": 5,
+      "trajectory_count_CV": 0.0661332829300883,
+      "top1_trajectory_percent": 7.93055555555555,
+      "top3_trajectory_percent": 23.3125,
+      "synthetic_rotation_max_angle_deg": 47.388924451257175,
+      "synthetic_coupled_max_angle_deg": 45.384109931957006,
+      "max_stage_direction_total_variation_distance": 0.022777777777777758,
+      "real_axis_pool_vs_val_TV": 0.2622313359155464,
+      "real_axis_exposure_vs_val_TV": 0.18328282828282835
+    }
+  },
+  "primary_evidence_scope": "101-400 recorded IDs; 1-100 reconstructed from stored historical schedule, not newly generated and not independently logged",
+  "pair_list_counts": {
+    "train_candidate_per_scene": 45042,
+    "real_train_pairs_per_scene": 43890,
+    "validation_frozen_per_scene": 2268,
+    "real_validation_pairs_per_scene": 1980
+  },
+  "axis_reference": "X/Y/Z in source camera local frame; not Euler/world axes. Uniform sphere reference under |a_k|>=.8 gives20%/20%/20%/40%, not four equal quarters.",
+  "next_single_factor_experiment": "\u9884\u6ce8\u518c\u4ec5\u6539\u53d8\u5408\u6210Pair\u7684\u65cb\u8f6c\u5e45\u5ea6\u652f\u6301\uff1a\u4ee5train\u771f\u5b9ePair\u5df2\u5b58\u5728\u7684\u5927\u89d2\u5ea6\u8303\u56f4\u8865\u5145\u539f\u5408\u6210\u89d2\u5ea6\uff0c\u56fa\u5b9aanchor\u3001\u7269\u7406\u5e73\u79fb\u3001\u65cb\u8f6c\u8f74\u65b9\u5411\u3001Pair\u7c7b\u578b\u6bd4\u4f8b\u3001\u66dd\u5149\u9884\u7b97\u3001\u6a21\u578b\u4e0e\u635f\u5931\u3002\u4fdd\u7559ID/OOD\u6807\u6ce8\uff0c\u4f7f\u7528\u51e0\u4f55\u5408\u6210\u6570\u636e\uff0c\u4e0d\u5192\u5145RGB\u3002\u5148\u5c0f\u9884\u7b97\u9a8c\u8bc1\uff1b\u672c\u6b21\u4e0d\u5b9e\u65bd\u3002\u5355\u72ec\u91cd\u52a0\u6743\u73b0\u6709\u6c60\u4e0d\u80fd\u521b\u9020\u5f53\u524d\u4e3a\u96f6\u7684\u5927\u89d2\u5ea6X/Z\u6837\u672c\u3002",
+  "limitations": [
+    "\u8986\u76d6\u5ba1\u8ba1\u4e0d\u5efa\u7acb\u65cb\u8f6c\u91cd\u5efa\u56de\u5347\u3001\u6709\u6548\u79e9\u4e0e\u8986\u76d6\u4e4b\u95f4\u7684\u56e0\u679c\u5173\u7cfb\u3002",
+    "\u89d2\u5ea6\u76f4\u65b9\u56fe\u4e0d\u5747\u5300\u672c\u8eab\u4e0d\u8bc1\u660e\u91c7\u6837\u9519\u8bef\uff1b\u6709\u8fa8\u8bc6\u529b\u7684\u8bc1\u636e\u662faxis\u00d7angle\u8054\u5408\u652f\u6301\u7f3a\u53e3\u3002",
+    "1\u2013100\u72ec\u7acb\u9010\u6b65Pair\u65e5\u5fd7\u7f3a\u5931\uff0c\u5e8f\u5217\u6062\u590d\u4e0e101\u2013400\u8bc1\u636e\u7b49\u7ea7\u4e0d\u540c\u3002",
+    "\u8f68\u8ff9\u7edf\u8ba1\u6309source/anchor\u8ba1\u4e00\u6b21\uff0csynthetic target\u6ca1\u6709\u771f\u5b9e\u8f68\u8ff9ID\uff1b\u539f\u59cb\u771f\u5b9etarget\u53e6\u5b58\uff0c\u4e0d\u91cd\u590d\u52a0\u603b\u3002",
+    "\u8fd1pi\u6b63\u8d1f\u4e0d\u89e3\u91ca\uff1b\u96f6\u65cb\u8f6c\u8f74\u672a\u5b9a\u4e49\uff0c\u4e0d\u5f52Composite\u3002",
+    "\u8bad\u7ec3\u4e0e\u9a8c\u8bc1\u53ea\u4f5c\u8bca\u65ad\uff0c\u4e0d\u9009\u65b0\u6837\u672c\u6216\u8c03\u6574\u9608\u503c\u3002",
+    "\u8bad\u7ec3\u5305\u542b\u51e0\u4f55\u5408\u6210\u76ee\u6807\uff1b\u4e0d\u662fRGB\u91cd\u5efa\u6216\u8de8\u573a\u666f\u6cdb\u5316\u7ed3\u679c\u3002"
+  ],
+  "no_test_loaded": true,
+  "no_network_or_Gaussian_training": true,
+  "no_pair_sampler_executed": true,
+  "no_GPU_used": true,
+  "server_output": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4B1_rotation_coverage_audit",
+  "source_verification": "audit/source_verification.json",
+  "history_protection": "audit/protection_verification.json",
+  "new_stage_started": false
+}

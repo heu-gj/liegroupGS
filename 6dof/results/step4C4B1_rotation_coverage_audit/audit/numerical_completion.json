@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "CPU_only": true,
+  "CUDA_initialized": false,
+  "no_training": true,
+  "candidate_train_pairs": 90084,
+  "frozen_validation_pairs": 4536,
+  "logged_pair_exposures": 28800,
+  "reconstructed_first100_exposures": 9600,
+  "no_recomputed_sampler": true,
+  "source_train_val_trajectories": {
+    "office_0": {
+      "train": [
+        "traj_000",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_006",
+        "traj_007",
+        "traj_008",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_013",
+        "traj_017",
+        "traj_018"
+      ],
+      "val": [
+        "traj_005",
+        "traj_016",
+        "traj_019"
+      ]
+    },
+    "office_1": {
+      "train": [
+        "traj_000",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_006",
+        "traj_007",
+        "traj_008",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_013",
+        "traj_017",
+        "traj_018"
+      ],
+      "val": [
+        "traj_005",
+        "traj_016",
+        "traj_019"
+      ]
+    }
+  }
+}

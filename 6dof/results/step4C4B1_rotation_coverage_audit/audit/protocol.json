@@ -1,0 +1,38 @@
+{
+  "scope": "CPU read-only statistics; no model inference, no optimizer, no generated pairs",
+  "relative_rotation": "O=inv(T_i)@T_j; phi=project.so3_log(O[:3,:3]); phi expressed in i-camera local coordinates",
+  "axis_rule": "normalized phi; |component|>=0.8 => X/Y/Z, else Composite",
+  "zero_angle_tolerance_deg": 0.0001,
+  "zero_policy": "axis undefined, separate from Composite; nonzero percentages use explicit denominator",
+  "near_pi_deg": 179.0,
+  "near_pi_policy": "conservative [179,180] flag; unsigned direction retained, signed label marked ambiguous, no physical sign conclusion",
+  "angle_bin_edges": [
+    0,
+    5,
+    15,
+    30,
+    60,
+    90,
+    120,
+    180
+  ],
+  "angle_bin_closure": "[left,right), last includes180",
+  "dtype": "frozen float32 TRAIN original pool promoted to float64 before SO3 Log; original float64 VAL frozen pairs; no projection or convention change",
+  "reference_isotropic_unsigned_axis_probabilities": {
+    "X": 0.2,
+    "Y": 0.2,
+    "Z": 0.2,
+    "Composite": 0.4
+  },
+  "trajectory_attribution": "source/anchor trajectory once per Pair; real target separately recorded, synthetic target has no fabricated trajectory",
+  "stages": [
+    "1-100",
+    "101-200",
+    "201-300",
+    "301-400"
+  ],
+  "stage1_evidence": "recovered stored sequence + executed code + step100 Adam, not an independent per-step log",
+  "stages2to4_evidence": "4C4A pair IDs + step logs + checkpoint sampler corroboration",
+  "no_test": "load only frozen_data.pt containing train and val; do not open transforms files or test labels/images; protection hashes opaque historical files only",
+  "no_resampling": true
+}

@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "sources": {
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_pretrain_v1/frozen_data.pt": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/original_pool.pt": "3382e80e014129247b080bd5f4c506615b2971d59670d68017caad1d48d97ab3",
+    "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/schedule_seed401.pt": "810a00c3cf7e9738c35a868cf6e934db954fe22808cfdc2ffc8a8f8e2433b7de",
+    "/shares2/zhangqun/LiePoseGS/6dof/configs/se3_deeplie_equivariance_improve_v1/protocol.json": "0f10c64cae9af7a76b9b938ebc0230c9c55a5b54a3cad52e9a868a8461aa831d"
+  },
+  "checkpoints": [
+    {
+      "step": 100,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt",
+      "sha256": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+      "Adam_state_step_verified": true,
+      "sampler_sequence_verified": false
+    },
+    {
+      "step": 200,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/checkpoints/C0_seed401_step200.pt",
+      "sha256": "db4d6814c69a4040c474ec0371556692e37c2d57ef83d2ffb2c04e2ea25da0f2",
+      "Adam_state_step_verified": true,
+      "sampler_sequence_verified": true
+    },
+    {
+      "step": 300,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/checkpoints/C0_seed401_step300.pt",
+      "sha256": "2c976e783176d64820138685936a23394330c479f3d22209bf9222d84f055485",
+      "Adam_state_step_verified": true,
+      "sampler_sequence_verified": true
+    },
+    {
+      "step": 400,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/checkpoints/C0_seed401_step400.pt",
+      "sha256": "1974153c743613861a9f8a99ce8af8a9fab95c42f4e5e1803dc043314998648b",
+      "Adam_state_step_verified": true,
+      "sampler_sequence_verified": true
+    }
+  ],
+  "pair_ID_records_verified": 300,
+  "pair_exposures_verified": 28800,
+  "first100_exposures_reconstructed": 9600,
+  "first100_independent_per_step_trace_available": false,
+  "not_counted": "Old smoke steps101-200 and fork verification steps101/102 are excluded from the current400-step lineage",
+  "test_not_loaded": true,
+  "frozen_split_counts": {
+    "office_0": {
+      "train": 210,
+      "val": 45
+    },
+    "office_1": {
+      "train": 210,
+      "val": 45
+    }
+  },
+  "history_split_metadata_source": "4C4A training_config.json (210/45/45); no test-bearing transforms opened"
+}

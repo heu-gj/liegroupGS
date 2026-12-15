@@ -1,0 +1,14 @@
+{
+  "/shares2/zhangqun/LiePoseGS/6dof/scripts/se3_deeplie_equivariance_improve_v1/common.py": "727e36d109cccac8392c1490b0e26af854941adb5e88e9c4d93c1ca139be6ade",
+  "/shares2/zhangqun/LiePoseGS/6dof/scripts/se3_deeplie_equivariance_improve_v1/sampling.py": "8196aff20b242f72aef382e1b9a966eacf4c22ac05032cfbf8b03598be5cfcde",
+  "/shares2/zhangqun/LiePoseGS/6dof/scripts/se3_deeplie_equivariance_improve_v1/preflight.py": "1e70304e0e2f613edee647b585c7a19cd66237469cc547d4bbb303ea8b1ed300",
+  "/shares2/zhangqun/LiePoseGS/6dof/scripts/se3_deeplie_equivariance_improve_v1/eval_core.py": "3077397f37037ffece04f834cbfa96953b45ae1fb168d6f6a856f91729e0808d",
+  "/shares2/zhangqun/LiePoseGS/6dof/src/cameras/se3.py": "72df5ce80ab3e1551930c0c0f26639bdfa91d73556d6b83f0e277bd8783bc6ed",
+  "/shares2/zhangqun/LiePoseGS/6dof/src/se3_deeplie_pretrain_v1/data.py": "65e135c18c3caa8e5a4713c4e2985d31c6c153c53b37cab8889dd88ec5c737b0",
+  "/shares2/zhangqun/LiePoseGS/6dof/configs/se3_deeplie_equivariance_improve_v1/protocol.json": "0f10c64cae9af7a76b9b938ebc0230c9c55a5b54a3cad52e9a868a8461aa831d",
+  "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/training_config.json": "24927b4787d43782ac12ea1ceff4b3e9bb5990897607eefbe553e86190f925f3",
+  "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/audit/pair_sequence.json": "e25a4b1d43116c57eabbd643f6f6586c639314b1245890fbfc21801fdbbaf5c0",
+  "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/training_log.csv": "0ecce64c0fac6c52169d94bf1a16359b5e8901586fbdc4899a2d5c1a3f9308d2",
+  "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/scripts/run.py": "754e91100f0cfbddd6cadef3ae0a8fbae0f7ad3ecdc62f61fc26ce7688f756cc",
+  "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_pretrain_v1/frozen_data.pt": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+}
