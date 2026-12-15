@@ -1,0 +1,73 @@
+{
+  "experiment": "Step4C4B-4 symmetric Metric-Equivariance PCGrad Pilot",
+  "frozen_before_training": true,
+  "seed": 401,
+  "start_global_step": 100,
+  "end_global_step": 200,
+  "optimizer_updates": 100,
+  "device": "CPU two threads",
+  "dtype": "float32",
+  "control": "historical original C0 step200 checkpoint; no retraining",
+  "treatment_only_change": "symmetric projection between weighted Metric and Equivariance gradients on six shared Encoder parameter tensors",
+  "pcgrad_epsilon": 1e-12,
+  "projection": "both projections use original pre-projection gradients",
+  "nonencoder": "unchanged original weighted total-loss gradients",
+  "loss_weights": {
+    "reconstruction": 1.0,
+    "metric": 0.1,
+    "variance_floor": 0.1,
+    "lie_equivariance_C_only": 1.0
+  },
+  "optimizer": {
+    "kind": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0
+  },
+  "gradient_clip": {
+    "max_norm": 10,
+    "position": "after all parameter gradients assigned, before the single optimizer.step"
+  },
+  "schedule_rows_zero_based": [
+    100,
+    199
+  ],
+  "batch_size": 96,
+  "checkpoint_steps": [
+    150,
+    200
+  ],
+  "mechanism_gate": {
+    "metric_equivariance_mean_cosine": "must move in positive direction on the six fixed train-only batches",
+    "conflict_batches": "must decrease",
+    "monitor_conflict_transfer": "Reconstruction-Equivariance and Reconstruction-Metric"
+  },
+  "nondegradation": {
+    "per_scene_val_equivariance_max_relative_worsening_percent": 2.0,
+    "per_scene_val_translation_RMSE_max_relative_worsening_percent": 2.0,
+    "per_scene_val_rotation_RMSE_max_relative_worsening_percent": 2.0,
+    "per_scene_large_rotation_probe_max_relative_worsening_percent": 2.0,
+    "per_scene_val_Jacobian_rank6": "45/45",
+    "per_scene_val_condition_max_relative_worsening_percent": 10.0
+  },
+  "actual_benefit": {
+    "equivariance_scene_macro_relative_improvement_percent": 3.0,
+    "or_pose_four_RMSE_relative_improvement_macro_percent": 3.0,
+    "pose_macro_definition": "arithmetic mean of relative reductions for translation and rotation RMSE across two scenes"
+  },
+  "effective_rank": "auxiliary diagnostic only; never a hard success gate",
+  "primary_metrics": [
+    "six-DoF pose reconstruction",
+    "SE(3) equivariance",
+    "six-axis Jacobian",
+    "fixed unseen validation trajectories"
+  ],
+  "no_test": true,
+  "no_3DGS": true,
+  "no_B2_treatment_data": true,
+  "no_post200_updates": true
+}

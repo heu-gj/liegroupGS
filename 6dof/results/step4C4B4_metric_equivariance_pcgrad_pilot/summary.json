@@ -1,0 +1,219 @@
+{
+  "status": "completed_global_step200_stopped",
+  "decision": "C",
+  "decision_label": "Pilot\u5931\u8d25",
+  "reason": "Mechanism and actual equivariance benefit passed, but the preregistered nondegradation gate failed because office_0 val translation RMSE worsened by more than 2%.",
+  "mechanism_gate_pass": true,
+  "nondegradation_gate_pass": false,
+  "actual_benefit_gate_pass": true,
+  "failed_nondegradation_checks": [
+    "office_0_translation_RMSE_m"
+  ],
+  "metric_equivariance_fixed_batches": {
+    "Control": {
+      "mean_cosine": -0.29523845399553184,
+      "median_cosine": -0.2651698675224623,
+      "std_population": 0.24104341582833355,
+      "conflict_batches": 5,
+      "total_batches": 6,
+      "mean_weighted_norm_a": 0.036236550095431655,
+      "mean_weighted_norm_b": 0.03869743476976605
+    },
+    "PCGrad": {
+      "mean_cosine": -0.1894037461548397,
+      "median_cosine": -0.1608447273025106,
+      "std_population": 0.25918647712236664,
+      "conflict_batches": 4,
+      "total_batches": 6,
+      "mean_weighted_norm_a": 0.03912734661486155,
+      "mean_weighted_norm_b": 0.03237790584823094
+    }
+  },
+  "conflict_transfer": {
+    "Reconstruction_Equivariance": {
+      "Control": {
+        "mean_cosine": -0.11318741206142202,
+        "median_cosine": -0.10107906862350305,
+        "std_population": 0.1464851665524594,
+        "conflict_batches": 4,
+        "total_batches": 6,
+        "mean_weighted_norm_a": 0.027427208539619108,
+        "mean_weighted_norm_b": 0.03869743476976605
+      },
+      "PCGrad": {
+        "mean_cosine": -0.16791672550751177,
+        "median_cosine": -0.13945692734742937,
+        "std_population": 0.14296585843851964,
+        "conflict_batches": 5,
+        "total_batches": 6,
+        "mean_weighted_norm_a": 0.03161083221197403,
+        "mean_weighted_norm_b": 0.03237790584823094
+      }
+    },
+    "Reconstruction_Metric": {
+      "Control": {
+        "mean_cosine": -0.039616257448160795,
+        "median_cosine": -0.021607264547869678,
+        "std_population": 0.13659960110084862,
+        "conflict_batches": 4,
+        "total_batches": 6,
+        "mean_weighted_norm_a": 0.027427208539619108,
+        "mean_weighted_norm_b": 0.036236550095431655
+      },
+      "PCGrad": {
+        "mean_cosine": -0.048736302964580175,
+        "median_cosine": -0.020281335448191027,
+        "std_population": 0.16147705623571876,
+        "conflict_batches": 5,
+        "total_batches": 6,
+        "mean_weighted_norm_a": 0.03161083221197403,
+        "mean_weighted_norm_b": 0.03912734661486155
+      }
+    }
+  },
+  "training_projection": {
+    "updates": 100,
+    "conflicting_updates": 93,
+    "mean_raw_cosine": -0.49936953072901813,
+    "mean_projected_cosine": 0.5222708294447511,
+    "max_global_gradient_before_clip": 0.16140972077846527,
+    "clipped_updates": 0
+  },
+  "pose_val": [
+    {
+      "scene": "office_0",
+      "split": "val",
+      "metric": "translation_RMSE_m",
+      "Control": 0.12431996315717697,
+      "PCGrad": 0.12801244854927063,
+      "PCGrad_minus_Control": 0.0036924853920936584,
+      "relative_change_percent": 2.970146787628365,
+      "interpretation": "latent_to_pose_reconstruction_not_RGB_localization"
+    },
+    {
+      "scene": "office_0",
+      "split": "val",
+      "metric": "rotation_RMSE_deg",
+      "Control": 18.629552841186523,
+      "PCGrad": 18.671037673950195,
+      "PCGrad_minus_Control": 0.041484832763671875,
+      "relative_change_percent": 0.22268292275892163,
+      "interpretation": "latent_to_pose_reconstruction_not_RGB_localization"
+    },
+    {
+      "scene": "office_1",
+      "split": "val",
+      "metric": "translation_RMSE_m",
+      "Control": 0.12537169456481934,
+      "PCGrad": 0.12460546940565109,
+      "PCGrad_minus_Control": -0.0007662251591682434,
+      "relative_change_percent": -0.6111628002061437,
+      "interpretation": "latent_to_pose_reconstruction_not_RGB_localization"
+    },
+    {
+      "scene": "office_1",
+      "split": "val",
+      "metric": "rotation_RMSE_deg",
+      "Control": 16.992786407470703,
+      "PCGrad": 16.961233139038086,
+      "PCGrad_minus_Control": -0.03155326843261719,
+      "relative_change_percent": -0.1856862534254248,
+      "interpretation": "latent_to_pose_reconstruction_not_RGB_localization"
+    }
+  ],
+  "equivariance_val_frozen_pairs": {
+    "office_0": {
+      "scene": "office_0",
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 2268,
+      "Control": 0.6001378072206042,
+      "PCGrad": 0.5174093972521486,
+      "PCGrad_minus_Control": -0.08272840996845554,
+      "relative_change_percent": -13.784902229638313
+    },
+    "office_1": {
+      "scene": "office_1",
+      "split": "val",
+      "source": "2B_frozen_pairs",
+      "motion_group": "all_frozen_pairs",
+      "n": 2268,
+      "Control": 0.626456378822983,
+      "PCGrad": 0.5455509226257658,
+      "PCGrad_minus_Control": -0.08090545619721723,
+      "relative_change_percent": -12.91477889477738
+    }
+  },
+  "large_rotation_probe": {
+    "office_0": {
+      "scene": "office_0",
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 32,
+      "Control": 0.6517375495719686,
+      "PCGrad": 0.5980310495293407,
+      "PCGrad_minus_Control": -0.05370650004262789,
+      "relative_change_percent": -8.240510321662432
+    },
+    "office_1": {
+      "scene": "office_1",
+      "split": "val",
+      "source": "4C3_fixed_synthetic_probe",
+      "motion_group": "large_rotation/all",
+      "n": 32,
+      "Control": 0.5790050117410009,
+      "PCGrad": 0.5518797780151676,
+      "PCGrad_minus_Control": -0.02712523372583331,
+      "relative_change_percent": -4.684801197880978
+    }
+  },
+  "equivariance_macro_improvement_percent": 13.349840562207845,
+  "pose_four_RMSE_macro_improvement_percent": -0.5989951641889295,
+  "jacobian_val": {
+    "office_0": {
+      "Control_rank6_count": 45,
+      "PCGrad_rank6_count": 45,
+      "n": 45,
+      "Control_condition_max": 30.735153456946865,
+      "PCGrad_condition_max": 30.242552865360476,
+      "condition_relative_change_percent": -1.6027269630405863,
+      "Control_minimum_singular_value": 0.0037690541545458544,
+      "PCGrad_minimum_singular_value": 0.0038100661312470852
+    },
+    "office_1": {
+      "Control_rank6_count": 45,
+      "PCGrad_rank6_count": 45,
+      "n": 45,
+      "Control_condition_max": 45.77151597325617,
+      "PCGrad_condition_max": 42.08770998523922,
+      "condition_relative_change_percent": -8.048249898843988,
+      "Control_minimum_singular_value": 0.002926091286045161,
+      "PCGrad_minimum_singular_value": 0.003229127524926804
+    }
+  },
+  "effective_rank_auxiliary": {
+    "office_0": {
+      "Control_effective_rank": 2.186309814453125,
+      "PCGrad_effective_rank": 2.2014846801757812,
+      "Control_PC1_fraction": 0.7666693925857544,
+      "PCGrad_PC1_fraction": 0.7616288661956787
+    },
+    "office_1": {
+      "Control_effective_rank": 1.621766209602356,
+      "PCGrad_effective_rank": 1.6233400106430054,
+      "Control_PC1_fraction": 0.8697751760482788,
+      "PCGrad_PC1_fraction": 0.8697253465652466
+    }
+  },
+  "effective_rank_is_success_gate": false,
+  "optimizer_updates": 100,
+  "end_global_step": 200,
+  "no_post200_updates": true,
+  "Control_retrained": false,
+  "test_used": false,
+  "GPU_used": false,
+  "3DGS_run": false,
+  "next_action": "Stop this loss-coordination branch under the preregistered rule; do not tune PCGrad. Return to the physical SE(3)+RGB-D camera-optimization line for the next research decision."
+}

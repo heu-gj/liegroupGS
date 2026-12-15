@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "start_step": 100,
+  "global_step": 200,
+  "optimizer_updates": 100,
+  "optimizer_step_calls": 100,
+  "pair_exposures": 9600,
+  "endpoint_exposures": 19200,
+  "CPU_update_seconds": 1.4143861113116145,
+  "GPU_used": false,
+  "test_used": false,
+  "3DGS_run": false,
+  "no_post200_updates": true,
+  "final_checkpoint_sha256": "28acaa38ae29a5c1dcb090f83efbfd4dc6031cef80da102fa064b74d2902c1f0"
+}

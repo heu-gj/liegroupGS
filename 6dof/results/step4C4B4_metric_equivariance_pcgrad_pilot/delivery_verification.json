@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "status": "completed_global_step200_stopped",
+  "decision": "C",
+  "required_files": 29,
+  "missing": [],
+  "source_assets_verified": 19,
+  "source_assets_changed": [],
+  "historical_protection": {
+    "passed": true,
+    "protected_files": 42880,
+    "changed": [],
+    "missing": []
+  },
+  "formal_optimizer_updates": 100,
+  "global_step": 200,
+  "post200_updates": 0,
+  "checkpoint_reload": {
+    "150": {
+      "passed": true,
+      "stdout": "RELOAD_PASS 150",
+      "stderr": ""
+    },
+    "200": {
+      "passed": true,
+      "stdout": "RELOAD_PASS 200",
+      "stderr": ""
+    }
+  },
+  "csv_row_counts": {
+    "training_log.csv": 100,
+    "gradient_conflict.csv": 36,
+    "gradient_projection_statistics.csv": 100,
+    "pose_reconstruction_comparison.csv": 16,
+    "equivariance_comparison.csv": 193,
+    "rotation_bucket_comparison.csv": 65,
+    "jacobian_comparison.csv": 90,
+    "rank_spectrum_comparison.csv": 64,
+    "baseline_vs_pcgrad.csv": 24
+  },
+  "test_used": false,
+  "GPU_used": false,
+  "3DGS_run": false,
+  "Control_retrained": false,
+  "large_checkpoints_for_GitHub": false,
+  "deliverable_sha256": {
+    "preflight_report.md": "97def62c43ff60d8d0fce858ba18f48999d3a960873159a2267555b426e5e7ce",
+    "method_definition.md": "f46bca9cefe1e13de214230075c4f17d87732ff37f0ed630dc46b5689e702a5b",
+    "protocol_lock.json": "99431fc754d55d8411105a905f464d1e2836549bfba19346da03801a936a57a9",
+    "source_hashes.json": "b19ba8a01434cc8e0b8ef6fe0db92dce9f814f4ac3ce5b63cbc31becf34f0e08",
+    "training_config.json": "14ff2b0193e715824d106a769301346fd125c93e1e09082407ac26e90b758942",
+    "training_log.csv": "076496e66011725779f1a346bbacdc792f887507027cefe42039d7aeaa235d60",
+    "checkpoint_manifest.json": "fe299020795ed2b5f19368c2dfc72f59c9f38568c61b9927ecb0f829fffa30e1",
+    "gradient_conflict.csv": "da35e4f24c466acc8cb176343a2cadc9c7a8ce51f6c23e647b882eb9e665a05b",
+    "gradient_projection_statistics.csv": "c5196e85b4df95cb85f1d80960c15e8ac154301a37d66a09466444e4a5720d76",
+    "pose_reconstruction_comparison.csv": "9bcb792745be63b93d7b643d415ae2f2bb044ad109a97d077626eb2d1c80ae89",
+    "equivariance_comparison.csv": "298893a3f02c0a58e7d76ca183147f1bea5c73c57b35b6933033a3b2bdb9e398",
+    "rotation_bucket_comparison.csv": "d4b53e732594e0acb778e25c45915b9f456c6581bb0adb220624602001a8785c",
+    "jacobian_comparison.csv": "9028cb0fc6af9a871366764961b81bcc196ecffe5acb7dab8934aee702cef1f9",
+    "rank_spectrum_comparison.csv": "d25847517ab5a273d865edfebbc3e441036e3872093ef50630d1e58ac185a2fb",
+    "baseline_vs_pcgrad.csv": "1c7597a15c0ad3b080f5cf2f706e456c43d4473fb5ad140ac90c131bb12b4cd8",
+    "summary.json": "437dd326c6665723de44fac9b79185bbe0fcc2b842034120341f3daa85d4c8e7",
+    "diagnosis.md": "f49e310048e85dca16f998d4a0dff4ea40960666a7e424cf1f0d669186621d90",
+    "audit/preflight_report.json": "9c2e0590755ce03d6a6a4ffdffbfcebfb94f3a1e83287e805527c7a3ca9a8057",
+    "audit/smoke_tests.json": "4a5d1c42ea06f29626084d255f24f34753bcdfa24bc139f4ca3dc517e5d704e5",
+    "audit/run_completion.json": "2472af70927b4a6a17dcd14115c885bef56cd7a71e21a8e46365e9707dea906d",
+    "audit/protection_verification.json": "a3e7a289564bba422f0b18e06dc4c723ff1229499747c3e533b8ab8b3c11ac77",
+    "checkpoints/C0_PCGrad_seed401_step150.pt": "0a5af0287c4358a1295c090cf37933f87917b4c735e9c97ea2e8990e8cf2781a",
+    "checkpoints/C0_PCGrad_seed401_step200.pt": "28acaa38ae29a5c1dcb090f83efbfd4dc6031cef80da102fa064b74d2902c1f0",
+    "figures/metric_eq_projection.png": "720db86409e9b90c37d3bef3d1c1c951663a21d9d0ecec671cf07e42bd2bcd40",
+    "figures/gradient_conflict_training.png": "a9969271e34a44c1a85f154ef3ef6296143cb0fbb97e43e03f8a05f1a19182db",
+    "figures/pose_reconstruction_comparison.png": "e43a6aa039a8f5fc2f47f7946cb4845faf9bd31025fa64e452c408156c8e9eb3",
+    "figures/equivariance_comparison.png": "84f7c389f67d509df43400c663af733a67fa5cd059529ad48d83589c8c5dceee",
+    "figures/jacobian_condition_comparison.png": "6c63a3658062d35ca0583d0ff67615753759ef7c9289ef20e6a2ad42a0d1989f",
+    "figures/rank_spectrum_comparison.png": "cbe1a49c9a3fa22058d3caf35924c3ea5fc49a21c5488c142b702db1bd8ab248"
+  }
+}

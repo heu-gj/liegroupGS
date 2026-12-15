@@ -1,0 +1,33 @@
+{
+  "source_step100": {
+    "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt",
+    "sha256": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+    "read_only": true
+  },
+  "control_step200": {
+    "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/checkpoints/C0_seed401_step200.pt",
+    "sha256": "db4d6814c69a4040c474ec0371556692e37c2d57ef83d2ffb2c04e2ea25da0f2",
+    "read_only": true,
+    "retrained": false
+  },
+  "treatment": [
+    {
+      "step": 150,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4B4_metric_equivariance_pcgrad_pilot/checkpoints/C0_PCGrad_seed401_step150.pt",
+      "sha256": "0a5af0287c4358a1295c090cf37933f87917b4c735e9c97ea2e8990e8cf2781a",
+      "independently_loadable": true,
+      "cpu_update_seconds": 0.7146805417723954
+    },
+    {
+      "step": 200,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4B4_metric_equivariance_pcgrad_pilot/checkpoints/C0_PCGrad_seed401_step200.pt",
+      "sha256": "28acaa38ae29a5c1dcb090f83efbfd4dc6031cef80da102fa064b74d2902c1f0",
+      "independently_loadable": true,
+      "cpu_update_seconds": 1.4143861113116145
+    }
+  ],
+  "all_independently_loadable": true,
+  "global_step": 200,
+  "new_optimizer_updates": 100,
+  "no_post200_updates": true
+}

@@ -1,0 +1,25 @@
+category,scene,metric,condition,value
+gradient,macro_six_fixed_batches,Metric-Equivariance mean cosine,Control,-0.29523845399553184
+gradient,macro_six_fixed_batches,Metric-Equivariance conflict batches,Control,5
+gradient,macro_six_fixed_batches,Metric-Equivariance mean cosine,PCGrad,-0.1894037461548397
+gradient,macro_six_fixed_batches,Metric-Equivariance conflict batches,PCGrad,4
+pose_reconstruction,office_0,translation_RMSE_m,Control,0.12431996315717697
+pose_reconstruction,office_0,translation_RMSE_m,PCGrad,0.12801244854927063
+pose_reconstruction,office_0,rotation_RMSE_deg,Control,18.629552841186523
+pose_reconstruction,office_0,rotation_RMSE_deg,PCGrad,18.671037673950195
+pose_reconstruction,office_1,translation_RMSE_m,Control,0.12537169456481934
+pose_reconstruction,office_1,translation_RMSE_m,PCGrad,0.12460546940565109
+pose_reconstruction,office_1,rotation_RMSE_deg,Control,16.992786407470703
+pose_reconstruction,office_1,rotation_RMSE_deg,PCGrad,16.961233139038086
+equivariance,office_0,val all frozen pairs RMSE,Control,0.6001378072206042
+equivariance,office_0,val all frozen pairs RMSE,PCGrad,0.5174093972521486
+equivariance,office_1,val all frozen pairs RMSE,Control,0.626456378822983
+equivariance,office_1,val all frozen pairs RMSE,PCGrad,0.5455509226257658
+Jacobian,office_0,condition_max,Control,30.735153456946865
+Jacobian,office_0,rank6_count,Control,45
+Jacobian,office_0,condition_max,PCGrad,30.242552865360476
+Jacobian,office_0,rank6_count,PCGrad,45
+Jacobian,office_1,condition_max,Control,45.77151597325617
+Jacobian,office_1,rank6_count,Control,45
+Jacobian,office_1,condition_max,PCGrad,42.08770998523922
+Jacobian,office_1,rank6_count,PCGrad,45

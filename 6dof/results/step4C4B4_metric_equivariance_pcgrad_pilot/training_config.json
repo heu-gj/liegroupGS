@@ -1,0 +1,67 @@
+{
+  "source_checkpoint": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt",
+  "control_checkpoint": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/checkpoints/C0_seed401_step200.pt",
+  "normalization": {
+    "center": [
+      0.95206679298232,
+      0.4815872794460683,
+      -0.027165629222456897
+    ],
+    "scale": 1.126619759550174
+  },
+  "model": {
+    "kind": "C",
+    "width": 64,
+    "latent_dim": 16,
+    "parameters": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    }
+  },
+  "encoder_parameter_names": [
+    "encoder.0.weight",
+    "encoder.0.bias",
+    "encoder.2.weight",
+    "encoder.2.bias",
+    "encoder.4.weight",
+    "encoder.4.bias"
+  ],
+  "nonencoder_parameter_names": [
+    "gauge_upper",
+    "decoder.0.weight",
+    "decoder.0.bias",
+    "decoder.2.weight",
+    "decoder.2.bias",
+    "decoder.4.weight",
+    "decoder.4.bias"
+  ],
+  "optimizer_parameters": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null
+  },
+  "scheduler": null,
+  "schedule": "original immutable rows100:200",
+  "pair_pool": "original_pool.pt only",
+  "rng": "fixed seed401; controlled continuation because historical RNG snapshot is absent",
+  "protocol_lock_sha256": "99431fc754d55d8411105a905f464d1e2836549bfba19346da03801a936a57a9",
+  "source_hashes_sha256": "b19ba8a01434cc8e0b8ef6fe0db92dce9f814f4ac3ce5b63cbc31becf34f0e08",
+  "versions": {
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31"
+  }
+}
