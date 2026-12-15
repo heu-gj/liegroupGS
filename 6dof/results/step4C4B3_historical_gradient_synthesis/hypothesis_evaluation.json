@@ -3,7 +3,7 @@
     "judgement": "partially_supported",
     "evidence": [
       "C0 office_0 val effective rank increased 1.6705 -> 2.2659 from step100 to400.",
-      "C0 office_1 val effective rank increased 1.3137 -> 1.6835 but still failed the rank>=2 gate.",
+      "C0 office_1 val effective rank increased 1.3137 -> 1.6835 but remained below the historical rank>=2 diagnostic threshold.",
       "Equivariance and translation reconstruction improved strongly over the same interval, while rotation reconstruction rose again from step300 to400."
     ],
     "limitation": "One seed and four checkpoints; longer training helps but does not solve office_1 and creates late objective tradeoffs."
@@ -14,7 +14,7 @@
       "B1 found nearly all >=60 degree exposure was Y-dominant; large-angle X/Z/Composite exposure was absent or nearly absent.",
       "B2 added fixed large-angle non-Y support and improved val frozen-pair equivariance by 7.20%/5.93% and large-angle non-Y probe error by 5.82%/5.55%."
     ],
-    "limitation": "B2 effective rank decreased in both scenes and pose reconstruction did not improve consistently, so coverage is not a sufficient explanation for low rank."
+    "limitation": "B2 effective rank decreased in both scenes and pose reconstruction did not improve consistently, so coverage is not a sufficient explanation for latent concentration; rank alone does not determine model success."
   },
   "H3_metric_equivariance_optimization_competition": {
     "judgement": "partially_supported",
@@ -32,7 +32,7 @@
       "It was inactive in all observed B0 fixed batches, all 300 C0 continuation steps, and all 100 Treatment steps while effective rank could remain below2.",
       "A trace floor permits one component to hold most variance and therefore does not mathematically bound PC1 fraction or effective rank."
     ],
-    "limitation": "This establishes structural insufficiency for guaranteeing rank, not that the variance term caused the observed low-rank solution or was inactive before step100."
+    "limitation": "This only characterizes latent concentration. Effective rank is an auxiliary diagnostic, so failure to guarantee rank is not model failure and does not show that the variance term caused pose, equivariance, or generalization errors."
   },
   "H5_pose_reconstruction_and_geometric_equivariance_tradeoff": {
     "judgement": "partially_supported",
@@ -48,8 +48,8 @@
     "primary_pair": "Metric versus Equivariance on shared Encoder parameters",
     "secondary_monitor": "Reconstruction versus Equivariance",
     "modify_variance_loss_now": false,
-    "variance_loss_future_status": "Current trace floor cannot guarantee effective rank; test a spectral anti-collapse term later as a separate single-factor experiment.",
+    "variance_loss_future_status": "Do not modify the loss merely to increase effective rank. Reconsider only if a concentrated latent direction is shown to predict pose, equivariance, or cross-trajectory generalization errors.",
     "retain_large_angle_treatment": "Retain as a diagnostic asset and evidence that coverage affects equivariance; do not use it as the default in the next loss-coordination experiment because rank did not improve.",
-    "next_experiment": "Original-data 100->200 paired Control versus shared-Encoder Metric-Eq PCGrad Pilot; no other change."
+    "next_experiment": "Original-data 100->200 paired Control versus shared-Encoder Metric-Eq PCGrad Pilot; judge primarily by pose recovery, equivariance, six-axis local Jacobian, and fixed unseen-trajectory diagnostics, with effective rank retained only as auxiliary evidence."
   }
 }

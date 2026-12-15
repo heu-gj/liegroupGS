@@ -2,7 +2,7 @@
 
 ## 问题
 
-在保持原始C0数据、网络、Loss值和总训练预算不变时，只协调共享Encoder上的Metric与Equivariance梯度，能否同时改善effective rank和等变性，而不损害位姿重建？
+在保持原始C0数据、网络、Loss值和总训练预算不变时，只协调共享Encoder上的Metric与Equivariance梯度，能否改善六自由度位姿恢复、等变性和未见轨迹诊断，同时保持局部Jacobian有效？Effective rank仅作辅助观察。
 
 ## 最小设计
 
@@ -16,13 +16,13 @@
 ## 预注册评价
 
 - 同一六个固定batch上的三组梯度余弦、加权梯度范数和冲突比例。
-- office_0/office_1 train与val effective rank、PC1/PC12和完整谱。
+- office_0/office_1 train与val effective rank、PC1/PC12和完整谱，作为辅助诊断而非成功门槛。
 - 冻结Pair与固定大角度探针的等变误差。
 - 位姿平移/旋转重建误差与train/val gap。
 - 六轴Jacobian秩、最小奇异值和条件数。
 
 ## 可证伪判据
 
-协调机制只有在两场景均满足以下方向性条件时才获得初步支持：Metric–Eq冲突降低；验证有效秩不低于Control；验证等变性不低于Control；位姿重建没有实质恶化。若冲突降低但rank仍不升，H3作为低秩主要原因会进一步削弱，下一步应转向谱约束而非继续优化协调算法。
+协调机制只有在两场景均满足以下方向性条件时才获得初步支持：Metric–Eq冲突降低；验证等变性和固定未见轨迹诊断不低于Control；位姿重建没有实质恶化；六轴Jacobian保持有效。Effective rank只作辅助解释。若冲突降低但几何和定位指标不改善，协调机制缺少实际价值；若主要几何指标改善而rank不升，仍按几何效果评价，不因rank单独否决或修改Loss。
 
 这只是单seed Pilot，不足以形成最终结论。通过后才考虑多seed；失败则保留负结果，不扩大训练。

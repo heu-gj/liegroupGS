@@ -26,8 +26,8 @@ Loss没有stop-gradient。若 `mean_variance<0.01`，梯度可以通过zi/zj传�
 
 例如，一个latent方向具有较大方差、其余方向接近零，16维平均方差仍可超过0.01。此时PC1占比可以很高，effective rank仍接近1。历史结果正符合这种可能性：所有观测训练步Variance Loss为0，但office_1验证PC1占比从step100的93.32%到step400仍有85.56%，有效秩仅从1.3137升至1.6835。
 
-这证明当前Variance Loss在数学上不保证 `effective_rank>=2`，但没有证明它是训练失败的唯一原因，也不能仅凭其为0断言实现错误。
+这证明当前 Variance Loss 在数学上不保证 `effective_rank>=2`。Effective rank 在本研究中仅作为 latent 能量集中程度的辅助诊断，因此这不等于模型失败，也没有证明该 Loss 导致了位姿恢复、等变性或泛化问题。不能仅凭其为0断言实现错误。
 
 ## 研究建议
 
-如果研究目标明确要求多方向谱覆盖，未来可以单独比较逐维方差下限、协方差去相关或最小特征值类约束。但不能与Metric–Eq协调同时修改，否则无法归因。下一项最小实验应先固定原始数据与现有Variance Loss，只改变Metric–Eq共享Encoder梯度的协调方式；谱正则另立单因素实验。
+当前没有足够证据建议为了提高 effective rank 而修改 Variance Loss、增加谱正则或扩展网络。下一项最小实验继续固定原始数据与现有 Variance Loss，只诊断 Metric–Eq 共享 Encoder 梯度协调是否改善实际几何指标。只有未来证明特定 latent 集中方向稳定对应位姿恢复、等变性或跨轨迹泛化错误，才有必要重新讨论防塌缩目标。

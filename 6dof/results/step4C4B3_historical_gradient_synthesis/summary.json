@@ -24,7 +24,7 @@
     "Metric-Equivariance conflict weakens naturally with C0 training, but Reconstruction-Equivariance remains negative in 5/6 batches at step400.",
     "Effective rank and conflict improve together over the C0 timeline, but the changes are not proportional and cannot establish causality.",
     "Large-angle Treatment reduces conflict and equivariance error while effective rank decreases in both scenes, disproving a simple monotonic conflict-to-rank explanation.",
-    "The implemented variance term is a trace/16 floor and cannot mathematically guarantee effective rank >= 2."
+    "The implemented variance term is a trace/16 floor and cannot mathematically guarantee effective rank >= 2; rank is retained only as an auxiliary latent-concentration diagnostic."
   ],
   "hypothesis_judgements": {
     "H1_training_time_insufficient": "partially_supported",
@@ -39,6 +39,8 @@
     "primary_loss_pair": "Metric versus Equivariance on shared Encoder",
     "secondary_monitor": "Reconstruction versus Equivariance",
     "modify_variance_simultaneously": false,
+    "effective_rank_decision_role": "auxiliary diagnostic only; not an absolute success gate",
+    "primary_decision_metrics": ["six-DoF pose recovery", "equivariance", "six-axis local Jacobian", "unseen-trajectory generalization"],
     "use_large_angle_treatment_in_next_pilot": false,
     "experiment_executed_in_this_stage": false
   }
