@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Data and generated artifacts
+data/raw/*
+data/processed/*
+checkpoints/*
+outputs/*
+results/*
+figures/*
+
+# Keep directory placeholders
+!.gitkeep
+
+# Logs and editor files
+*.log
+.DS_Store
+.idea/
+.vscode/
+

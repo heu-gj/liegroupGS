@@ -1,0 +1,619 @@
+{
+  "project": "GridCell-SE3-LiePose",
+  "stage": "Step01",
+  "design_version": "fixed_axis_dual_incommensurate_v1",
+  "design_selection": "one analytical design, no search or validation/test-based tuning",
+  "seed": 2026112801,
+  "coordinate": {
+    "world": "Y-up",
+    "camera": "OpenCV",
+    "pose": "T_c2w",
+    "twist": "omega_v",
+    "update": "right"
+  },
+  "split_status": "proposal_only_not_applied_test_not_evaluated",
+  "train_frame_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284
+  ],
+  "train_count": 210,
+  "source_manifest": "/shares2/zhangqun/LiePoseGS/6dof/data/processed/replica_office0_6dof_v2/transforms.json",
+  "source_manifest_sha256": "c9c73779728903c986a9e92fdb186e96f86fd1da9e841896edb7fac030bbfb7d",
+  "source_split_sha256": "d361bb994da03e6e5db8d5329f0a266a02e3dcf05b059addb0ac8d89006695d9",
+  "normalizer": {
+    "center_m": [
+      0.8329728110471651,
+      0.41767401432707196,
+      0.6959476150971439
+    ],
+    "length_m": 3.7528206103586195,
+    "method": "TRAIN mean and isotropic TRAIN AABB diagonal",
+    "forward": "u=(p-c_train)/D_train",
+    "inverse": "p=D_train*u+c_train",
+    "train_min_m": [
+      0.016576632857322693,
+      0.218241348862648,
+      -1.0022540092468262
+    ],
+    "train_max_m": [
+      1.708235740661621,
+      0.682037889957428,
+      2.3154025077819824
+    ],
+    "train_axis_std_m": [
+      0.3865204894502302,
+      0.12687314289814608,
+      0.9558413648284487
+    ]
+  },
+  "scale_wavelength_factors": {
+    "S": 0.25,
+    "M": 0.5773502691896258,
+    "L": 2.23606797749979
+  },
+  "units": [
+    {
+      "scale": "S",
+      "axis": "X",
+      "wavelength_m": 0.9382051525896549,
+      "frequency_cycles_per_m": 1.0658649627320609,
+      "wavevector_rad_per_m": [
+        6.697027073275603,
+        0.0,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        25.132741228718345,
+        0.0,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -5.578441466885348
+    },
+    {
+      "scale": "S",
+      "axis": "Y",
+      "wavelength_m": 0.9382051525896549,
+      "frequency_cycles_per_m": 1.0658649627320609,
+      "wavevector_rad_per_m": [
+        0.0,
+        6.697027073275603,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        25.132741228718345,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -2.7971741817521028
+    },
+    {
+      "scale": "S",
+      "axis": "Z",
+      "wavelength_m": 0.9382051525896549,
+      "frequency_cycles_per_m": 1.0658649627320609,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.0,
+        6.697027073275603
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        0.0,
+        25.132741228718345
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -4.660780019887161
+    },
+    {
+      "scale": "S",
+      "axis": "X",
+      "wavelength_m": 1.326822451080609,
+      "frequency_cycles_per_m": 0.753680342976987,
+      "wavevector_rad_per_m": [
+        4.735513257303076,
+        0.0,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        17.771531752633464,
+        0.0,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -3.9445537896868603
+    },
+    {
+      "scale": "S",
+      "axis": "Y",
+      "wavelength_m": 1.326822451080609,
+      "frequency_cycles_per_m": 0.753680342976987,
+      "wavevector_rad_per_m": [
+        0.0,
+        4.735513257303076,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        17.771531752633464,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -1.977900832076844
+    },
+    {
+      "scale": "S",
+      "axis": "Z",
+      "wavelength_m": 1.326822451080609,
+      "frequency_cycles_per_m": 0.753680342976987,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.0,
+        4.735513257303076
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        0.0,
+        17.771531752633464
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -3.295669157680983
+    },
+    {
+      "scale": "M",
+      "axis": "X",
+      "wavelength_m": 2.166691989610925,
+      "frequency_cycles_per_m": 0.4615330673648593,
+      "wavevector_rad_per_m": [
+        2.89989778764441,
+        0.0,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        10.882796185405304,
+        0.0,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -2.4155360119236193
+    },
+    {
+      "scale": "M",
+      "axis": "Y",
+      "wavelength_m": 2.166691989610925,
+      "frequency_cycles_per_m": 0.4615330673648593,
+      "wavevector_rad_per_m": [
+        0.0,
+        2.89989778764441,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        10.882796185405304,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -1.2112119501036356
+    },
+    {
+      "scale": "M",
+      "axis": "Z",
+      "wavelength_m": 2.166691989610925,
+      "frequency_cycles_per_m": 0.4615330673648593,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.0,
+        2.89989778764441
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        0.0,
+        10.882796185405304
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -2.0181769493366106
+    },
+    {
+      "scale": "M",
+      "axis": "X",
+      "wavelength_m": 3.0641651971929154,
+      "frequency_cycles_per_m": 0.32635316167551964,
+      "wavevector_rad_per_m": [
+        2.050537390391229,
+        0.0,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        7.695298980971183,
+        0.0,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -1.7080418942315003
+    },
+    {
+      "scale": "M",
+      "axis": "Y",
+      "wavelength_m": 3.0641651971929154,
+      "frequency_cycles_per_m": 0.32635316167551964,
+      "wavevector_rad_per_m": [
+        0.0,
+        2.050537390391229,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        7.695298980971183,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.8564561833724629
+    },
+    {
+      "scale": "M",
+      "axis": "Z",
+      "wavelength_m": 3.0641651971929154,
+      "frequency_cycles_per_m": 0.32635316167551964,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.0,
+        2.050537390391229
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        0.0,
+        7.695298980971183
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -1.4270666065102968
+    },
+    {
+      "scale": "L",
+      "axis": "X",
+      "wavelength_m": 8.391561992124124,
+      "frequency_cycles_per_m": 0.11916732557520841,
+      "wavevector_rad_per_m": [
+        0.7487503891500356,
+        0.0,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        2.8099258924162904,
+        0.0,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.623688716422964
+    },
+    {
+      "scale": "L",
+      "axis": "Y",
+      "wavelength_m": 8.391561992124124,
+      "frequency_cycles_per_m": 0.11916732557520841,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.7487503891500356,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        2.8099258924162904,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.31273358076525265
+    },
+    {
+      "scale": "L",
+      "axis": "Z",
+      "wavelength_m": 8.391561992124124,
+      "frequency_cycles_per_m": 0.11916732557520841,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.0,
+        0.7487503891500356
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        0.0,
+        2.8099258924162904
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.5210910476320256
+    },
+    {
+      "scale": "L",
+      "axis": "X",
+      "wavelength_m": 11.867460778756525,
+      "frequency_cycles_per_m": 0.08426402401009496,
+      "wavevector_rad_per_m": [
+        0.5294464775840565,
+        0.0,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        1.98691765315922,
+        0.0,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.4410145207322114
+    },
+    {
+      "scale": "L",
+      "axis": "Y",
+      "wavelength_m": 11.867460778756525,
+      "frequency_cycles_per_m": 0.08426402401009496,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.5294464775840565,
+        0.0
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        1.98691765315922,
+        0.0
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.221136035663861
+    },
+    {
+      "scale": "L",
+      "axis": "Z",
+      "wavelength_m": 11.867460778756525,
+      "frequency_cycles_per_m": 0.08426402401009496,
+      "wavevector_rad_per_m": [
+        0.0,
+        0.0,
+        0.5294464775840565
+      ],
+      "wavevector_normalized_rad": [
+        0.0,
+        0.0,
+        1.98691765315922
+      ],
+      "phase_at_train_center_rad": 0.0,
+      "phase_in_world_coordinates_rad": -0.3684670133962076
+    }
+  ],
+  "position_dim": 36,
+  "rotation_dim": 9,
+  "joint_dim": 45,
+  "trainable_parameter_count": 0,
+  "frequency_mode": "fixed",
+  "rotation_encoding": "row_major_vec(R)/sqrt(2)",
+  "future_frequency_interface": "encode_with_wavevectors is functional; frequency_mode learning raises NotImplementedError in this stage",
+  "thresholds": {
+    "float64_action_max_abs": 1e-10,
+    "float64_group_max_abs": 1e-09,
+    "float64_near_pi_roundtrip_max_abs": 1e-08,
+    "float32_max_abs": 5e-05,
+    "autograd_jacobian_max_abs": 1e-09,
+    "central_difference_step": 1e-06,
+    "central_difference_jacobian_max_abs": 2e-06,
+    "rank_relative_cutoff": 1e-09,
+    "rank_absolute_cutoff": 1e-12,
+    "position_rank_required": 3,
+    "joint_rank_required": 6,
+    "normalized_axis_response_min_engineering": 0.02,
+    "normalized_condition_max_engineering": 1000.0,
+    "alias_feature_RMS_distance_below": 0.01,
+    "alias_physical_distance_above_m": 0.1,
+    "frequency_closure_relative_tolerance": 1e-08
+  },
+  "reference_twist_scales": {
+    "rotation_rad": 0.08726646259971647,
+    "translation_m": 0.05
+  },
+  "alias_probe_scope": "TRAIN/validation pairs, synthetic TRAIN-range samples, deterministic axis scans; no global finite-precision uniqueness guarantee",
+  "test_policy": "No test coordinates extracted or encoded. Formal split not frozen; no final blind test is run."
+}

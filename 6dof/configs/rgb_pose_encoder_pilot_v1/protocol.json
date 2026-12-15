@@ -1,0 +1,63 @@
+{
+  "phase": "6DOF-3",
+  "date": "2026-11-11",
+  "namespace": "rgb_pose_encoder_pilot_v1",
+  "scene": "office_0",
+  "dataset_dir": "data/processed/replica_office0_6dof_v2",
+  "physical_gpu": 0,
+  "rgb_seed": 401,
+  "teacher_seed": 101,
+  "teacher_seed_reason": "lowest prescribed seed101 chosen before RGB results, use paired B/C same seed; never mix showcase seed202/303 teachers",
+  "teacher_source": "outputs/se3_deeplie_pretrain_v1",
+  "freeze_teachers_and_decoders": true,
+  "width": 160,
+  "height": 120,
+  "image_preprocessing": "RGB original 160x120, float32 [0,1], then (x-0.5)/0.5; identical all splits; no normalization fit from heldout",
+  "augmentation": "none; no crop/flip or geometric label change",
+  "RGB_backbone": "scratch CNN Conv5s2(16),Conv3s2(32),Conv3s2(64),Conv3s2(96), SiLU; adaptive_avg_pool4x5; Flatten->Linear256->SiLU; no BatchNorm, dropout, or pretrained download",
+  "output": {
+    "A": "9 (normalized translation3 + continuous rotation two columns6)",
+    "B": "16 train-normalized teacher latent",
+    "C": "16 train-normalized teacher latent"
+  },
+  "latent_normalization": "each teacher separately: TRAIN latent mean vector and single scalar centered RMS (not validation/test); normalization stored with each RGB model",
+  "physical_normalization": "office_0 TRAIN camera-center mean and isotropic spatial RMS for A outputs and common position loss; B/C retain pretrained teacher normalization internally",
+  "supervision": {
+    "A": "translation normalized squared norm + SO3 geodesic angle squared radians",
+    "B_C": "same physical loss as A + 1.0 MSE normalized TRAIN teacher latent; teacher frozen but decoder differentiable w.r.t. predicted z"
+  },
+  "loss_weights": {
+    "translation": 1.0,
+    "rotation": 1.0,
+    "latent_B_C": 1.0
+  },
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 16,
+  "gradient_clip": 10.0,
+  "smoke": {
+    "seed": 1401,
+    "train_samples": 8,
+    "indices": "linspace0..209 integer",
+    "steps": 1000,
+    "batch_size": 8,
+    "augmentation": "none",
+    "selection": "final only; no val/test",
+    "learning_gate": "translation RMSE<0.10m and rotation geodesic RMSE<8deg, both below 20% of initial error; all A/B/C must learn before formal pilot",
+    "failure_action": "diagnose data, loss, coordinates, frozen decoder; do not expand formal experiment"
+  },
+  "formal_steps": 4000,
+  "formal_budget_rule": "after identical train-only overfit smoke passes, use 4000 steps if all groups fit by1000; otherwise diagnose and freeze revision before any formal run; no C-only budget",
+  "validation_every": 200,
+  "selection": "minimum equal physical loss mean(||t_error||^2/s_train^2 + rotation_geodesic_rad^2) on45 val views; same for A/B/C; earliest min; no latent loss used in selection",
+  "hyperparameter_search_trials": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "final_test": "one final RGB-only prediction pass after all A/B/C checkpoint selections and inference code frozen; store predicted poses before opening test GT tensors; no alignment, calibration, refinement, or per-test optimization",
+  "rendering": "same original office_0 seed0 selected E0 checkpoint, frozen, original gsplat settings/K/160x120 and local pretrained VGG LPIPS; estimated-camera and oracle-camera separately labelled",
+  "stop": "single scene single RGB seed pilot only; no automatic office1/multiseed, no Gaussian training, latent refinement or confidence training",
+  "budget_justification": "All A/B/C passed identical1000-step eight-TRAIN-image overfit gate; 4000 balanced steps is4x smoke budget and ~305 expected full train passes at batch16; no validation/test budget tuning"
+}

@@ -1,0 +1,10 @@
+{
+  "transforms": "data/processed/replica_office0_6dof_v1/transforms.json",
+  "sha256": "fbb5e82786ba09ac111bf2168aac657ba706a0ca7d3d3e1eabe2b6fe4a698413",
+  "frame_count": 300,
+  "source_assets": {
+    "/shares/zhangqun/Camera_pose_representation/replica_dataset/replica.scene_dataset_config.json": "cdf6b4b5bfbf739fdb5d0b431b09c08f627f7c6dbba69c5469961828f722f08a",
+    "/shares/zhangqun/Camera_pose_representation/replica_dataset/office_0/habitat/replica_stage.stage_config.json": "4b17ddb89d44debdf3952373739b2f7d5488dcbf78c7249d60d39d46f670447d",
+    "/shares/zhangqun/Camera_pose_representation/replica_dataset/office_0/habitat/mesh_semantic.navmesh": "a565db613fb13e9cd86279bcb3cacdbeba2836c3e963a1d3906a79e8e65e0ae7"
+  }
+}

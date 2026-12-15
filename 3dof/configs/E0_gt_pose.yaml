@@ -1,0 +1,42 @@
+experiment: E0_GT_POSE_3DGS
+seed: 0
+device: cuda:0
+allow_cpu_fallback: false
+renderer_backend: gsplat
+dataset_root: data/processed/mp3d_dev500
+train_split: train
+expected_split_counts: {train: 400, val: 50, test: 50}
+num_train_cameras: 400
+camera_mode: fixed_gt
+fixed_noisy_translation_std: 0.0
+fixed_noisy_yaw_std_degree: 0.0
+render_width: 128
+render_height: 128
+batch_size: 1
+background: 0.03
+num_gaussians: 12000
+color_mode: rgb
+# Fixed population baseline; no densification, pruning, or opacity resets.
+gaussian_population: fixed
+initialization: seeded_random_camera_volume
+learning_rate_gaussian: 0.005
+learning_rates:
+  xyz: 0.001
+  scale: 0.005
+  rotation: 0.001
+  opacity: 0.01
+  color: 0.01
+learning_rate_pose: 0.0
+lambda_dssim: 0.2
+dssim_definition: (1-SSIM)/2
+ssim_window: {size: 11, sigma: 1.5, padding: zero}
+smoke_iterations: 500
+iterations: 10000
+checkpoint_every: 500
+log_every: 100
+output_dir: outputs/E0_GT_POSE
+checkpoint_subdir: checkpoints
+log_subdir: logs
+lpips_net: vgg
+lpips_version: '0.1'
+smoke_probe_cameras: 20

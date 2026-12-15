@@ -1,0 +1,15 @@
+{
+  "base_config": "configs/deep_lie_pretrain_A.json",
+  "output_dir": "outputs/DeepLie_Pretrain/step11B_A_adapt/formal_A_adapt_v1",
+  "periodic_seam_weight": 100.0,
+  "smoke_iterations": 300,
+  "seed": 2345,
+  "adaptation": {
+    "angular_readout": "periodic linear interpolation over 36 anchors; 360 degrees aliases 0 degrees",
+    "location_readout": "bilinear interpolation over the 41x41 location table",
+    "location_generators": "circular linear interpolation of adjacent B_loc direction generators",
+    "motion_yaw_delta": "wrapped shortest delta in [-180,180) degrees",
+    "added_loss": "100 * mean squared normalized-code difference between yaw anchors 35 and 0",
+    "original_math": "B matrices, second-order M_rot/M_loc form, decoder and original losses retained; this is not A-v1 exact reproduction"
+  }
+}

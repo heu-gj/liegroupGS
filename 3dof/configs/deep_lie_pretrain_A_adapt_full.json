@@ -1,0 +1,22 @@
+{
+  "base_config": "configs/deep_lie_pretrain_A.json",
+  "output_dir": "outputs/DeepLie_Pretrain/step11B_A_adapt/formal_A_adapt_full_v1",
+  "periodic_seam_weight": 100.0,
+  "max_updates": 20000,
+  "validation_every": 250,
+  "checkpoint_every": 1000,
+  "log_every": 50,
+  "fixed_diagnostic_seed": 91407,
+  "fixed_validation_motion_seed": 91408,
+  "cpu_threads": 4,
+  "adaptation": {
+    "angular_readout": "periodic linear interpolation over 36 anchors",
+    "location_readout": "bilinear interpolation over the 41x41 location table",
+    "location_generators": "circular linear interpolation over B_loc direction bins",
+    "motion_yaw_delta": "wrapped shortest delta",
+    "periodic_seam_weight": 100.0,
+    "not_original_reproduction": true
+  },
+  "selection_policy": "No test selection; use fixed dev500 val reconstruction MSE only",
+  "budget_reason": "Same 20000-update budget and original sampler/optimizer as A-v1, with only the documented continuous-readout and seam-consistency adaptation."
+}

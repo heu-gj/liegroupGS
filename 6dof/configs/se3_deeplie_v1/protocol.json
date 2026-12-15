@@ -1,0 +1,60 @@
+{
+  "phase": "6DOF-2A",
+  "namespace": "se3_deeplie_v1",
+  "date": "2026-11-11",
+  "physical_gpu": 0,
+  "dataset_dir": "data/processed/replica_office0_6dof_v2",
+  "training_splits": ["train"],
+  "diagnostic_splits": ["val"],
+  "test_evaluation": false,
+  "frozen_scene_diagnosis": {
+    "seed": 0,
+    "source_run": "outputs/replica_6dof_baseline_v1/pilot_seed0_v1",
+    "source_method": "E0",
+    "gaussians_frozen": true,
+    "pose_active_steps": 2400,
+    "schedule": "same original seed0 schedule steps 601..3000",
+    "optimizer": "original dense Adam moments + right-local retraction",
+    "translation_lr": 0.00015,
+    "rotation_lr": 0.00015,
+    "translation_bound_m": 0.2,
+    "rotation_bound_deg": 20.0,
+    "full_train_diagnostic_every": 100,
+    "selection": "none; final fixed budget",
+    "fair_no_GT_baseline": false
+  },
+  "representation": {
+    "latent_dim": 16,
+    "width": 64,
+    "activation": "SiLU",
+    "smoke_seeds": [41, 42],
+    "steps_per_method_per_seed": 600,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "pair_seed": 20261111,
+    "local_translation_max_m": 0.3,
+    "local_rotation_max_deg": 25.0,
+    "sampling": "all observed directed same-train-trajectory local pairs; no synthetic pose augmentation",
+    "loss_weights": {
+      "reconstruction": 1.0,
+      "metric": 0.1,
+      "variance_floor": 0.1,
+      "lie_equivariance_C_only": 1.0
+    },
+    "variance_floor_mean": 0.01,
+    "checkpoint": "final fixed step, no validation-based tuning or reselection",
+    "A": "fixed physical homogeneous embedding; zero encoder parameters, shared-shape learned decoder readout only",
+    "B": "learned pose encoder + decoder + orthogonal latent gauge; no Lie loss",
+    "C": "identical B architecture and initialization + exact conjugated SE3 action equivariance loss",
+    "capacity_comparison": "B and C exactly matched; A is explicit analytic zero-encoder reference, not evidence of neural capacity advantage"
+  },
+  "gates_predeclared": {
+    "serious_math_or_renderer_error": "stop representation training only if existing/new structural tests fail",
+    "collapse": "total centered variance < 1e-4 OR effective covariance rank < 2 OR median local Jacobian rank < 6",
+    "six_axis_gradient_rank_tolerance": 1e-7,
+    "math_test_atol_float64": 1e-8,
+    "smoke_is_not_formal_pretraining": true
+  },
+  "stop_after": "diagnosis + mathematical and gradient tests + small pose-only smoke; no Pose Encoder, no 3DGS integration"
+}

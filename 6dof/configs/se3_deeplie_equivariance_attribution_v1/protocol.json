@@ -1,0 +1,114 @@
+{
+  "stage": "6DOF-4C-2",
+  "date": "2026-11-17",
+  "namespace": "se3_deeplie_equivariance_attribution_v1",
+  "device": "CPU",
+  "threads": 2,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "synthetic_seed": 44201,
+  "samples_per_main_category": 96,
+  "anchor_rule": "original office_0 train indices evenly spaced, copy rounded R through existing so3_exp(so3_log(R)) for exact synthetic SO3 only, original never changed",
+  "magnitude_support": "quantiles of real same-training-trajectory pairs pooled office0/office1; no val/test access",
+  "train_quantile_probabilities": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "train_d_quantiles_m": [
+    0.12134717910990502,
+    0.23476041776214462,
+    0.47706267308184025,
+    0.8272411850507915,
+    1.3078087065367139
+  ],
+  "train_rotation_quantiles_deg": [
+    3.178188254976732,
+    6.298116906831346,
+    12.119949608157723,
+    20.87762144325824,
+    29.114682998759303
+  ],
+  "small_translation_range_m": [
+    0.12134717910990502,
+    0.23476041776214462
+  ],
+  "large_translation_range_m": [
+    0.8272411850507915,
+    1.3078087065367139
+  ],
+  "small_rotation_range_deg": [
+    3.178188254976732,
+    6.298116906831346
+  ],
+  "large_rotation_range_deg": [
+    20.87762144325824,
+    29.114682998759303
+  ],
+  "main_groups": [
+    "pure_translation",
+    "pure_rotation",
+    "small_t_small_r",
+    "large_t_small_r",
+    "small_t_large_r",
+    "large_t_large_r"
+  ],
+  "controls": [
+    "noncommuting_xy_rotations",
+    "rotation_translation_noncommuting",
+    "different_axis_xyz",
+    "near_pi179_179999",
+    "translation_rotation_alternating"
+  ],
+  "chain_lengths": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    32
+  ],
+  "chain_anchor_count": 24,
+  "chain_groups": [
+    "small_random",
+    "large_random",
+    "small_coherent",
+    "closed_inverse_pairs"
+  ],
+  "gradient_loss": "existing canonical equivariance MSE mean16 from2B; B/A diagnostic only, B had zero equivariance weight; separate historical4C consistency loss reproduced unchanged",
+  "gradient_fixed_observation": "O constructed before input perturbations; Ti and Tj independently right-perturbed; g=Ti O inverse(Ti), not Tj inverse(Ti) in differentiation",
+  "gradient_scales_m_rad": [
+    0.05,
+    0.05,
+    0.05,
+    0.08726646259971647,
+    0.08726646259971647,
+    0.08726646259971647
+  ],
+  "FD_eps_dimensionless": [
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06
+  ],
+  "FD_absolute_tolerance": 1e-10,
+  "FD_relative_tolerance": 2e-05,
+  "FD_subset": "first8 per group every seed and kind, all12endpoint coordinates",
+  "normalization": "absolute featureRMS and error/actual latent displacement (floor1e-12); zero-motion ratio null",
+  "coverage_reference": "actual frozen training_schedule sampleindices verifiedbyreconstruction; also exposure at each best step and full5000 separately",
+  "graph_groups": "existing4C quality quartiles, pair_type, incident-cycle categories and recorded high-cycle flags; posthocGT errors do not select groups",
+  "graph_decomposition": "r_total=E(Tj)-M(Ti O invTi)E(Ti); r_network=E(Ti O)-M(...)E(Ti); r_observation=E(Tj)-E(Ti O); r_total=r_network+r_observation, retain signed cross term",
+  "no_training": true,
+  "no_new_model_or_loss": true,
+  "no_pose_optimization": true,
+  "no_graph_changes": true,
+  "no_val_test_numeric_diagnosis": true,
+  "no_download": true
+}

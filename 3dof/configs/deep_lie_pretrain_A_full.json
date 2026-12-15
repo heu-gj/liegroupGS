@@ -1,0 +1,21 @@
+{
+  "base_config": "configs/deep_lie_pretrain_A.json",
+  "output_dir": "outputs/DeepLie_Pretrain/step11B/formal_A_v1",
+  "expected_manifest_sha256": "086795cb510aac03d3592a3aa03665459163850af55127534bf90fdbe033c28f",
+  "max_updates": 20000,
+  "minimum_updates_before_early_stop": 4000,
+  "validation_every": 250,
+  "checkpoint_every": 1000,
+  "log_every": 50,
+  "early_stop_patience": 8,
+  "minimum_relative_validation_improvement": 0.002,
+  "maximum_training_seconds": 21600,
+  "fixed_diagnostic_seed": 91407,
+  "fixed_validation_motion_seed": 91408,
+  "cpu_threads": 4,
+  "selection_metric": "validation RGB MSE, averaged across all eligible val images and both deterministic anchor branches",
+  "budget_reason": "Legacy uses 120000 stochastic updates, not full dataset epochs. At smoke ~1.04 seconds/update that is ~34.5 hours. Cap A at 20000 updates (~1000000 real image draws; ~50 draws per train candidate, with replacement and original origin retries), preserve original scheduler; assess fixed diagnostics and independent validation every 250 steps. Early stopping after >=4000 steps and 8 consecutive sub-0.2-percent validation improvements; six-hour resource cap. No test selection.",
+  "validation_policy": "Existing dev500 val only, excluding legacy-test ID/full-pose/file/pixel overlaps and any train overlap; do not reassign splits. No original-rule real val pairs means motion validation is independent fixed auxiliary poses, not invented image neighbors.",
+  "initialization": "Fresh original retained-parameter initialization, not a smoke checkpoint",
+  "full_original_method_reproduction": false
+}

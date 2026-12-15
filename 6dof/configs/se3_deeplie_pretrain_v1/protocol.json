@@ -1,0 +1,45 @@
+{
+  "phase": "6DOF-2B",
+  "namespace": "se3_deeplie_pretrain_v1",
+  "date": "2026-11-11",
+  "physical_gpu": 0,
+  "scene_datasets": {
+    "office_0": "data/processed/replica_office0_6dof_v2",
+    "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+  },
+  "model": {"reuse": "src.se3_deeplie_v1.representation.PoseRepresentation", "width": 64, "latent_dim": 16},
+  "seeds": [101, 202, 303],
+  "steps": 5000,
+  "batch_size": 96,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "gradient_clip_norm": 10.0,
+  "validation_every": 250,
+  "log_every": 50,
+  "early_stop": "disabled for all; fixed 5000-step budget, best and final both retained",
+  "selection": "minimum scene-macro mean validation normalized physical pose reconstruction loss, same common t3+Rtwo-column MSE used in all methods; tie chooses earliest; no Lie loss in selection",
+  "hyperparameter_search": {"trials_per_method": 0, "reason": "retain 2A optimizer/lr/loss weights; change only predeclared data coverage and fixed formal budget; no validation sweep"},
+  "loss_weights": {"reconstruction": 1.0, "metric": 0.1, "variance_floor": 0.1, "lie_equivariance_C_only": 1.0},
+  "variance_floor": 0.01,
+  "sampling": {
+    "seed": 260211,
+    "real_source": "all directed train pairs, separately mark same-trajectory vs cross-trajectory; boundaries derived ONLY from real same-train-trajectory pairs",
+    "scale_score": "sqrt((translation/d_median_train)^2+(rotation_geodesic_deg/r_median_train)^2)",
+    "scale_boundaries": "1/3 and 2/3 quantiles of pooled real same-training-trajectory scores",
+    "synthetic": "right-local Exp at TRAIN anchors only; physical displacement and angle amplitudes sampled from actual train same-trajectory per-scale pair magnitudes, isotropic directions, pure translation/pure rotation/coupled; no image or collision-free claim",
+    "synthetic_per_scene_per_type_per_scale": 128,
+    "epoch_batch_rule": "96 samples = 2 scenes x 3 scales x 4 sources/types x 4; categories real(all train), synthetic translation, synthetic rotation, synthetic coupled; identical fixed schedule within seed A/B/C",
+    "train_only_readout_calibration": "shared-shape trained decoder is primary; supplementary ridge-linear 16->9 readout and orthogonal action-basis fit use TRAIN endpoints only, no heldout fitting",
+    "ridge_lambda": 0.000001
+  },
+  "evaluation": {
+    "validation": "observed val pairs and separately labelled val-anchored synthetic geometric probes; both same-scene unseen trajectories, not unseen scenes",
+    "final_test": "one final evaluation of all frozen selected checkpoints, after immutable selection manifest and evaluation code/config hashes; no hyperparameter or checkpoint changes afterwards",
+    "near_duplicate_pose_threshold_m_deg": [0.05, 5.0],
+    "no_new_test_images_or_pixels_read": true,
+    "gradient_rank_threshold": 1e-7,
+    "collapse": "centered total variance<1e-4 OR effective covariance rank<2 OR median local Jacobian rank<6",
+    "FD_eps_float64": 0.000001
+  },
+  "limits": {"train_RGB_Pose_Encoder": false, "update_Gaussians": false, "3DGS_joint_optimization": false, "download_dataset": false, "stop_after": "formal pose representation pretraining and final evaluation"}
+}

@@ -1,0 +1,7 @@
+{
+  "reused_component": "photometric losses only",
+  "original": "/shares2/zhangqun/LiePoseGS/3dof/src/gs/losses.py",
+  "original_sha256": "a9d5dc3722767f7f0d8983f9e2d2413ecd3514f77f844ba26a00bb0e8ed24886",
+  "copy": "/shares2/zhangqun/LiePoseGS/6dof/src/gs/losses.py",
+  "camera_and_optimizer_reimplemented": true
+}

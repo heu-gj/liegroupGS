@@ -1,0 +1,42 @@
+{
+  "protocol_version": "E3_protocol_v1",
+  "output_dir": "outputs/E3_protocol_v1",
+  "dataset_root": "data/processed/mp3d_dev500",
+  "core_protocol": "outputs/LiePoseGS/step13/core_v1/data_protocol.json",
+  "checkpoint": "outputs/LiePoseGS/step13/core_v1/experiments/noise0_seed0_E3/best_val.pt",
+  "interface": "outputs/PoseEncoder_Pretrain/step12/step12_frozen_interface.pt",
+  "direct_checkpoint": "outputs/PoseEncoder_Pretrain/step12/checkpoint_direct_pose_best.pt",
+  "expected_counts": [
+    268,
+    43,
+    50
+  ],
+  "width": 128,
+  "height": 128,
+  "background": 0.03,
+  "lambda_dssim": 0.2,
+  "renderer_backend": "gsplat",
+  "lpips_net": "vgg",
+  "compute_lpips": true,
+  "save_examples": false,
+  "noise_translation": 0.05,
+  "noise_yaw": 5.0,
+  "pose_iterations": 100,
+  "pose_lr": 0.01,
+  "code_weight": 100.0,
+  "lambda_prior": 0.0001,
+  "log_every": 25,
+  "test_time_refinement": false,
+  "protocol_notes": {
+    "mode_A": "Test RGB enters frozen Pose Encoder code target; test GT pose only creates controlled noisy initialization and computes final pose error.",
+    "mode_B": "Render with estimated test pose from mode A; test target pixels are metric targets only; no test-time pixel refinement.",
+    "mode_C": "oracle_camera diagnostic using test GT pose; never a pose-estimation or checkpoint-selection result.",
+    "pose_free_claim": "forbidden; this is noisy-GT initialization pose correction.",
+    "selection": "checkpoint is preselected from historical E3 validation; this protocol never selects it using test data."
+  },
+  "supported_modes": [
+    "estimated_pose",
+    "estimated_camera",
+    "oracle_camera"
+  ]
+}

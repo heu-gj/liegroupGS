@@ -1,0 +1,32 @@
+{
+  "version": "ms_se3_deeplie_v1_step1B",
+  "device": "cpu",
+  "dtype": "float64",
+  "seed": 44921,
+  "threads": 2,
+  "twist_order": ["rx", "ry", "rz", "tx", "ty", "tz"],
+  "vec_order": "column-major: T.transpose(-1,-2).reshape(...,16)",
+  "shared_representation": "vec_c(T), rho_left(g)=I4 kron g",
+  "residual": "xi=Log(inverse(T_ref)@T), xi=[omega,v]",
+  "branch_scales": [
+    {"name": "S", "rotation_deg": 5.0, "translation_m": 0.05},
+    {"name": "M", "rotation_deg": 15.0, "translation_m": 0.20},
+    {"name": "L", "rotation_deg": 45.0, "translation_m": 0.80}
+  ],
+  "alpha": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333],
+  "enabled": [true, true, true],
+  "renormalize_weights_after_ablation": false,
+  "learnable_metrics": true,
+  "metric_initialization": "identity in dimensionless normalized residual coordinates",
+  "metric_epsilon": 0.000001,
+  "metric_diagonal_floor": 0.0001,
+  "pseudo_huber_delta": [1.0, 1.0, 1.0],
+  "neural_baseline": {"enabled": true, "seed": 44922, "width": 64, "latent_dim": 16, "translation_scale_m": 1.0, "status": "fresh untrained interface control; not historical model performance"},
+  "FD_eps_rad_or_m": [0.0001, 0.00001, 0.000001],
+  "FD_atol": 0.0000001,
+  "FD_rtol": 0.00001,
+  "algebra_group_atol_float64": 0.0000000001,
+  "near_pi_gradient_cut_margin_rad": 0.001,
+  "training_steps": 0,
+  "no_RGB_or_real_trajectory_inputs": true
+}

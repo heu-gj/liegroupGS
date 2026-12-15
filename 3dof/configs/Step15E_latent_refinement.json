@@ -1,0 +1,32 @@
+{
+  "protocol_version": "Step15E_latent_refinement",
+  "output_dir": "outputs/E3_protocol_v2_unknown_pose/Step15E_latent_refinement",
+  "dataset_root": "data/processed/mp3d_dev500",
+  "core_protocol": "outputs/LiePoseGS/step13/core_v1/data_protocol.json",
+  "checkpoint": "outputs/LiePoseGS/step13/core_v1/experiments/noise0_seed0_E3/best_val.pt",
+  "interface": "outputs/PoseEncoder_Pretrain/step12/step12_frozen_interface.pt",
+  "direct_checkpoint": "outputs/PoseEncoder_Pretrain/step12/checkpoint_direct_pose_best.pt",
+  "width": 128,
+  "height": 128,
+  "background": 0.03,
+  "renderer_backend": "gsplat",
+  "lpips_net": "vgg",
+  "physical_gpu": 2,
+  "seed": 0,
+  "validation_candidate_steps": [
+    25,
+    50,
+    100
+  ],
+  "validation_candidate_lrs": [
+    0.001,
+    0.003,
+    0.01
+  ],
+  "selection_metric": "mean final neural code loss on validation images only",
+  "test_time_rgb_refinement": false,
+  "oracle_camera": true,
+  "training_started": false,
+  "claim": "supervised-prior unknown-pose latent refinement; not unsupervised or pose-free",
+  "decoder_checkpoint": "outputs/PoseEncoder_Pretrain/step12/checkpoint_pose_decoder_best.pt"
+}

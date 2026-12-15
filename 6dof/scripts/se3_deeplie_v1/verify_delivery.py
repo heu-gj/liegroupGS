@@ -1,0 +1,20 @@
+import json,ast,hashlib,math
+from pathlib import Path
+import torch
+from src.se3_deeplie_v1.utils import ROOT,OUT,write_json,sha,protocol
+
+def finite(x):
+ if isinstance(x,float):return math.isfinite(x)
+ if isinstance(x,dict):return all(finite(v) for v in x.values())
+ if isinstance(x,list):return all(finite(v) for v in x)
+ return True
+
+def main():
+ required=['baseline_translation_diagnosis.json','se3_representation_design.md','se3_motion_distribution.json','representation_comparison.json','gradient_audit.json','smoke_test_summary.json','diagnosis.md'];checks={};checks['all_required_artifacts']=all((OUT/name).is_file() and (OUT/name).stat().st_size>0 for name in required);checks['all_required_JSON_finite']=all(finite(json.loads((OUT/name).read_text())) for name in required if name.endswith('.json'));checks['protection_3dof_and_old_6dof_unchanged']=json.loads((OUT/'protection_verification.json').read_text())['passed'];gd=json.loads((OUT/'gradient_audit.json').read_text());checks['math_and_gradient_checks']=gd['passed'] and all(gd['checks'].values()) and gd['trained_gradient_audits_pass'];cmp=json.loads((OUT/'representation_comparison.json').read_text());checks['matched_B_C_capacity_and_initialization']=cmp['fairness']['B_C_identical_parameter_count'] and cmp['fairness']['B_C_identical_initialization'];checks['identical_training_schedule_and_pairs']=cmp['fairness']['same_pair_and_schedule_all_methods'];checks['smoke_only_600_steps_2seeds']=set(cmp['methods'])=={'41','42'} and all(m['steps']==600 for v in cmp['methods'].values() for m in v.values());checks['no_encoder_collapse_detected']=not cmp['any_collapse'];checks['no_test_formal_pretraining_or_encoder_training']=not cmp['test_used'] and not cmp['formal_pretraining_started'] and not cmp['Pose_Encoder_trained'] and not cmp['Deep_Lie_3DGS_joint_training'];base=json.loads((OUT/'baseline_translation_diagnosis.json').read_text());checks['frozen_model_and_original_checkpoint_unchanged']=base['all_Gaussians_unchanged'] and base['source_checkpoint_sha256']==sha(ROOT/base['source_checkpoint']);checks['frozen_diagnostic_not_claimed_fair']=not base['fair_no_GT_pose_baseline'];checks['all_completed_GPU_work_on_physical_cuda0']=base['physical_gpu']==cmp['physical_gpu']==protocol()['physical_gpu']==0
+ data=torch.load(OUT/'motion_data.pt',weights_only=False);meta=json.loads((ROOT/protocol()['dataset_dir']/'transforms.json').read_text());trainids={f['frame_id'] for f in meta['frames'] if f['split']=='train'};valids={f['frame_id'] for f in meta['frames'] if f['split']=='val'};checks['pose_pair_training_split_isolated']=set(data['train']['frame_ids'])==trainids and set(data['val']['frame_ids'])==valids and set(data)=={'train','val','train_pairs','normalization','training_pair_sha256','source_manifest_sha256'};checks['training_pairs_same_train_trajectory']=all(data['train']['trajectory_ids'][i]==data['train']['trajectory_ids'][j] for i,j in data['train_pairs'].tolist());checks['source_modules_parse']=True
+ for folder in [ROOT/'src/se3_deeplie_v1',ROOT/'scripts/se3_deeplie_v1']:
+  for p in folder.rglob('*.py'):ast.parse(p.read_text())
+ report={'passed':all(checks.values()),'checks':checks,'scope':'6DOF-2A complete, stopped before 2B'};write_json(OUT/'delivery_verification.json',report);assert report['passed'],report
+ smoke=json.loads((OUT/'smoke_test_summary.json').read_text());smoke['protection_verification']=json.loads((OUT/'protection_verification.json').read_text());smoke['delivery_verified']=True;write_json(OUT/'smoke_test_summary.json',smoke)
+ files=[p for folder in [ROOT/'src/se3_deeplie_v1',ROOT/'scripts/se3_deeplie_v1',ROOT/'configs/se3_deeplie_v1',OUT] for p in folder.rglob('*') if p.is_file() and 'environment' not in p.relative_to(ROOT).parts and p.name!='delivery_sha256.json'];write_json(OUT/'delivery_sha256.json',{'scope':'all source/config/report/checkpoint artifacts in se3_deeplie_v1, excluding runtime environment and this manifest','files':{str(p.relative_to(ROOT)):sha(p) for p in files}});print(json.dumps(report,indent=2))
+if __name__=='__main__':main()

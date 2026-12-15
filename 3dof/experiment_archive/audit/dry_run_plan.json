@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-09",
+  "root": "/shares2/zhangqun/LiePoseGS",
+  "mode": "same-filesystem rename; no overwrite; resumable journal",
+  "top_level": [
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/.gitignore",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/.gitignore",
+      "name": ".gitignore"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/checkpoints",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/checkpoints",
+      "name": "checkpoints"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/configs",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/configs",
+      "name": "configs"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/data",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/data",
+      "name": "data"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/environment",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/environment",
+      "name": "environment"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/figures",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/figures",
+      "name": "figures"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/inbox",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/inbox",
+      "name": "inbox"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/legacy",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/legacy",
+      "name": "legacy"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/outputs",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/outputs",
+      "name": "outputs"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/results",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/results",
+      "name": "results"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/scripts",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/scripts",
+      "name": "scripts"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/src",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/src",
+      "name": "src"
+    },
+    {
+      "source": "/shares2/zhangqun/LiePoseGS/third_party",
+      "destination": "/shares2/zhangqun/LiePoseGS/3dof/third_party",
+      "name": "third_party"
+    }
+  ],
+  "exceptions": {
+    ".git": "sandbox read-only placeholder; no real .git observed outside sandbox",
+    ".agents": "sandbox read-only placeholder; absent outside sandbox",
+    ".codex": "sandbox read-only placeholder; absent outside sandbox"
+  },
+  "counts": {
+    "file": 33527,
+    "bytes": 11344141068,
+    "allocated": 11387555840,
+    "dir": 319,
+    "link": 1
+  },
+  "free_bytes": 1973321912320,
+  "source_device": 64768,
+  "target_device": 64768,
+  "conflicts": [],
+  "active_project_training_evaluation_processes": [],
+  "process_check_scope": "host /proc read-only inspection; unrelated detection training excluded",
+  "external_data_mounts": [],
+  "git_repository_detected": false
+}

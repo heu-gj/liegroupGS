@@ -1,0 +1,31 @@
+{
+  "protocol_version": "E3_protocol_v2_unknown_pose",
+  "output_dir": "outputs/E3_protocol_v2_unknown_pose",
+  "dataset_root": "data/processed/mp3d_dev500",
+  "core_protocol": "outputs/LiePoseGS/step13/core_v1/data_protocol.json",
+  "checkpoint": "outputs/LiePoseGS/step13/core_v1/experiments/noise0_seed0_E3/best_val.pt",
+  "interface": "outputs/PoseEncoder_Pretrain/step12/step12_frozen_interface.pt",
+  "decoder_checkpoint": "outputs/PoseEncoder_Pretrain/step12/checkpoint_pose_decoder_best.pt",
+  "expected_counts": [
+    268,
+    43,
+    50
+  ],
+  "width": 128,
+  "height": 128,
+  "background": 0.03,
+  "renderer_backend": "gsplat",
+  "lpips_net": "vgg",
+  "compute_lpips": true,
+  "save_examples": false,
+  "physical_gpu": 2,
+  "test_limit": 1,
+  "supported_modes": [
+    "direct_unknown_pose",
+    "estimated_camera_unknown_pose",
+    "oracle_camera"
+  ],
+  "test_time_rgb_refinement": false,
+  "task_definition": "Unknown test-pose initialization using frozen Pose Encoder and frozen D_psi; Pose Encoder/D_psi were trained with train-pose labels.",
+  "selection": "Historical E3 checkpoint is fixed before test evaluation; this protocol never selects checkpoint or hyperparameters from test metrics."
+}

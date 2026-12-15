@@ -1,0 +1,14 @@
+{
+  "stages": {
+    "paths": {
+      ".json": [
+        "office0_yup.stage_config.json"
+      ]
+    }
+  },
+  "scene_instances": {
+    "default_attributes": {
+      "default_lighting": "no_lights"
+    }
+  }
+}

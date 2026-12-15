@@ -1,0 +1,40 @@
+# Python and native build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments, credentials, and editor state
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.agents/
+.codex/
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Datasets, model checkpoints, downloaded archives, and training outputs
+# Keep data manifests and lightweight research reports under version control.
+/3dof/inbox/
+/3dof/environment/
+/6dof/data/raw/
+/6dof/data/processed/
+/6dof/checkpoints/
+/6dof/outputs/
+/6dof/environment/
+
+# Compatibility links whose targets are local generated artifacts
+/data
+/outputs
+/figures

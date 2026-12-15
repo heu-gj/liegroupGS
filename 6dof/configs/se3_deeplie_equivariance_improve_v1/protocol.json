@@ -1,0 +1,122 @@
+{
+  "stage": "6DOF-4C-3",
+  "date": "2026-11-18",
+  "namespace": "se3_deeplie_equivariance_improve_v1",
+  "seeds": [
+    401,
+    402,
+    403
+  ],
+  "groups": [
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "steps": 5000,
+  "batch_size": 96,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "scheduler": "none, sameoriginal2B",
+  "gradient_clip_norm": 10.0,
+  "variance_floor": 0.01,
+  "original_loss_weights": {
+    "reconstruction": 1.0,
+    "metric": 0.1,
+    "variance_floor": 0.1,
+    "lie_equivariance_C_only": 1.0
+  },
+  "extra_eq_physical_floor": 0.0010536704651629507,
+  "extra_eq": "samebatch synthetic exactpairs only; w_i I16 with w_i=1/(physical_feature_motion_mean_square+trainP10floor); pairmasknormalizedmean",
+  "additional_vs_original": "C0/C1 retain originalC equivariance1.0; C2/C3 add normalizedterm. Table none interpreted no EXTRA equivariance; notremove originalCterm",
+  "initialization": [
+    {
+      "seed": 401,
+      "state_digest": "add182df7f4ee4bab0a4c52bbedbbc2ef1967585f25baf641d50284eb7620b4e",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/initial_seed401.pt",
+      "sha256": "ea777388f71062f1f3c950a4f8a3fccc69adc94e1c202e30d6219c56fbc3bd61"
+    },
+    {
+      "seed": 402,
+      "state_digest": "7c4c251894412ec9e4afdefcb9b8b0bb9ac7ffbf079c3383bdbfb3c6afbc531f",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/initial_seed402.pt",
+      "sha256": "f0569988fe248924f12dbc8936ec55a6759a57a2502c6aea5352fcff02a9def1"
+    },
+    {
+      "seed": 403,
+      "state_digest": "de03f3190447ddff812238abdc41e1463faf46227a34fd18adb360ca0dfcd010",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/data/initial_seed403.pt",
+      "sha256": "9d31727469a36d8db73dc3746eb0bcfbee2ccc22402c364f2fb54e1e8a5cef74"
+    }
+  ],
+  "batch_pair_exposures": 480000,
+  "same_samples_C0_C2": true,
+  "same_samples_C1_C3": true,
+  "original_real_fraction": 0.25,
+  "balanced_real_fraction": 0.25,
+  "balanced_synthetic_fraction": 0.75,
+  "balanced_types_per_batch": {
+    "pure_translation": 24,
+    "pure_rotation": 24,
+    "coupled": 24
+  },
+  "balanced_seed": 44301,
+  "balanced_train_position_domain": "per_scene originalTRAIN AABB, inclusive1e-8; positions outside excluded and storedOODcounts",
+  "balanced_rotation_domain": "Full legalSO3 explicitly authorized byuser; rotationalOOD from train-only leave-one-trajectory-out nearestrotation P95; position constrainedTRAINAABB",
+  "balanced_amplitude_bins": "t TRAIN same-trajectory positive tertiles and99percentile max; r [0,P33],[P33,P67],[P67,90],[90,179.9] degrees, train-derived lowerbound; no val/test",
+  "balanced_axis_buckets": "x/y/z dominant>=0.8 absolute axis coordinate; otherwise composite; signedoctants recorded; translation similarly",
+  "balanced_candidate_budget": {
+    "per_scene_per_type_rotationTranslationScaleAxis_bucket": 64,
+    "attempts_per_target": 20,
+    "candidate_batch": 64
+  },
+  "selection_checkpoint": "sameoriginal scene-macro val normalizedphysicalreconstruction minimum, every250steps earliesttie",
+  "validation_every": 250,
+  "log_every": 50,
+  "save_checkpoint_every": 250,
+  "no_early_stop": true,
+  "lambda_calibration": "train-only eightfixed96batches initialseed401; target extra/base gradientratio.3 median, candidatefactors[1/3,1,3]; encodergradients only; samecandidatesC2C3",
+  "pilot_weight_search": {
+    "seed": 401,
+    "steps_per_trial": 200,
+    "trials_C2_C3": 3,
+    "common_lambda_selection": "min average C2/C3 validation physical-normalized equivariance, collapse rejected; no pergroup lambda advantage; pilotsdiscarded formalresetinitial",
+    "C0_C1_smoke_steps": 200
+  },
+  "smoke_pass": "finite losses/nonzeroeq/input6axis/nondegenerateaction; covariancevar>=1e-4 effrank>=2 localrank6; checkpointoptimizerresume equivalence",
+  "evaluation": "heldouttrain/val probes shared allgroups, train-only samplerdesign; nearpi diagnostic separately OOD; no test",
+  "GPU": {
+    "physical": 1,
+    "uuid": "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0",
+    "logical": "cuda:0",
+    "memory_fraction_cap": 0.1,
+    "minimum_free_MiB": 6000,
+    "max_prelaunch_utilization_percent": 50
+  },
+  "no_RGB_noGS_noGaussian": true,
+  "no_test": true,
+  "range_clarification": "User explicitly allows ID+OOD geometric pose training, separate statistics; noRGB reconstruction orval/test driven sampler.",
+  "synthetic_ID_OOD_design": {
+    "translation": "IDonly, targetrotationunchanged",
+    "rotation": "12ID+12OOD perbatch",
+    "coupled": "12ID+12OOD perbatch",
+    "allbatch": "24realID+24translationID+12rotationID+12coupledID+12rotationOOD+12coupledOOD =75%ID/25%OOD"
+  },
+  "balanced_t_edges_m": [
+    0.05147305547236211,
+    0.31769663800789877,
+    0.6883754899736609,
+    2.2136271359885047
+  ],
+  "balanced_r_edges_deg": [
+    0.6167176197738616,
+    7.895976848345076,
+    17.49534361858375,
+    90,
+    179.9
+  ],
+  "balanced_rotation_coverage_thresholds": {
+    "office_0": 30.785324907580513,
+    "office_1": 33.43308567093185
+  }
+}

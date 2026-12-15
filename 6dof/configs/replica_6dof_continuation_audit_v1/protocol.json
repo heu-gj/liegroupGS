@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Singapore",
+  "stage": "Replica6DOFContinuationReadOnlyAudit",
+  "authorized_root": "/shares2/zhangqun/LiePoseGS",
+  "requested_root_unavailable": "/data1/users/zhangqun/projects/LiePoseGS",
+  "CPU_only": true,
+  "original_environment": "/shares2/zhangqun/conda-envs/py310",
+  "no_dataset_regeneration": true,
+  "no_MP3D_data_used": true,
+  "replica_scenes": [
+    "office_0",
+    "office_1"
+  ],
+  "new_outputs": "/shares2/zhangqun/LiePoseGS/6dof/outputs/replica_6dof_continuation_audit_v1",
+  "new_code": "/shares2/zhangqun/LiePoseGS/6dof/scripts/replica_6dof_continuation_audit_v1",
+  "rank_gate": 2,
+  "rank_analysis_scope": "historicalsavedC0step100; per-scene train/val only",
+  "no_training": true,
+  "no_existing_experiment_rerun": "Reuse existingcompleted2B/4C1/4C2/4C3audits; only missing covariance/axis/neighbor diagnostics andsix-axis/actualtrajectory checks onC0saved100new",
+  "diagnostic_configuration_recorded_duringaudit_not_claimed_preregistered": true,
+  "no_test_pose_model_selection_or_numericdiagnostics": true,
+  "test_metadata_integrity_only": true
+}

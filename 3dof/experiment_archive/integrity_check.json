@@ -1,0 +1,63 @@
+{
+  "migration_date": "2026-11-09",
+  "source_root": "/shares2/zhangqun/LiePoseGS",
+  "destination": "/shares2/zhangqun/LiePoseGS/3dof",
+  "migration_status": "completed_with_sha256_verified_files_and_compatibility_symlinks",
+  "original_regular_file_count": 33527,
+  "original_directory_count": 319,
+  "original_symlink_count": 1,
+  "original_size_bytes": 11344141068,
+  "verified_regular_file_count": 33527,
+  "sha256_mismatch_count": 0,
+  "sha256_mismatch_paths": [],
+  "checkpoint_artifacts_count": 877,
+  "checkpoint_manifest_sha256_verified": true,
+  "symlink_after": {
+    "path": "data/processed/deep_lie_single_scene/layout_placeholder/scene_single",
+    "target": "../../../raw/mp3d/data/output",
+    "resolves": true,
+    "resolved_target": "/shares2/zhangqun/LiePoseGS/3dof/data/raw/mp3d/data/output"
+  },
+  "new_6dof_created": true,
+  "outputs_paths_independent": true,
+  "historical_files_overwritten_or_lost": false,
+  "historical_algorithms_modified": false,
+  "historical_json_csv_result_values_modified": false,
+  "checkpoint_payloads_rewritten": false,
+  "runtime_absolute_path_references": {
+    "count_before": 120745,
+    "legacy_json_and_manifest_paths_preserved": true,
+    "in_memory_mapping_launcher": "3dof/scripts/run_legacy_3dof.sh"
+  },
+  "checkpoint_files_with_legacy_path_fragments": 18,
+  "checkpoint_metadata_scan": "zip pickle metadata byte scan only; no checkpoint rewritten",
+  "checkpoint_load_smoke": "passed: 4 representative checkpoints loaded with py310 torch.load(map_location=cpu)",
+  "mp3d_read_smoke": "passed: 30,000-image dataset, image 1 and pose loaded",
+  "cpu_forward_smoke": "passed: Step12 encoder+decoder output shape [1,4] finite",
+  "cuda_available_in_verification_context": false,
+  "formal_gpu_render_smoke": "not run because CUDA unavailable in current execution context",
+  "full_training_run": "not run",
+  "data_downloaded": "no",
+  "root_compatibility_symlinks": {
+    "data": {
+      "target": "3dof/data",
+      "resolves": true
+    },
+    "outputs": {
+      "target": "3dof/outputs",
+      "resolves": true
+    },
+    "scripts": {
+      "target": "3dof/scripts",
+      "resolves": true
+    },
+    "src": {
+      "target": "3dof/src",
+      "resolves": true
+    },
+    "figures": {
+      "target": "3dof/figures",
+      "resolves": true
+    }
+  }
+}

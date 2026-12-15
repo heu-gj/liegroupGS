@@ -1,0 +1,12 @@
+import json,math
+import torch
+from src.cameras.se3 import *
+from src.se3_deeplie_pretrain_v1.common import *
+from src.se3_deeplie_pretrain_v1.model import *
+from src.se3_deeplie_pretrain_v1.metrics import gradient_audit,selection_loss,fit_train_calibrators,evaluate_scene
+
+def main():
+ torch.set_num_threads(4);torch.manual_seed(917);data=torch.load(OUT/'frozen_data.pt',weights_only=False);checks={};old=json.loads((ROOT/'outputs/se3_deeplie_v1/gradient_audit.json').read_text());checks['2A_math_gradient_audit_passed']=old['passed'];m=PoseRepresentation('C',**data['normalization']).double();T=se3_exp(torch.randn(8,6,dtype=torch.float64)*.4);a,b,c=T[:2],T[2:4],T[4:6];g1=relative_left(a,b);g2=relative_left(b,c);g3=relative_left(a,c);S=m.gauge();checks['correct_left_composition']=float((m.motion_matrix(g3)-m.motion_matrix(g2)@m.motion_matrix(g1)).abs().max())<1e-8;checks['physical_equivariance']=float((m.action(g1,m.exact_physical_reference(a))-m.exact_physical_reference(b)).abs().max())<1e-8;checks['right_local_left_conjugacy']=float((relative_left(a,update_pose(a,se3_log(inverse(a)@b)))-g1).abs().max())<1e-8
+ loss,parts=representation_loss(m,a,b,config()['loss_weights']);loss.backward();checks['Lie_loss_backprop_finite']=all(p.grad is None or torch.isfinite(p.grad).all() for p in m.parameters());checks['B_C_parameter_count_match']=PoseRepresentation('B',**data['normalization']).parameter_counts()==PoseRepresentation('C',**data['normalization']).parameter_counts();checks['train_val_pose_ID_disjoint']=all(not(set(data['train'][s]['frame_ids'])&set(data['val'][s]['frame_ids'])) for s in data['train']);checks['train_has_all24_sampling_cells']=all(int(((x['type']==t)&(x['scale']==b)).sum())>0 for x in data['train'].values() for t in range(4) for b in range(3))
+ m=m.float().cuda();score,_=selection_loss(m,data['val'],'cuda');checks['common_validation_score_finite']=math.isfinite(score);cal=fit_train_calibrators(m,data,'cuda');metrics=evaluate_scene(m,data['val']['office_0'],cal,'cuda');checks['untrained_metrics_interface_finite']=math.isfinite(metrics['decoder']['translation_rmse_m']);ga=gradient_audit(m,data['val']['office_0'],'cuda');checks['random_model_six_axis_FD_and_pi']=ga['passed'];write_json(OUT/'preflight_checks.json',{'passed':all(checks.values()),'checks':checks,'old_encoder_source_sha256':sha(ROOT/'src/se3_deeplie_v1/representation.py'),'old_SE3_source_sha256':sha(ROOT/'src/cameras/se3.py'),'untrained_gradient':ga});print(checks,flush=True);assert all(checks.values())
+if __name__=='__main__':main()

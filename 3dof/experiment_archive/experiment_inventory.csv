@@ -1,0 +1,9 @@
+experiment,source,source_sha256,status,protocol,split_or_scope
+E0,outputs/E0_GT_POSE/metrics.json,1beb4c9b9abbfc11793ad63c76e984e35d301831f9296142b2378bc7f92f7295,completed,GT pose oracle baseline; 400-view protocol,400 cameras
+E1,outputs/E1_FIXED_NOISY/metrics.json,92eabda2f1ecce2080eb8ca9ee0ff3ae04879073aa7ef59c6e32162da65efefa,completed,fixed noisy pose; 400-view protocol,400 cameras
+E2 single,outputs/E2_PO_3DGS/metrics.json,0e4ed1e4ae235cb86c165cfe86b79ff78263983e4cf626e314f378b114687c88,completed,pose-only optimization; 400-view initial pilot,400 cameras
+E3 five-seed,outputs/LiePoseGS/step13/final_evaluation/summary.json,3025b7e2463bd9cbf8815aafa3cb9c70e247b7bed32e69a9be516b6eb57463f2,completed,268/43/50 audited split; E3 adds Deep Lie code-consistency supervision to E2 rendering loss,268/43/50
+E4 trajectory five-seed,outputs/E4_LIEPOSE_GS/trajectory_v1/summary.json,f7ce7273a14f29f2ca988e8311a8c119f6eeaff064b0cc39cd0c6bbf1cf2f11a,completed,same 268/43/50; adds trajectory motion consistency,268 train nodes
+E3 unknown-pose v2,outputs/E3_protocol_v2_unknown_pose/full_summary.json,4d8951ae9888b9da599d95e5a201ec08bf9a72a3fcf791d9555781af6eb6c897,completed,supervised-prior unknown-pose evaluation,50 test views
+Step15E,outputs/E3_protocol_v2_unknown_pose/Step15E_latent_refinement/summary.json,aa32ea6ce6a10ed866e5f28c2873f1ef91b38a907cae0bc7eca1bcc6ddd666ae,completed,frozen latent refinement; validation-selected settings,50 test views
+Step16,outputs/E3_protocol_v2_unknown_pose/Step16_confidence_adaptive/summary.json,f501b35cad049eb643e7b63adaf0a46774de7d49b554e1e1f45e782a0f53f079,completed,confidence-adaptive refinement; fixed priors and paired comparison,50 test views

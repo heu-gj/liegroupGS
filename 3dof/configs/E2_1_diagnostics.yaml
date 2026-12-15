@@ -1,0 +1,38 @@
+experiment: E2_1_pose_objective_and_optimizer_diagnostics
+device: cuda:0
+checkpoint: outputs/E0_GT_POSE/checkpoints/checkpoint_latest.pt
+dataset_root: data/processed/mp3d_dev500
+output_root: outputs/E2_PO_3DGS/diagnostics/E2_1
+camera_ids: [61, 7441, 14941, 22441, 29941]
+seeds: [0, 1, 2]
+width: 128
+height: 128
+background: 0.03
+lambda_dssim: 0.2
+pose_parameter_units: [meter, meter, degree]
+baseline_translation_lr: 0.0001
+baseline_yaw_lr: 0.0001
+pose_iterations: 500
+perturbation_translation_m: [0.01, 0.03, 0.05]
+perturbation_yaw_degree: [1.0, 3.0, 5.0]
+zero_loss_tolerance: 0.000001
+recovery_translation_m: 0.005
+recovery_yaw_degree: 0.1
+scan_translation_radius_m: 0.05
+scan_yaw_radius_degree: 5.0
+scan_points_1d: 101
+scan_points_xz: 41
+scan_batch_size: 8
+loss_local_tolerance: 0.000001
+fd_translation_epsilons: [0.01, 0.003, 0.001, 0.0003, 0.0001, 0.00003, 0.00001, 0.000003]
+fd_yaw_epsilons: [1.0, 0.3, 0.1, 0.03, 0.01, 0.003, 0.001, 0.0003]
+fd_repeat_count: 5
+fd_relative_tolerance: 0.1
+fd_absolute_tolerance: 0.00001
+search_camera_id: 61
+search_iterations: 500
+search_translation_lrs: [0.00001, 0.0001, 0.001]
+search_yaw_lrs: [0.00001, 0.0001, 0.001, 0.01, 0.1]
+search_optimizers: [Adam, SGD]
+search_perturbation_translation_m: 0.05
+search_perturbation_yaw_degree: 5.0

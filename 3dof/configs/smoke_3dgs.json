@@ -1,0 +1,22 @@
+{
+  "seed": 20261015,
+  "device": "cuda:0",
+  "allow_cpu_fallback": true,
+  "dataset_root": "data/processed/mp3d_dev500",
+  "train_split": "train",
+  "camera_mode": "optimize_pose",
+  "fixed_noisy_translation_std": 0.02,
+  "fixed_noisy_yaw_std_degree": 1.0,
+  "render_width": 64,
+  "render_height": 64,
+  "num_train_cameras": 20,
+  "num_gaussians": 96,
+  "color_mode": "rgb",
+  "lambda_dssim": 0.2,
+  "iterations": 100,
+  "learning_rate_gaussian": 0.01,
+  "learning_rate_pose": 0.0005,
+  "checkpoint_every": 50,
+  "output_dir": "outputs/smoke_3dgs",
+  "renderer_backend": "auto"
+}

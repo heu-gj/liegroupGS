@@ -1,0 +1,28 @@
+{
+  "version": "step1c-v1-2026-11-23",
+  "date": "2026-11-23",
+  "device": "cpu", "dtype": "float64", "threads": 2,
+  "models": ["D", "control"], "seeds": [6101, 6102, 6103],
+  "data": {
+    "observations": 4, "train_per_group": 1024, "val_per_group": 128, "test_per_group": 192,
+    "train_seed": 71101, "val_seed": 72201, "test_seed": 73301,
+    "tiny_train_seed": 74401, "tiny_val_seed": 75501,
+    "bands": {"small": [0.5, 4.0, 0.002, 0.04], "medium": [10.0, 22.0, 0.12, 0.30], "large": [38.0, 75.0, 0.60, 1.20]},
+    "train_direction": "signed coordinate caps; Gaussian perturbation std .12, reject max_abs < .94",
+    "heldout_direction": "diagonal sphere; reject max_abs > .80",
+    "noise": {"right_multiplicative": true, "rotation_sigma_deg_intercept": 0.8, "rotation_sigma_deg_slope": 0.06, "translation_sigma_m_intercept": 0.006, "translation_sigma_m_slope": 0.06, "contamination_probability": 0.12, "contamination_multiplier": 5.0},
+    "test_groups": ["small", "medium", "large", "boundary", "ood_amplitude", "ood_axes", "ood_directions", "ood_coupling_SL", "ood_coupling_LS", "ood_noncommuting"]
+  },
+  "network": {"inputs": 24, "width": 32, "hidden_layers": 2, "activation": "SiLU", "outputs": 6, "last_layer_zero": true},
+  "physical_scales": {"rotation_deg": 15.0, "translation_m": 0.2},
+  "D": {"beta": [1.0, 0.5, 0.25], "rotation_ab": [0.3333333333333333, 3.0], "translation_ab": [0.25, 4.0]},
+  "control": {"type": "single_radial_pseudo_huber", "matching_qR_qT": [1.0, 1.0], "rule": "delta_squared=2*c*c/(1-c*c), c=(D_slope_R(1)+D_slope_T(1))/2"},
+  "SPD": {"learnable": false, "value": "identity", "eigen_min": 1.0, "eigen_max": 1.0, "condition_max": 1.0, "regularization_weight": 0.0},
+  "optimizer": {"name": "Adam", "lr": 0.002, "final_lr": 0.0002, "betas": [0.9, 0.999], "eps": 1e-8, "weight_decay": 0.0, "schedule": "cosine", "clip_gradient_norm": 10.0},
+  "train": {"steps": 600, "batch_size": 96, "validation_every": 50, "checkpoint_every": 100, "selection": "minimum validation macro mean joint; earliest tie"},
+  "learnability": {"seed": 6001, "train_per_group": 64, "val_per_group": 64, "steps": 120, "batch_size": 64, "minimum_joint_reduction": 0.10, "maximum_component_regression": 0.05},
+  "evaluation": {"rotation": "SO3 principal geodesic degrees", "translation": "Euclidean t distance meters", "joint": "sqrt((rotation_rad/radians(15))^2+(translation_m/.2)^2)", "quantiles": [0.5, 0.9, 0.95]},
+  "success": {"primary": "ID macro-group mean joint", "mean_relative_gain_min": 0.02, "each_seed_gain_positive": true, "seed_mean_t95_lower_bound_positive": true, "ood_macro_mean_gain_nonnegative": true, "maximum_group_component_regression": 0.05, "maximum_train_time_ratio": 1.5, "branch_requirement": "S M L ownership in fixed residual sweeps; do not require training occupancy balance", "seed_statistics": "paired seed gains; t(2)=4.30265273 CI descriptive; exact sign test reported; three seeds cannot establish strong significance"},
+  "stopping": {"nonfinite_allowed": 0, "preclip_gradient_norm_max": 10000.0, "parameter_abs_max": 10000.0, "SPD_violation_allowed": 0, "group_error_max": 1e-9},
+  "diagnostics": {"samples_per_test_group": 2, "sweep_points": 81, "FD_eps": 1e-5, "FD_atol": 2e-6, "FD_rtol": 0.0002, "curvature_tol": 1e-8, "bootstrap_replicates": 2000, "bootstrap_seed": 76601}
+}

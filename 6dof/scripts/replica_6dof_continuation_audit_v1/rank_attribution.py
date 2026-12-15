@@ -1,0 +1,21 @@
+from common import *
+from src.se3_deeplie_v1.losses import representation_loss
+
+def main():
+ torch.set_num_threads(2);data=torch.load(PRE/'frozen_data.pt',weights_only=True,map_location='cpu');m,ck=load_model(IM/'smoke/C0/trial0/resume_step100.pt');S=m.gauge().detach();result={};raw={};nnrows=[]
+ for scene in ['office_0','office_1']:
+  result[scene]={};train=data['train'][scene]['poses'];ztrain=enc(m,train,S);physTrain=physical_embedding(m.normalizer,train)
+  for split in ['train','val']:
+   x=data[split][scene];T=x['poses'];z=enc(m,T,S);phys=physical_embedding(m.normalizer,T);feat=m.normalizer.features(T);cs=spec(z);ps=spec(phys);fs=spec(feat);C=cs['covariance'];lam,V=torch.linalg.eigh(C);V=V.flip(1);axes=[]
+   for j,axis in enumerate(['rho_x','rho_y','rho_z','phi_x','phi_y','phi_z']):
+    uu=torch.zeros(len(T),6,dtype=torch.float64);uu[:,j]=SCALE[j];response=(enc(m,T@se3_exp(uu),S)-enc(m,T@se3_exp(-uu),S))/2;energy=response.square().sum();energyPC=(response@V).square().sum(0);axes.append({'axis':axis,'controlled_response_total_energy':float(energy/len(T)),'response_fraction_in_dominant_latent_PC1':float(energyPC[0]/energy),'response_fraction_in_dominant_latent_PC1_PC2':float(energyPC[:2].sum()/energy),'other14_direction_response_fraction':float(energyPC[2:].sum()/energy),'note':'responseoutside2PCs canremainnonzero withglobalcovarianceenergy~99% in2PCs; nosemanticlatentblocks'})
+   # Fixed actual view retrieval diagnostic, no poseprediction optimizer and no GT choosing neighbor.
+   dist=torch.cdist(z,ztrain)
+   if split=='train':dist.fill_diagonal_(float('inf'))
+   neighbor=dist.argmin(-1);rows=[]
+   for i,j in enumerate(neighbor.tolist()):
+    row={'scene':scene,'split':split,'frame_id':x['frame_ids'][i],'nearest_train_latent_frame_id':data['train'][scene]['frame_ids'][j],'latent_distance':float(dist[i,j]),'physical_translation_m':float((T[i,:3,3]-train[j,:3,3]).norm()),'physical_rotation_deg':float(rotation_geodesic(T[i,:3,:3],train[j,:3,:3])*180/math.pi),'isexactcollision':float(dist[i,j])<=1e-10,'label_only_after_latentnearest':True};nnrows.append(row);rows.append(row)
+   result[scene][split]={'latent_covariance':cs,'physical_embedding_covariance_reference':ps,'raw12_input_feature_covariance':fs,'six_axis_response_vs_dominantPC':axes,'train_latentNN_translation_m':stats([r['physical_translation_m'] for r in rows]),'train_latentNN_rotation_deg':stats([r['physical_rotation_deg'] for r in rows]),'NN_scope':'latent-onlyrank thenGTgeometrydiagnostic; nooptimization,no modelselection, not retrievalRGBorunknownposeclaim'}
+ pool=torch.load(IM/'data/original_pool.pt',weights_only=True,map_location='cpu');schedule=torch.load(IM/'data/schedule_seed401.pt',weights_only=True,map_location='cpu')['original'];pair=pool['pairs'][schedule[99]].double();cfg=read(SIX/'configs/se3_deeplie_equivariance_improve_v1/protocol.json');L,parts=representation_loss(m,pair[:,0],pair[:,1],cfg['original_loss_weights'],cfg['variance_floor']);terms={k:float(v) for k,v in parts.items()};terms.update({'batch_index':99,'model_state':'AFTERstep100 onhistoricalbatch100; readonlyre-evaluation, notsavedpreupdate loss','historical_floor':cfg['variance_floor'],'base_loss':float(L),'meanvar_above_floor':float(parts['mean_variance'])>cfg['variance_floor']})
+ write(OUT/'rank_attribution.json',{'scene_split':result,'saved_checkpoint100_batch_recheck':terms,'gauge_does_not_change_covariance_spectrum':'OrthogonalS preserves eigenvalues and effective rank, so cannotfixglobalanisotropybybasisrotation','local_vs_global_math':'Cov(E(T)) depends on pose distribution and nonlinear embedding; local fullrank J doesnotgive equal covariance eigenvalues. Inlocal approximation Cov(E)~=J Cov(xi) J^T; singularvalues squared and input covariance determineenergy. Fullrank isnot entropy rank.','variance_floor_losslimitation':'relu(.01-mean_component_variance) doesnotbound effective entropyrank nor smallestJsingularvalue','no_causal_training_claim':'Cannotidentify100->5000timeevolution fromdifferentseeds; no matchedseed401latercheckpointexists. No blindresumption.','no_new_training':True});csvwrite(OUT/'raw/cross_split_latent_neighbor_diagnosis.csv',nnrows);print('RANK_ATTRIBUTION_COMPLETE','meanvar',terms,flush=True)
+if __name__=='__main__':main()

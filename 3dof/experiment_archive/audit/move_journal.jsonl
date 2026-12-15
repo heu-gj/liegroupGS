@@ -1,0 +1,26 @@
+{"name": ".gitignore", "source": "/shares2/zhangqun/LiePoseGS/.gitignore", "destination": "/shares2/zhangqun/LiePoseGS/3dof/.gitignore", "state": "intent"}
+{"name": ".gitignore", "state": "moved"}
+{"name": "checkpoints", "source": "/shares2/zhangqun/LiePoseGS/checkpoints", "destination": "/shares2/zhangqun/LiePoseGS/3dof/checkpoints", "state": "intent"}
+{"name": "checkpoints", "state": "moved"}
+{"name": "configs", "source": "/shares2/zhangqun/LiePoseGS/configs", "destination": "/shares2/zhangqun/LiePoseGS/3dof/configs", "state": "intent"}
+{"name": "configs", "state": "moved"}
+{"name": "data", "source": "/shares2/zhangqun/LiePoseGS/data", "destination": "/shares2/zhangqun/LiePoseGS/3dof/data", "state": "intent"}
+{"name": "data", "state": "moved"}
+{"name": "environment", "source": "/shares2/zhangqun/LiePoseGS/environment", "destination": "/shares2/zhangqun/LiePoseGS/3dof/environment", "state": "intent"}
+{"name": "environment", "state": "moved"}
+{"name": "figures", "source": "/shares2/zhangqun/LiePoseGS/figures", "destination": "/shares2/zhangqun/LiePoseGS/3dof/figures", "state": "intent"}
+{"name": "figures", "state": "moved"}
+{"name": "inbox", "source": "/shares2/zhangqun/LiePoseGS/inbox", "destination": "/shares2/zhangqun/LiePoseGS/3dof/inbox", "state": "intent"}
+{"name": "inbox", "state": "moved"}
+{"name": "legacy", "source": "/shares2/zhangqun/LiePoseGS/legacy", "destination": "/shares2/zhangqun/LiePoseGS/3dof/legacy", "state": "intent"}
+{"name": "legacy", "state": "moved"}
+{"name": "outputs", "source": "/shares2/zhangqun/LiePoseGS/outputs", "destination": "/shares2/zhangqun/LiePoseGS/3dof/outputs", "state": "intent"}
+{"name": "outputs", "state": "moved"}
+{"name": "results", "source": "/shares2/zhangqun/LiePoseGS/results", "destination": "/shares2/zhangqun/LiePoseGS/3dof/results", "state": "intent"}
+{"name": "results", "state": "moved"}
+{"name": "scripts", "source": "/shares2/zhangqun/LiePoseGS/scripts", "destination": "/shares2/zhangqun/LiePoseGS/3dof/scripts", "state": "intent"}
+{"name": "scripts", "state": "moved"}
+{"name": "src", "source": "/shares2/zhangqun/LiePoseGS/src", "destination": "/shares2/zhangqun/LiePoseGS/3dof/src", "state": "intent"}
+{"name": "src", "state": "moved"}
+{"name": "third_party", "source": "/shares2/zhangqun/LiePoseGS/third_party", "destination": "/shares2/zhangqun/LiePoseGS/3dof/third_party", "state": "intent"}
+{"name": "third_party", "state": "moved"}

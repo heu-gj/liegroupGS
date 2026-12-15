@@ -1,0 +1,60 @@
+experiment: E2_4_RGB_PO_CALIBRATION
+seed: 0
+device: cuda:0
+allow_cpu_fallback: false
+renderer_backend: gsplat
+dataset_root: data/processed/mp3d_dev500
+train_split: train
+val_split: val
+expected_split_counts:
+  train: 400
+  val: 50
+  test: 50
+num_train_cameras: 400
+camera_mode: optimize_pose_delta
+initial_pose_file: data/processed/mp3d_dev500/noise/noise_t005_r5_seed0.npz
+render_width: 128
+render_height: 128
+batch_size: 1
+background: 0.03
+num_gaussians: 12000
+color_mode: rgb
+gaussian_population: fixed
+initialization: seeded_random_camera_volume_from_gt_pose
+learning_rate_gaussian: 0.005
+learning_rates:
+  xyz: 0.001
+  scale: 0.005
+  rotation: 0.001
+  opacity: 0.01
+  color: 0.01
+iterations: 300
+stage_a_iterations: 100
+lambda_dssim: 0.2
+dssim_definition: (1-SSIM)/2
+ssim_window:
+  size: 11
+  sigma: 1.5
+  padding: zero
+checkpoint_every: 300
+log_every: 100
+checkpoint_subdir: checkpoints
+log_subdir: logs
+lpips_net: vgg
+lpips_version: '0.1'
+validation_selection:
+  primary: total_loss
+  tie_break: [LPIPS, DSSIM, PSNR]
+candidates:
+  - name: original_e2
+    translation_lr: 0.0001
+    yaw_lr: 0.0001
+  - name: e23_recommended
+    translation_lr: 0.001
+    yaw_lr: 0.03
+  - name: neighbor_t3e4_y03
+    translation_lr: 0.0003
+    yaw_lr: 0.03
+  - name: neighbor_t3e3_y03
+    translation_lr: 0.003
+    yaw_lr: 0.03
