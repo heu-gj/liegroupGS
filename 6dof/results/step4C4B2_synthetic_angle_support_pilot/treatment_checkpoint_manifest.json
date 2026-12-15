@@ -1,0 +1,24 @@
+{
+  "source_step100": {
+    "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/se3_deeplie_equivariance_improve_v1/smoke/C0/trial0/resume_step100.pt",
+    "sha256": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+    "read_only": true
+  },
+  "baseline_step200": {
+    "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4A_time_diagnostic_v1/checkpoints/C0_seed401_step200.pt",
+    "sha256": "db4d6814c69a4040c474ec0371556692e37c2d57ef83d2ffb2c04e2ea25da0f2",
+    "read_only": true
+  },
+  "treatment_step200": {
+    "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step4C4B2_synthetic_angle_support_pilot/treatment_step200.pt",
+    "sha256": "b57cb4c9c23119bafe239d1fb8669b7dc5ad0be4608327cae7f7107395618670",
+    "independently_loadable": true,
+    "model_exact": true,
+    "Adam_complete": true,
+    "RNG_saved_from_treatment_end": true,
+    "sampler_complete": true
+  },
+  "global_step": 200,
+  "new_optimizer_updates": 100,
+  "no_other_checkpoints": true
+}

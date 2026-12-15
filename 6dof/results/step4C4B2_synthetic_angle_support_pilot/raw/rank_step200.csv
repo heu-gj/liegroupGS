@@ -1,0 +1,5 @@
+step,scene,split,n,effective_rank,PC1_fraction,PC12_fraction,total_variance,rank_gate,rank_pass,dtype,normalization
+200,office_0,train,210,2.7653682231903076,0.6142668128013611,0.8397079706192017,2.77486252784729,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_1,train,210,2.675879716873169,0.5546307563781738,0.8996776342391968,2.1584811210632324,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_0,val,45,2.1187281608581543,0.7806695103645325,0.8889873623847961,1.778496265411377,2,True,float32 historical primary,checkpoint c/s; latent unnormalized
+200,office_1,val,45,1.5998064279556274,0.8757457137107849,0.9641280174255371,1.3433775901794434,2,False,float32 historical primary,checkpoint c/s; latent unnormalized

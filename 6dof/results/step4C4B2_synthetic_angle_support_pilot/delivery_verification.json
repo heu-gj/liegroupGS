@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "status": "completed_and_stopped_at_global_step200",
+  "required_files": {
+    "treatment_training_config.json": {
+      "sha256": "f445eac32cef2405e4c28c02209ca6229d60f123512ab78ae13c5ede2a0f9fa9",
+      "bytes": 6360
+    },
+    "treatment_training_log.csv": {
+      "sha256": "702186d824f2cb5c24f8bc85529b920b0a56104543329a95c423ddf11dfa593c",
+      "bytes": 91006
+    },
+    "treatment_checkpoint_manifest.json": {
+      "sha256": "bd0a9f4abba354dfff221e863657ba19fd66e295f3b25335b30bd3978cae71f8",
+      "bytes": 1014
+    },
+    "treatment_step200.pt": {
+      "sha256": "b57cb4c9c23119bafe239d1fb8669b7dc5ad0be4608327cae7f7107395618670",
+      "bytes": 4029232
+    },
+    "exposure_statistics.csv": {
+      "sha256": "b934c5a36d8fb06a71dac83b4cdfcdf1ccce26ba48ad4b6b06a6f728b73b3228",
+      "bytes": 8866
+    },
+    "baseline_vs_treatment.csv": {
+      "sha256": "cd6d752fc9b7f883ced73922274ae6aea4680b5219c7048c95dd4aa4b16b05cd",
+      "bytes": 107036
+    },
+    "rotation_bucket_comparison.csv": {
+      "sha256": "27bb3ae78bb06267548365ca190e4e2f802ab8cc0f52b7a30033bbd767b2bfeb",
+      "bytes": 10509
+    },
+    "rank_comparison.csv": {
+      "sha256": "e0e1a8ce82cd7acb2510f23028a63d03f2e07e10447327ca607c84da286d2d03",
+      "bytes": 1982
+    },
+    "equivariance_comparison.csv": {
+      "sha256": "50e48a300642792a7d897a146426f27def0a9401b89f4cc2acece4d648e66f75",
+      "bytes": 100474
+    },
+    "summary.json": {
+      "sha256": "a2af44b3a1a25a1bbde6319c22991aa8d83f6790a8e6bcae89ffd0a2005e483e",
+      "bytes": 5402
+    },
+    "diagnosis.md": {
+      "sha256": "a8fe676d7bde14be9f1973c43ba5756a0895003d9090d36d024e00e86a284d41",
+      "bytes": 4117
+    }
+  },
+  "source_checkpoint_sha256": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+  "baseline_checkpoint_sha256": "db4d6814c69a4040c474ec0371556692e37c2d57ef83d2ffb2c04e2ea25da0f2",
+  "treatment_checkpoint_sha256": "b57cb4c9c23119bafe239d1fb8669b7dc5ad0be4608327cae7f7107395618670",
+  "checkpoint_independently_loadable": true,
+  "model_parameters_restored_from_step100": true,
+  "Adam_13_states_restored_from_step100": true,
+  "historical_RNG_snapshot_available": false,
+  "historical_RNG_limitation_disclosed": true,
+  "frozen_schedule_rows_exact": true,
+  "treatment_pool_and_manifest_hash_match": true,
+  "new_optimizer_updates": 100,
+  "final_global_step": 200,
+  "post200_updates": 0,
+  "actual_treatment_exposures": 460,
+  "all_170_179_exposures_finite": true,
+  "test_used": false,
+  "GPU_used": false,
+  "new_3DGS_training": false,
+  "historical_protected_files": 42633,
+  "historical_changed_files": [],
+  "historical_missing_files": [],
+  "input_hashes_before_and_after_match": true,
+  "preflight_GitHub_commit": "fbbaec7ed040cec72ce890c0c7e82f0339c26e07",
+  "final_GitHub_archive": "archived by the final commit; commit hash is reported externally to avoid a self-referential file hash",
+  "verification_script_sha256": "e76ce1f4e60c74034550f5e3267e92ee7fe1a3f6ac273193a91dcbf082e9ec12"
+}

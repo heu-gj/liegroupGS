@@ -1,0 +1,122 @@
+{
+  "status": "completed_global_step200_stopped",
+  "start_step": 100,
+  "end_step": 200,
+  "new_optimizer_updates": 100,
+  "seed": 401,
+  "device": "CPU two threads",
+  "source_checkpoint_sha256": "384c80d228d75f1f3ce00b5cd2a7fea68cf160c3064e25948eeaaf8e6280b9b6",
+  "baseline_checkpoint_sha256": "db4d6814c69a4040c474ec0371556692e37c2d57ef83d2ffb2c04e2ea25da0f2",
+  "treatment_checkpoint_sha256": "b57cb4c9c23119bafe239d1fb8669b7dc5ad0be4608327cae7f7107395618670",
+  "treatment_unique_pairs": 152,
+  "actual_treatment_exposures": 460,
+  "actual_total_pair_exposures": 9600,
+  "actual_treatment_exposure_percent_all_pairs": 4.791666666666667,
+  "actual_treatment_exposure_percent_eligible_types": 9.583333333333334,
+  "angle170_179": {
+    "steps_with_samples": 60,
+    "all_finite": true,
+    "exposure_count": 93
+  },
+  "metrics": {
+    "office_0": {
+      "baseline": {
+        "val_effective_rank": 2.186309814453125,
+        "val_PC1_fraction": 0.7666693925857544,
+        "val_translation_RMSE_m": 0.12431996315717697,
+        "val_rotation_RMSE_deg": 18.629552841186523,
+        "val_Jacobian_rank6_count": 45,
+        "val_Jacobian_n": 45,
+        "val_Jacobian_condition_max": 30.735153456946865
+      },
+      "treatment": {
+        "val_effective_rank": 2.1187281608581543,
+        "val_PC1_fraction": 0.7806695103645325,
+        "val_translation_RMSE_m": 0.12916885316371918,
+        "val_rotation_RMSE_deg": 18.745622634887695,
+        "val_Jacobian_rank6_count": 45,
+        "val_Jacobian_n": 45,
+        "val_Jacobian_condition_max": 37.883973546964505
+      },
+      "delta": {
+        "val_effective_rank": -0.0675816535949707,
+        "val_PC1_fraction": 0.014000117778778076,
+        "val_translation_RMSE_m": 0.004848890006542206,
+        "val_rotation_RMSE_deg": 0.11606979370117188,
+        "val_Jacobian_rank6_count": 0,
+        "val_Jacobian_n": 0,
+        "val_Jacobian_condition_max": 7.14882009001764
+      }
+    },
+    "office_1": {
+      "baseline": {
+        "val_effective_rank": 1.621766209602356,
+        "val_PC1_fraction": 0.8697751760482788,
+        "val_translation_RMSE_m": 0.12537169456481934,
+        "val_rotation_RMSE_deg": 16.992786407470703,
+        "val_Jacobian_rank6_count": 45,
+        "val_Jacobian_n": 45,
+        "val_Jacobian_condition_max": 45.77151597325617
+      },
+      "treatment": {
+        "val_effective_rank": 1.5998064279556274,
+        "val_PC1_fraction": 0.8757457137107849,
+        "val_translation_RMSE_m": 0.12494609504938126,
+        "val_rotation_RMSE_deg": 16.974666595458984,
+        "val_Jacobian_rank6_count": 45,
+        "val_Jacobian_n": 45,
+        "val_Jacobian_condition_max": 47.216866011810836
+      },
+      "delta": {
+        "val_effective_rank": -0.021959781646728516,
+        "val_PC1_fraction": 0.0059705376625061035,
+        "val_translation_RMSE_m": -0.00042559951543807983,
+        "val_rotation_RMSE_deg": -0.01811981201171875,
+        "val_Jacobian_rank6_count": 0,
+        "val_Jacobian_n": 0,
+        "val_Jacobian_condition_max": 1.4453500385546647
+      }
+    }
+  },
+  "rank_gate": 2,
+  "rank_gate_pass": {
+    "office_0": true,
+    "office_1": false
+  },
+  "probe_sha256": "d81ba655694adbf8d8cd5359fd963d2030f35f8b39d8b7fb97e8e78c325d3260",
+  "test_used": false,
+  "3DGS_run": false,
+  "training_seconds": 1.8013207046315074,
+  "total_elapsed_seconds": 11.374019631650299,
+  "historical_rng_limitation": "Historical checkpoint contains no RNG snapshot. Fixed Python/NumPy/Torch seed401; frozen explicit schedule; model has no dropout or batch normalization. Controlled continuation, not bitwise historical RNG restoration.",
+  "equivariance_findings": {
+    "office_0_val_frozen_pairs_relative_change_percent": -7.200486787357892,
+    "office_1_val_frozen_pairs_relative_change_percent": -5.93008455526743,
+    "office_0_large_angle_nonY_baseline": 0.6405199378030338,
+    "office_0_large_angle_nonY_treatment": 0.6032647136523802,
+    "office_0_large_angle_nonY_relative_change_percent": -5.816406752839287,
+    "office_1_large_angle_nonY_baseline": 0.5923932272716097,
+    "office_1_large_angle_nonY_treatment": 0.5595106783038495,
+    "office_1_large_angle_nonY_relative_change_percent": -5.550795554751743,
+    "office_0_small_angle_relative_change_percent": -1.902335950694887,
+    "office_1_small_angle_relative_change_percent": -2.704711930215993,
+    "all_large_angle_axis_buckets_improved": true,
+    "small_angle_degradation_observed": false
+  },
+  "gradient_conflict": {
+    "baseline_metric_equivariance_conflicting_batches": 5,
+    "baseline_metric_equivariance_total_batches": 6,
+    "baseline_mean_cosine": -0.29523845399553184,
+    "treatment_metric_equivariance_conflicting_batches": 4,
+    "treatment_metric_equivariance_total_batches": 6,
+    "treatment_mean_cosine": -0.20882337469704135,
+    "conflict_remains": true
+  },
+  "hypothesis_judgement": {
+    "overall": "partially_supported",
+    "supported": "Expanded large-angle X/Z/Composite support improved fixed-probe and frozen-pair equivariance without small-angle equivariance degradation.",
+    "not_supported": "It did not improve latent effective rank, PC1 concentration, Jacobian conditioning, or pose reconstruction consistently.",
+    "next_decision": "Do not extend this treatment automatically. Diagnose the remaining metric-equivarance loss conflict before changing sampling again."
+  },
+  "no_post200_updates": true
+}
