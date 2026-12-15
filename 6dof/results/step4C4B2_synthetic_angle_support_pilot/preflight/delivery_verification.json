@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "stage": "data_preflight_only",
+  "historical_protection_passed": true,
+  "historical_protected_files": 42633,
+  "input_checkpoints_hash_match": true,
+  "unique_selected_pairs": 152,
+  "selected_per_scene_type": 38,
+  "unique_fraction_per_scene_type": 0.09895833333333333,
+  "scheduled_treatment_exposures_101_200": 460,
+  "actual_new_optimizer_steps": 0,
+  "actual_new_training_pair_exposures": 0,
+  "GPU_used": false,
+  "new_checkpoints": 0,
+  "pending": "user review before any Pilot training",
+  "JSON_and_CSV_readable": true,
+  "retained_failed_partial_JSON": "audit/preflight_report.partial.json (intentional unparseable diagnostic, not active report)",
+  "reporting_error_recovered_without_data_regeneration": true,
+  "frozen_configuration_unchanged": true,
+  "fixed_ID_versions_and_unchanged_remaining_pairs_verified": true,
+  "git_diff_check_pass": true,
+  "omitted_by_stage": [
+    "training_log.csv",
+    "evaluation_metrics.csv"
+  ],
+  "omission_reason": "no training or evaluation allowed in current user-approved data-preflight stage",
+  "files_manifest": "audit/delivery_file_hashes.json"
+}

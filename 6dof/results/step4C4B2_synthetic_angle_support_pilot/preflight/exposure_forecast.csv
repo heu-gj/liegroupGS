@@ -1,0 +1,5 @@
+scene,type,unique_pool_count,selected_unique_pairs,selected_unique_percent,scheduled_all_exposures_101_200,scheduled_treatment_exposures_101_200,scheduled_treatment_percent_within_type,actual_new_training_exposures,status
+office_0,synthetic_rotation,384,38,9.895833333333334,1200,115,9.583333333333334,0,forecast_from_frozen_schedule_not_executed
+office_0,synthetic_coupled,384,38,9.895833333333334,1200,111,9.25,0,forecast_from_frozen_schedule_not_executed
+office_1,synthetic_rotation,384,38,9.895833333333334,1200,111,9.25,0,forecast_from_frozen_schedule_not_executed
+office_1,synthetic_coupled,384,38,9.895833333333334,1200,123,10.25,0,forecast_from_frozen_schedule_not_executed

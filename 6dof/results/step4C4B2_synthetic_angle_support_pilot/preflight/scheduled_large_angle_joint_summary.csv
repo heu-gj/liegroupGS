@@ -1,0 +1,13 @@
+scene,version,angle_bin_deg,status,X,Y,Z,Composite
+office_0,original,60-90,scheduled101_200_not_executed,0,80,0,2
+office_0,original,90-120,scheduled101_200_not_executed,0,72,0,0
+office_0,original,120-179,scheduled101_200_not_executed,0,141,0,0
+office_0,treatment,60-90,scheduled101_200_not_executed,3,82,32,21
+office_0,treatment,90-120,scheduled101_200_not_executed,10,77,12,28
+office_0,treatment,120-179,scheduled101_200_not_executed,21,166,24,45
+office_1,original,60-90,scheduled101_200_not_executed,0,63,0,3
+office_1,original,90-120,scheduled101_200_not_executed,0,79,0,0
+office_1,original,120-179,scheduled101_200_not_executed,0,123,0,0
+office_1,treatment,60-90,scheduled101_200_not_executed,12,81,17,14
+office_1,treatment,90-120,scheduled101_200_not_executed,12,95,18,17
+office_1,treatment,120-179,scheduled101_200_not_executed,16,140,34,46
