@@ -1,0 +1,5 @@
+{
+  "checkpoint_manifest_sha256": "84234967d6ac4712211ce522cef048924628809f2e4734e8a8aea7aa735053c3",
+  "train_constant_variance": 0.18947190928424296,
+  "external_validation_GT_read": false
+}

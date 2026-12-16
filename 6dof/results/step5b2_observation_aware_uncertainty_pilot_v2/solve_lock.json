@@ -1,0 +1,6 @@
+{
+  "states_sha256": "9bee642ea44544e902a62f49d4fd1ea44f317773ca7ef62bad51e7d6b2ad4259",
+  "audit_sha256": "f040addf6f854542f2e125849c90c3c9a68eb4a02b75efa3e537c97bd679a5b3",
+  "prediction_lock_sha256": "c91b3efc38c179138c44c7f4e4a1067a5f10ab427300fb2d6e0bd6de805ff784",
+  "validation_GT_read": false
+}

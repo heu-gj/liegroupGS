@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "trajectory": "traj_005",
+      "absolute_delta": {
+        "translation_ATE_RMSE_m": 4.2962150781367114e-09,
+        "rotation_ATE_RMSE_deg": 7.554829832834287e-07,
+        "RPE_translation_RMSE_m": 2.831941972591956e-11,
+        "RPE_rotation_RMSE_deg": 4.206342474333269e-08
+      }
+    },
+    {
+      "trajectory": "traj_016",
+      "absolute_delta": {
+        "translation_ATE_RMSE_m": 3.6418324883547015e-09,
+        "rotation_ATE_RMSE_deg": 7.667855861370754e-08,
+        "RPE_translation_RMSE_m": 4.079245795318709e-11,
+        "RPE_rotation_RMSE_deg": 5.5856830272205116e-09
+      }
+    },
+    {
+      "trajectory": "traj_019",
+      "absolute_delta": {
+        "translation_ATE_RMSE_m": 1.1917086761847884e-09,
+        "rotation_ATE_RMSE_deg": 2.4076358728919445e-07,
+        "RPE_translation_RMSE_m": 3.265332448876279e-12,
+        "RPE_rotation_RMSE_deg": 2.3318546427120168e-08
+      }
+    }
+  ]
+}

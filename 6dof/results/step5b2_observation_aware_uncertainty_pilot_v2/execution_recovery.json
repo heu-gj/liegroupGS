@@ -1,0 +1,6 @@
+{
+  "before_sha256": "7efb63ef835904fd1566b50edec962442c911df70d4f7fc5e44b735348d4c3df",
+  "after_sha256": "d9f20760eed0cc296bc5791ff4756b8e6f568fc8834097516dacb44656f1ecb2",
+  "change": "Fix duplicate keyword when serializing first internal training-fold log. One scratch fold executed; no model or validation predictions sealed.",
+  "samples_seeds_thresholds_selection_and_loss_unchanged": true
+}

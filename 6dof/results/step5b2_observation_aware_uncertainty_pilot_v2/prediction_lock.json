@@ -1,0 +1,7 @@
+{
+  "head_lock_sha256": "cdc92f443a1d992772bd59bb2eb592aa9fc38f66450902ddf4a215551cb10dd2",
+  "predictions_sha256": "9543edfe8f92ae5f0f99faf9c7377d5acf566f6a7ed7a2cc57dc9f85aa128ad7",
+  "edge_manifest_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "validation_GT_read": false,
+  "expected_predictions": 999
+}

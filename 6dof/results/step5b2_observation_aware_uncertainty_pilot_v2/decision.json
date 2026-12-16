@@ -1,0 +1,261 @@
+{
+  "decision": "D",
+  "localization": {
+    "M1_vs_P0": {
+      "qualified": false,
+      "seed_gains": {
+        "101": {
+          "translation_ATE_RMSE_m": 0.019513091419828377,
+          "rotation_ATE_RMSE_deg": 0.0075458095353773125
+        },
+        "202": {
+          "translation_ATE_RMSE_m": 0.017185748391715716,
+          "rotation_ATE_RMSE_deg": 0.005715148499105371
+        },
+        "303": {
+          "translation_ATE_RMSE_m": 0.020074890278377278,
+          "rotation_ATE_RMSE_deg": 0.016504307406010277
+        }
+      },
+      "trajectory_gains": {
+        "traj_005": {
+          "translation_ATE_RMSE_m": 0.010713821388268374,
+          "rotation_ATE_RMSE_deg": -0.031622638035814
+        },
+        "traj_016": {
+          "translation_ATE_RMSE_m": -0.2045032252584018,
+          "rotation_ATE_RMSE_deg": 0.013748849056591128
+        },
+        "traj_019": {
+          "translation_ATE_RMSE_m": 0.09724969221725321,
+          "rotation_ATE_RMSE_deg": 0.037426254238711265
+        }
+      },
+      "average_relative_gain": {
+        "translation_ATE_RMSE_m": 0.018924576696640456,
+        "rotation_ATE_RMSE_deg": 0.009921755146830987
+      },
+      "positive_seed_count": 3,
+      "positive_trajectory_count": 2
+    },
+    "M2_vs_P0": {
+      "qualified": false,
+      "seed_gains": {
+        "101": {
+          "translation_ATE_RMSE_m": 0.00040331916553770775,
+          "rotation_ATE_RMSE_deg": 0.0026860619684301312
+        },
+        "202": {
+          "translation_ATE_RMSE_m": -0.022373605183843237,
+          "rotation_ATE_RMSE_deg": -0.010705605586171618
+        },
+        "303": {
+          "translation_ATE_RMSE_m": -0.017834064296703644,
+          "rotation_ATE_RMSE_deg": -0.0031369565898020646
+        }
+      },
+      "trajectory_gains": {
+        "traj_005": {
+          "translation_ATE_RMSE_m": -0.013781554512702021,
+          "rotation_ATE_RMSE_deg": -0.032635761900422944
+        },
+        "traj_016": {
+          "translation_ATE_RMSE_m": -0.21580756428364167,
+          "rotation_ATE_RMSE_deg": 0.026265017213189856
+        },
+        "traj_019": {
+          "translation_ATE_RMSE_m": 0.05348954047876442,
+          "rotation_ATE_RMSE_deg": 0.007172924465759123
+        }
+      },
+      "average_relative_gain": {
+        "translation_ATE_RMSE_m": -0.013268116771669725,
+        "rotation_ATE_RMSE_deg": -0.0037188334025145173
+      },
+      "positive_seed_count": 1,
+      "positive_trajectory_count": 1
+    },
+    "M3_vs_P0": {
+      "qualified": false,
+      "seed_gains": {
+        "101": {
+          "translation_ATE_RMSE_m": -0.038407077346927165,
+          "rotation_ATE_RMSE_deg": -0.02829937239865843
+        },
+        "202": {
+          "translation_ATE_RMSE_m": -0.04800840719722199,
+          "rotation_ATE_RMSE_deg": -0.0321892429004802
+        },
+        "303": {
+          "translation_ATE_RMSE_m": -0.0062198861042730424,
+          "rotation_ATE_RMSE_deg": 0.00015788990761511634
+        }
+      },
+      "trajectory_gains": {
+        "traj_005": {
+          "translation_ATE_RMSE_m": -0.04669363584117181,
+          "rotation_ATE_RMSE_deg": -0.051993836179305974
+        },
+        "traj_016": {
+          "translation_ATE_RMSE_m": -0.16031488565932706,
+          "rotation_ATE_RMSE_deg": 0.07200072008517722
+        },
+        "traj_019": {
+          "translation_ATE_RMSE_m": 0.02127087261854288,
+          "rotation_ATE_RMSE_deg": -0.025938954620975174
+        }
+      },
+      "average_relative_gain": {
+        "translation_ATE_RMSE_m": -0.0308784568828074,
+        "rotation_ATE_RMSE_deg": -0.020110241797174504
+      },
+      "positive_seed_count": 0,
+      "positive_trajectory_count": 1
+    },
+    "M3_vs_M2": {
+      "qualified": false,
+      "seed_gains": {
+        "101": {
+          "translation_ATE_RMSE_m": -0.0388260558048934,
+          "rotation_ATE_RMSE_deg": -0.031068887323730143
+        },
+        "202": {
+          "translation_ATE_RMSE_m": -0.025073810477304947,
+          "rotation_ATE_RMSE_deg": -0.021256078125587274
+        },
+        "303": {
+          "translation_ATE_RMSE_m": 0.011410679402300894,
+          "rotation_ATE_RMSE_deg": 0.0032845430285194377
+        }
+      },
+      "trajectory_gains": {
+        "traj_005": {
+          "translation_ATE_RMSE_m": -0.03246466774027046,
+          "rotation_ATE_RMSE_deg": -0.018746275301619653
+        },
+        "traj_016": {
+          "translation_ATE_RMSE_m": 0.045642649589049955,
+          "rotation_ATE_RMSE_deg": 0.04696935375690492
+        },
+        "traj_019": {
+          "translation_ATE_RMSE_m": -0.034039420839066636,
+          "rotation_ATE_RMSE_deg": -0.033351104036840384
+        }
+      },
+      "average_relative_gain": {
+        "translation_ATE_RMSE_m": -0.017496395626632483,
+        "rotation_ATE_RMSE_deg": -0.016346807473599328
+      },
+      "positive_seed_count": 1,
+      "positive_trajectory_count": 1
+    },
+    "M3_vs_M1": {
+      "qualified": false,
+      "seed_gains": {
+        "101": {
+          "translation_ATE_RMSE_m": -0.05907286294176939,
+          "rotation_ATE_RMSE_deg": -0.03611771936521779
+        },
+        "202": {
+          "translation_ATE_RMSE_m": -0.06633415773352236,
+          "rotation_ATE_RMSE_deg": -0.03812226580981104
+        },
+        "303": {
+          "translation_ATE_RMSE_m": -0.0268334550485394,
+          "rotation_ATE_RMSE_deg": -0.016620731154684654
+        }
+      },
+      "trajectory_gains": {
+        "traj_005": {
+          "translation_ATE_RMSE_m": -0.05802917140720609,
+          "rotation_ATE_RMSE_deg": -0.019746753698889785
+        },
+        "traj_016": {
+          "translation_ATE_RMSE_m": 0.03668594543579984,
+          "rotation_ATE_RMSE_deg": 0.05906393211593686
+        },
+        "traj_019": {
+          "translation_ATE_RMSE_m": -0.08416371497598574,
+          "rotation_ATE_RMSE_deg": -0.06582893948512147
+        }
+      },
+      "average_relative_gain": {
+        "translation_ATE_RMSE_m": -0.05074682524127705,
+        "rotation_ATE_RMSE_deg": -0.030286905443237828
+      },
+      "positive_seed_count": 0,
+      "positive_trajectory_count": 1
+    },
+    "M2_vs_M1": {
+      "qualified": false,
+      "seed_gains": {
+        "101": {
+          "translation_ATE_RMSE_m": -0.019490084046061673,
+          "rotation_ATE_RMSE_deg": -0.004896697110696957
+        },
+        "202": {
+          "translation_ATE_RMSE_m": -0.04025109883258593,
+          "rotation_ATE_RMSE_deg": -0.01651514056609593
+        },
+        "303": {
+          "translation_ATE_RMSE_m": -0.03868556300782,
+          "rotation_ATE_RMSE_deg": -0.019970869362943677
+        }
+      },
+      "trajectory_gains": {
+        "traj_005": {
+          "translation_ATE_RMSE_m": -0.02476065715923048,
+          "rotation_ATE_RMSE_deg": -0.0009820682750216747
+        },
+        "traj_016": {
+          "translation_ATE_RMSE_m": -0.009385063309245156,
+          "rotation_ATE_RMSE_deg": 0.012690649987709746
+        },
+        "traj_019": {
+          "translation_ATE_RMSE_m": -0.04847425845355691,
+          "rotation_ATE_RMSE_deg": -0.03142962282752171
+        }
+      },
+      "average_relative_gain": {
+        "translation_ATE_RMSE_m": -0.032808915295489204,
+        "rotation_ATE_RMSE_deg": -0.01379423567991219
+      },
+      "positive_seed_count": 0,
+      "positive_trajectory_count": 0
+    }
+  },
+  "uncertainty": {
+    "M1_vs_TrainConstant": {
+      "mean_nll_delta": 0.7625291214747733,
+      "nll_seed_wins": 2,
+      "paired_advantage": false
+    },
+    "M2_vs_TrainConstant": {
+      "mean_nll_delta": -0.4047110913506444,
+      "nll_seed_wins": 3,
+      "paired_advantage": true
+    },
+    "M3_vs_TrainConstant": {
+      "mean_nll_delta": -0.2865905488277805,
+      "nll_seed_wins": 3,
+      "paired_advantage": true
+    },
+    "M2_vs_M1": {
+      "mean_nll_delta": -1.1672402128254178,
+      "nll_seed_wins": 1,
+      "paired_advantage": false
+    },
+    "M3_vs_M2": {
+      "mean_nll_delta": 0.1181205425228639,
+      "nll_seed_wins": 1,
+      "paired_advantage": false
+    },
+    "M3_vs_M1": {
+      "mean_nll_delta": -1.0491196703025538,
+      "nll_seed_wins": 1,
+      "paired_advantage": false
+    }
+  },
+  "primary": "translation_ATE_RMSE_m",
+  "secondary": "rotation_ATE_RMSE_deg"
+}

@@ -1,0 +1,7 @@
+{
+  "before_sha256": "313612373fd85219566960c5b230064e57f09f180d42aed1619a93c04c9f2aa2",
+  "after_sha256": "7efb63ef835904fd1566b50edec962442c911df70d4f7fc5e44b735348d4c3df",
+  "training_started": false,
+  "change": "Build only train frame groups during fitting, bypass common graph builder before heads are sealed.",
+  "checkpoint_seeds_data_thresholds_and_train_configuration_unchanged": true
+}
