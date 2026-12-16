@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "historical_source_hash_changes": [],
+  "missing_required_files": [],
+  "observation_manifest_unchanged_after_evaluation": true,
+  "test_used": false,
+  "GPU_used": false,
+  "network_training": false,
+  "3DGS_run": false,
+  "DeepLie_used": false,
+  "optimizer": "SciPy physical SE(3) pose graph only",
+  "git_head_before_archive": "b4c7beb0a2243dfe026cfd6e25ff11d5b08ce09b"
+}

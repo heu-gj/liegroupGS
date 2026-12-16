@@ -1,0 +1,68 @@
+{
+  "dataset": "Replica",
+  "scene": "office_0",
+  "version": "replica_6dof_baseline_v1",
+  "transforms_sha256": "c9c73779728903c986a9e92fdb186e96f86fd1da9e841896edb7fac030bbfb7d",
+  "manifest_hash_match": true,
+  "counts": {
+    "train": 210,
+    "test": 45,
+    "val": 45
+  },
+  "used_counts": {
+    "train": 210,
+    "val": 45
+  },
+  "used_trajectories": {
+    "train": [
+      "traj_000",
+      "traj_002",
+      "traj_003",
+      "traj_004",
+      "traj_006",
+      "traj_007",
+      "traj_008",
+      "traj_009",
+      "traj_010",
+      "traj_011",
+      "traj_012",
+      "traj_013",
+      "traj_017",
+      "traj_018"
+    ],
+    "val": [
+      "traj_005",
+      "traj_016",
+      "traj_019"
+    ]
+  },
+  "used_trajectory_counts": {
+    "train": 14,
+    "val": 3
+  },
+  "train_val_RGBD_hashes_all_match": true,
+  "checked_RGBD_files": 510,
+  "test_RGBD_or_GT_loaded": false,
+  "v1_used": false,
+  "K": [
+    [
+      95.34028740753679,
+      0,
+      80.0
+    ],
+    [
+      0,
+      95.34028740753679,
+      60.0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "resolution": [
+    160,
+    120
+  ]
+}

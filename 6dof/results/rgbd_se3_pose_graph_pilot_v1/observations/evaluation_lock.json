@@ -1,0 +1,9 @@
+{
+  "observation_manifest_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "observation_lock_sha256": "0e40f161cbe3facc3bd7bf426c4cc2da8122ba2f412c52c257153a84101d5785",
+  "relative_train_sha256": "4522bca2530058de6f39e3ba41b0cc461ef3b2bbe507186ca8df988d4f19d2f0",
+  "relative_val_sha256": "ed58cb1478be95267febb30e8ad02442e7002d345cdcac0155077dc64e1f03a4",
+  "test_loaded": false,
+  "GT_use": "posthoc train/val evaluation only",
+  "edge_set_or_weight_changed_after_GT": false
+}

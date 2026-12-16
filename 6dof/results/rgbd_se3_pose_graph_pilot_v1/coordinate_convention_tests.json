@@ -1,0 +1,45 @@
+{
+  "tests": [
+    {
+      "case": "identity",
+      "roundtrip_max_abs": 0.0,
+      "orthogonality_max_abs": 0.0,
+      "detR": 1.0
+    },
+    {
+      "case": "pure_translation",
+      "roundtrip_max_abs": 0.0,
+      "orthogonality_max_abs": 0.0,
+      "detR": 1.0
+    },
+    {
+      "case": "pure_rotation",
+      "roundtrip_max_abs": 2.7755575615628914e-17,
+      "orthogonality_max_abs": 1.1102230246251565e-16,
+      "detR": 1.0000000000000002
+    },
+    {
+      "case": "coupled",
+      "roundtrip_max_abs": 2.7755575615628914e-17,
+      "orthogonality_max_abs": 1.1102230246251565e-16,
+      "detR": 1.0
+    },
+    {
+      "case": "noncommuting_a",
+      "roundtrip_max_abs": 0.0,
+      "orthogonality_max_abs": 2.1285471334023225e-17,
+      "detR": 1.0
+    },
+    {
+      "case": "noncommuting_b",
+      "roundtrip_max_abs": 0.0,
+      "orthogonality_max_abs": 2.5802204073195862e-17,
+      "detR": 1.0
+    }
+  ],
+  "relative_direction_max_abs": 1.1102230246251565e-16,
+  "inverse_max_abs": 4.7597662851399774e-17,
+  "noncommuting_product_difference": 0.18669709850368066,
+  "passed": true,
+  "estimator_definition": "PnP object points in j -> image points in i returns T_i_from_j = Z_ij"
+}

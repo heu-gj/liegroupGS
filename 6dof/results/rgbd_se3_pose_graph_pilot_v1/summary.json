@@ -1,0 +1,87 @@
+{
+  "decision": "A",
+  "decision_label": "RGB-D Pose Graph passed",
+  "observation_gate_passed": true,
+  "pose_graph_benefit_gate_passed": true,
+  "validation_offset1_valid_fraction": 1.0,
+  "validation_trajectory_largest_components": [
+    15,
+    15,
+    15
+  ],
+  "validation_macro": {
+    "translation_ATE_gain_pct": 28.54065264768797,
+    "rotation_ATE_gain_pct": 25.003312912926678,
+    "chain_translation_ATE_RMSE_m": 0.09680884494089381,
+    "pose_graph_translation_ATE_RMSE_m": 0.06917896877407446,
+    "chain_rotation_ATE_RMSE_deg": 2.3233214824226414,
+    "pose_graph_rotation_ATE_RMSE_deg": 1.7424141421992616,
+    "translation_RPE_gain_pct": -6.431946716462011,
+    "rotation_RPE_gain_pct": -23.283141264102404
+  },
+  "validation_per_trajectory": [
+    {
+      "trajectory_id": "traj_005",
+      "chain_translation_ATE_RMSE_m": 0.11287047077425984,
+      "pose_graph_translation_ATE_RMSE_m": 0.06550928794333218,
+      "chain_rotation_ATE_RMSE_deg": 2.776946379603901,
+      "pose_graph_rotation_ATE_RMSE_deg": 1.8103638628967118
+    },
+    {
+      "trajectory_id": "traj_016",
+      "chain_translation_ATE_RMSE_m": 0.07175655284541954,
+      "pose_graph_translation_ATE_RMSE_m": 0.03508316704847676,
+      "chain_rotation_ATE_RMSE_deg": 1.506590432860694,
+      "pose_graph_rotation_ATE_RMSE_deg": 0.7927010323049275
+    },
+    {
+      "trajectory_id": "traj_019",
+      "chain_translation_ATE_RMSE_m": 0.10579951120300209,
+      "pose_graph_translation_ATE_RMSE_m": 0.10694445133041444,
+      "chain_rotation_ATE_RMSE_deg": 2.686427634803329,
+      "pose_graph_rotation_ATE_RMSE_deg": 2.624177531396146
+    }
+  ],
+  "train_incomplete_chain_trajectories": [
+    {
+      "trajectory_id": "traj_000",
+      "recovered_frames": 14
+    },
+    {
+      "trajectory_id": "traj_004",
+      "recovered_frames": 9
+    },
+    {
+      "trajectory_id": "traj_009",
+      "recovered_frames": 1
+    }
+  ],
+  "edges": {
+    "candidates": 663,
+    "accepted": 619,
+    "train_accepted": 508,
+    "val_accepted": 111
+  },
+  "relative_pose_all_offsets": {
+    "train_translation_RMSE_m": 0.05152129068115806,
+    "train_rotation_RMSE_deg": 1.36980015261811,
+    "val_translation_RMSE_m": 0.05258096927688117,
+    "val_rotation_RMSE_deg": 1.2307192415640686
+  },
+  "protocol": {
+    "GT_used_for_edge_estimation_selection_weighting_or_optimization": false,
+    "first_frame_GT_used_for_evaluation_alignment_only": true,
+    "test_accessed": false,
+    "Open3D_ICP": false,
+    "DeepLie": false,
+    "3DGS": false,
+    "GPU": false
+  },
+  "limitations": [
+    "single Replica office_0 scene",
+    "traditional ORB at 160x120",
+    "PnP-only because Open3D is unavailable",
+    "one deterministic protocol; no threshold tuning",
+    "train and validation trajectories are same-scene, not cross-scene generalization"
+  ]
+}
