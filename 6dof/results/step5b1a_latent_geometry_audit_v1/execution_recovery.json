@@ -1,0 +1,9 @@
+{
+  "initial_protocol_sha256": "830483d01194fa67be8864a73750719877589aaa4777607b3f615c962eaaf520",
+  "effective_protocol_sha256": "87ebf45a56ed4edc1023fdcedc0804318d91215fb0acc68417955aab4388ddea",
+  "reason": "FD denominator was broadcast along latent axis rather than probe axis. Failed before any B/C numerical result.",
+  "threshold_or_probe_changed": false,
+  "changed_protocol_fields": [
+    "source_sha256"
+  ]
+}

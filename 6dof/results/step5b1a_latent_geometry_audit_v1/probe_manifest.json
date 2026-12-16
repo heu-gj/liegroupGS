@@ -1,0 +1,2283 @@
+{
+  "frames": {
+    "train": [
+      {
+        "frame_id": 0,
+        "trajectory": "traj_000",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 1,
+        "trajectory": "traj_000",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 2,
+        "trajectory": "traj_000",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 3,
+        "trajectory": "traj_000",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 4,
+        "trajectory": "traj_000",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 5,
+        "trajectory": "traj_000",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 6,
+        "trajectory": "traj_000",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 7,
+        "trajectory": "traj_000",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 8,
+        "trajectory": "traj_000",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 9,
+        "trajectory": "traj_000",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 10,
+        "trajectory": "traj_000",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 11,
+        "trajectory": "traj_000",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 12,
+        "trajectory": "traj_000",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 13,
+        "trajectory": "traj_000",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 14,
+        "trajectory": "traj_000",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 30,
+        "trajectory": "traj_002",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 31,
+        "trajectory": "traj_002",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 32,
+        "trajectory": "traj_002",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 33,
+        "trajectory": "traj_002",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 34,
+        "trajectory": "traj_002",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 35,
+        "trajectory": "traj_002",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 36,
+        "trajectory": "traj_002",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 37,
+        "trajectory": "traj_002",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 38,
+        "trajectory": "traj_002",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 39,
+        "trajectory": "traj_002",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 40,
+        "trajectory": "traj_002",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 41,
+        "trajectory": "traj_002",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 42,
+        "trajectory": "traj_002",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 43,
+        "trajectory": "traj_002",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 44,
+        "trajectory": "traj_002",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 45,
+        "trajectory": "traj_003",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 46,
+        "trajectory": "traj_003",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 47,
+        "trajectory": "traj_003",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 48,
+        "trajectory": "traj_003",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 49,
+        "trajectory": "traj_003",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 50,
+        "trajectory": "traj_003",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 51,
+        "trajectory": "traj_003",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 52,
+        "trajectory": "traj_003",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 53,
+        "trajectory": "traj_003",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 54,
+        "trajectory": "traj_003",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 55,
+        "trajectory": "traj_003",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 56,
+        "trajectory": "traj_003",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 57,
+        "trajectory": "traj_003",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 58,
+        "trajectory": "traj_003",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 59,
+        "trajectory": "traj_003",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 60,
+        "trajectory": "traj_004",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 61,
+        "trajectory": "traj_004",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 62,
+        "trajectory": "traj_004",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 63,
+        "trajectory": "traj_004",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 64,
+        "trajectory": "traj_004",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 65,
+        "trajectory": "traj_004",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 66,
+        "trajectory": "traj_004",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 67,
+        "trajectory": "traj_004",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 68,
+        "trajectory": "traj_004",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 69,
+        "trajectory": "traj_004",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 70,
+        "trajectory": "traj_004",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 71,
+        "trajectory": "traj_004",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 72,
+        "trajectory": "traj_004",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 73,
+        "trajectory": "traj_004",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 74,
+        "trajectory": "traj_004",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 90,
+        "trajectory": "traj_006",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 91,
+        "trajectory": "traj_006",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 92,
+        "trajectory": "traj_006",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 93,
+        "trajectory": "traj_006",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 94,
+        "trajectory": "traj_006",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 95,
+        "trajectory": "traj_006",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 96,
+        "trajectory": "traj_006",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 97,
+        "trajectory": "traj_006",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 98,
+        "trajectory": "traj_006",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 99,
+        "trajectory": "traj_006",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 100,
+        "trajectory": "traj_006",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 101,
+        "trajectory": "traj_006",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 102,
+        "trajectory": "traj_006",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 103,
+        "trajectory": "traj_006",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 104,
+        "trajectory": "traj_006",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 105,
+        "trajectory": "traj_007",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 106,
+        "trajectory": "traj_007",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 107,
+        "trajectory": "traj_007",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 108,
+        "trajectory": "traj_007",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 109,
+        "trajectory": "traj_007",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 110,
+        "trajectory": "traj_007",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 111,
+        "trajectory": "traj_007",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 112,
+        "trajectory": "traj_007",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 113,
+        "trajectory": "traj_007",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 114,
+        "trajectory": "traj_007",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 115,
+        "trajectory": "traj_007",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 116,
+        "trajectory": "traj_007",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 117,
+        "trajectory": "traj_007",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 118,
+        "trajectory": "traj_007",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 119,
+        "trajectory": "traj_007",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 120,
+        "trajectory": "traj_008",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 121,
+        "trajectory": "traj_008",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 122,
+        "trajectory": "traj_008",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 123,
+        "trajectory": "traj_008",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 124,
+        "trajectory": "traj_008",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 125,
+        "trajectory": "traj_008",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 126,
+        "trajectory": "traj_008",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 127,
+        "trajectory": "traj_008",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 128,
+        "trajectory": "traj_008",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 129,
+        "trajectory": "traj_008",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 130,
+        "trajectory": "traj_008",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 131,
+        "trajectory": "traj_008",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 132,
+        "trajectory": "traj_008",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 133,
+        "trajectory": "traj_008",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 134,
+        "trajectory": "traj_008",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 135,
+        "trajectory": "traj_009",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 136,
+        "trajectory": "traj_009",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 137,
+        "trajectory": "traj_009",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 138,
+        "trajectory": "traj_009",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 139,
+        "trajectory": "traj_009",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 140,
+        "trajectory": "traj_009",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 141,
+        "trajectory": "traj_009",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 142,
+        "trajectory": "traj_009",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 143,
+        "trajectory": "traj_009",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 144,
+        "trajectory": "traj_009",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 145,
+        "trajectory": "traj_009",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 146,
+        "trajectory": "traj_009",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 147,
+        "trajectory": "traj_009",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 148,
+        "trajectory": "traj_009",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 149,
+        "trajectory": "traj_009",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 150,
+        "trajectory": "traj_010",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 151,
+        "trajectory": "traj_010",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 152,
+        "trajectory": "traj_010",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 153,
+        "trajectory": "traj_010",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 154,
+        "trajectory": "traj_010",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 155,
+        "trajectory": "traj_010",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 156,
+        "trajectory": "traj_010",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 157,
+        "trajectory": "traj_010",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 158,
+        "trajectory": "traj_010",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 159,
+        "trajectory": "traj_010",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 160,
+        "trajectory": "traj_010",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 161,
+        "trajectory": "traj_010",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 162,
+        "trajectory": "traj_010",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 163,
+        "trajectory": "traj_010",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 164,
+        "trajectory": "traj_010",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 165,
+        "trajectory": "traj_011",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 166,
+        "trajectory": "traj_011",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 167,
+        "trajectory": "traj_011",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 168,
+        "trajectory": "traj_011",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 169,
+        "trajectory": "traj_011",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 170,
+        "trajectory": "traj_011",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 171,
+        "trajectory": "traj_011",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 172,
+        "trajectory": "traj_011",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 173,
+        "trajectory": "traj_011",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 174,
+        "trajectory": "traj_011",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 175,
+        "trajectory": "traj_011",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 176,
+        "trajectory": "traj_011",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 177,
+        "trajectory": "traj_011",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 178,
+        "trajectory": "traj_011",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 179,
+        "trajectory": "traj_011",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 180,
+        "trajectory": "traj_012",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 181,
+        "trajectory": "traj_012",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 182,
+        "trajectory": "traj_012",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 183,
+        "trajectory": "traj_012",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 184,
+        "trajectory": "traj_012",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 185,
+        "trajectory": "traj_012",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 186,
+        "trajectory": "traj_012",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 187,
+        "trajectory": "traj_012",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 188,
+        "trajectory": "traj_012",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 189,
+        "trajectory": "traj_012",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 190,
+        "trajectory": "traj_012",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 191,
+        "trajectory": "traj_012",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 192,
+        "trajectory": "traj_012",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 193,
+        "trajectory": "traj_012",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 194,
+        "trajectory": "traj_012",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 195,
+        "trajectory": "traj_013",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 196,
+        "trajectory": "traj_013",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 197,
+        "trajectory": "traj_013",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 198,
+        "trajectory": "traj_013",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 199,
+        "trajectory": "traj_013",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 200,
+        "trajectory": "traj_013",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 201,
+        "trajectory": "traj_013",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 202,
+        "trajectory": "traj_013",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 203,
+        "trajectory": "traj_013",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 204,
+        "trajectory": "traj_013",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 205,
+        "trajectory": "traj_013",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 206,
+        "trajectory": "traj_013",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 207,
+        "trajectory": "traj_013",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 208,
+        "trajectory": "traj_013",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 209,
+        "trajectory": "traj_013",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 255,
+        "trajectory": "traj_017",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 256,
+        "trajectory": "traj_017",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 257,
+        "trajectory": "traj_017",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 258,
+        "trajectory": "traj_017",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 259,
+        "trajectory": "traj_017",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 260,
+        "trajectory": "traj_017",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 261,
+        "trajectory": "traj_017",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 262,
+        "trajectory": "traj_017",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 263,
+        "trajectory": "traj_017",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 264,
+        "trajectory": "traj_017",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 265,
+        "trajectory": "traj_017",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 266,
+        "trajectory": "traj_017",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 267,
+        "trajectory": "traj_017",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 268,
+        "trajectory": "traj_017",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 269,
+        "trajectory": "traj_017",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 270,
+        "trajectory": "traj_018",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 271,
+        "trajectory": "traj_018",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 272,
+        "trajectory": "traj_018",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 273,
+        "trajectory": "traj_018",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 274,
+        "trajectory": "traj_018",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 275,
+        "trajectory": "traj_018",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 276,
+        "trajectory": "traj_018",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 277,
+        "trajectory": "traj_018",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 278,
+        "trajectory": "traj_018",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 279,
+        "trajectory": "traj_018",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 280,
+        "trajectory": "traj_018",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 281,
+        "trajectory": "traj_018",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 282,
+        "trajectory": "traj_018",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 283,
+        "trajectory": "traj_018",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 284,
+        "trajectory": "traj_018",
+        "trajectory_frame": 14
+      }
+    ],
+    "val": [
+      {
+        "frame_id": 75,
+        "trajectory": "traj_005",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 76,
+        "trajectory": "traj_005",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 77,
+        "trajectory": "traj_005",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 78,
+        "trajectory": "traj_005",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 79,
+        "trajectory": "traj_005",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 80,
+        "trajectory": "traj_005",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 81,
+        "trajectory": "traj_005",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 82,
+        "trajectory": "traj_005",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 83,
+        "trajectory": "traj_005",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 84,
+        "trajectory": "traj_005",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 85,
+        "trajectory": "traj_005",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 86,
+        "trajectory": "traj_005",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 87,
+        "trajectory": "traj_005",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 88,
+        "trajectory": "traj_005",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 89,
+        "trajectory": "traj_005",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 240,
+        "trajectory": "traj_016",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 241,
+        "trajectory": "traj_016",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 242,
+        "trajectory": "traj_016",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 243,
+        "trajectory": "traj_016",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 244,
+        "trajectory": "traj_016",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 245,
+        "trajectory": "traj_016",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 246,
+        "trajectory": "traj_016",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 247,
+        "trajectory": "traj_016",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 248,
+        "trajectory": "traj_016",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 249,
+        "trajectory": "traj_016",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 250,
+        "trajectory": "traj_016",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 251,
+        "trajectory": "traj_016",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 252,
+        "trajectory": "traj_016",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 253,
+        "trajectory": "traj_016",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 254,
+        "trajectory": "traj_016",
+        "trajectory_frame": 14
+      },
+      {
+        "frame_id": 285,
+        "trajectory": "traj_019",
+        "trajectory_frame": 0
+      },
+      {
+        "frame_id": 286,
+        "trajectory": "traj_019",
+        "trajectory_frame": 1
+      },
+      {
+        "frame_id": 287,
+        "trajectory": "traj_019",
+        "trajectory_frame": 2
+      },
+      {
+        "frame_id": 288,
+        "trajectory": "traj_019",
+        "trajectory_frame": 3
+      },
+      {
+        "frame_id": 289,
+        "trajectory": "traj_019",
+        "trajectory_frame": 4
+      },
+      {
+        "frame_id": 290,
+        "trajectory": "traj_019",
+        "trajectory_frame": 5
+      },
+      {
+        "frame_id": 291,
+        "trajectory": "traj_019",
+        "trajectory_frame": 6
+      },
+      {
+        "frame_id": 292,
+        "trajectory": "traj_019",
+        "trajectory_frame": 7
+      },
+      {
+        "frame_id": 293,
+        "trajectory": "traj_019",
+        "trajectory_frame": 8
+      },
+      {
+        "frame_id": 294,
+        "trajectory": "traj_019",
+        "trajectory_frame": 9
+      },
+      {
+        "frame_id": 295,
+        "trajectory": "traj_019",
+        "trajectory_frame": 10
+      },
+      {
+        "frame_id": 296,
+        "trajectory": "traj_019",
+        "trajectory_frame": 11
+      },
+      {
+        "frame_id": 297,
+        "trajectory": "traj_019",
+        "trajectory_frame": 12
+      },
+      {
+        "frame_id": 298,
+        "trajectory": "traj_019",
+        "trajectory_frame": 13
+      },
+      {
+        "frame_id": 299,
+        "trajectory": "traj_019",
+        "trajectory_frame": 14
+      }
+    ]
+  },
+  "train_pose_array_sha256": "9098d72813e8ff23d1250b31ae84b412f1ece1f89b20dbbe84c80f36b1ae07f4",
+  "motion_scales_m_rad": [
+    0.10254544023179958,
+    0.10254544023179958,
+    0.10254544023179958,
+    0.05595088899668307,
+    0.05595088899668307,
+    0.05595088899668307
+  ],
+  "step5b_nominal_scales": [
+    0.05,
+    0.05,
+    0.05,
+    0.08726646259971647,
+    0.08726646259971647,
+    0.08726646259971647
+  ],
+  "scale_rule": "median train observed physical translation or rotation norm / sqrt(3), replicated on each block",
+  "train_edge_count": 508,
+  "perturbations": [
+    {
+      "id": "small/rho_x+",
+      "size": "small",
+      "family": "single_translation",
+      "first": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/rho_x-",
+      "size": "small",
+      "family": "single_translation",
+      "first": [
+        -0.25,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/rho_y+",
+      "size": "small",
+      "family": "single_translation",
+      "first": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/rho_y-",
+      "size": "small",
+      "family": "single_translation",
+      "first": [
+        -0.0,
+        -0.25,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/rho_z+",
+      "size": "small",
+      "family": "single_translation",
+      "first": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/rho_z-",
+      "size": "small",
+      "family": "single_translation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/phi_x+",
+      "size": "small",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/phi_x-",
+      "size": "small",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/phi_y+",
+      "size": "small",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/phi_y-",
+      "size": "small",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/phi_z+",
+      "size": "small",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "second": null
+    },
+    {
+      "id": "small/phi_z-",
+      "size": "small",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.25
+      ],
+      "second": null
+    },
+    {
+      "id": "small/translate_rotate+",
+      "size": "small",
+      "family": "translation_rotation",
+      "first": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/two_rotation+",
+      "size": "small",
+      "family": "two_rotation_axes",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/three_rotation+",
+      "size": "small",
+      "family": "three_rotation_axes",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        -0.125,
+        0.25
+      ],
+      "second": null
+    },
+    {
+      "id": "small/all+",
+      "size": "small",
+      "family": "translation_three_rotation",
+      "first": [
+        0.25,
+        -0.125,
+        0.175,
+        0.25,
+        -0.125,
+        0.25
+      ],
+      "second": null
+    },
+    {
+      "id": "small/ordered+",
+      "size": "small",
+      "family": "sequential",
+      "first": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "second": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "small/translate_rotate-",
+      "size": "small",
+      "family": "translation_rotation",
+      "first": [
+        -0.25,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/two_rotation-",
+      "size": "small",
+      "family": "two_rotation_axes",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.25,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "small/three_rotation-",
+      "size": "small",
+      "family": "three_rotation_axes",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.25,
+        0.125,
+        -0.25
+      ],
+      "second": null
+    },
+    {
+      "id": "small/all-",
+      "size": "small",
+      "family": "translation_three_rotation",
+      "first": [
+        -0.25,
+        0.125,
+        -0.175,
+        -0.25,
+        0.125,
+        -0.25
+      ],
+      "second": null
+    },
+    {
+      "id": "small/ordered-",
+      "size": "small",
+      "family": "sequential",
+      "first": [
+        -0.25,
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.0,
+        -0.0
+      ],
+      "second": [
+        -0.0,
+        -0.0,
+        -0.25,
+        -0.0,
+        -0.25,
+        -0.0
+      ]
+    },
+    {
+      "id": "nominal/rho_x+",
+      "size": "nominal",
+      "family": "single_translation",
+      "first": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/rho_x-",
+      "size": "nominal",
+      "family": "single_translation",
+      "first": [
+        -1.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/rho_y+",
+      "size": "nominal",
+      "family": "single_translation",
+      "first": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/rho_y-",
+      "size": "nominal",
+      "family": "single_translation",
+      "first": [
+        -0.0,
+        -1.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/rho_z+",
+      "size": "nominal",
+      "family": "single_translation",
+      "first": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/rho_z-",
+      "size": "nominal",
+      "family": "single_translation",
+      "first": [
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/phi_x+",
+      "size": "nominal",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/phi_x-",
+      "size": "nominal",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/phi_y+",
+      "size": "nominal",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/phi_y-",
+      "size": "nominal",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/phi_z+",
+      "size": "nominal",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/phi_z-",
+      "size": "nominal",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/translate_rotate+",
+      "size": "nominal",
+      "family": "translation_rotation",
+      "first": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/two_rotation+",
+      "size": "nominal",
+      "family": "two_rotation_axes",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/three_rotation+",
+      "size": "nominal",
+      "family": "three_rotation_axes",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -0.5,
+        1.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/all+",
+      "size": "nominal",
+      "family": "translation_three_rotation",
+      "first": [
+        1.0,
+        -0.5,
+        0.7,
+        1.0,
+        -0.5,
+        1.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/ordered+",
+      "size": "nominal",
+      "family": "sequential",
+      "first": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "second": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "nominal/translate_rotate-",
+      "size": "nominal",
+      "family": "translation_rotation",
+      "first": [
+        -1.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/two_rotation-",
+      "size": "nominal",
+      "family": "two_rotation_axes",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0,
+        -1.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/three_rotation-",
+      "size": "nominal",
+      "family": "three_rotation_axes",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0,
+        0.5,
+        -1.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/all-",
+      "size": "nominal",
+      "family": "translation_three_rotation",
+      "first": [
+        -1.0,
+        0.5,
+        -0.7,
+        -1.0,
+        0.5,
+        -1.0
+      ],
+      "second": null
+    },
+    {
+      "id": "nominal/ordered-",
+      "size": "nominal",
+      "family": "sequential",
+      "first": [
+        -1.0,
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "second": [
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0,
+        -1.0,
+        -0.0
+      ]
+    },
+    {
+      "id": "large/rho_x+",
+      "size": "large",
+      "family": "single_translation",
+      "first": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/rho_x-",
+      "size": "large",
+      "family": "single_translation",
+      "first": [
+        -2.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/rho_y+",
+      "size": "large",
+      "family": "single_translation",
+      "first": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/rho_y-",
+      "size": "large",
+      "family": "single_translation",
+      "first": [
+        -0.0,
+        -2.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/rho_z+",
+      "size": "large",
+      "family": "single_translation",
+      "first": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/rho_z-",
+      "size": "large",
+      "family": "single_translation",
+      "first": [
+        -0.0,
+        -0.0,
+        -2.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/phi_x+",
+      "size": "large",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/phi_x-",
+      "size": "large",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -2.0,
+        -0.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/phi_y+",
+      "size": "large",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/phi_y-",
+      "size": "large",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -2.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/phi_z+",
+      "size": "large",
+      "family": "single_rotation",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/phi_z-",
+      "size": "large",
+      "family": "single_rotation",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -2.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/translate_rotate+",
+      "size": "large",
+      "family": "translation_rotation",
+      "first": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/two_rotation+",
+      "size": "large",
+      "family": "two_rotation_axes",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/three_rotation+",
+      "size": "large",
+      "family": "three_rotation_axes",
+      "first": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        -1.0,
+        2.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/all+",
+      "size": "large",
+      "family": "translation_three_rotation",
+      "first": [
+        2.0,
+        -1.0,
+        1.4,
+        2.0,
+        -1.0,
+        2.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/ordered+",
+      "size": "large",
+      "family": "sequential",
+      "first": [
+        2.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "second": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "id": "large/translate_rotate-",
+      "size": "large",
+      "family": "translation_rotation",
+      "first": [
+        -2.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -2.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/two_rotation-",
+      "size": "large",
+      "family": "two_rotation_axes",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -2.0,
+        -2.0,
+        -0.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/three_rotation-",
+      "size": "large",
+      "family": "three_rotation_axes",
+      "first": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -2.0,
+        1.0,
+        -2.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/all-",
+      "size": "large",
+      "family": "translation_three_rotation",
+      "first": [
+        -2.0,
+        1.0,
+        -1.4,
+        -2.0,
+        1.0,
+        -2.0
+      ],
+      "second": null
+    },
+    {
+      "id": "large/ordered-",
+      "size": "large",
+      "family": "sequential",
+      "first": [
+        -2.0,
+        -0.0,
+        -0.0,
+        -2.0,
+        -0.0,
+        -0.0
+      ],
+      "second": [
+        -0.0,
+        -0.0,
+        -2.0,
+        -0.0,
+        -2.0,
+        -0.0
+      ]
+    }
+  ],
+  "fd_multipliers": [
+    0.001,
+    0.0001,
+    1e-05
+  ],
+  "axes": [
+    "rho_x",
+    "rho_y",
+    "rho_z",
+    "phi_x",
+    "phi_y",
+    "phi_z"
+  ]
+}

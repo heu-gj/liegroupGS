@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "required": [
+    "preflight_report.md",
+    "implementation_audit.md",
+    "probe_manifest.json",
+    "finite_difference_check.csv",
+    "local_jacobian_statistics.csv",
+    "local_metric_per_pose.csv",
+    "local_metric_per_trajectory.csv",
+    "metric_spectrum_comparison.csv",
+    "translation_rotation_coupling.csv",
+    "latent_whitening_audit.json",
+    "lie_generator_audit.json",
+    "equivariance_probe_comparison.csv",
+    "ordinary_latent_generator_fit.json",
+    "cross_seed_stability.csv",
+    "cross_trajectory_stability.csv",
+    "decision.json",
+    "diagnosis.md"
+  ],
+  "protected_sha256_count": 800,
+  "metadata_count": 43033,
+  "historical_metadata_changes": [],
+  "historical_hash_changes": [],
+  "edge_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "train_val_pose_sha256": {
+    "train": "9098d72813e8ff23d1250b31ae84b412f1ece1f89b20dbbe84c80f36b1ae07f4",
+    "val": "722462f09459a2f04cfbd9a677e3d12589ac3c79950b0053b50cf8ca5b977952"
+  },
+  "test_records_parsed": 0,
+  "test_images_opened": 0,
+  "optimizer_updates": 0,
+  "cpu_threads": 2,
+  "wall_seconds": 12.447189416736364,
+  "cpu_seconds": 17.625047086000002,
+  "result_hashes": {
+    "protection_before.json": "5284f2b378a914e9d3a1ab921c9c8c4b622a0153c026d4505d5c1b4f98577b65",
+    "probe_manifest.json": "beab0d7f998a442714e8c12637efa39abd1fa174d842fbd7a2b12ed8a6e883ed",
+    "protocol_lock.json": "87ebf45a56ed4edc1023fdcedc0804318d91215fb0acc68417955aab4388ddea",
+    "protocol_lock.sha256": "8eb90b3c531fa78588cc2fc1991ef5af08d77f926283f209a2f2712d7480aaad",
+    "preflight_report.md": "78312d385ddf2db0a833bb6d8b5b9228ac44f066e34884ceeabf8fdfe800c82c",
+    "implementation_audit.md": "14bdb9b14af7065913bae6375494881043730a0312adb9c90f8e8cbd6df864fd",
+    "protocol_lock_initial.json": "830483d01194fa67be8864a73750719877589aaa4777607b3f615c962eaaf520",
+    "execution_recovery.json": "1846247705c6e52ebdd09f7a8c9e3e25e5d1f31b3bb78daf23afb61ba092cb55",
+    "finite_difference_check.csv": "c11f69ccbe8f819bf6a0927052bf4b9a4a8725b818f9544cc71520e9d46c781b",
+    "local_jacobian_statistics.csv": "cc64dfb4f97ebbcb222afc31908965181a63ed50afce71a5397a446fe62e207c",
+    "local_metric_per_pose.csv": "9fc4b3899f09e5aa9086a11cffd9e27b04dca7f062a8a32b264abef8582b0cda",
+    "local_metric_per_trajectory.csv": "363720bd43473ff0851ff2d9d9b84d2210919274cff418592712052b5e0fd55c",
+    "metric_spectrum_comparison.csv": "18cd33132cb2aad2bf7d19796752c34d5a08d354d92d0afb6f1de7e1f7a5e452",
+    "translation_rotation_coupling.csv": "c1bdbabd9389e7e593a17e2923da05dc716a5aded0182122d27efaef844123b5",
+    "cross_seed_stability.csv": "f817db0b68375dfb327e96323f201c86e21fcb0534e4de4aab39197fb90a7c3e",
+    "cross_trajectory_stability.csv": "8d76204b84e554e933538af7099706198ca8b0ef016ebdf9da3314a2cd1f7517",
+    "paired_metric_contrasts.csv": "ac63ef97f70f1f0eb2aaa409952d90499f79a6897f0066fceb42cd92c7425f75",
+    "equivariance_probe_comparison.csv": "a6270fe0d478463ddabe8ccdc8237bf36358c47066e77375f6e9ac1bb98eb6f3",
+    "equivariance_per_pose_probe.csv": "46a6f3d56454b5426e4b79c59181ff3fbfd018fdfa56dbb8605d05965f5dce47",
+    "latent_whitening_audit.json": "29f88a7fca234ee14ec99a57bb96714cb1cd515f5f2c677e2cb3fc5ed8a158f1",
+    "lie_generator_audit.json": "635db3948a570dc7dc657d098898d563ef104ce18bc16adcd79bd171d0231b70",
+    "ordinary_latent_generator_fit.json": "d51d486adce67822a86451ac055c9a4a7393b9c548597f2abf8de092eb6c6ccc",
+    "decision.json": "0a59013c6793c594290ff1a83eb2d7bf8a464d827ab244d389b3b531a9f421f8",
+    "diagnosis.md": "19ac777a8b00c1112eda74d11813f00532d80eae4661ffb53fc05f9b3d459633"
+  },
+  "figure_sha256": {
+    "metric_spectrum.png": "89825e2cf37e6b79c59902fd996aebf224ad42187aa3e9b6c71b7f6a05d5cca5",
+    "translation_rotation_coupling.png": "fd251ba472454443c0a693165b965f46e4249eab3e9112e6f4837f7b347300bc",
+    "pose_dependence.png": "48228904a913a9abd7d978046ed48cbfc25e4001d1fbe8fcd240bf27856d5886",
+    "cross_seed_geometry.png": "dbdc131435af46f0050b1fc13814ee48c48c2f61105b4a9eb70c6f86b1b0ab89",
+    "train_validation_shift.png": "8d69319fee363c507f47d5ec5823d7104d400a6bd1e2f7ad2d4392284aa3bf07",
+    "orbit_error_distribution.png": "af9013ab42f8519d05bfb50ebe9e7364b00c9070bd0b845ef5c752f98efc5b36"
+  },
+  "raw_counts": {
+    "local_jacobian_statistics.csv": 1785,
+    "local_metric_per_pose.csv": 1785,
+    "finite_difference_check.csv": 5355,
+    "equivariance_per_pose_probe.csv": 100980
+  },
+  "locally_retained_files": [
+    "protection_before.json",
+    "equivariance_per_pose_probe.csv",
+    "local_metric_per_pose.csv",
+    "local_jacobian_statistics.csv"
+  ]
+}

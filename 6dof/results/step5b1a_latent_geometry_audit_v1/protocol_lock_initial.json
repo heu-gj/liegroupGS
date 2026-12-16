@@ -1,0 +1,160 @@
+{
+  "rules": {
+    "whitening_ridge_relative": 0.0001,
+    "whitening_sensitivity": [
+      1e-05,
+      0.001
+    ],
+    "fit_ridge_relative": 0.0001,
+    "fd_relative_max": 1e-05,
+    "rank_relative_threshold": 1e-07,
+    "group_max": 1e-08,
+    "distinct_relative_floor": 0.05,
+    "numerical_margin": 10,
+    "contrast_train_val_cos_min": 0.8,
+    "p1_cross_seed_dispersion_relative_max": 0.1,
+    "minimum_orbit_advantage": 0.1,
+    "orbit_relative_cap": 0.35
+  },
+  "manifest_sha256": "beab0d7f998a442714e8c12637efa39abd1fa174d842fbd7a2b12ed8a6e883ed",
+  "edge_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "git": {
+    "head": "78acf170ecf9b91920822c390b2cd04cf0615d1c",
+    "branch": "main",
+    "worktree": "?? 6dof/scripts/step5b1a_latent_geometry_audit_v1/",
+    "remote_main": "78acf170ecf9b91920822c390b2cd04cf0615d1c"
+  },
+  "teacher_assets": {
+    "101_P1": {
+      "path": "outputs/se3_deeplie_pretrain_v1/seed101/C/best.pt",
+      "sha256": "a5175af5768dbe6db85ee143843dcacd88f7dff70f2b34ceda1c35efb6894429",
+      "step": 5000,
+      "schedule": "4451cf72a2a9054c805b4ac85103e197b27272995f7afb6f53040942eec98ef8",
+      "initializer": "90936b8b5edd5e4a120238cffda458c161dea7e13ed2b9e51ee28e28eeb6236e",
+      "train_data": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+      "normalizer_center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_scale": 1.126619815826416,
+      "parameters": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      }
+    },
+    "101_P2": {
+      "path": "outputs/se3_deeplie_pretrain_v1/seed101/B/best.pt",
+      "sha256": "f823eed0f6151731b2ce020ebbabb5544e57d2a901118f8003cf5912adc793c5",
+      "step": 5000,
+      "schedule": "4451cf72a2a9054c805b4ac85103e197b27272995f7afb6f53040942eec98ef8",
+      "initializer": "90936b8b5edd5e4a120238cffda458c161dea7e13ed2b9e51ee28e28eeb6236e",
+      "train_data": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+      "normalizer_center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_scale": 1.126619815826416,
+      "parameters": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      }
+    },
+    "202_P1": {
+      "path": "outputs/se3_deeplie_pretrain_v1/seed202/C/best.pt",
+      "sha256": "0f6017cda1e4e6895247319d22bf36a2a2695485de77520b788970ca5fa42ff0",
+      "step": 5000,
+      "schedule": "1f22061bf058c095f556fb535a23fbc5da65a96df3491649d272ab9d5710e36d",
+      "initializer": "547c79cc7d18bad381eeaa2ff213ad87b3deb75eb20c56a3929262497eeb696d",
+      "train_data": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+      "normalizer_center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_scale": 1.126619815826416,
+      "parameters": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      }
+    },
+    "202_P2": {
+      "path": "outputs/se3_deeplie_pretrain_v1/seed202/B/best.pt",
+      "sha256": "e2b445d0d8f109d168270f1878d7a4ba20b9fc78b429c7d5d1745313d4d289b7",
+      "step": 5000,
+      "schedule": "1f22061bf058c095f556fb535a23fbc5da65a96df3491649d272ab9d5710e36d",
+      "initializer": "547c79cc7d18bad381eeaa2ff213ad87b3deb75eb20c56a3929262497eeb696d",
+      "train_data": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+      "normalizer_center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_scale": 1.126619815826416,
+      "parameters": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      }
+    },
+    "303_P1": {
+      "path": "outputs/se3_deeplie_pretrain_v1/seed303/C/best.pt",
+      "sha256": "396bb4aaf423823856eb6f2c951aefd765725ca865e58e0e3db48625f6816a9f",
+      "step": 5000,
+      "schedule": "be6f77d0f8b4e39cc37b41ab1bfe960ee422273d8ac5ca31ac2ddab28c9e400a",
+      "initializer": "7b5067cf57092d10cbcf7e77c820449dec0fda27339a64a5f832e30a99e90ed1",
+      "train_data": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+      "normalizer_center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_scale": 1.126619815826416,
+      "parameters": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      }
+    },
+    "303_P2": {
+      "path": "outputs/se3_deeplie_pretrain_v1/seed303/B/best.pt",
+      "sha256": "4d3648e5c530d0356ff656cff10663fd67f2100e9858055b2b275096418be64d",
+      "step": 4750,
+      "schedule": "be6f77d0f8b4e39cc37b41ab1bfe960ee422273d8ac5ca31ac2ddab28c9e400a",
+      "initializer": "7b5067cf57092d10cbcf7e77c820449dec0fda27339a64a5f832e30a99e90ed1",
+      "train_data": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb",
+      "normalizer_center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_scale": 1.126619815826416,
+      "parameters": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      }
+    }
+  },
+  "source_sha256": "0e41a17a2e600b4c6d7ed87b839a8a1a8fb3de5cf38647ac375fa3789fa251cf",
+  "commands": [
+    "CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python 6dof/scripts/step5b1a_latent_geometry_audit_v1/audit.py prepare",
+    "CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python 6dof/scripts/step5b1a_latent_geometry_audit_v1/audit.py run"
+  ],
+  "decision": {
+    "C": "Numerics, separated metrics for every paired seed/val trajectory beyond 5% and 10x FD noise; all train-to-val paired contrast cosines >=0.8; P1 val cross-seed mean-metric distances <=0.10; all validation seed/trajectory/size bins normalized whitened orbit error <=0.35 and >=10% lower than P2 fitted orbit error",
+    "B": "All paired train and val contrasts resolved, but at least one C stability or orbit gate fails",
+    "A": "No val trajectory/seed contrast resolved and no consistent orbit advantage",
+    "D": "Asset/numerical failure or inconclusive intermediate pattern"
+  }
+}
