@@ -1,0 +1,18 @@
+{
+  "status": "blocked_at_preflight",
+  "research_outcome_A_B_C_D": null,
+  "passed": false,
+  "supervision_ready": true,
+  "checkpoint_integrity_passed": true,
+  "direct_relative_encoder_valid": false,
+  "historical_chart_coordinate_valid": true,
+  "historical_chart_training_distribution_matched": false,
+  "existing_pose_graph_variable_weights_supported": false,
+  "stop_reasons": [
+    "frozen physical solver ignores edge_weight",
+    "historical fixed chart is a shifted encoder input distribution"
+  ],
+  "heads_trained": 0,
+  "new_validation_graph_solves": 0,
+  "five_percent_two_percent_gate_evaluated": false
+}

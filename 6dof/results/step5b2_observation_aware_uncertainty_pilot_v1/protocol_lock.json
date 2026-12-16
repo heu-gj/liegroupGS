@@ -1,0 +1,68 @@
+{
+  "status": "blocked_at_preflight",
+  "baseline_step5a_commit": "05b415a52e57a00b3614f2c81950e5d99f8d2899",
+  "repository_commit": "7fdc94fae3499aa34a29fa0ca9c5d70d1312c7da",
+  "edge_manifest_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "edge_counts": {
+    "train": 508,
+    "val": 111
+  },
+  "historical_assets_manifest_sha256": "b45616110a5a4975269b780b69473f4904050e03bed45c1724b7b51d46aed8d3",
+  "head_comparisons": {
+    "P0": "frozen physical",
+    "M1": "quality",
+    "M2": "quality + 2B-B",
+    "M3": "quality + 2B-C"
+  },
+  "planned_head": "Linear(32), SiLU, Linear(1); positive scalar variance, no encoder updates",
+  "quality_fields": [
+    "keypoints_i",
+    "keypoints_j",
+    "descriptor_matches",
+    "valid_depth_matches",
+    "pnp_inliers",
+    "inlier_ratio",
+    "reprojection_rmse_px",
+    "inlier_hull_fraction_i",
+    "inlier_hull_fraction_j"
+  ],
+  "forbidden_features": [
+    "GT",
+    "frame_id",
+    "edge_id",
+    "trajectory_id",
+    "GT error"
+  ],
+  "train_target": "Log(inverse(Zgt) @ Zobs) / D, Zgt=inverse(Ti) @ Tj, [rho,phi]",
+  "D": [
+    0.05,
+    0.05,
+    0.05,
+    0.08726646259971647,
+    0.08726646259971647,
+    0.08726646259971647
+  ],
+  "NLL": "0.5 * (energy / sigma2 + 6 * log(sigma2))",
+  "training_plan_reference_only": "14 train trajectories for grouped internal selection of regularization and stopping, then refit on all 508 train edges. No split or hyperparameter selected.",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "external_validation_use": "planned final evaluation only; not run",
+  "decision_thresholds": {
+    "ate_improvement_min": 0.05,
+    "other_ate_max_degradation": 0.02,
+    "comparisons": [
+      "M3 vs P0",
+      "M3 vs M1",
+      "M3 vs M2"
+    ],
+    "reproducibility": "across trajectories and seeds",
+    "evaluated": false
+  },
+  "preflight_required": "supervision, matched checkpoint, valid and compatible feature mapping, and weighted physical graph interface",
+  "failure_action": "stop before training, do not reinterpret as outcome A/B/C/D",
+  "reproduce": "CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python 6dof/scripts/step5b2_observation_aware_uncertainty_pilot_v1/preflight.py",
+  "execution_note": "Requires original input assets, preflight base HEAD, and a fresh output directory."
+}

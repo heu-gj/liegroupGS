@@ -1,0 +1,31 @@
+{
+  "passed": false,
+  "synthetic_only": true,
+  "weights_a": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "weights_b": [
+    0.01,
+    0.01,
+    100.0
+  ],
+  "source_step5a": "6dof/scripts/rgbd_se3_pose_graph_pilot_v1/evaluate.py:38",
+  "source_step5b": "6dof/scripts/step5b_deep_lie_pose_graph_v1/pilot.py:204",
+  "step5a_pose_max_abs_delta": 0.0,
+  "step5a_costs": [
+    0.23999999999999988,
+    0.23999999999999988
+  ],
+  "step5b_pose_max_abs_delta": 0.0,
+  "step5b_costs": [
+    0.24,
+    0.24
+  ],
+  "physical_residual": "Log(inv(Z_obs) inv(Xi) Xj) / D, componentwise Huber 1",
+  "edge_weight_semantics": "metadata only. Step5A does not consume it. Step5B production input loader requires edge_weight==1; its solver does not consume per-edge weights.",
+  "learned_variance_graph_conversion": "unavailable in existing interface",
+  "multiply_scope": "neither whole residual nor any component",
+  "future_option": "Explicitly register edge precision 1/sigma2 and its placement relative to the robust loss. Multiplying Huber cost outside and whitening by 1/sigma inside the Huber threshold are different objectives. Unit weights must reproduce P0."
+}

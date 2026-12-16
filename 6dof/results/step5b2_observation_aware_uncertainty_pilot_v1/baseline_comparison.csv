@@ -1,0 +1,5 @@
+method,status,translation_ATE_RMSE_m,rotation_ATE_RMSE_deg,RPE_translation_RMSE_m,RPE_rotation_RMSE_deg
+P0,historical_reference,0.06917896877407446,1.7424141421992616,0.030492092760856838,0.8553598061003355
+M1,not_run_preflight_blocked,,,,
+M2,not_run_preflight_blocked,,,,
+M3,not_run_preflight_blocked,,,,

@@ -1,0 +1,24 @@
+{
+  "audit_delivery_passed": true,
+  "experiment_preflight_passed": false,
+  "metadata_paths_verified": 43094,
+  "protected_sha256_count": 864,
+  "metadata_changes": [],
+  "historical_sha256_changes": [],
+  "old_edge_manifest_unmodified": true,
+  "test_pose_records_decoded": 0,
+  "test_data_files_opened": 0,
+  "val_gt_records_decoded": 0,
+  "heads_trained": 0,
+  "optimizer_parameter_updates": 0,
+  "synthetic_graph_calls": 4,
+  "replica_graph_calls": 0,
+  "cpu_threads": 2,
+  "wall_seconds": 6.087481788825244,
+  "omitted_unavailable": [
+    "calibration plot",
+    "four-arm localization plot"
+  ],
+  "baseline_commit": "7fdc94fae3499aa34a29fa0ca9c5d70d1312c7da",
+  "source_sha256": "c81953e936b30c0259e097d8fce01bbeafc18324d47a539a8b903c39edbe8233"
+}

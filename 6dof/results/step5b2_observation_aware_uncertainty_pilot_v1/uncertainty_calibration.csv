@@ -1,0 +1,10 @@
+method,seed,status,spearman,nll,mean_pred_variance,mean_target_variance
+M1,101,not_run_preflight_blocked,,,,
+M1,202,not_run_preflight_blocked,,,,
+M1,303,not_run_preflight_blocked,,,,
+M2,101,not_run_preflight_blocked,,,,
+M2,202,not_run_preflight_blocked,,,,
+M2,303,not_run_preflight_blocked,,,,
+M3,101,not_run_preflight_blocked,,,,
+M3,202,not_run_preflight_blocked,,,,
+M3,303,not_run_preflight_blocked,,,,

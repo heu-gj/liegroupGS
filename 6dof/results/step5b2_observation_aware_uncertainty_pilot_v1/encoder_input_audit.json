@@ -1,0 +1,281 @@
+{
+  "teachers": {
+    "101_P1": {
+      "checkpoint": "outputs/se3_deeplie_pretrain_v1/seed101/C/best.pt",
+      "sha256": "a5175af5768dbe6db85ee143843dcacd88f7dff70f2b34ceda1c35efb6894429",
+      "kind": "C",
+      "step": 5000,
+      "normalizer_center_m": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_isotropic_scale_m": 1.126619815826416,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "training_scene_config": {
+        "office_0": "data/processed/replica_office0_6dof_v2",
+        "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+      },
+      "initialization_digest": "90936b8b5edd5e4a120238cffda458c161dea7e13ed2b9e51ee28e28eeb6236e",
+      "schedule_sha256": "4451cf72a2a9054c805b4ac85103e197b27272995f7afb6f53040942eec98ef8"
+    },
+    "101_P2": {
+      "checkpoint": "outputs/se3_deeplie_pretrain_v1/seed101/B/best.pt",
+      "sha256": "f823eed0f6151731b2ce020ebbabb5544e57d2a901118f8003cf5912adc793c5",
+      "kind": "B",
+      "step": 5000,
+      "normalizer_center_m": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_isotropic_scale_m": 1.126619815826416,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "training_scene_config": {
+        "office_0": "data/processed/replica_office0_6dof_v2",
+        "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+      },
+      "initialization_digest": "90936b8b5edd5e4a120238cffda458c161dea7e13ed2b9e51ee28e28eeb6236e",
+      "schedule_sha256": "4451cf72a2a9054c805b4ac85103e197b27272995f7afb6f53040942eec98ef8"
+    },
+    "202_P1": {
+      "checkpoint": "outputs/se3_deeplie_pretrain_v1/seed202/C/best.pt",
+      "sha256": "0f6017cda1e4e6895247319d22bf36a2a2695485de77520b788970ca5fa42ff0",
+      "kind": "C",
+      "step": 5000,
+      "normalizer_center_m": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_isotropic_scale_m": 1.126619815826416,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "training_scene_config": {
+        "office_0": "data/processed/replica_office0_6dof_v2",
+        "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+      },
+      "initialization_digest": "547c79cc7d18bad381eeaa2ff213ad87b3deb75eb20c56a3929262497eeb696d",
+      "schedule_sha256": "1f22061bf058c095f556fb535a23fbc5da65a96df3491649d272ab9d5710e36d"
+    },
+    "202_P2": {
+      "checkpoint": "outputs/se3_deeplie_pretrain_v1/seed202/B/best.pt",
+      "sha256": "e2b445d0d8f109d168270f1878d7a4ba20b9fc78b429c7d5d1745313d4d289b7",
+      "kind": "B",
+      "step": 5000,
+      "normalizer_center_m": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_isotropic_scale_m": 1.126619815826416,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "training_scene_config": {
+        "office_0": "data/processed/replica_office0_6dof_v2",
+        "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+      },
+      "initialization_digest": "547c79cc7d18bad381eeaa2ff213ad87b3deb75eb20c56a3929262497eeb696d",
+      "schedule_sha256": "1f22061bf058c095f556fb535a23fbc5da65a96df3491649d272ab9d5710e36d"
+    },
+    "303_P1": {
+      "checkpoint": "outputs/se3_deeplie_pretrain_v1/seed303/C/best.pt",
+      "sha256": "396bb4aaf423823856eb6f2c951aefd765725ca865e58e0e3db48625f6816a9f",
+      "kind": "C",
+      "step": 5000,
+      "normalizer_center_m": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_isotropic_scale_m": 1.126619815826416,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "training_scene_config": {
+        "office_0": "data/processed/replica_office0_6dof_v2",
+        "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+      },
+      "initialization_digest": "7b5067cf57092d10cbcf7e77c820449dec0fda27339a64a5f832e30a99e90ed1",
+      "schedule_sha256": "be6f77d0f8b4e39cc37b41ab1bfe960ee422273d8ac5ca31ac2ddab28c9e400a"
+    },
+    "303_P2": {
+      "checkpoint": "outputs/se3_deeplie_pretrain_v1/seed303/B/best.pt",
+      "sha256": "4d3648e5c530d0356ff656cff10663fd67f2100e9858055b2b275096418be64d",
+      "kind": "B",
+      "step": 4750,
+      "normalizer_center_m": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "normalizer_isotropic_scale_m": 1.126619815826416,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "training_scene_config": {
+        "office_0": "data/processed/replica_office0_6dof_v2",
+        "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+      },
+      "initialization_digest": "7b5067cf57092d10cbcf7e77c820449dec0fda27339a64a5f832e30a99e90ed1",
+      "schedule_sha256": "be6f77d0f8b4e39cc37b41ab1bfe960ee422273d8ac5ca31ac2ddab28c9e400a"
+    }
+  },
+  "chart_responses": {
+    "101_P1": {
+      "count": 508,
+      "normalized_chart_response_from_anchor": {
+        "min": 0.04125429046362411,
+        "median": 0.20297709280300652,
+        "p90": 0.4789318549702255,
+        "max": 0.8659393500551978,
+        "rms": 0.28293950588080546
+      },
+      "historical_step5b_train_axis_response_scale": 0.09221776407976627
+    },
+    "101_P2": {
+      "count": 508,
+      "normalized_chart_response_from_anchor": {
+        "min": 0.04079229828497291,
+        "median": 0.2012563976288219,
+        "p90": 0.47855707559159427,
+        "max": 0.8694890147515655,
+        "rms": 0.28559136656677
+      },
+      "historical_step5b_train_axis_response_scale": 0.09168117071700911
+    },
+    "202_P1": {
+      "count": 508,
+      "normalized_chart_response_from_anchor": {
+        "min": 0.04113129754741373,
+        "median": 0.20336013480283716,
+        "p90": 0.4758253739622977,
+        "max": 0.8698847394062966,
+        "rms": 0.2836967862292858
+      },
+      "historical_step5b_train_axis_response_scale": 0.09269577057216581
+    },
+    "202_P2": {
+      "count": 508,
+      "normalized_chart_response_from_anchor": {
+        "min": 0.04090523642313324,
+        "median": 0.2028316566959722,
+        "p90": 0.475804122646373,
+        "max": 0.8713224508681227,
+        "rms": 0.2856362610532916
+      },
+      "historical_step5b_train_axis_response_scale": 0.09298068156902238
+    },
+    "303_P1": {
+      "count": 508,
+      "normalized_chart_response_from_anchor": {
+        "min": 0.04170293507657279,
+        "median": 0.20431742188241953,
+        "p90": 0.48222507628473127,
+        "max": 0.8746891393709676,
+        "rms": 0.28404830029788647
+      },
+      "historical_step5b_train_axis_response_scale": 0.09227786547755136
+    },
+    "303_P2": {
+      "count": 508,
+      "normalized_chart_response_from_anchor": {
+        "min": 0.04071041024152309,
+        "median": 0.20199894125001622,
+        "p90": 0.4713656863570771,
+        "max": 0.8716761174410977,
+        "rms": 0.28591886907336006
+      },
+      "historical_step5b_train_axis_response_scale": 0.09317755433565392
+    }
+  },
+  "train_edges": 508,
+  "input_layout": "absolute T_c2w. [(t-center)/scale, row-major R flattened]",
+  "expected_historical_real_train_normalized_translation_centroid": [
+    0,
+    0,
+    0
+  ],
+  "expected_historical_real_train_normalized_translation_rms": 1.0,
+  "raw_relative_translation_under_absolute_normalizer": {
+    "min": 0.7984127383972458,
+    "median": 0.9696763233413359,
+    "p90": 1.108998665554891,
+    "max": 1.5058962421962856,
+    "rms": 0.9861097935725096
+  },
+  "existing_chart_translation_under_absolute_normalizer": {
+    "min": 0.03418015301607644,
+    "median": 0.15765204026320828,
+    "p90": 0.433159693895377,
+    "max": 0.6965862218748367,
+    "rms": 0.2368007814826588
+  },
+  "observed_local_rotation_deg": {
+    "min": 0.8321272605040015,
+    "median": 5.552521529113543,
+    "p90": 9.85513298192001,
+    "max": 21.439953631288965,
+    "rms": 6.45206683646838
+  },
+  "frozen_chart_A": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.9520667791366577
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.481587290763855
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      -0.027165628969669342
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "raw_relative_allowed": false,
+  "chart_geometric_convention_verified": true,
+  "chart_input_distribution_matched": false,
+  "chart_reason": "Single canonical A, near-AZ translations and orientation around a single anchor are not the broad absolute-pose training distribution. Distances measured on frozen train RGB-D only. No validated alternative mapping selected."
+}

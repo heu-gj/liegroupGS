@@ -1,0 +1,37 @@
+{
+  "decision": {
+    "status": "blocked_at_preflight",
+    "research_outcome_A_B_C_D": null,
+    "passed": false,
+    "supervision_ready": true,
+    "checkpoint_integrity_passed": true,
+    "direct_relative_encoder_valid": false,
+    "historical_chart_coordinate_valid": true,
+    "historical_chart_training_distribution_matched": false,
+    "existing_pose_graph_variable_weights_supported": false,
+    "stop_reasons": [
+      "frozen physical solver ignores edge_weight",
+      "historical fixed chart is a shifted encoder input distribution"
+    ],
+    "heads_trained": 0,
+    "new_validation_graph_solves": 0,
+    "five_percent_two_percent_gate_evaluated": false
+  },
+  "train_labels": 508,
+  "train_trajectories": 14,
+  "val_edges": 111,
+  "val_trajectories": 3,
+  "historical_P0_only_macro": {
+    "translation_ATE_RMSE_m": 0.06917896877407446,
+    "rotation_ATE_RMSE_deg": 1.7424141421992616,
+    "RPE_translation_RMSE_m": 0.030492092760856838,
+    "RPE_rotation_RMSE_deg": 0.8553598061003355
+  },
+  "blocked_groups": [
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "no_new_validation_metrics": true,
+  "figures_generated": 0
+}
