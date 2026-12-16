@@ -1,0 +1,9 @@
+{
+  "reason": "Original scorer expected severe_ate_degradation_fraction. Alias to the original locked severe_ate_degradation field.",
+  "threshold_unchanged": true,
+  "pose_optimization_repeated": false,
+  "protocol_sha256": "4ed7e0e1759d57c4abe88013768175439fe87d8a42d3e61e9bd7221d27e98774",
+  "original_scorer_sha256": "14019c8edf0a5cc230509a0b6f14d055204771ff45abc6aefba210c63ee3edd0",
+  "scoring_entrypoint_sha256": "db47f31935dc8b0adbea3cca0a531d641eeddcbf64aa5b3a5bdf2fdbde5e0174",
+  "optimization_lock_sha256": "b5c7d7c606781e06a2e6561aa74b214dde128da9bd0913f93ddbdb791ec46fb4"
+}

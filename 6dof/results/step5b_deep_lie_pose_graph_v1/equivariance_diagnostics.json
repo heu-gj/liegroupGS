@@ -1,0 +1,422 @@
+{
+  "101/P1": {
+    "train": {
+      "0": {
+        "count": 508,
+        "gt_endpoint_action_relative": 0.03969870810054341,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0028207666758716795,
+        "rgbd_chart_action_relative": 0.043964175186152886,
+        "rgbd_chart_closure_in_train_scale": 0.1348894340234452,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 188,
+        "gt_endpoint_action_relative": 0.03964096170690249,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0013711921727319009,
+        "rgbd_chart_action_relative": 0.04336586395113423,
+        "rgbd_chart_closure_in_train_scale": 0.06528109588407066,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 172,
+        "gt_endpoint_action_relative": 0.03963581896879968,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.002717380553910822,
+        "rgbd_chart_action_relative": 0.044089054849734,
+        "rgbd_chart_closure_in_train_scale": 0.12979090984386532,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 148,
+        "gt_endpoint_action_relative": 0.03974033715058054,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.004042401548127834,
+        "rgbd_chart_action_relative": 0.04398746473323101,
+        "rgbd_chart_closure_in_train_scale": 0.19355317613541698,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    },
+    "val": {
+      "0": {
+        "count": 111,
+        "gt_endpoint_action_relative": 0.04160643024744976,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0029475867494949746,
+        "rgbd_chart_action_relative": 0.033569621806108826,
+        "rgbd_chart_closure_in_train_scale": 0.10290731560461355,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 42,
+        "gt_endpoint_action_relative": 0.042630052885131546,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0014679349845147995,
+        "rgbd_chart_action_relative": 0.0364201793182775,
+        "rgbd_chart_closure_in_train_scale": 0.05364936005239622,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 37,
+        "gt_endpoint_action_relative": 0.041517602946662624,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0028418275968260867,
+        "rgbd_chart_action_relative": 0.03380894753336215,
+        "rgbd_chart_closure_in_train_scale": 0.099551292237386,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 32,
+        "gt_endpoint_action_relative": 0.04149782398255926,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.004239263299658278,
+        "rgbd_chart_action_relative": 0.033013858596238635,
+        "rgbd_chart_closure_in_train_scale": 0.14661886805516697,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    }
+  },
+  "101/P2": {
+    "train": {
+      "0": {
+        "count": 508,
+        "gt_endpoint_action_relative": 1.2709897114292226,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.09026854759286425,
+        "rgbd_chart_action_relative": 1.5133261062230334,
+        "rgbd_chart_closure_in_train_scale": 4.714085426237065,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 188,
+        "gt_endpoint_action_relative": 1.2867680143262012,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.04446322763063455,
+        "rgbd_chart_action_relative": 1.514837512404415,
+        "rgbd_chart_closure_in_train_scale": 2.318882089407199,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 172,
+        "gt_endpoint_action_relative": 1.2776110664903255,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.08750782416282235,
+        "rgbd_chart_action_relative": 1.5169545508505233,
+        "rgbd_chart_closure_in_train_scale": 4.530945611392863,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 148,
+        "gt_endpoint_action_relative": 1.2651499134882844,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.1286785784839894,
+        "rgbd_chart_action_relative": 1.5112123028371327,
+        "rgbd_chart_closure_in_train_scale": 6.751925018823498,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    },
+    "val": {
+      "0": {
+        "count": 111,
+        "gt_endpoint_action_relative": 1.1909742504586591,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.08474502542104076,
+        "rgbd_chart_action_relative": 1.5527263237545235,
+        "rgbd_chart_closure_in_train_scale": 4.79362217206274,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 42,
+        "gt_endpoint_action_relative": 1.2115290956250755,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.041903332342613016,
+        "rgbd_chart_action_relative": 1.5605932375865355,
+        "rgbd_chart_closure_in_train_scale": 2.312899746751392,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 37,
+        "gt_endpoint_action_relative": 1.1973903732726798,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.08234089194534333,
+        "rgbd_chart_action_relative": 1.5575501491387036,
+        "rgbd_chart_closure_in_train_scale": 4.62069408427473,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 32,
+        "gt_endpoint_action_relative": 1.1845218021170825,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.12152194568477788,
+        "rgbd_chart_action_relative": 1.549127370906195,
+        "rgbd_chart_closure_in_train_scale": 6.928178355202534,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    }
+  },
+  "202/P1": {
+    "train": {
+      "0": {
+        "count": 508,
+        "gt_endpoint_action_relative": 0.038828534597935366,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0027506438907662894,
+        "rgbd_chart_action_relative": 0.040233186024284676,
+        "rgbd_chart_closure_in_train_scale": 0.12313426496593492,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 188,
+        "gt_endpoint_action_relative": 0.03918670757346235,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0013514478897531574,
+        "rgbd_chart_action_relative": 0.03966260572330151,
+        "rgbd_chart_closure_in_train_scale": 0.05962680140897928,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 172,
+        "gt_endpoint_action_relative": 0.03892533818672293,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.002660678137879782,
+        "rgbd_chart_action_relative": 0.04043856306291212,
+        "rgbd_chart_closure_in_train_scale": 0.11881742108664703,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 148,
+        "gt_endpoint_action_relative": 0.03872436476225948,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.003927174983604004,
+        "rgbd_chart_action_relative": 0.040210351198949876,
+        "rgbd_chart_closure_in_train_scale": 0.17640726594723716,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    },
+    "val": {
+      "0": {
+        "count": 111,
+        "gt_endpoint_action_relative": 0.03859183272170854,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.002754003675964233,
+        "rgbd_chart_action_relative": 0.03250572221088263,
+        "rgbd_chart_closure_in_train_scale": 0.0995502661819043,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 42,
+        "gt_endpoint_action_relative": 0.03965029180876436,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0013735850548714714,
+        "rgbd_chart_action_relative": 0.034250265721066674,
+        "rgbd_chart_closure_in_train_scale": 0.05034402956354708,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 37,
+        "gt_endpoint_action_relative": 0.03845727987565908,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0026520565640114667,
+        "rgbd_chart_action_relative": 0.032606936574286184,
+        "rgbd_chart_closure_in_train_scale": 0.09591574513402491,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 32,
+        "gt_endpoint_action_relative": 0.038501887780571516,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.003962340954319311,
+        "rgbd_chart_action_relative": 0.03219478947238247,
+        "rgbd_chart_closure_in_train_scale": 0.1428717463464394,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    }
+  },
+  "202/P2": {
+    "train": {
+      "0": {
+        "count": 508,
+        "gt_endpoint_action_relative": 1.546829595629951,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.10989836133160666,
+        "rgbd_chart_action_relative": 1.2686817340560834,
+        "rgbd_chart_closure_in_train_scale": 3.8973849284313893,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 188,
+        "gt_endpoint_action_relative": 1.531697289007395,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.05294596372923082,
+        "rgbd_chart_action_relative": 1.2580013584949363,
+        "rgbd_chart_closure_in_train_scale": 1.9003170621123195,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 172,
+        "gt_endpoint_action_relative": 1.5358005394997445,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.10523257966853221,
+        "rgbd_chart_action_relative": 1.2687668607837654,
+        "rgbd_chart_closure_in_train_scale": 3.740040115578637,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 148,
+        "gt_endpoint_action_relative": 1.5548093164626944,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.15819335403184487,
+        "rgbd_chart_action_relative": 1.2702259062077226,
+        "rgbd_chart_closure_in_train_scale": 5.5940944820559375,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    },
+    "val": {
+      "0": {
+        "count": 111,
+        "gt_endpoint_action_relative": 1.4749435523448564,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.10573491086316592,
+        "rgbd_chart_action_relative": 1.2877864273744897,
+        "rgbd_chart_closure_in_train_scale": 3.911944867038935,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 42,
+        "gt_endpoint_action_relative": 1.4562259950585037,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.05070333358773338,
+        "rgbd_chart_action_relative": 1.2945843582419718,
+        "rgbd_chart_closure_in_train_scale": 1.8880060872521012,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 37,
+        "gt_endpoint_action_relative": 1.4600813493276512,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.10117441468148342,
+        "rgbd_chart_action_relative": 1.2925108531333347,
+        "rgbd_chart_closure_in_train_scale": 3.7725340421210363,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 32,
+        "gt_endpoint_action_relative": 1.4853616026702963,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.15352618304934557,
+        "rgbd_chart_action_relative": 1.2843922144344087,
+        "rgbd_chart_closure_in_train_scale": 5.652354059628784,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    }
+  },
+  "303/P1": {
+    "train": {
+      "0": {
+        "count": 508,
+        "gt_endpoint_action_relative": 0.04196381964713204,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0029823053934791947,
+        "rgbd_chart_action_relative": 0.03841265591285207,
+        "rgbd_chart_closure_in_train_scale": 0.11824124415434754,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 188,
+        "gt_endpoint_action_relative": 0.04187191138601476,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.001449274122204499,
+        "rgbd_chart_action_relative": 0.03771866022925793,
+        "rgbd_chart_closure_in_train_scale": 0.05695566820452735,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 172,
+        "gt_endpoint_action_relative": 0.04188044613735186,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0028722918306134837,
+        "rgbd_chart_action_relative": 0.038443722555861044,
+        "rgbd_chart_closure_in_train_scale": 0.11352532131480607,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 148,
+        "gt_endpoint_action_relative": 0.04202127976661562,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.004274643308359966,
+        "rgbd_chart_action_relative": 0.038498591963939524,
+        "rgbd_chart_closure_in_train_scale": 0.16997109925250756,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    },
+    "val": {
+      "0": {
+        "count": 111,
+        "gt_endpoint_action_relative": 0.04131498306605493,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0029483499373867475,
+        "rgbd_chart_action_relative": 0.032858768626978896,
+        "rgbd_chart_closure_in_train_scale": 0.10116874754212864,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 42,
+        "gt_endpoint_action_relative": 0.04134839252554457,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0014332531796163604,
+        "rgbd_chart_action_relative": 0.03457614494843082,
+        "rgbd_chart_closure_in_train_scale": 0.051135203340305274,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 37,
+        "gt_endpoint_action_relative": 0.04123009438693494,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0028427303098461252,
+        "rgbd_chart_action_relative": 0.03293745975396146,
+        "rgbd_chart_closure_in_train_scale": 0.09738559957145798,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 32,
+        "gt_endpoint_action_relative": 0.04135399711595137,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.0042559476105830385,
+        "rgbd_chart_action_relative": 0.03256326244466073,
+        "rgbd_chart_closure_in_train_scale": 0.14527662236493738,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    }
+  },
+  "303/P2": {
+    "train": {
+      "0": {
+        "count": 508,
+        "gt_endpoint_action_relative": 1.5972749949430045,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.11336506264094805,
+        "rgbd_chart_action_relative": 1.5970145059270944,
+        "rgbd_chart_closure_in_train_scale": 4.900499746790453,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 188,
+        "gt_endpoint_action_relative": 1.600450116750642,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.05526472407365718,
+        "rgbd_chart_action_relative": 1.595927777243926,
+        "rgbd_chart_closure_in_train_scale": 2.4077941619437255,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 172,
+        "gt_endpoint_action_relative": 1.5929764464855196,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.10902278137993364,
+        "rgbd_chart_action_relative": 1.5931204617885573,
+        "rgbd_chart_closure_in_train_scale": 4.687539211802177,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 148,
+        "gt_endpoint_action_relative": 1.5990697540857646,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.16254017891347025,
+        "rgbd_chart_action_relative": 1.5991957804166923,
+        "rgbd_chart_closure_in_train_scale": 7.03768000079675,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    },
+    "val": {
+      "0": {
+        "count": 111,
+        "gt_endpoint_action_relative": 1.360079154804335,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.09770133493971984,
+        "rgbd_chart_action_relative": 1.5450961504044227,
+        "rgbd_chart_closure_in_train_scale": 4.716145803725981,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "1": {
+        "count": 42,
+        "gt_endpoint_action_relative": 1.3509595525030265,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.04716253425763306,
+        "rgbd_chart_action_relative": 1.5517820803410922,
+        "rgbd_chart_closure_in_train_scale": 2.2728809169471393,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "2": {
+        "count": 37,
+        "gt_endpoint_action_relative": 1.3541266426485365,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.09398923340866969,
+        "rgbd_chart_action_relative": 1.5507817598414404,
+        "rgbd_chart_closure_in_train_scale": 4.547193904777094,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      },
+      "3": {
+        "count": 32,
+        "gt_endpoint_action_relative": 1.364510496301749,
+        "gt_endpoint_absolute_rmse_per_coordinate": 0.14134158950707196,
+        "rgbd_chart_action_relative": 1.5412319035524795,
+        "rgbd_chart_closure_in_train_scale": 6.81644612075582,
+        "comparison": "same archived formal action diagnostic on B and C. B action excluded from graph and its historical loss."
+      }
+    }
+  }
+}

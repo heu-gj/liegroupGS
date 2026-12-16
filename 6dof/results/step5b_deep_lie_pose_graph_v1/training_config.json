@@ -1,0 +1,150 @@
+{
+  "current_network_updates": 0,
+  "runtime": {
+    "python": "3.10.20",
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4"
+  },
+  "historical_GT": "Replica office_0/office_1 train GT numeric poses and train-anchored synthetic pairs; validation for historical checkpoint selection",
+  "historical_config": {
+    "scene_datasets": {
+      "office_0": "data/processed/replica_office0_6dof_v2",
+      "office_1": "outputs/replica_6dof_baseline_v1b/office_1/data/processed"
+    },
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "steps": 5000,
+    "batch_size": 96,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "gradient_clip_norm": 10.0,
+    "validation_every": 250,
+    "loss_weights": {
+      "reconstruction": 1.0,
+      "metric": 0.1,
+      "variance_floor": 0.1,
+      "lie_equivariance_C_only": 1.0
+    },
+    "variance_floor": 0.01,
+    "selection": "minimum scene-macro mean validation normalized physical pose reconstruction loss, same common t3+Rtwo-column MSE used in all methods; tie chooses earliest; no Lie loss in selection",
+    "sampling": {
+      "seed": 260211,
+      "real_source": "all directed train pairs, separately mark same-trajectory vs cross-trajectory; boundaries derived ONLY from real same-train-trajectory pairs",
+      "scale_score": "sqrt((translation/d_median_train)^2+(rotation_geodesic_deg/r_median_train)^2)",
+      "scale_boundaries": "1/3 and 2/3 quantiles of pooled real same-training-trajectory scores",
+      "synthetic": "right-local Exp at TRAIN anchors only; physical displacement and angle amplitudes sampled from actual train same-trajectory per-scale pair magnitudes, isotropic directions, pure translation/pure rotation/coupled; no image or collision-free claim",
+      "synthetic_per_scene_per_type_per_scale": 128,
+      "epoch_batch_rule": "96 samples = 2 scenes x 3 scales x 4 sources/types x 4; categories real(all train), synthetic translation, synthetic rotation, synthetic coupled; identical fixed schedule within seed A/B/C",
+      "train_only_readout_calibration": "shared-shape trained decoder is primary; supplementary ridge-linear 16->9 readout and orthogonal action-basis fit use TRAIN endpoints only, no heldout fitting",
+      "ridge_lambda": 1e-06
+    }
+  },
+  "teacher_entries": {
+    "101/B": {
+      "seed": 101,
+      "kind": "B",
+      "best_path": "outputs/se3_deeplie_pretrain_v1/seed101/B/best.pt",
+      "best_sha256": "f823eed0f6151731b2ce020ebbabb5544e57d2a901118f8003cf5912adc793c5",
+      "best_step": 5000,
+      "validation_selection_loss": 0.0002886715956265107,
+      "final_path": "outputs/se3_deeplie_pretrain_v1/seed101/B/final.pt",
+      "final_sha256": "e17bff2200ade00c547395bd10e602b0ffc3652987d2301deb223c6ae4c195ad",
+      "calibrators_path": "outputs/se3_deeplie_pretrain_v1/seed101/B/train_only_calibrators.pt",
+      "calibrators_sha256": "fd70d20d56bf39bcaf77eb2c569ffd06a143f20a46d8bd3ac94959c8f4da5ac9",
+      "training_log": "outputs/se3_deeplie_pretrain_v1/seed101/B/training.jsonl",
+      "log_sha256": "bbc4aca3f6910dfa389ac2a2effa230cbced3a43be3a9fe62059b94019a7448c",
+      "initialization_digest": "90936b8b5edd5e4a120238cffda458c161dea7e13ed2b9e51ee28e28eeb6236e",
+      "schedule_sha256": "4451cf72a2a9054c805b4ac85103e197b27272995f7afb6f53040942eec98ef8",
+      "data_sha256": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+    },
+    "101/C": {
+      "seed": 101,
+      "kind": "C",
+      "best_path": "outputs/se3_deeplie_pretrain_v1/seed101/C/best.pt",
+      "best_sha256": "a5175af5768dbe6db85ee143843dcacd88f7dff70f2b34ceda1c35efb6894429",
+      "best_step": 5000,
+      "validation_selection_loss": 0.00024794256751192734,
+      "final_path": "outputs/se3_deeplie_pretrain_v1/seed101/C/final.pt",
+      "final_sha256": "9725c012a71db990ad3169d5f195cc400bb24a6e34b01feb4dfd20a708865a2b",
+      "calibrators_path": "outputs/se3_deeplie_pretrain_v1/seed101/C/train_only_calibrators.pt",
+      "calibrators_sha256": "36e670f97afbfb9c1e3bd6ebe02b1c0e9fa4dc70998aa4f2f9817d7de1fbd389",
+      "training_log": "outputs/se3_deeplie_pretrain_v1/seed101/C/training.jsonl",
+      "log_sha256": "e9582bd844f2f47110bbd92feaeb979ccef2c1d2009ecf3f4b83306b992d8954",
+      "initialization_digest": "90936b8b5edd5e4a120238cffda458c161dea7e13ed2b9e51ee28e28eeb6236e",
+      "schedule_sha256": "4451cf72a2a9054c805b4ac85103e197b27272995f7afb6f53040942eec98ef8",
+      "data_sha256": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+    },
+    "202/B": {
+      "seed": 202,
+      "kind": "B",
+      "best_path": "outputs/se3_deeplie_pretrain_v1/seed202/B/best.pt",
+      "best_sha256": "e2b445d0d8f109d168270f1878d7a4ba20b9fc78b429c7d5d1745313d4d289b7",
+      "best_step": 5000,
+      "validation_selection_loss": 0.00027318568027112633,
+      "final_path": "outputs/se3_deeplie_pretrain_v1/seed202/B/final.pt",
+      "final_sha256": "77ea7d703b8753d77543c19ea6c8517c89fe9de0e864b2d972434c5e46499ce5",
+      "calibrators_path": "outputs/se3_deeplie_pretrain_v1/seed202/B/train_only_calibrators.pt",
+      "calibrators_sha256": "5d0c0c6416ed101a40d27d1b4912f88acc854889d9758f58cead025e2a8264be",
+      "training_log": "outputs/se3_deeplie_pretrain_v1/seed202/B/training.jsonl",
+      "log_sha256": "fdccdd3971691e2d7bc3e7059878bbf458155a735c8c0a2c98cf7f001f742a2d",
+      "initialization_digest": "547c79cc7d18bad381eeaa2ff213ad87b3deb75eb20c56a3929262497eeb696d",
+      "schedule_sha256": "1f22061bf058c095f556fb535a23fbc5da65a96df3491649d272ab9d5710e36d",
+      "data_sha256": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+    },
+    "202/C": {
+      "seed": 202,
+      "kind": "C",
+      "best_path": "outputs/se3_deeplie_pretrain_v1/seed202/C/best.pt",
+      "best_sha256": "0f6017cda1e4e6895247319d22bf36a2a2695485de77520b788970ca5fa42ff0",
+      "best_step": 5000,
+      "validation_selection_loss": 0.0001778837904566899,
+      "final_path": "outputs/se3_deeplie_pretrain_v1/seed202/C/final.pt",
+      "final_sha256": "27e1cb46fc965bff93b7b413f330c127c9d697a738955f81e9df2c74bfc3568f",
+      "calibrators_path": "outputs/se3_deeplie_pretrain_v1/seed202/C/train_only_calibrators.pt",
+      "calibrators_sha256": "874cf23ba3500fc15e8beca19f0b4ef4ed7b24e2f0c00562ca44591976458467",
+      "training_log": "outputs/se3_deeplie_pretrain_v1/seed202/C/training.jsonl",
+      "log_sha256": "84af1d754b94bf9311f2bede28a60c962a660f1ac59da45ad6360743466bef2f",
+      "initialization_digest": "547c79cc7d18bad381eeaa2ff213ad87b3deb75eb20c56a3929262497eeb696d",
+      "schedule_sha256": "1f22061bf058c095f556fb535a23fbc5da65a96df3491649d272ab9d5710e36d",
+      "data_sha256": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+    },
+    "303/B": {
+      "seed": 303,
+      "kind": "B",
+      "best_path": "outputs/se3_deeplie_pretrain_v1/seed303/B/best.pt",
+      "best_sha256": "4d3648e5c530d0356ff656cff10663fd67f2100e9858055b2b275096418be64d",
+      "best_step": 4750,
+      "validation_selection_loss": 0.0002841643727151677,
+      "final_path": "outputs/se3_deeplie_pretrain_v1/seed303/B/final.pt",
+      "final_sha256": "5936add9536ce91e1ff514dde70079d7ee7f753f6b582307de95a300f88d2f64",
+      "calibrators_path": "outputs/se3_deeplie_pretrain_v1/seed303/B/train_only_calibrators.pt",
+      "calibrators_sha256": "c495aff6cfb0feafc000ec51e92f645c49c0d90fed889b59ebc2dc7a912cdb46",
+      "training_log": "outputs/se3_deeplie_pretrain_v1/seed303/B/training.jsonl",
+      "log_sha256": "77397fdfc8ae9bfc362d660abbe361df3de0b8f0cd0f1ab21d5c0c504ea106e7",
+      "initialization_digest": "7b5067cf57092d10cbcf7e77c820449dec0fda27339a64a5f832e30a99e90ed1",
+      "schedule_sha256": "be6f77d0f8b4e39cc37b41ab1bfe960ee422273d8ac5ca31ac2ddab28c9e400a",
+      "data_sha256": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+    },
+    "303/C": {
+      "seed": 303,
+      "kind": "C",
+      "best_path": "outputs/se3_deeplie_pretrain_v1/seed303/C/best.pt",
+      "best_sha256": "396bb4aaf423823856eb6f2c951aefd765725ca865e58e0e3db48625f6816a9f",
+      "best_step": 5000,
+      "validation_selection_loss": 0.00017019082588376477,
+      "final_path": "outputs/se3_deeplie_pretrain_v1/seed303/C/final.pt",
+      "final_sha256": "2e91ff4a020922145897af904fd6b7d6817c202a90bfe86fa3aedd9ed4726d3e",
+      "calibrators_path": "outputs/se3_deeplie_pretrain_v1/seed303/C/train_only_calibrators.pt",
+      "calibrators_sha256": "8ef4dd306eae647bf3dcaf0fe65144a588d26abe451385f6a541a23925faa11d",
+      "training_log": "outputs/se3_deeplie_pretrain_v1/seed303/C/training.jsonl",
+      "log_sha256": "3feb1cedcc5d807ceb500ae889e9dcf7fabdd23d7f759233e8fdea440793ab5b",
+      "initialization_digest": "7b5067cf57092d10cbcf7e77c820449dec0fda27339a64a5f832e30a99e90ed1",
+      "schedule_sha256": "be6f77d0f8b4e39cc37b41ab1bfe960ee422273d8ac5ca31ac2ddab28c9e400a",
+      "data_sha256": "4e4d41ba3de4949c5ad8f5e8ffd962c8998cfccec64ee6cff2d8d48a7077fefb"
+    }
+  }
+}

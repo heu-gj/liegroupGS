@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "required_artifacts": [
+    "protocol_lock.json",
+    "implementation_audit.md",
+    "smoke_report.md",
+    "training_config.json",
+    "training_logs",
+    "checkpoints",
+    "per_trajectory_results.csv",
+    "seed_summary.csv",
+    "main_comparison.csv",
+    "latent_diagnostics.json",
+    "equivariance_diagnostics.json",
+    "diagnosis.md",
+    "checkpoint_manifest.json",
+    "offset_comparison.csv"
+  ],
+  "protected_source_files": 58,
+  "historical_inputs_changed": [],
+  "checkpoints_verified": 9,
+  "test_records_decoded": false,
+  "test_image_depth_reads": 0,
+  "validation_GT_use": "diagnostic only after optimization seal",
+  "network_updates": 0,
+  "GPU": false,
+  "frozen_edge_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "step5a_p0_max_pose_element_delta": 5.758854049187079e-08
+}

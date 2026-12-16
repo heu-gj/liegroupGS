@@ -1,0 +1,53 @@
+{
+  "baseline_commit": "05b415a52e57a00b3614f2c81950e5d99f8d2899",
+  "edge_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "source_hashes_sha256": "9ca7fd7b39299777388a63e8040b6a2421d5818c06b267c699528a3b20019a00",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "methods": [
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "solver": {
+    "method": "trf",
+    "jac": "2-point",
+    "f_scale": 1.0,
+    "max_nfev": 500,
+    "xtol": 1e-10,
+    "ftol": 1e-10,
+    "gtol": 1e-10
+  },
+  "device": "CPU float64, 2 threads",
+  "graph": "Step5A offset-1 chain prefix, all offset 1/2/3 edges on common prefix, first pose fixed I, unit physical weights",
+  "physical": "Huber(Log(inv(Z) inv(Xi) Xj) / [50 mm, 5 deg]) componentwise",
+  "chart": "A=(diag(1,-1,-1), 2B train normalization center), same for B/C, independent of current global gauge",
+  "P1": "E_C(A D)-M_C(A Z inv(A)) E_C(A), D=inv(Xi) Xj",
+  "P2": "E_B(A D)-E_B(A Z)",
+  "latent": {
+    "weight": 0.1,
+    "robust": "radial Huber (1) on normalized latent vector norm",
+    "normalization": "RMS of 16D vector changes around measured endpoints A Z, all 508 train edges, 12 signed axis right perturbations (50mm,5deg), separate per model, GT-free"
+  },
+  "smoke": {
+    "seed": 101,
+    "train_effective_rank_min": 2.0,
+    "variance_min": 0.0001,
+    "fd_max_abs": 1e-06,
+    "jacobian_singular_rank_threshold": 1e-07,
+    "group_law_max_abs": 1e-09,
+    "graph": "first complete train trajectory"
+  },
+  "decision": {
+    "gain_min": 0.05,
+    "other_ate_max_degradation": 0.02,
+    "severe_ate_degradation": 0.1,
+    "replication": "mean and at least 2/3 paired seeds must pass on same primary ATE axis",
+    "C": "no qualifying P0 gain, no >10% mean ATE degradation nor numerical failure; C beats B on normalized validation equivariance in >=2/3 seeds"
+  },
+  "validation": "fixed evaluation after pose state hashes, no sweep or new model selection",
+  "test": "no test image/depth accesses or test pose record parsing; shared transforms manifest indexed only by frame ID"
+}

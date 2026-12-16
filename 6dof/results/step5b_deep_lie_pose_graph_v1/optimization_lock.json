@@ -1,0 +1,6 @@
+{
+  "checkpoint_manifest_sha256": "27d6d62b6710d49a4ab602bff7b3e1520380cd99a7bd8526322fa5df482e02af",
+  "edge_sha": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "frozen_before_validation_GT": true,
+  "optimizer_GT": false
+}
