@@ -1,0 +1,9 @@
+{
+  "Weight Interface": "PASS",
+  "Encoder Input": "PASS",
+  "chart_A": "PASS",
+  "chart_B": "FAIL",
+  "uncertainty_heads_started": false,
+  "formal_localization_run": false,
+  "3DGS_started": false
+}

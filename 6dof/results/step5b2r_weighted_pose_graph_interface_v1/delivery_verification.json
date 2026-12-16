@@ -1,0 +1,29 @@
+{
+  "weight_interface": "PASS",
+  "encoder_input": "PASS",
+  "test_files_opened": 0,
+  "test_pose_records_decoded": 0,
+  "train_steps": 0,
+  "encoder_parameter_updates": 0,
+  "gpu": false,
+  "cpu_threads": 2,
+  "wall_seconds": 11.907273044809699,
+  "artifact_sha256": {
+    "source_hashes.json": "98cd2e3d83bfe2f0eb5896fe7181ea58d59192e4f1dbab58d1b2840488c5464e",
+    "protocol_lock.json": "7a1424a3c347b2177b66b8a9d042019e9fbcfc774c580a648f492cb5a20e91f0",
+    "protocol_lock.sha256": "1c3205f223df52f887348504d1fc34e9826a50df95b0d7ee8538914974a7c59e",
+    "preflight_report.md": "599e67e45fe51722ce7d1cd7e1afec2aa035de022bcf65ba6800a59d9ab6f4c0",
+    "weighted_solver_definition.md": "20a7a4827e027e1a09985ca0d16a330a89c694cdc34803360d995325025da193",
+    "unit_weight_reproduction.json": "2d3186a1e60744013e60edb1a353c10f8f8f09083d306e3cc8127ec4fdf072b1",
+    "synthetic_heterogeneous_weight_test.json": "b81d7e2ee3f82b176f0c801bce718c5de1fee6401afae3b2d49a2b610fb8c03b",
+    "finite_difference_audit.json": "a31748e0750c52d902a5d456473fb4150fe075138fa4cc9ef0ddfadeeeedbd70",
+    "chart_distribution_audit.json": "677679043332429e9cb41be10ecdf20d19c53145f0b64df17f172cb0c96f84af",
+    "chart_coverage.csv": "e625582193c61bc4054bca8aaa78bd175495e44a1cabedc0f099b3525a82f3c1",
+    "decision.json": "ada1c8ead820788f3befd4d5af46711f9b7f563498e6bc65ceda940913c679dc",
+    "diagnosis.md": "c144996b35e39021010b4fa12445f1bc210b96e5c3055334e34657da88bacdf7",
+    "protected_files_verification.json": "121cdd243e2ef7aa00c1d3a1f1f6782e2999d3b8265faf6e75991bbe1689f1b4",
+    "figures/weighted_triangle.png": "eca3b614b972ad4974f1bca640d8cdd8f8af082158cd6c374fd5358e323f7330",
+    "figures/chart_joint_distribution.png": "43a6c439165d7dbcf6dacb566d9f9afd6a242ff5dd968da8f63448a009f9f64b"
+  },
+  "delivery_check_passed": true
+}

@@ -1,0 +1,64 @@
+{
+  "start_commit": "ee12bfd892bb55f383740610c20eb33f9eeef964",
+  "edge_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "cpu_threads": 2,
+  "unit_parity_thresholds": {
+    "pose_matrix_abs": 1e-06,
+    "relative_cost": 1e-06,
+    "absolute_ATE_RPE": 1e-06
+  },
+  "synthetic_weights": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      0.01,
+      0.01,
+      100
+    ],
+    [
+      100,
+      0.01,
+      0.01
+    ]
+  ],
+  "D": [
+    0.05,
+    0.05,
+    0.05,
+    0.08726646259971647,
+    0.08726646259971647,
+    0.08726646259971647
+  ],
+  "scipy_solver": {
+    "method": "trf",
+    "jac": "2-point",
+    "f_scale": 1.0,
+    "max_nfev": 500,
+    "xtol": 1e-10,
+    "ftol": 1e-10,
+    "gtol": 1e-10,
+    "loss": "per-edge external weighted Huber"
+  },
+  "chart_gates": {
+    "threshold_quantile": 0.95,
+    "minimum_support_fraction": 0.9,
+    "minimum_edge_coverage_per_split": 0.9,
+    "minimum_empirical_group_size": 10,
+    "gate_slices": "train pooled and every validation trajectory, separately for each chart endpoint",
+    "joint_features": "normalized xyz and row-major R divided by sqrt(2) times 2B historical train median angle in radians",
+    "joint_support": "nearest pose among other train trajectories in office_0 real+synthetic endpoints. Threshold is pooled leave-trajectory-out 95th percentile of real train query distances.",
+    "joint_distribution": "biased RBF MMD with bandwidth equal to median pairwise distance among office_0 real train poses. Threshold is 95th percentile across leave-one-train-trajectory-out MMD on real queries versus remaining real poses.",
+    "reference_limit": "Finite empirical diagnostic for direct reuse. No graph, localization score or validation GT is used to select a chart."
+  },
+  "solves": "validation unit reproduction and synthetic only",
+  "commands": "CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python 6dof/scripts/step5b2r_weighted_pose_graph_interface_v1/run_audit.py",
+  "scripts_sha256": {
+    "weighted_solver.py": "db7628f25ce7bd979f82f97d2269d05e3f440e751acf46fe97084b4f18265263",
+    "solver_checks.py": "11e2a282f64989811b69905347298f1b798857fb6751eb9cde8759bf0329f9b4",
+    "chart_audit.py": "bbd082dcd361608930c0e460b78aeb95d329be29764faf0df1979bd23a70ab6b",
+    "run_audit.py": "984f3c206b5729948c1923f9563d14df819d5b1c811eb20f7934e24011849c58"
+  }
+}

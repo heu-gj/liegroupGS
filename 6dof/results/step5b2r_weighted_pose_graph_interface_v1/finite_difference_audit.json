@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "loss_callback_checks": [
+    {
+      "step": 0.0001,
+      "rho_prime_relative_max": 1.1549587480900194e-09,
+      "rho_double_prime_relative_max": 5.7779107701138745e-09
+    },
+    {
+      "step": 1e-05,
+      "rho_prime_relative_max": 2.510205376893282e-10,
+      "rho_double_prime_relative_max": 2.9936025880417105e-10
+    },
+    {
+      "step": 1e-06,
+      "rho_prime_relative_max": 4.814217080539862e-10,
+      "rho_double_prime_relative_max": 1.1217252682271805e-09
+    }
+  ],
+  "pose_gradient_checks": [
+    {
+      "step": 0.0001,
+      "objective_gradient_relative_error": 3.9906063785601174e-11,
+      "objective_gradient_max_abs": 1.3831578371537034e-07
+    },
+    {
+      "step": 1e-05,
+      "objective_gradient_relative_error": 2.957383352188353e-12,
+      "objective_gradient_max_abs": 8.54888071444293e-09
+    },
+    {
+      "step": 1e-06,
+      "objective_gradient_relative_error": 1.5574406595207152e-11,
+      "objective_gradient_max_abs": 3.3710250590957e-08
+    }
+  ],
+  "near_kink_min_distance_to_threshold": 0.020089399844046785,
+  "kink_rho_prime": [
+    1.0,
+    1.0,
+    0.999999995
+  ],
+  "kink_rho_double_prime": [
+    0.0,
+    0.0,
+    -0.49999999250000016
+  ],
+  "unit_huber_max_abs_difference": 0.0
+}

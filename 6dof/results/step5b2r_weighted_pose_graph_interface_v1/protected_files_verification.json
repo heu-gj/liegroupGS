@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "metadata_paths": 43124,
+  "sha256_files": 897,
+  "historical_metadata_changes": [],
+  "content_changes": [],
+  "start_commit": "ee12bfd892bb55f383740610c20eb33f9eeef964",
+  "edge_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+  "scope": "historical lab asset inventory and all required sources, checkpoints, references and outputs checked by SHA256; other historical paths checked by metadata. Unopened test assets are metadata-only."
+}
