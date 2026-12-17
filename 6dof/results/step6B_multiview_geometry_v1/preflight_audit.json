@@ -1,0 +1,598 @@
+{
+  "passed": false,
+  "head": "4e830a6db8277c7e23903ce65c2fa2112e8f2b8c",
+  "initial_git_status": "?? 6dof/configs/step6A_relative_sequence_v1/\n?? 6dof/configs/step6B_multiview_geometry_v1/\n?? 6dof/figures/step6A_relative_sequence_v1/\n?? 6dof/results/step6A_relative_sequence_v1/\n?? 6dof/scripts/step6A_relative_sequence_v1/\n?? 6dof/scripts/step6B_multiview_geometry_v1/",
+  "math": {
+    "pnp_j_to_i_pose_max_abs": 5.992817353472901e-12,
+    "left_action_max_abs": 2.7755575615628914e-15,
+    "checkpoint_errors": {
+      "office_0/101/A": 2.220446049250313e-16,
+      "office_0/101/B": 1.1102230246251565e-15,
+      "office_0/101/C0": 1.3322676295501878e-15,
+      "office_0/101/C1": 1.3322676295501878e-15,
+      "office_0/202/A": 2.220446049250313e-16,
+      "office_0/202/B": 1.2212453270876722e-15,
+      "office_0/202/C0": 1.5543122344752192e-15,
+      "office_0/202/C1": 2.7755575615628914e-15,
+      "office_0/303/A": 2.220446049250313e-16,
+      "office_0/303/B": 1.6653345369377348e-15,
+      "office_0/303/C0": 1.3322676295501878e-15,
+      "office_0/303/C1": 1.6653345369377348e-15,
+      "office_1/101/A": 6.661338147750939e-16,
+      "office_1/101/B": 9.992007221626409e-16,
+      "office_1/101/C0": 1.5543122344752192e-15,
+      "office_1/101/C1": 2.1094237467877974e-15,
+      "office_1/202/A": 6.661338147750939e-16,
+      "office_1/202/B": 1.1102230246251565e-15,
+      "office_1/202/C0": 7.216449660063518e-16,
+      "office_1/202/C1": 1.5543122344752192e-15,
+      "office_1/303/A": 6.661338147750939e-16,
+      "office_1/303/B": 9.992007221626409e-16,
+      "office_1/303/C0": 1.9984014443252818e-15,
+      "office_1/303/C1": 1.6653345369377348e-15,
+      "joint/101/2B-C": 1.1102230246251565e-15,
+      "joint/202/2B-C": 1.1102230246251565e-15,
+      "joint/303/2B-C": 1.5543122344752192e-15
+    },
+    "synthetic_3d_geometry_max_abs": 8.881784197001252e-16,
+    "exact_direction": "Z maps j into i, left motion g=(Ti Z) inv(Ti)"
+  },
+  "checkpoints": {
+    "office_0/101/A": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/A/step5000.pt",
+      "sha256": "3cd320757c8529f6082c5e723de3485295b5fb9a0243578d3fe509e6c82041c7",
+      "counts": {
+        "total": 5833,
+        "encoder": 0,
+        "decoder": 5833,
+        "motion_gauge": 0
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/101/B": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/B/step5000.pt",
+      "sha256": "80e1cae2c961636149a28c80adafd43a3494888d4508b7ad9d1630eda6dc2be2",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/101/C0": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C0/step5000.pt",
+      "sha256": "ef51e326151cc909d7e4cf486b147b7850c31ebc0511ed6b2290219df9ae60ea",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/101/C1": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step5000.pt",
+      "sha256": "717e16d01e86e4cb93c6721d857290012f7c750fbfe007248fa476bfd6573b79",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/202/A": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/A/step5000.pt",
+      "sha256": "9edb03565fda8e74bb6e4e845312c7586feee6601556037072b3d1990530a321",
+      "counts": {
+        "total": 5833,
+        "encoder": 0,
+        "decoder": 5833,
+        "motion_gauge": 0
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/202/B": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/B/step5000.pt",
+      "sha256": "b2a4d75f2afeaee50cf1fc34fe9d14b208a69c37423d66aeb4ae8a31c8014880",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/202/C0": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C0/step5000.pt",
+      "sha256": "a1f9d399a88d05b2d7752110da6f152284dcee6f4505f8de12eada64fb098bf0",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/202/C1": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step5000.pt",
+      "sha256": "cc13c3b9d9b6166698b71f2f0f4409ddf46337e9af540314ed34c5a7c4cefd28",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/303/A": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/A/step5000.pt",
+      "sha256": "0e49d2d032eda386b5c323b56c4fe65f2b9af89be4756101bb6c9b61e6f7c4fc",
+      "counts": {
+        "total": 5833,
+        "encoder": 0,
+        "decoder": 5833,
+        "motion_gauge": 0
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/303/B": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/B/step5000.pt",
+      "sha256": "7fa94ee37fd6283359f3fb45168873cfa0c64f34819a0c68eb970e6436320ce5",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/303/C0": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C0/step5000.pt",
+      "sha256": "e83ae903223f828b75617755bd95091c2670a9689d49a2125d657441e957e3d7",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_0/303/C1": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step5000.pt",
+      "sha256": "15d5a62eeefff0f314adb0a7e42407f3d9e31949471da0f32e0f2f5f368f63b6",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.8329728245735168,
+        0.4176740050315857,
+        0.6959475874900818
+      ],
+      "scale": 1.0388106107711792,
+      "step": 5000
+    },
+    "office_1/101/A": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/A/step5000.pt",
+      "sha256": "2fc44f34b8bc58ae5d8a11f9a9353d237e18d9cbbedd392abf8726d30bae7d7c",
+      "counts": {
+        "total": 5833,
+        "encoder": 0,
+        "decoder": 5833,
+        "motion_gauge": 0
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/101/B": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/B/step5000.pt",
+      "sha256": "8ecb9678a37450962121bf6423539e9bf54cca618e2da18ec77c2aceb44802cb",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/101/C0": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C0/step5000.pt",
+      "sha256": "59b608d7603c14a7223d43b84eba539a528f4f4e7b7b14e5e4b5b53666c20b35",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/101/C1": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step5000.pt",
+      "sha256": "c7dabe1e74975f229c9bd83b561b97cc51be052079874a25a4bf2a7183ed89cf",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/202/A": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/A/step5000.pt",
+      "sha256": "7b568f27f06bf6ff976fbdde3e835aea4c4aafd812240528c940dbc9103eaca8",
+      "counts": {
+        "total": 5833,
+        "encoder": 0,
+        "decoder": 5833,
+        "motion_gauge": 0
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/202/B": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/B/step5000.pt",
+      "sha256": "7b93c3b99d169588d20c098487f898a7e6fcc6ea30682b644043b543b6ee960e",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/202/C0": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C0/step5000.pt",
+      "sha256": "0279213a77c2e1e0f100f2b2afe73f61c4c8f022e43d177ebed69da1729d9ca2",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/202/C1": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step5000.pt",
+      "sha256": "afde9dd625aef7c18e159cc99fc8daa1fd18a50c69696136fb04d885109e9fcb",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/303/A": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/A/step5000.pt",
+      "sha256": "1f56363df770298619047d29464d0a2b7b331b27b85e738cbf1a8ed7ffb23e9c",
+      "counts": {
+        "total": 5833,
+        "encoder": 0,
+        "decoder": 5833,
+        "motion_gauge": 0
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/303/B": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/B/step5000.pt",
+      "sha256": "a35dae7428fc411ab0219da5f3d14c8703f4f7bbeddf53b517a1d35eea8d05fc",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/303/C0": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C0/step5000.pt",
+      "sha256": "4d03178d22527259bef3e0f83ca38fba222681c1fe088c0077b70ef81c35fd5a",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "office_1/303/C1": {
+      "checkpoint": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step5000.pt",
+      "sha256": "1e7d0e18213364933c81ba60c5110325e620feb6bda08525ac3b95eec5b57f26",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        1.0711607933044434,
+        0.5455005168914795,
+        -0.750278890132904
+      ],
+      "scale": 0.6140801906585693,
+      "step": 5000
+    },
+    "joint/101/2B-C": {
+      "checkpoint": "6dof/outputs/se3_deeplie_pretrain_v1/seed101/C/final.pt",
+      "sha256": "9725c012a71db990ad3169d5f195cc400bb24a6e34b01feb4dfd20a708865a2b",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "scale": 1.126619815826416,
+      "step": 5000
+    },
+    "joint/202/2B-C": {
+      "checkpoint": "6dof/outputs/se3_deeplie_pretrain_v1/seed202/C/final.pt",
+      "sha256": "27e1cb46fc965bff93b7b413f330c127c9d697a738955f81e9df2c74bfc3568f",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "scale": 1.126619815826416,
+      "step": 5000
+    },
+    "joint/303/2B-C": {
+      "checkpoint": "6dof/outputs/se3_deeplie_pretrain_v1/seed303/C/final.pt",
+      "sha256": "2e91ff4a020922145897af904fd6b7d6817c202a90bfe86fa3aedd9ed4726d3e",
+      "counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "latent_dim": 16,
+      "center": [
+        0.9520667791366577,
+        0.481587290763855,
+        -0.027165628969669342
+      ],
+      "scale": 1.126619815826416,
+      "step": 5000
+    }
+  },
+  "rgbd_frame_counts": {
+    "office_0": {
+      "train": 210,
+      "val": 45
+    },
+    "office_1": {
+      "train": 210,
+      "val": 45
+    }
+  },
+  "historical_step5a_edge_audit": {
+    "candidates": 663,
+    "accepted": 619,
+    "sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+    "full_replay_counts": [
+      {
+        "scene": "office_0",
+        "split": "train",
+        "accepted": false,
+        "count": 38
+      },
+      {
+        "scene": "office_0",
+        "split": "train",
+        "accepted": true,
+        "count": 508
+      },
+      {
+        "scene": "office_0",
+        "split": "val",
+        "accepted": false,
+        "count": 6
+      },
+      {
+        "scene": "office_0",
+        "split": "val",
+        "accepted": true,
+        "count": 111
+      },
+      {
+        "scene": "office_1",
+        "split": "train",
+        "accepted": false,
+        "count": 69
+      },
+      {
+        "scene": "office_1",
+        "split": "train",
+        "accepted": true,
+        "count": 477
+      },
+      {
+        "scene": "office_1",
+        "split": "val",
+        "accepted": false,
+        "count": 38
+      },
+      {
+        "scene": "office_1",
+        "split": "val",
+        "accepted": true,
+        "count": 79
+      }
+    ],
+    "historical_edges": "read only, held out from the new independent experimental graph"
+  },
+  "split_independence_passed": true,
+  "G0_geometry_equations": "synthetic check only, solver gated",
+  "G1_old_pose_graph_parity_pass": true,
+  "G2_train_only_generator_fit": true
+}

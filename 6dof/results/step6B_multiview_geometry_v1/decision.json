@@ -1,0 +1,42 @@
+{
+  "code": "D",
+  "stage": "preflight",
+  "blockers": [
+    "A-only \u9a8c\u8bc1\u8f68\u8ff9\u8986\u76d6\u672a\u8fbe\u95e8\u69db\uff1aoffice_1/traj_005",
+    "G2/G3/G4 \u4e2d 18 \u4e2a\u573a\u666f\u2013\u79cd\u5b50\u6a21\u578b\u672a\u901a\u8fc7\u51bb\u7ed3\u8f93\u5165\u8303\u56f4\u68c0\u67e5"
+  ],
+  "graph_failures": [
+    "office_1/traj_005"
+  ],
+  "model_failures": [
+    "office_0/101/B",
+    "office_0/202/B",
+    "office_0/303/B",
+    "office_0/101/C0",
+    "office_0/202/C0",
+    "office_0/303/C0",
+    "office_0/101/C1",
+    "office_0/202/C1",
+    "office_0/303/C1",
+    "office_1/101/B",
+    "office_1/202/B",
+    "office_1/303/B",
+    "office_1/101/C0",
+    "office_1/202/C0",
+    "office_1/303/C0",
+    "office_1/101/C1",
+    "office_1/202/C1",
+    "office_1/303/C1"
+  ],
+  "excluded_G5": [
+    "office_0/101/2B-C",
+    "office_0/202/2B-C",
+    "office_0/303/2B-C",
+    "office_1/101/2B-C",
+    "office_1/202/2B-C",
+    "office_1/303/2B-C"
+  ],
+  "smoke_started": false,
+  "formal_started": false,
+  "step6c_started": false
+}

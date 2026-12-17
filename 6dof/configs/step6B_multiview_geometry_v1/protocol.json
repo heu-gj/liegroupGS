@@ -1,0 +1,17 @@
+{
+  "phase":"Step6B",
+  "historical_commit":"4e830a6db8277c7e23903ce65c2fa2112e8f2b8c",
+  "data":"Replica office_0 and office_1, frozen Step6A train/val pose bundle and matching image metadata; test unopened",
+  "seeds":[101,202,303],
+  "checkpoint":"Step6A per-scene final step5000 A/B/C0/C1, 2B-C joint step5000 final; frozen",
+  "coordinates":"OpenCV T_c2w. Historical Z = inv(T_i) T_j maps j to i. Chart source U_i=A X_i, observed world-left operator U_i Z inv(U_i). B uses original right generator with Log(Z). Chart A matrix from Step5B-2R, unchanged.",
+  "match_split":{"source":"Step5A ORB mutual ratio, offsets 1/2/3; matching in each independent trajectory","mode":"union ORB keypoint instances over all candidate offsets and exact rounded-pixel co-observations in-frame, then SHA-256 of sorted component identities, first 64 bits","A_fraction":0.7,"salt":"Step6B-match-v1","B":"requires valid depths on both observations, never supplied to PnP, depth/reprojection objectives, pose initialization, robust scales or any fit","A_pnp":"source-depth valid. Step5A 15 inliers/0.25 ratio/2px/2000 EPNP then iterative refit. Match point subset for later A geometry requires both depths and PnP inliers."},
+  "graph":"No GT repair or cross-trajectory edges. Step5A prefix-chain initialization. Report components and all nodes. For eligibility require every validation trajectory at least 14/15 chain frames and at least one accepted edge with independent B evaluation matches; report counts and coverage, no retuning.",
+  "input_support":{"imported_policy":"Step5B-2R joint nearest-neighbor and biased RBF MMD. Historical train median angle provides scale in input feature distance. Thresholds train-real leave-one-trajectory-out 95th percentiles. 2B-C uses scene-specific real and historical synthetic support; Step6A uses only scene-specific real training poses. Gate each validation trajectory and pooled train on actual chart source, predicted/initialized target and observed target at >=90% support and MMD <= threshold. Legacy AZ reported separately. Train candidate queries exclude same trajectory for nearest support.",
+    "stress":"No optimization before passing. Report joint NN support of fixed signed right perturbations 50mm/5deg (moderate) and 100mm/10deg (high); any later smoke must check all evaluated iterates and stop when outside the frozen support rule."},
+  "stage_A":"Checkpoint verification, baseline replay, disjoint feature-component audit, graph/coordinate gates, generator audit. Stop before Smoke when required C0/C1 or G0/G1 prerequisites fail; 2B-C can be excluded independently.",
+  "stage_B":"office_0, seed101, G0–G4, 100 matched steps after Stage A passes",
+  "stage_C":"Only after smoke. Two scenes, three paired seeds, all eligible G groups",
+  "decision":"D on asset, independence, support, parity or geometry interface gate failure. Future formal gate uses independent B 3D RMSE with 5% gains vs G1 and G2, <=2% reprojection/depth degradation as specified, robustness and loop evidence.",
+  "environment":"CPU two threads, no GPU or encoder updates"
+}
