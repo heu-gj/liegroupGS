@@ -1,0 +1,43 @@
+{
+  "required_files_readable": [
+    "protocol_lock.json",
+    "c2_augmentation_audit.json",
+    "support_rate_reproduction.json",
+    "training_log.csv",
+    "checkpoint_manifest.json",
+    "c1_vs_c2_equivariance.csv",
+    "c1_vs_c2_pose_recovery.csv",
+    "jacobian_audit.json",
+    "decision.json",
+    "diagnosis.md"
+  ],
+  "sha256_inputs_reverified": 545,
+  "historical_r2_fingerprints_matched": 528,
+  "historical_file_metadata_count": 44158,
+  "current_training_rows": 0,
+  "images_generated": 0,
+  "test_opened": false,
+  "published_artifact_sha256": {
+    "6dof/results/step6B_C2_office0_pilot_v1/c1_vs_c2_equivariance.csv": "31c0cada6f09f20b27693c391e4ae143dc47e0bbc669511a9de35b54799da4db",
+    "6dof/results/step6B_C2_office0_pilot_v1/c1_vs_c2_pose_recovery.csv": "74579cf9ab9514db255b7e8da8e02c9aedfcf388c4f3f5b30259036b046b643e",
+    "6dof/results/step6B_C2_office0_pilot_v1/c2_augmentation_audit.json": "a05060e0e70dc58a673a093329dfc9089ed19d951e31fa8c778475fb90b4e61a",
+    "6dof/results/step6B_C2_office0_pilot_v1/checkpoint_manifest.json": "ce20e3937c8500f80cf039648895134b557ee15d054293c231bf67d44e30b40d",
+    "6dof/results/step6B_C2_office0_pilot_v1/decision.json": "3ea079504bd4aa7b11b943a3c77c425368105f097df64019273f571db1370d0e",
+    "6dof/results/step6B_C2_office0_pilot_v1/diagnosis.md": "45ea888ca343085bae5c5984b8b7c8607bc6bea2354daf5b81f25f5d730ad9f0",
+    "6dof/results/step6B_C2_office0_pilot_v1/execution_resources.json": "1a617dd34f805a5d207716243512fafa2fa81cbca89ecb060256ec8b93787585",
+    "6dof/results/step6B_C2_office0_pilot_v1/jacobian_audit.json": "3159b68982f9e45efd0af9b060ce139a5c4f74d30e98185c6d18325acfe70993",
+    "6dof/results/step6B_C2_office0_pilot_v1/protection_verification.json": "43d8376dbf78e725d41e74f1b5777fbcb734084e157c71db092a973050dca2db",
+    "6dof/results/step6B_C2_office0_pilot_v1/protocol_lock.json": "f17b6a7fd42f334f87bbeec4f9019af38a8750f6a8273f37bcefb00aabc41305",
+    "6dof/results/step6B_C2_office0_pilot_v1/support_by_trajectory.csv": "ac4660a94e3ebd021c984753f90cc07cfdf2c40950f39ea2c3f3ddc01cf33d27",
+    "6dof/results/step6B_C2_office0_pilot_v1/support_endpoint_distances.csv": "de6b248440107da04ebaf0e29b67571a151847c30161010a87256d5f4a6a8eb2",
+    "6dof/results/step6B_C2_office0_pilot_v1/support_rate_reproduction.json": "9205669030849df55049d3e684ca4764181adc7d14a1701be8c0571288555569",
+    "6dof/results/step6B_C2_office0_pilot_v1/training_log.csv": "708074894152572f47bfcf09428129416c40993cbe407b6b65bba4301d611b70",
+    "6dof/scripts/step6B_C2_office0_pilot_v1/plot_preflight.py": "a32663e0d0a507e2516723b7bb7366398bde2aed745856a9a8f3b2ca38d54b76",
+    "6dof/scripts/step6B_C2_office0_pilot_v1/preflight.py": "e791b095c9a17042727a02e86e9ffec1f5a7a4ff4587da5d6f30f36cef4de07c",
+    "6dof/figures/step6B_C2_office0_pilot_v1/historical_c1_equivariance.png": "885d901b0496be4a22947138f0f2fd293791766aaf248367e423778dc3b6625b",
+    "6dof/figures/step6B_C2_office0_pilot_v1/historical_c1_jacobian.png": "3b02c99ee7a3cc7f0fae9aec3a7c13a23732288af548b72e7623f6a0fec9cf57",
+    "6dof/figures/step6B_C2_office0_pilot_v1/historical_c1_training_loss.png": "dd1217e7ceadc807a44996bd3c6903eb69b69659eee0def1e3d8b255c397a63b",
+    "6dof/figures/step6B_C2_office0_pilot_v1/support_rate.png": "b6d322ad54b05dcfc6ceea58bb343e2a1d280f5688cf057ccfa5fd3da70f3d81",
+    "6dof/configs/step6B_C2_office0_pilot_v1/protocol_lock.json": "14eb6da875786268d156fef51c8cf93e928d2edb994d608d9f29a52ef266e0f4"
+  }
+}

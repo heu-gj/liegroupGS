@@ -1,0 +1,20 @@
+{
+  "status": "blocked_preflight",
+  "reason": "missing Step6A C1 office_0 seed401 paired artifacts",
+  "outcome_ABC": null,
+  "historical_c1_seeds": [
+    101,
+    202,
+    303
+  ],
+  "requested_seed": 401,
+  "geometric_support_reproduced": true,
+  "c2_model_input_gate": null,
+  "c2_retains_multistep_gain": null,
+  "c2_pose_nondegradation": null,
+  "smoke_run": false,
+  "formal_updates": 0,
+  "advance_to_three_seeds": false,
+  "restart_office0_step6b": false,
+  "test_opened": false
+}

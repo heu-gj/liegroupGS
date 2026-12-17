@@ -1,0 +1,5 @@
+scenario,c1_seed,c2_seed,c1_translation_rmse_m,c1_rotation_rmse_deg,c2_translation_rmse_m,c2_rotation_rmse_deg,status
+historical_reference_only,101,,0.05733582004904747,2.765740156173706,,,unpaired_reference
+historical_reference_only,202,,0.08106371015310287,6.866491317749023,,,unpaired_reference
+historical_reference_only,303,,0.07872097939252853,3.1911656856536865,,,unpaired_reference
+requested_pair,401,401,,,,,blocked_missing_paired_step6a_seed401

@@ -1,0 +1,151 @@
+{
+  "requested_seed": 401,
+  "missing": [
+    "C1 step0000",
+    "C1 fixed schedule",
+    "C1 step5000"
+  ],
+  "historical_office0_step6a_seeds": {
+    "101": {
+      "checkpoints": {
+        "0": {
+          "path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step0000.pt",
+          "sha256": "a251b749024aa79d33ff56e9a68121ad7a10a2457d4727d574627e9c77def39b"
+        },
+        "5000": {
+          "path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step5000.pt",
+          "sha256": "717e16d01e86e4cb93c6721d857290012f7c750fbfe007248fa476bfd6573b79"
+        }
+      },
+      "schedule_sha256": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e",
+      "schedule_path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/sample_schedule.npz",
+      "schedule_shapes": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "matches_regenerated_schedule": true,
+      "rows_in_training_log": 5000,
+      "training_log": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/training.jsonl",
+      "train_normalizer": {
+        "center": [
+          0.8329728110471651,
+          0.41767401432707196,
+          0.6959476150971439
+        ],
+        "scale": 1.0388106650736748
+      },
+      "first_logged_update": 1
+    },
+    "202": {
+      "checkpoints": {
+        "0": {
+          "path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step0000.pt",
+          "sha256": "35b6ea6b3a11b25be7902ed714961c2eb48df435eddef5bc33f530ba9d77cf41"
+        },
+        "5000": {
+          "path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step5000.pt",
+          "sha256": "cc13c3b9d9b6166698b71f2f0f4409ddf46337e9af540314ed34c5a7c4cefd28"
+        }
+      },
+      "schedule_sha256": "a27425e2049a85894f82c21522be89e83d2da0223122f0c95540f4ef06556c77",
+      "schedule_path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/sample_schedule.npz",
+      "schedule_shapes": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "matches_regenerated_schedule": true,
+      "rows_in_training_log": 5000,
+      "training_log": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/training.jsonl",
+      "train_normalizer": {
+        "center": [
+          0.8329728110471651,
+          0.41767401432707196,
+          0.6959476150971439
+        ],
+        "scale": 1.0388106650736748
+      },
+      "first_logged_update": 1
+    },
+    "303": {
+      "checkpoints": {
+        "0": {
+          "path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step0000.pt",
+          "sha256": "bcbdba66138d43eda1cbac86c5f85ed455a3a367de4e4ddee9d7fc60acdc2626"
+        },
+        "5000": {
+          "path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step5000.pt",
+          "sha256": "15d5a62eeefff0f314adb0a7e42407f3d9e31949471da0f32e0f2f5f368f63b6"
+        }
+      },
+      "schedule_sha256": "922e6389a0b4c83bf3b125999d95af8832aad15b039621c484afd79d82d85108",
+      "schedule_path": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/sample_schedule.npz",
+      "schedule_shapes": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "matches_regenerated_schedule": true,
+      "rows_in_training_log": 5000,
+      "training_log": "6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/training.jsonl",
+      "train_normalizer": {
+        "center": [
+          0.8329728110471651,
+          0.41767401432707196,
+          0.6959476150971439
+        ],
+        "scale": 1.0388106650736748
+      },
+      "first_logged_update": 1
+    }
+  },
+  "c2_checkpoints": [],
+  "updates": 0,
+  "other_seed401": {
+    "path": "6dof/outputs/se3_deeplie_equivariance_improve_v1/training_configs/seed401_C1.json",
+    "stage": "6DOF-4C-3",
+    "seed": 401,
+    "balanced_synthetic_fraction": 0.75,
+    "matches_step6a": false
+  }
+}

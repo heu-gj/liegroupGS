@@ -1,0 +1,23 @@
+{
+  "experiment": "Step6B_C2_office0_pilot_v1",
+  "base_commit": "240923121160c33907518ce4ce5f0dde2a805eb4",
+  "scene": "office_0",
+  "paired_seed_required": 401,
+  "required_initial_step": 0,
+  "frozen_c1_step": 5000,
+  "precondition": "A frozen Step6A office_0 C1 seed401 run with its original initialization, window schedule, and logs is required. Stop before training if unavailable.",
+  "updates": 5000,
+  "smoke_updates_within_budget": 100,
+  "training_batch": 96,
+  "checkpoint_steps": [100, 500, 1000, 2000, 3000, 4000, 5000],
+  "inherit_training_and_evaluation_from": "6dof/configs/step6A_relative_sequence_v1/protocol.json",
+  "augmentation": "24 proper signed coordinate permutations about the frozen training center, sampled using an independent RNG. Each full window receives exactly one shared view, with identical window IDs sharing the index within a batch.",
+  "support_primary": "Frozen historical radius 3.0530212550470055 and original joint feature metric, unchanged 90 percent coverage floor",
+  "support_sensitivity": "Recalibrate with the original train-only leave-one-trajectory-out p95 rule; include all augmented copies of other tracks only",
+  "val_pose_rmse_nondegradation": 0.02,
+  "evaluate_lengths": [1, 3, 5, 8, 10],
+  "read_test": false,
+  "run_office_1": false,
+  "run_g0_g5": false,
+  "run_3dgs": false
+}
