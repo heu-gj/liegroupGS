@@ -1,0 +1,28 @@
+{
+  "base_commit": "8902310a1408a221e3001c3d8930b8453329d103",
+  "scene": "office_0",
+  "seed": 101,
+  "checkpoints": [100, 500, 1000, 2000, 3000, 4000, 5000],
+  "assets": {
+    "C1/step0000.pt": "a251b749024aa79d33ff56e9a68121ad7a10a2457d4727d574627e9c77def39b",
+    "C1/step5000.pt": "717e16d01e86e4cb93c6721d857290012f7c750fbfe007248fa476bfd6573b79",
+    "sample_schedule.npz": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e"
+  },
+  "augmentation": {
+    "rng": "Independent NumPy PCG64 SeedSequence(101, spawn_key=(0,))",
+    "policy": "One of the 24 proper signed permutations per unique adjacent start ID in a batch. Repeated windows and the long window's aligned adjacent prefix share Q.",
+    "normalizer_center_from_train": [0.8329728110471651, 0.41767401432707196, 0.6959476150971439],
+    "normalizer_scale_from_train": 1.0388106650736748
+  },
+  "evaluation": {
+    "validation_trajectories": ["traj_005", "traj_016", "traj_019"],
+    "original_stage6a_metrics_and_thresholds": true,
+    "primary_multistep": "Report k=3/5 separately and their mean. Retention requires preservation of the paired C1 gains at both horizons against frozen C0. Also report the original >=5% k3/k5 average improvement against C0 and k1 nondegradation (2%).",
+    "pose_gate": "Each original-orientation pose RMSE <= 1.02 times paired C1",
+    "chart_improvement": "Mean and P95 decrease overall, and mean decreases on each of the three trajectories. Identity included in full 24; separately report 23 non-identity charts.",
+    "chart_relative_error_epsilon": 1e-12,
+    "support_floor": 0.90,
+    "checkpoint_selection": "fixed final step5000"
+  },
+  "limits": {"test": false, "g0_g5": false, "gaussians": false, "three_seed_training": false}
+}

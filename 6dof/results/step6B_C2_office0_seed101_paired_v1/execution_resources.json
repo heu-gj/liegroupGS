@@ -1,0 +1,24 @@
+{
+  "training_device": "CPU",
+  "torch_threads": 2,
+  "gpu_used": false,
+  "gpu_at_start": {
+    "gpu": [
+      "0, NVIDIA GeForce RTX 4090 D, 1842 MiB, 24564 MiB, 67 %",
+      "1, NVIDIA GeForce RTX 4090 D, 8953 MiB, 24564 MiB, 5 %",
+      "2, NVIDIA GeForce RTX 4090 D, 1771 MiB, 24564 MiB, 69 %",
+      "3, NVIDIA GeForce RTX 4090 D, 1641 MiB, 24564 MiB, 69 %"
+    ],
+    "compute_processes": [
+      "GPU-c9de0d85-7b72-4bb8-5285-107df8815b82, 389793, 1820 MiB",
+      "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0, 435619, 1900 MiB",
+      "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0, 437722, 7002 MiB",
+      "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf, 425393, 1749 MiB",
+      "GPU-0a406c11-e9be-15de-5021-703653156417, 425032, 1620 MiB"
+    ]
+  },
+  "training_peak_gpu_mib": null,
+  "total_seconds": 77.75643360381946,
+  "training_seconds": 73.75378208002076,
+  "actual_optimizer_updates": 5000
+}
