@@ -1,0 +1,15 @@
+{
+  "historical_commit": "a460bec5638b50d458581db3dc9828aae9722adc",
+  "excluded_trajectory": "traj_005",
+  "replacement_eligibility": "An independently registered office_1 validation trajectory, neither the excluded trajectory nor another incumbent Step6B validation trajectory",
+  "replacement_selection": "First eligible trajectory in ascending trajectory ID order that passes the original observation criteria",
+  "window_offsets": [1, 2, 3],
+  "minimum_largest_component": 14,
+  "minimum_prefix_chain": 14,
+  "minimum_support": 0.9,
+  "c2_geometry": "All 24 proper signed permutation rotations around each scene's original Step6A TRAIN translation center. One common left SE(3) transform per contiguous window.",
+  "support_diagnostic": "Same R1 endpoint queries, same metric, same original radius, augmented TRAIN reference with entire original trajectory left out of its train queries; reference-only diagnostic",
+  "additional_calibration": "For sensitivity, separately report the same 95th-percentile rule using real TRAIN calibration queries against the augmented TRAIN reference; retain historical 90% support floor",
+  "training": "Only after independent replacement and mathematical gates. Same Step6A C1 architecture, optimizer, schedule, seeds, real window IDs and exposures, losses, validation and step5000 fixed selection. Train only.",
+  "execution": "CPU two threads for preflight. Test sealed. No Step6B G0-G5 or 3DGS."
+}

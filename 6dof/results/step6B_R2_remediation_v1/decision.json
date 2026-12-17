@@ -1,0 +1,15 @@
+{
+  "replacement_found": false,
+  "ab_independence_verified_for_screened_incumbents": true,
+  "c1_input_gate": false,
+  "c1_blocking_cohort": "office_0/train/pooled/observed_target 419/468",
+  "c2_group_action_math_pass": true,
+  "c2_input_gate": null,
+  "c2_model_trained": false,
+  "c2_preserves_step6a_multistep_gain": null,
+  "restart_step6b": false,
+  "blocked_by": "No independently registered replacement validation trajectory",
+  "test_access": false,
+  "g0_g5_runs": 0,
+  "gaussian_runs": 0
+}

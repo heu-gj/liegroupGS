@@ -1,0 +1,23 @@
+{
+  "registered_validation_pool": [
+    "traj_005",
+    "traj_016",
+    "traj_019"
+  ],
+  "original_step6b_trajectories": [
+    "traj_005",
+    "traj_016",
+    "traj_019"
+  ],
+  "excluded_trajectory": "traj_005",
+  "candidates_after_exclusion": [
+    "traj_016",
+    "traj_019"
+  ],
+  "eligible_passing_trajectories": [],
+  "selected": null,
+  "policy": "First eligible trajectory in ascending trajectory ID order that passes the original observation criteria",
+  "no_train_reassignment": true,
+  "test_opened": false,
+  "gt_used_for_screening": false
+}

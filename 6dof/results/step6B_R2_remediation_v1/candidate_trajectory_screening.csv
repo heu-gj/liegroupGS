@@ -1,0 +1,3 @@
+trajectory,split,frames,verified_rgbd_frames,orb_keypoints_median,depth_valid_fraction_mean,orb_quadrants_occupied_mean,n_pairs,descriptor_matches_median,ransac_inliers_full_median,ransac_inliers_a_median,full_accepted,full_pnp_acceptance,a_accepted,a_pnp_acceptance,a_match_instances,b_match_instances,a_largest_component,a_prefix_chain,b_eval_on_a_edges,ab_independent,graph_pass,eligible_replacement,disposition
+traj_016,validation,15,15,412.0,1.0,4.0,39,76.0,64.0,46.0,39,1.0,39,1.0,2296,1011,15,15,39,True,True,False,incumbent_validation_trajectory
+traj_019,validation,15,15,787.0,0.9999930555555555,4.0,39,159.0,147.0,118.0,39,1.0,39,1.0,5510,1787,15,15,39,True,True,False,incumbent_validation_trajectory
