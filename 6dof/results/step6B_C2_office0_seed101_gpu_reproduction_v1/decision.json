@@ -1,0 +1,100 @@
+{
+  "outcome": "A",
+  "metrics": {
+    "C1-GPU": {
+      "translation_rmse_m": 0.05733576416969299,
+      "rotation_rmse_deg": 2.7657408714294434,
+      "k1": 0.01820605506312251,
+      "k3": 0.05337309415867616,
+      "k5": 0.08668676795850412,
+      "k8": 0.13323362165056638,
+      "k10": 0.16308523874541467,
+      "chart_mean": 0.5599881436117515,
+      "chart_median": 0.558683059594557,
+      "chart_p95": 0.8650813942388041,
+      "chart_maximum": 0.9537741630593256,
+      "chart_mean_traj_005": 0.579075989126623,
+      "chart_mean_traj_016": 0.5331335800164698,
+      "chart_mean_traj_019": 0.5677548616921616,
+      "jacobian_rank": 6,
+      "condition_max": 2.946254948102029,
+      "singular_min": 0.3479336424605287,
+      "jacobian_fd_max": 5.372589595431521e-10,
+      "motion_composition_max": 1.5688866596974549e-06,
+      "validation_effective_rank": 2.3070059207896394
+    },
+    "C2-CPU": {
+      "translation_rmse_m": 0.004164190962910652,
+      "rotation_rmse_deg": 0.3564967215061188,
+      "k1": 0.023727610623245993,
+      "k3": 0.06820575305575402,
+      "k5": 0.1077243527315713,
+      "k8": 0.15643149713790583,
+      "k10": 0.18266226368094052,
+      "chart_mean": 0.5438030147043679,
+      "chart_median": 0.5527843812847401,
+      "chart_p95": 0.7865195451597204,
+      "chart_maximum": 0.9284273549446611,
+      "chart_mean_traj_005": 0.6137274227628351,
+      "chart_mean_traj_016": 0.4796495375898608,
+      "chart_mean_traj_019": 0.5380320837604079,
+      "jacobian_rank": 6,
+      "condition_max": 2.3036248104937678,
+      "singular_min": 0.2184772203842874,
+      "jacobian_fd_max": 2.578061601005155e-10,
+      "motion_composition_max": 1.089887859961891e-06,
+      "validation_effective_rank": 2.3410076230940833
+    },
+    "C2-GPU": {
+      "translation_rmse_m": 0.0041007548570632935,
+      "rotation_rmse_deg": 0.3576098680496216,
+      "k1": 0.023728252982207973,
+      "k3": 0.0682074326587562,
+      "k5": 0.10772632514174005,
+      "k8": 0.15643064673274504,
+      "k10": 0.18265562048614295,
+      "chart_mean": 0.5438113314270642,
+      "chart_median": 0.5527472768924051,
+      "chart_p95": 0.7865093318261392,
+      "chart_maximum": 0.928419383423775,
+      "chart_mean_traj_005": 0.6137386519559382,
+      "chart_mean_traj_016": 0.47964637219604117,
+      "chart_mean_traj_019": 0.5380489701292129,
+      "jacobian_rank": 6,
+      "condition_max": 2.303813865522199,
+      "singular_min": 0.21849022103950985,
+      "jacobian_fd_max": 2.4512990942637813e-10,
+      "motion_composition_max": 1.0836115507117938e-06,
+      "validation_effective_rank": 2.3410697394273803
+    }
+  },
+  "gpu_vs_cpu_relative_delta": {
+    "translation_rmse_m": -0.015233716804144537,
+    "rotation_rmse_deg": 0.003122459412249423,
+    "k3": 2.46255326996625e-05,
+    "k5": 1.8309789000747756e-05,
+    "chart_mean": 1.5293631096868765e-05,
+    "chart_p95": -1.2985479692195767e-05
+  },
+  "C2_CPU_vs_C1": {
+    "pose_improves": true,
+    "both_k3k5_degrade": true,
+    "chart_global_mean_and_p95_improve": true,
+    "chart_each_trajectory_improves": false
+  },
+  "C2_GPU_vs_C1": {
+    "pose_improves": true,
+    "both_k3k5_degrade": true,
+    "chart_global_mean_and_p95_improve": true,
+    "chart_each_trajectory_improves": false
+  },
+  "numerical_checks_passed": {
+    "C1-GPU": true,
+    "C2-CPU": true,
+    "C2-GPU": true
+  },
+  "evaluation_device": "CPU common to all checkpoints",
+  "exact_history_recheck_with_tolerance_passed": true,
+  "gpu_training_updates": 5000,
+  "read_test": false
+}

@@ -1,0 +1,46 @@
+{
+  "checkpoints": [
+    {
+      "step": 100,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step0100.pt",
+      "sha256": "48447e6265b54127cf5b87fdf1141942c10c24a4e4416f10ca53e514d014b9ac",
+      "standalone_reload": true
+    },
+    {
+      "step": 500,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step0500.pt",
+      "sha256": "a6cdcd66d67d62bc34b1ca7dfa2ac31856fe06d4b3cc16bf57ca1a6cce9c9348",
+      "standalone_reload": true
+    },
+    {
+      "step": 1000,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step1000.pt",
+      "sha256": "d5cebc980a2e8a3488f5cafbe8d0ad5292d8b36faf9ba585199524ff25888e9f",
+      "standalone_reload": true
+    },
+    {
+      "step": 2000,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step2000.pt",
+      "sha256": "92f5ececb00e6e0edf2885c8ba641bc154cb48eb102f2fb19f2b41515ffe9a0b",
+      "standalone_reload": true
+    },
+    {
+      "step": 3000,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step3000.pt",
+      "sha256": "b95bd9bee3be468592caea78f93ec31b2c9f15d373dece91d6df370d903b53ff",
+      "standalone_reload": true
+    },
+    {
+      "step": 4000,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step4000.pt",
+      "sha256": "0b0573cfab48c35ec9fc0bfc746d85d4ac85b83046d4d427b6e6871e87c16e17",
+      "standalone_reload": true
+    },
+    {
+      "step": 5000,
+      "path": "6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step5000.pt",
+      "sha256": "74f6ee31c44329fdc77f249ba72b5312a3731a3b0c1b6a306366bfaf7ea2b643",
+      "standalone_reload": true
+    }
+  ]
+}

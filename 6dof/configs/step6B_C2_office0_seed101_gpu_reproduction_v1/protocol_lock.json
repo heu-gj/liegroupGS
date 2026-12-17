@@ -1,0 +1,26 @@
+{
+  "base_commit": "8c8ecd81a28ae1da26f5170b09b3f493ecbea08e",
+  "historical_paired_run": "step6B_C2_office0_seed101_paired_v1",
+  "physical_gpu_index": 2,
+  "gpu_model": "NVIDIA GeForce RTX 4090 D",
+  "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+  "precision": "Historical float32 and PyTorch backend defaults. No AMP or TF32 overrides.",
+  "asset_sha256": {
+    "C1_start": "a251b749024aa79d33ff56e9a68121ad7a10a2457d4727d574627e9c77def39b",
+    "C1_final": "717e16d01e86e4cb93c6721d857290012f7c750fbfe007248fa476bfd6573b79",
+    "CPU_final": "44851250353d4ba9f3c1de393399b85e2b9f72bd549f162b1bbd819241df79ed",
+    "window_schedule": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e",
+    "q_replay": "6e3876e050b3db482db0aca7432f280d24e9c4630ef1cf76244c9599a17a89f5"
+  },
+  "budget": 5000,
+  "smoke_steps_in_budget": 100,
+  "seed": 101,
+  "scene": "office_0",
+  "evaluation_device": "CPU for all three model checkpoints, historical evaluation code",
+  "decision_rule": {
+    "A": "The original conclusions for pose recovery, k3/k5 normalized motion and discrete chart gate reproduce and all six primary measurements (two pose RMSE, k3, k5, chart mean and P95) differ from CPU C2 by no more than 5% each.",
+    "B": "Numerically healthy run with larger differences or any changed original conclusion; distinguish effect direction from numerical similarity.",
+    "C": "Training or evaluation failure."
+  },
+  "test": false
+}

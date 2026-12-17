@@ -1,0 +1,8 @@
+{
+  "updates": 5000,
+  "seconds": 213.6312252706848,
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "physical_gpu": 2,
+  "peaked_allocated_mib": 27.73046875,
+  "peaked_reserved_mib": 46.0
+}
