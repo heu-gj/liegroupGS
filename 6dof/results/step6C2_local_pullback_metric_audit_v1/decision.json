@@ -1,0 +1,269 @@
+{
+  "outcome": "A",
+  "stable_weaker_axes": [
+    "rx",
+    "ry",
+    "rz"
+  ],
+  "weak_axes_with_residual_link": [
+    "rx"
+  ],
+  "directional_association": [
+    {
+      "axis": "rx",
+      "mode": "rotation-only",
+      "paired_ratio_absolute_change_ci": [
+        {
+          "model": "C2-CPU",
+          "trajectory": "all",
+          "low": 0.017228728546754453,
+          "high": 0.1960319621174375
+        },
+        {
+          "model": "C2-CPU",
+          "trajectory": "traj_005",
+          "low": 0.01350676920988047,
+          "high": 0.3356563203019161
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "all",
+          "low": 0.017213358238119803,
+          "high": 0.19601604292415256
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "traj_005",
+          "low": 0.013498157732979943,
+          "high": 0.33566076086506264
+        }
+      ],
+      "passed": true
+    },
+    {
+      "axis": "rx",
+      "mode": "coupled",
+      "paired_ratio_absolute_change_ci": [
+        {
+          "model": "C2-CPU",
+          "trajectory": "all",
+          "low": -0.05365582006919054,
+          "high": 0.10593648319681728
+        },
+        {
+          "model": "C2-CPU",
+          "trajectory": "traj_005",
+          "low": -0.07238810706546121,
+          "high": 0.1385413950272359
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "all",
+          "low": -0.053667002069701555,
+          "high": 0.1059403553541308
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "traj_005",
+          "low": -0.0723986609268097,
+          "high": 0.1385492673770301
+        }
+      ],
+      "passed": false
+    },
+    {
+      "axis": "ry",
+      "mode": "rotation-only",
+      "paired_ratio_absolute_change_ci": [
+        {
+          "model": "C2-CPU",
+          "trajectory": "all",
+          "low": null,
+          "high": null
+        },
+        {
+          "model": "C2-CPU",
+          "trajectory": "traj_005",
+          "low": null,
+          "high": null
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "all",
+          "low": null,
+          "high": null
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "traj_005",
+          "low": null,
+          "high": null
+        }
+      ],
+      "passed": false
+    },
+    {
+      "axis": "ry",
+      "mode": "coupled",
+      "paired_ratio_absolute_change_ci": [
+        {
+          "model": "C2-CPU",
+          "trajectory": "all",
+          "low": null,
+          "high": null
+        },
+        {
+          "model": "C2-CPU",
+          "trajectory": "traj_005",
+          "low": null,
+          "high": null
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "all",
+          "low": null,
+          "high": null
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "traj_005",
+          "low": null,
+          "high": null
+        }
+      ],
+      "passed": false
+    },
+    {
+      "axis": "rz",
+      "mode": "rotation-only",
+      "paired_ratio_absolute_change_ci": [
+        {
+          "model": "C2-CPU",
+          "trajectory": "all",
+          "low": -0.0012907456383588164,
+          "high": 0.12849937686441235
+        },
+        {
+          "model": "C2-CPU",
+          "trajectory": "traj_005",
+          "low": -0.07943245688752179,
+          "high": 0.12457550986025002
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "all",
+          "low": -0.0012835822684377832,
+          "high": 0.12850206162462313
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "traj_005",
+          "low": -0.07941320071223011,
+          "high": 0.12457494480349786
+        }
+      ],
+      "passed": false
+    },
+    {
+      "axis": "rz",
+      "mode": "coupled",
+      "paired_ratio_absolute_change_ci": [
+        {
+          "model": "C2-CPU",
+          "trajectory": "all",
+          "low": -0.06995046931578676,
+          "high": 0.06737741740683155
+        },
+        {
+          "model": "C2-CPU",
+          "trajectory": "traj_005",
+          "low": -0.06992519003607733,
+          "high": 0.08890001124530512
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "all",
+          "low": -0.06994802679795141,
+          "high": 0.06737941971130543
+        },
+        {
+          "model": "C2-GPU",
+          "trajectory": "traj_005",
+          "low": -0.06991787710457036,
+          "high": 0.08890753144445802
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "coupled_contrasts": [
+    {
+      "model": "C2-CPU",
+      "trajectory": "all",
+      "contrast": "coupled_change",
+      "ci_low": -0.025008484170008574,
+      "ci_high": 0.05850151764301151
+    },
+    {
+      "model": "C2-CPU",
+      "trajectory": "traj_005",
+      "contrast": "coupled_change",
+      "ci_low": -0.025318187984529946,
+      "ci_high": 0.09494853135793163
+    },
+    {
+      "model": "C2-CPU",
+      "trajectory": "traj_005",
+      "contrast": "coupled_minus_rotation-only",
+      "ci_low": -0.14012596149886655,
+      "ci_high": 0.015564743241305376
+    },
+    {
+      "model": "C2-CPU",
+      "trajectory": "traj_005",
+      "contrast": "coupled_minus_translation-only",
+      "ci_low": 0.12263610448453528,
+      "ci_high": 0.3026199379249898
+    },
+    {
+      "model": "C2-GPU",
+      "trajectory": "all",
+      "contrast": "coupled_change",
+      "ci_low": -0.02501182616387374,
+      "ci_high": 0.058496185718087214
+    },
+    {
+      "model": "C2-GPU",
+      "trajectory": "traj_005",
+      "contrast": "coupled_change",
+      "ci_low": -0.025317989982426535,
+      "ci_high": 0.09494184413896192
+    },
+    {
+      "model": "C2-GPU",
+      "trajectory": "traj_005",
+      "contrast": "coupled_minus_rotation-only",
+      "ci_low": -0.14011743204897825,
+      "ci_high": 0.01556396010044275
+    },
+    {
+      "model": "C2-GPU",
+      "trajectory": "traj_005",
+      "contrast": "coupled_minus_translation-only",
+      "ci_low": 0.12261895036791798,
+      "ci_high": 0.3026020523546183
+    }
+  ],
+  "characteristic_translation_m": 0.38908699868460006,
+  "characteristic_rotation_rad": 0.13338591200824762,
+  "n_train_motion_pool": 854,
+  "n_train_sampled_motions": 420,
+  "n_val": 45,
+  "metric_max_abs_historical_delta": 0.0,
+  "frozen_history_unchanged": true,
+  "verified_hash_inputs": 34,
+  "verified_history_files": 44380,
+  "finite_difference_passed": true,
+  "updates": 0,
+  "test_opened": false
+}

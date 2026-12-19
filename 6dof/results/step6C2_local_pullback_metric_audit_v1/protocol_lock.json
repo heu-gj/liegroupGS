@@ -1,0 +1,34 @@
+{
+  "base_commit": "6ac558b53765b4f3d82a46d1324a07cbbd5cc355",
+  "scene": "office_0",
+  "seed": 101,
+  "validation_trajectories": ["traj_005", "traj_016", "traj_019"],
+  "train_horizons": [1, 2, 3, 5, 8, 10],
+  "windows_per_train_trajectory_per_horizon": 5,
+  "draw": "PCG64 seed 60102; sample without replacement within train trajectory and horizon, sort IDs; same 420 relative motions used for all bases and models",
+  "motion_frame": "World left g=T_j inverse(T_i). Split raw homogeneous R and t from g. Rotation-only means about the world origin, so it may shift the camera center. Coupled uses original g.",
+  "characteristic_scales": "From the entire train-only contiguous window pool across these horizons, medians of nonzero world-left Log(g) translation part L2 (m) and rotation part L2 (rad). For J, xi=diag(s_t,s_t,s_t,s_r,s_r,s_r) u.",
+  "axis_binning": "Use actual constructed component translation t and principal SO(3) rotation vector. Dominant when max absolute unit-axis component >=0.8, otherwise mixed. Pool signs per bin and save original signs.",
+  "jacobian_epsilons": [0.001, 0.0003, 0.0001, 0.00003, 0.00001, 0.000003, 0.000001],
+  "jacobian_primary_epsilon": 0.0001,
+  "jacobian_relative_stability": 0.00001,
+  "jacobian_relative_rank_cutoff": 0.0000001,
+  "residual_ratio_min_displacement": 0.000001,
+  "bootstrap": {
+    "seed": 60103,
+    "replicates": 1000,
+    "scheme": "Crossed paired bootstrap. Circular moving blocks of 3 consecutive base frames within each of three fixed validation trajectory strata. Independently resample TRAIN source trajectories, then sample source motion IDs with replacement within selected TRAIN trajectory and horizon. Same weights for all labels, preserve original perturbation pairing. All CIs are conditional on the fixed validation trajectories; no across-scene or across-seed inference.",
+    "min_train_motion_ids": 20,
+    "min_train_source_tracks": 5,
+    "min_base_poses": 10,
+    "axis_ci": "Ordinary 95% intervals and Bonferroni simultaneous six-axis intervals for trace-normalized Jacobian column sensitivity within each model comparison/scope.",
+    "statistics": "Percentile CIs for paired ratio-of-means change and per-model mean, median, P95. For controlled windows, ratio is the per-window residual L2 divided by encoder displacement L2 on a common valid mask."
+  },
+  "decision_rules": {
+    "A": "At least one axis has <=-10% simultaneous upper CI in trace-normalized sensitivity overall in both C2 checkpoints, negative point change in all three tracks for both, and positive paired directional residual-ratio change with 95% CI lower bound >0 both in traj_005 and pooled on the corresponding pure axis or matching component of coupled motions. A weak axis without residual linkage is insufficient.",
+    "B": "Without A, both C2 checkpoints show positive residual-ratio change with positive 95% lower bound in coupled motions in traj_005 and pooled, with the coupled-vs-each-pure difference of paired changes also having positive 95% lower bound in traj_005. If a contrast cannot be supported, mark as insufficient.",
+    "C": "No supported harmful directional or coupled pattern across the requested checks. Report remaining effects and uncertainty."
+  },
+  "optimizer_updates": 0,
+  "test_access": false
+}
