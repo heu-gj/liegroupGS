@@ -1,0 +1,41 @@
+{
+  "baseline_commit": "39fde5ede640463d38b73f843017c23bdd1c46b1",
+  "branch": "exp/step6c1-latent-scale-audit",
+  "scene": "office_0",
+  "seed": 101,
+  "validation_trajectories": ["traj_005", "traj_016", "traj_019"],
+  "horizons": [1, 2, 3, 5, 8, 10],
+  "evaluation_backend": "CPU, historical FP32 metrics and FP64 covariance/group diagnostics",
+  "historical_absolute_tolerance": 0.000005,
+  "reference": "C1 seed101 step5000 train-only centered latent RMS, frozen for all common-scale reports",
+  "motion_boundaries": {
+    "translation_threshold_m": 0.05,
+    "rotation_threshold_deg": 5,
+    "origin": "Step6A historical coupled-motion thresholds, strict upper comparisons",
+    "labels": {
+      "translation_dominant": "translation > 0.05 m and angle <= 5 deg",
+      "rotation_dominant": "translation <= 0.05 m and angle > 5 deg",
+      "coupled": "translation > 0.05 m and angle > 5 deg",
+      "both_small": "translation <= 0.05 m and angle <= 5 deg, reported separately to avoid falsely assigning a dominant motion"
+    }
+  },
+  "displacement": {
+    "near_zero_floor_latent_l2": 0.000001,
+    "ratio": "RMS(residual)/RMS(zj-zi) on the same valid windows, no epsilon. Also save median and P95 of valid per-window ratios.",
+    "paired_ratio_comparison": "Exclude a window for all models if any model has near-zero displacement, report model-local and matched summaries."
+  },
+  "effective_singular_value": "Min singular value above 1e-7 times largest, and numerical rank at that relative cutoff, of the unscaled centered N by 16 latent sample matrix",
+  "decision": {
+    "A": "Both C2 variants have lower raw and common-scale residual at k3/k5 on aggregate, and the native normalized direction reversal is quantitatively explained by the own-RMS denominator.",
+    "B": "Common-scale and raw comparisons show a residual degradation across multiple trajectories/motion groups; report mixed cases explicitly.",
+    "C": "Historical asset/metric verification fails; stop before decomposition."
+  },
+  "historical_assets": {
+    "c1_final": "717e16d01e86e4cb93c6721d857290012f7c750fbfe007248fa476bfd6573b79",
+    "c2_cpu_final": "44851250353d4ba9f3c1de393399b85e2b9f72bd549f162b1bbd819241df79ed",
+    "c2_gpu_final": "74f6ee31c44329fdc77f249ba72b5312a3731a3b0c1b6a306366bfaf7ea2b643",
+    "training_schedule": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e"
+  },
+  "optimizer_updates": 0,
+  "test_access": false
+}

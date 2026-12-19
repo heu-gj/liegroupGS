@@ -1,0 +1,77 @@
+{
+  "outcome": "A",
+  "history_reproduction": {
+    "values_checked": 270,
+    "maximum_absolute_difference": 7.152557373046875e-07,
+    "historical_absolute_tolerance": 5e-06
+  },
+  "primary_motion_ratios": [
+    {
+      "model": "C2-CPU",
+      "k": 3,
+      "trajectory": "all",
+      "motion_type": "all",
+      "n": 36,
+      "raw_ratio": 0.6058156634618448,
+      "inverse_rms_ratio": 2.109396056898997,
+      "normalized_ratio": 1.277905171714065,
+      "log_raw": -0.5011795248932055,
+      "log_inverse_rms": 0.7464016775588272,
+      "log_normalized": 0.24522215266562172
+    },
+    {
+      "model": "C2-GPU",
+      "k": 3,
+      "trajectory": "all",
+      "motion_type": "all",
+      "n": 36,
+      "raw_ratio": 0.6058258009947268,
+      "inverse_rms_ratio": 2.1094127036375285,
+      "normalized_ratio": 1.2779366408096582,
+      "log_raw": -0.5011627913409467,
+      "log_inverse_rms": 0.7464095692360645,
+      "log_normalized": 0.24524677789511798
+    },
+    {
+      "model": "C2-CPU",
+      "k": 5,
+      "trajectory": "all",
+      "motion_type": "all",
+      "n": 30,
+      "raw_ratio": 0.5891188953421629,
+      "inverse_rms_ratio": 2.109396056898997,
+      "normalized_ratio": 1.2426850748794511,
+      "log_raw": -0.5291272560373574,
+      "log_inverse_rms": 0.7464016775588272,
+      "log_normalized": 0.21727442152146978
+    },
+    {
+      "model": "C2-GPU",
+      "k": 5,
+      "trajectory": "all",
+      "motion_type": "all",
+      "n": 30,
+      "raw_ratio": 0.5891250327818768,
+      "inverse_rms_ratio": 2.1094127036375285,
+      "normalized_ratio": 1.2427078281809665,
+      "log_raw": -0.5291168380932163,
+      "log_inverse_rms": 0.7464095692360645,
+      "log_normalized": 0.2172927311428483
+    }
+  ],
+  "common_scale_denominator": 1.0993088483810425,
+  "checkpoint_counts": {
+    "C1-GPU": 21,
+    "C2-CPU": 7,
+    "C2-GPU": 7
+  },
+  "unavailable_C1_steps": [
+    100
+  ],
+  "ordered_historical_asset_sha256_verified": 654,
+  "historical_file_metadata_verified": 44354,
+  "history_unchanged": true,
+  "optimizer_updates": 0,
+  "test_opened": false,
+  "office_1_evaluated": false
+}
