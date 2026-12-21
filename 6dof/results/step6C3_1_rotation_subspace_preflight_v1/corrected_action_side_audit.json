@@ -1,0 +1,215 @@
+{
+  "geometry_pairs": 56700,
+  "geometry_max_abs": {
+    "target_pose": 8.881784197001252e-16,
+    "g_left": 0.0,
+    "h_right": 0.0
+  },
+  "per_model": {
+    "C1-GPU": {
+      "same_side_max_abs": {
+        "left_ratio": 2.0816681711721685e-14,
+        "right_ratio": 3.3084646133829665e-14,
+        "left_residual": 6.938893903907228e-16,
+        "right_residual": 6.106226635438361e-16,
+        "actual_displacement": 5.551115123125783e-16
+      },
+      "native_side_residual_error": {
+        "B": 0.0,
+        "D": 0.0
+      }
+    },
+    "C2-CPU": {
+      "same_side_max_abs": {
+        "left_ratio": 4.1300296516055823e-14,
+        "right_ratio": 7.72715225139109e-14,
+        "left_residual": 2.706168622523819e-16,
+        "right_residual": 3.3306690738754696e-16,
+        "actual_displacement": 2.498001805406602e-16
+      },
+      "native_side_residual_error": {
+        "B": 0.0,
+        "D": 0.0
+      }
+    },
+    "C2-GPU": {
+      "same_side_max_abs": {
+        "left_ratio": 5.67323965583455e-14,
+        "right_ratio": 1.1191048088221578e-13,
+        "left_residual": 2.3592239273284576e-16,
+        "right_residual": 3.3306690738754696e-16,
+        "actual_displacement": 2.5673907444456745e-16
+      },
+      "native_side_residual_error": {
+        "B": 0.0,
+        "D": 0.0
+      }
+    }
+  },
+  "comparison": [
+    {
+      "model": "C1-GPU",
+      "axis": "x",
+      "side": "left",
+      "B_raw": 0.06810440038276083,
+      "D_raw": 0.06810440038276083,
+      "B_ratio": 0.41453462391288587,
+      "D_ratio": 0.41453462391288587
+    },
+    {
+      "model": "C1-GPU",
+      "axis": "x",
+      "side": "right",
+      "B_raw": 0.3004574056924633,
+      "D_raw": 0.3004574056924633,
+      "B_ratio": 1.817291967767127,
+      "D_ratio": 1.817291967767127
+    },
+    {
+      "model": "C1-GPU",
+      "axis": "y",
+      "side": "left",
+      "B_raw": 0.09811390068040839,
+      "D_raw": 0.09811390068040839,
+      "B_ratio": 0.4699921874730052,
+      "D_ratio": 0.4699921874730052
+    },
+    {
+      "model": "C1-GPU",
+      "axis": "y",
+      "side": "right",
+      "B_raw": 0.28191182746833604,
+      "D_raw": 0.281911827468336,
+      "B_ratio": 1.3511970005177416,
+      "D_ratio": 1.3511970005177416
+    },
+    {
+      "model": "C1-GPU",
+      "axis": "z",
+      "side": "left",
+      "B_raw": 0.07933501623924226,
+      "D_raw": 0.07933501623924226,
+      "B_ratio": 0.3959760524915448,
+      "D_ratio": 0.3959760524915449
+    },
+    {
+      "model": "C1-GPU",
+      "axis": "z",
+      "side": "right",
+      "B_raw": 0.29309001675673924,
+      "D_raw": 0.29309001675673924,
+      "B_ratio": 1.4977160823351914,
+      "D_ratio": 1.4977160823351914
+    },
+    {
+      "model": "C2-CPU",
+      "axis": "x",
+      "side": "left",
+      "B_raw": 0.06821313053855813,
+      "D_raw": 0.06821313053855813,
+      "B_ratio": 0.9521973690453116,
+      "D_ratio": 0.9521973690453116
+    },
+    {
+      "model": "C2-CPU",
+      "axis": "x",
+      "side": "right",
+      "B_raw": 0.14415223603838573,
+      "D_raw": 0.1441522360383857,
+      "B_ratio": 1.9939065627929278,
+      "D_ratio": 1.9939065627929273
+    },
+    {
+      "model": "C2-CPU",
+      "axis": "y",
+      "side": "left",
+      "B_raw": 0.05387969985422365,
+      "D_raw": 0.05387969985422365,
+      "B_ratio": 0.8514372694284338,
+      "D_ratio": 0.8514372694284338
+    },
+    {
+      "model": "C2-CPU",
+      "axis": "y",
+      "side": "right",
+      "B_raw": 0.16619810787803052,
+      "D_raw": 0.16619810787803052,
+      "B_ratio": 2.647062170360545,
+      "D_ratio": 2.647062170360545
+    },
+    {
+      "model": "C2-CPU",
+      "axis": "z",
+      "side": "left",
+      "B_raw": 0.06336070699574464,
+      "D_raw": 0.06336070699574464,
+      "B_ratio": 0.7098816999783797,
+      "D_ratio": 0.7098816999783797
+    },
+    {
+      "model": "C2-CPU",
+      "axis": "z",
+      "side": "right",
+      "B_raw": 0.14052739903087463,
+      "D_raw": 0.14052739903087466,
+      "B_ratio": 1.5592308775509875,
+      "D_ratio": 1.5592308775509875
+    },
+    {
+      "model": "C2-GPU",
+      "axis": "x",
+      "side": "left",
+      "B_raw": 0.06821109830543341,
+      "D_raw": 0.06821109830543343,
+      "B_ratio": 0.952217384691532,
+      "D_ratio": 0.952217384691532
+    },
+    {
+      "model": "C2-GPU",
+      "axis": "x",
+      "side": "right",
+      "B_raw": 0.14414955678789615,
+      "D_raw": 0.14414955678789615,
+      "B_ratio": 1.9939568524813074,
+      "D_ratio": 1.9939568524813074
+    },
+    {
+      "model": "C2-GPU",
+      "axis": "y",
+      "side": "left",
+      "B_raw": 0.05387870022483724,
+      "D_raw": 0.05387870022483724,
+      "B_ratio": 0.8514260918160309,
+      "D_ratio": 0.8514260918160309
+    },
+    {
+      "model": "C2-GPU",
+      "axis": "y",
+      "side": "right",
+      "B_raw": 0.16619663717521724,
+      "D_raw": 0.16619663717521724,
+      "B_ratio": 2.647050454488958,
+      "D_ratio": 2.6470504544889586
+    },
+    {
+      "model": "C2-GPU",
+      "axis": "z",
+      "side": "left",
+      "B_raw": 0.06335987978357564,
+      "D_raw": 0.06335987978357564,
+      "B_ratio": 0.7098688733157377,
+      "D_ratio": 0.7098688733157377
+    },
+    {
+      "model": "C2-GPU",
+      "axis": "z",
+      "side": "right",
+      "B_raw": 0.14052740485168555,
+      "D_raw": 0.14052740485168555,
+      "B_ratio": 1.5592256544820453,
+      "D_ratio": 1.559225654482045
+    }
+  ],
+  "history_training_side": "left only",
+  "rationale": "B/D are same target and same operators. Native comparison is left-versus-right learned equivariance, no physical change."
+}

@@ -1,0 +1,72 @@
+{
+  "pose_bundle_verified": true,
+  "scenes": {
+    "office_0": {
+      "train": {
+        "poses": 210,
+        "trajectories": [
+          "traj_000",
+          "traj_002",
+          "traj_003",
+          "traj_004",
+          "traj_006",
+          "traj_007",
+          "traj_008",
+          "traj_009",
+          "traj_010",
+          "traj_011",
+          "traj_012",
+          "traj_013",
+          "traj_017",
+          "traj_018"
+        ],
+        "source": "data/processed/replica_office0_6dof_v2/transforms.json"
+      },
+      "val": {
+        "poses": 45,
+        "trajectories": [
+          "traj_005",
+          "traj_016",
+          "traj_019"
+        ],
+        "source": "data/processed/replica_office0_6dof_v2/transforms.json"
+      }
+    },
+    "office_1": {
+      "train": {
+        "poses": 210,
+        "trajectories": [
+          "traj_000",
+          "traj_002",
+          "traj_003",
+          "traj_004",
+          "traj_006",
+          "traj_007",
+          "traj_008",
+          "traj_009",
+          "traj_010",
+          "traj_011",
+          "traj_012",
+          "traj_013",
+          "traj_017",
+          "traj_018"
+        ],
+        "source": "outputs/replica_6dof_baseline_v1b/office_1/data/processed/transforms.json"
+      },
+      "val": {
+        "poses": 45,
+        "trajectories": [
+          "traj_005",
+          "traj_016",
+          "traj_019"
+        ],
+        "source": "outputs/replica_6dof_baseline_v1b/office_1/data/processed/transforms.json"
+      }
+    }
+  },
+  "scope": "Pose-only train/val inventory; office_1 not evaluated. Existing office_1 graph blocker unchanged.",
+  "paired_seed_scene_cells": 1,
+  "required_cells": 6,
+  "available_C1": 6,
+  "available_C2": 1
+}

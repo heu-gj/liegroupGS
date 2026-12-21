@@ -1,0 +1,16 @@
+{
+  "baseline": "98984370ea07992082b2417ee05ab26e9a37a7ee",
+  "device": "CPU, two threads, historical FP32 gradient path and FP64 geometry checks",
+  "train_scene": "office_0",
+  "seed": 60310,
+  "batch_steps": [1, 251, 751, 1251, 1751, 2251, 2751, 3251, 3751, 4251, 4751, 5000],
+  "historical_batch": "Replay C2 CPU adjacent and long-window IDs and the saved per-slot Q, using actual historic_run.losses(C1,...).",
+  "auxiliary": "48 raw TRAIN anchor poses per fixed batch, selected from 210 without replacement; repeat each with antithetic +/- rotations (96 examples). Uniform axes via normalized 3D Gaussian, empirical angles sampled from frozen 420 coupled manifest. Loss uses squared L2 sum over 16 latent coordinates, then mean across pairs, as specified by user.",
+  "lambda_rot": [0.05,0.1,0.25,0.5,1.0],
+  "weight_calibration": "Conservative proposed smoke-only screening, fixed before evaluation: for both checkpoints require median weighted aux/base gradient ratio <=0.25 and P95 <=1 in all-parameter and shared encoder+gauge scopes, no finite failures; report conflicts, negative cosine isn't by itself a stop. If no tested lambda meets this, do not extrapolate a selected lambda or claim safe training.",
+  "decision": {"A":"Geometry and gradients support a smoke candidate and paired multi-seed multi-scene C2 assets exist.",
+               "B":"Candidate auxiliary can be investigated but current gradient scale or paired C2 inventory limits formal advancement.",
+               "C":"No supported rotation weakness or numerical/gradient implementation failure."},
+  "no_parameter_updates": true,
+  "test_access": false
+}

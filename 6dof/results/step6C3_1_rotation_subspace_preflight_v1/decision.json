@@ -1,0 +1,14 @@
+{
+  "outcome": "B",
+  "rotation_aux_smoke_candidates": [],
+  "paired_baseline_cells": 1,
+  "needed_paired_cells": 6,
+  "formal_training_recommended": false,
+  "next_step": "complete matched C2 baselines before formal C3 comparison",
+  "seconds": 15.830444026272744,
+  "device": "CPU",
+  "torch": "2.2.2+cu121",
+  "gpu_used": false,
+  "updates": 0,
+  "test_opened": false
+}

@@ -1,0 +1,7 @@
+scene,seed,C1_status,C1_path,C2_status,C2_paths,train_poses,val_poses
+office_0,101,verified,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step5000.pt,verified_CPU_GPU_same_seed,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step5000.pt|/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step5000.pt,210,45
+office_0,202,verified,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step5000.pt,no_trained_chart_augmented_baseline,,210,45
+office_0,303,verified,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step5000.pt,no_trained_chart_augmented_baseline,,210,45
+office_1,101,verified,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step5000.pt,no_trained_chart_augmented_baseline,,210,45
+office_1,202,verified,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step5000.pt,no_trained_chart_augmented_baseline,,210,45
+office_1,303,verified,/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step5000.pt,no_trained_chart_augmented_baseline,,210,45

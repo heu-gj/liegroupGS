@@ -1,0 +1,56 @@
+{
+  "required": [
+    "protocol_lock.json",
+    "protocol.sha256",
+    "corrected_action_side_audit.json",
+    "corrected_action_side_audit.md",
+    "rotation_axis_reanalysis.csv",
+    "rotation_axis_decomposition.csv",
+    "rotation_axis_reanalysis.md",
+    "checkpoint_availability.csv",
+    "data_availability_audit.json",
+    "gradient_calibration.csv",
+    "gradient_calibration.json",
+    "asset_hash_audit.json",
+    "diagnosis.md",
+    "protection_verification.json",
+    "decision.json"
+  ],
+  "independent_residual_replay": {
+    "samples_per_side_mode_model": 72,
+    "max_residual_delta": 3.0531133177191805e-16
+  },
+  "independent_gradient_validation": {
+    "parameter": "encoder.0.weight",
+    "autograd_directional": 0.0002918080817683238,
+    "finite_difference": 0.0002918080819515334,
+    "abs_error": 1.8320962151888165e-13,
+    "eps": 1e-05
+  },
+  "archived_sha256": {
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/protection_verification.json": "01a1eea0cadc279558a4cfff2dff505a38b28367b0b5e8f8591cb469fceab7d7",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/rotation_axis_reanalysis.csv": "00b19b843a86f9de106c59a59b8740800885ce83cdd4d8c187c2fd7e035ce007",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/rotation_axis_reanalysis.md": "7bbcc5d7599c1c6eb5795a9a751b670b32198b312f6bd02afe39ca8ba55c6798",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/asset_hash_audit.json": "ff8583584d29830332550868005cb8f169969f8592ab28e37553a665d69bb920",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/corrected_action_side_audit.json": "783826f090c47114fdfb1eb7613ef9ead7cd2efeff0dc3ba62ec2284a3dc283d",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/data_availability_audit.json": "1aa7b122d1f5c460e62fbec26d8af8693c8338b59a6d1fb98aef5ea4efe0523a",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/diagnosis.md": "87b5b89ea22f3dbec57efbb054a7d14e0d3b5ad8e8f94174d96481774a96a97f",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/rotation_aux_sampling_manifest.csv": "5f4698b78a8ef7d8c2fda669e31753f368568a36c332a6dad8d1c88e641a4b0e",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/protocol.sha256": "55a558f615f5cacc240b43527e588bf67759ced8032da258e7053114b7671eeb",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/decision.json": "8e450daba2585edbaed56e4367fcfb352513d8171e21afef4bc347f86a49b067",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/rotation_aux_geometry.json": "4f6bdda79c98e65803cad0ebc0a710a9a092d4ad4de9d3cb59d78c88c5c8fbb8",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/gradient_calibration.json": "525a7b952ffc36188414dbedcb0e17c2fc03fe19b717bb9717227211337682df",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/gradient_calibration.csv": "f3a82a90eaf4e7694be80942d987dea51dabefc6008ecc1e0fd678c56e657993",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/checkpoint_availability.csv": "ef1f94d2f837e8dcce804308f635e9e7e81dd4c91659d8eaf136a13984f49bc2",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/protocol_lock.json": "b0fc35d5b71d594e769bd3ec19a92181749f3434a3389d0e2985d061fefd3416",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/rotation_axis_decomposition.csv": "c1d9173d7ea8e92897b0ce04c95c42dd65b03494e78d25f372da48de950e919f",
+    "6dof/results/step6C3_1_rotation_subspace_preflight_v1/corrected_action_side_audit.md": "1560b90ea56c0d3e1244f234277f75023338cf02d30c7716797715c2cee977a5",
+    "6dof/figures/step6C3_1_rotation_subspace_preflight_v1/gradient_calibration.png": "14490f12d1892f1d1cf2015a2e0aa1402adf3a84b8d36e155e8a01bdbc2919d7",
+    "6dof/configs/step6C3_1_rotation_subspace_preflight_v1/protocol_lock.json": "b0fc35d5b71d594e769bd3ec19a92181749f3434a3389d0e2985d061fefd3416",
+    "6dof/scripts/step6C3_1_rotation_subspace_preflight_v1/verify.py": "7b550aadebed51f20349b91b4f1d0a6d3e65aa8ddfd4d5bec1c94ded2180ed60",
+    "6dof/scripts/step6C3_1_rotation_subspace_preflight_v1/plot.py": "5f62f0be249025ad96dd909d0ad1ac3783501b942d8e2eb98cddd65e00b65d04",
+    "6dof/scripts/step6C3_1_rotation_subspace_preflight_v1/c3r_diagnostic.py": "f343e5c551140542be17a0026a55c68f43bb295fbe554d700faf5b933d828d88"
+  },
+  "historical_hashes_reverified": 101,
+  "updates": 0
+}
