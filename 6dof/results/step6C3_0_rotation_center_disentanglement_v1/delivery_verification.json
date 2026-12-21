@@ -1,0 +1,33 @@
+{
+  "independent_geometry_rows": 226800,
+  "max_abs_geometry_delta": 8.881784197001252e-16,
+  "independent_residual_statistics": 2592,
+  "max_residual_statistic_delta": 0.0,
+  "figures": 6,
+  "archived_assets": {
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/paired_contrasts.csv": "748d458cbb6def4d2dc92d5530c928ba3d30e17508493ebb0a868918cf20cbde",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/directional_group_comparison.csv": "9e6f244f0f39dae50bb943b46ee0bec9f58ab7972f8ad10040865b4ac2d48779",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/paired_bootstrap_ci.csv": "ce08e01d267feecdee81bdfcdc38ef580d4d3c030457563e3757c3a03903b52f",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/directional_sensitivity.csv": "d37ad5f7b327e30821cd2233f1d25c9d22bfa8b6d0c8370505cf17dee5708d94",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/jacobian_audit.json": "39bcf545c19463c2e9b6d5b4fcb09637b20f93ed735a1268d0f4581554358b1a",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/protection_verification.json": "278156cc6e53618a9f20b18d1d5c1a080ee630f78db95f7c31def50db8f29674",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/asset_hash_audit.json": "46a455ae0be47a0f6146cc0834b55c11fa397263bbe45bd0d5fbece92e23ae1e",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/base_pose_manifest.csv": "8c522d76325896f9c757486035f8c1244febcce07e780a0eeb9d0f6b449404a5",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/diagnosis.md": "4bde5d296004e2ac66a0e8b49a22be4f68ec9c0a9e5353adf7be26a056619590",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/equivariance_residuals.csv": "efaed79cf16e4d44ad1ef2b99fe435629479f2f46d054c42cb9a4b8c6002db16",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/protocol.sha256": "011f6fe0166946b1d29788e7116cd65873b78d0aa010bfd5d54d1828e2830230",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/decision.json": "6c21efef24796ed4bd583d45083e4f11ce16af30bb0c06a394740049e26c7b32",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/transform_geometry_audit.json": "cde957c8ff32e7e5370ed24dbcb17cf264cf5add818474d52ac988eea1208afb",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/perturbation_manifest.csv": "df87dcd2f8fae2d44dd86d31635f020fa349212f6b2e5529d8cb061095f3b85f",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/local_generator_twists.csv": "1bae0fd9c95b18c00c531857651fd884345c375fb51c0290baed9698c19c6f4a",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/protocol_lock.json": "780d171ea5c05ae935dd8bfa4aa1b4834b77d8c7df6ae667abcedf063c7350b8",
+    "6dof/results/step6C3_0_rotation_center_disentanglement_v1/camera_center_displacement.csv": "10f5dc0ff2a377b80b4d02f06ce1f06f62e7ce865c38fcddd6189d65c1e69755",
+    "6dof/figures/step6C3_0_rotation_center_disentanglement_v1/camera_center_displacement.png": "02f4a4eaa3d295990d8188c58f4f5b4648c1693d7935f18a07e3e3dd871fc08d",
+    "6dof/figures/step6C3_0_rotation_center_disentanglement_v1/left_right_same_target.png": "24031756ee2affc9c241fb111983b49a42fc339fe1ad357b0401375c9cda8945",
+    "6dof/figures/step6C3_0_rotation_center_disentanglement_v1/ratio.png": "f7bd86e0560599c3c0225b3836742005525ec63e13bf89bbe1aa061003b5cfee",
+    "6dof/figures/step6C3_0_rotation_center_disentanglement_v1/actual_displacement.png": "93d79f90d9947ba1aec30f7104aeb832dfebfef4419cbb2dc1ae8e6400a3957e",
+    "6dof/figures/step6C3_0_rotation_center_disentanglement_v1/residual.png": "bc475a5c09e3d442a6335fb9e7a1e415c25ff8b0c1578fbcb80776d49e25c8fb",
+    "6dof/figures/step6C3_0_rotation_center_disentanglement_v1/trajectory_comparison.png": "b83abc2e8284683643cefb0a6d971479760550531a3458c2d2900959b87b198c"
+  },
+  "historical_sha256_verified": 64
+}

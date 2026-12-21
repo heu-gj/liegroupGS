@@ -1,0 +1,19 @@
+{
+  "unchanged": true,
+  "verified_historical_hashes": 64,
+  "protected_original_file_metadata": 44380,
+  "original_status": [
+    "?? 6dof/configs/step6A_relative_sequence_v1/",
+    "?? 6dof/configs/step6B_R1_preflight_diagnosis_v1/",
+    "?? 6dof/figures/step6A_relative_sequence_v1/",
+    "?? 6dof/figures/step6B_R1_preflight_diagnosis_v1/",
+    "?? 6dof/results/step6A_relative_sequence_v1/",
+    "?? 6dof/results/step6B_R1_preflight_diagnosis_v1/",
+    "?? 6dof/results/step6B_R3_track_inventory_v1/",
+    "?? 6dof/scripts/step6A_relative_sequence_v1/",
+    "?? 6dof/scripts/step6B_R1_preflight_diagnosis_v1/"
+  ],
+  "test_opened": false,
+  "office1_run": false,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,28 @@
+{
+  "baseline": "651df1b8a6f65f92f5d49ceb2c1f53f2e890c57b",
+  "scene": "office_0",
+  "seed": 101,
+  "trajectories": ["traj_005","traj_016","traj_019"],
+  "motion_manifest": "Step6C2 coupled records, same 420 motion IDs, source tracks and horizons.",
+  "signs": "PCG64 seed 60300 permutes a vector of 210 minus and 210 plus ones. One sign per original motion ID, reused for all axes, bases, modes and models.",
+  "modes": {
+    "A": "world-origin left rotation",
+    "B": "fixed-center world-axis left rotation",
+    "C": "fixed-center camera-axis right rotation, paired left action also reported",
+    "D": "right representation of exactly the B target"
+  },
+  "decisions": {
+    "material_sensitivity_drop": "Upper simultaneous six-axis CI below zero for trace-normalized response in both C2 checkpoints.",
+    "residual_degradation": "For both C2 checkpoints, lower bootstrap relative-mean CI strictly above zero.",
+    "A": "A shows deterioration, B does not, and A-minus-B change in mean ratio has a positive lower CI in both checkpoints.",
+    "B": "A and B each meet the response and residual degradation rules on pooled world X.",
+    "C": "B versus C paired difference-in-changes in left-action ratio excludes zero consistently in both C2 checkpoints on any same-named axis. Report left-only comparator to isolate coordinate direction.",
+    "D": "The within-model right-minus-left ratio CI excludes zero in both C2 checkpoints for any axis on the same B/D target.",
+    "E": "No rule A-D met. Report all matched rules. Prioritize A/B for the stated world X hypothesis, then C, D, E."
+  },
+  "geometry_tolerance": 1e-8,
+  "ratio_floor": 1e-6,
+  "bootstrap": "Directly reuse Step6C2 PairedBootstrap, its 1000 replicates and seed. Fixed validation strata, circular 3-frame blocks, train-source-trajectory and horizon resampling. Simultaneous Bonferroni intervals across six directions for sensitivity and three axes for axis contrasts.",
+  "test_access": false,
+  "optimizer_updates": 0
+}

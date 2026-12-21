@@ -1,0 +1,69 @@
+{
+  "outcome": "B",
+  "matched_rules": [
+    "B",
+    "C",
+    "D"
+  ],
+  "C_axes": [
+    "x",
+    "z"
+  ],
+  "D_axes": [
+    "x",
+    "y",
+    "z"
+  ],
+  "X_A_joint_degradation": true,
+  "X_B_joint_degradation": true,
+  "C3_X_gate": true,
+  "paired_models": [
+    "C1-GPU",
+    "C2-CPU",
+    "C2-GPU"
+  ],
+  "n_base": 45,
+  "motion_ids": 420,
+  "train_source_tracks": 14,
+  "ratio_floor_hits": {
+    "C1-GPU": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "C2-CPU": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "C2-GPU": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    }
+  },
+  "geometry_pass": true,
+  "fd_pass": true,
+  "train_scales": [
+    0.38908699868460006,
+    0.38908699868460006,
+    0.38908699868460006,
+    0.13338591200824762,
+    0.13338591200824762,
+    0.13338591200824762
+  ],
+  "seconds": 152.2166428011842,
+  "device": "CPU",
+  "torch_version": "2.2.2+cu121",
+  "cpu_threads": 2,
+  "gpu_peak_mib": null,
+  "updates": 0,
+  "test_opened": false,
+  "raw_files": {
+    "latent_responses.npz": "42893e01d31ab51eb501bf439f0f8adbd98e5b66e1ca59aeaa561337b198332b",
+    "perturbation_instances.csv.gz": "caadb173ad5cebfe6cc7f29f06c59e58cd9abc690b96f2cdd3ebdd33de7ddb72"
+  }
+}

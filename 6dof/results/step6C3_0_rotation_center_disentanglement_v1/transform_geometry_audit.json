@@ -1,0 +1,80 @@
+{
+  "geometry": {
+    "A": {
+      "left_target": 0.0,
+      "right_target": 8.881784197001252e-16,
+      "twist_exp_error": 0.0,
+      "max_rotation_orthogonality": 1.5543122344752192e-15,
+      "max_determinant_error": 1.7763568394002505e-15,
+      "homogeneity_error": 0.0,
+      "angle_error": 2.220446049250313e-16
+    },
+    "B": {
+      "left_target": 0.0,
+      "right_target": 8.881784197001252e-16,
+      "twist_exp_error": 4.440892098500626e-16,
+      "max_rotation_orthogonality": 1.5543122344752192e-15,
+      "max_determinant_error": 1.7763568394002505e-15,
+      "homogeneity_error": 0.0,
+      "angle_error": 2.220446049250313e-16,
+      "fixed_center": 1.1102230246251565e-16
+    },
+    "C": {
+      "left_target": 8.881784197001252e-16,
+      "right_target": 0.0,
+      "twist_exp_error": 1.3322676295501878e-15,
+      "max_rotation_orthogonality": 1.5543122344752192e-15,
+      "max_determinant_error": 1.7763568394002505e-15,
+      "homogeneity_error": 0.0,
+      "angle_error": 3.3306690738754696e-16,
+      "fixed_center": 0.0
+    },
+    "D": {
+      "left_target": 8.881784197001252e-16,
+      "right_target": 0.0,
+      "twist_exp_error": 4.440892098500626e-16,
+      "max_rotation_orthogonality": 2.4424906541753444e-15,
+      "max_determinant_error": 2.4424906541753444e-15,
+      "homogeneity_error": 0.0,
+      "angle_error": 2.220446049250313e-16,
+      "fixed_center": 0.0
+    },
+    "equalities": {
+      "AB_equal_orientation": 0.0,
+      "BD_equal_target": 8.881784197001252e-16,
+      "D_right_conjugacy": 8.881784197001252e-16
+    }
+  },
+  "exact_physical_reference": {
+    "A": {
+      "left": 4.440892098500626e-16,
+      "left_action_api": 4.440892098500626e-16,
+      "right": 8.881784197001252e-16,
+      "right_using_transposed_matrix": 2.321144490246615
+    },
+    "B": {
+      "left": 4.440892098500626e-16,
+      "left_action_api": 4.440892098500626e-16,
+      "right": 8.881784197001252e-16,
+      "right_using_transposed_matrix": 1.2072661027980058
+    },
+    "C": {
+      "left": 7.771561172376096e-16,
+      "left_action_api": 7.771561172376096e-16,
+      "right": 0.0,
+      "right_using_transposed_matrix": 1.2072661027980058
+    },
+    "D": {
+      "left": 8.881784197001252e-16,
+      "left_action_api": 8.881784197001252e-16,
+      "right": 0.0,
+      "right_using_transposed_matrix": 1.2072661027980058
+    }
+  },
+  "right_matrix_convention": "column M_R(h) z; batched row arrays use z @ M_R(h).T",
+  "angle_min_deg": 0.8462906820650143,
+  "angle_max_deg": 37.410103206033824,
+  "positive_count": 210,
+  "negative_count": 210,
+  "geometry_tolerance": 1e-08
+}
