@@ -1,0 +1,174 @@
+{
+  "schedules": [
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/sample_schedule.npz",
+      "sha256": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e",
+      "shape": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "regenerated_check_only_exact": true,
+      "long_prefixes_match": true,
+      "train_only": true,
+      "log_steps": 5000
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/sample_schedule.npz",
+      "sha256": "a27425e2049a85894f82c21522be89e83d2da0223122f0c95540f4ef06556c77",
+      "shape": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "regenerated_check_only_exact": true,
+      "long_prefixes_match": true,
+      "train_only": true,
+      "log_steps": 5000
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/sample_schedule.npz",
+      "sha256": "922e6389a0b4c83bf3b125999d95af8832aad15b039621c484afd79d82d85108",
+      "shape": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "regenerated_check_only_exact": true,
+      "long_prefixes_match": true,
+      "train_only": true,
+      "log_steps": 5000
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/sample_schedule.npz",
+      "sha256": "0da64f9e92cb55eaa167e93bb7ba6ffc05fbd425773b5d9e30a4bb8290de3a8c",
+      "shape": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "regenerated_check_only_exact": true,
+      "long_prefixes_match": true,
+      "train_only": true,
+      "log_steps": 5000
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/sample_schedule.npz",
+      "sha256": "12b8092d3fc8dfd6abad77809f74c375ebd697b4f4be1fd512a8670fcf1b82c0",
+      "shape": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "regenerated_check_only_exact": true,
+      "long_prefixes_match": true,
+      "train_only": true,
+      "log_steps": 5000
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/sample_schedule.npz",
+      "sha256": "34c1320f222e14e73cff53330ad9fc72de25e9426bb9778987e85c37504bf464",
+      "shape": {
+        "adjacent_ids": [
+          5000,
+          96
+        ],
+        "long_k2_ids": [
+          5000,
+          16
+        ],
+        "long_k3_ids": [
+          5000,
+          16
+        ],
+        "long_k5_ids": [
+          5000,
+          16
+        ]
+      },
+      "regenerated_check_only_exact": true,
+      "long_prefixes_match": true,
+      "train_only": true,
+      "log_steps": 5000
+    }
+  ],
+  "original_files_reused": true,
+  "regeneration_used_for_verification_only": true
+}

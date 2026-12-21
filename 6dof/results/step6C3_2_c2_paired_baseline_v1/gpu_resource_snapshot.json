@@ -1,0 +1,134 @@
+{
+  "advisory_snapshot_only": true,
+  "physical_gpu_2": {
+    "physical_index": 2,
+    "name": "NVIDIA GeForce RTX 4090 D",
+    "uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+    "total_mib": 24564,
+    "used_mib": 17432,
+    "free_mib": 6784,
+    "utilization_pct": 75,
+    "driver": "535.230.02"
+  },
+  "target_compute_processes": [
+    {
+      "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "pid": 2477241,
+      "memory_mib": 4588
+    },
+    {
+      "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "pid": 2500342,
+      "memory_mib": 2720
+    },
+    {
+      "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "pid": 2517739,
+      "memory_mib": 10100
+    }
+  ],
+  "all_devices": [
+    {
+      "physical_index": 0,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "uuid": "GPU-c9de0d85-7b72-4bb8-5285-107df8815b82",
+      "total_mib": 24564,
+      "used_mib": 18954,
+      "free_mib": 5263,
+      "utilization_pct": 27,
+      "driver": "535.230.02"
+    },
+    {
+      "physical_index": 1,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "uuid": "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0",
+      "total_mib": 24564,
+      "used_mib": 15719,
+      "free_mib": 8497,
+      "utilization_pct": 100,
+      "driver": "535.230.02"
+    },
+    {
+      "physical_index": 2,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "total_mib": 24564,
+      "used_mib": 17432,
+      "free_mib": 6784,
+      "utilization_pct": 75,
+      "driver": "535.230.02"
+    },
+    {
+      "physical_index": 3,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "uuid": "GPU-0a406c11-e9be-15de-5021-703653156417",
+      "total_mib": 24564,
+      "used_mib": 16170,
+      "free_mib": 8046,
+      "utilization_pct": 100,
+      "driver": "535.230.02"
+    }
+  ],
+  "compute_processes_all_gpus": [
+    {
+      "gpu_uuid": "GPU-c9de0d85-7b72-4bb8-5285-107df8815b82",
+      "pid": 2462194,
+      "memory_mib": 8832
+    },
+    {
+      "gpu_uuid": "GPU-c9de0d85-7b72-4bb8-5285-107df8815b82",
+      "pid": 2517738,
+      "memory_mib": 10100
+    },
+    {
+      "gpu_uuid": "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0",
+      "pid": 2477240,
+      "memory_mib": 4790
+    },
+    {
+      "gpu_uuid": "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0",
+      "pid": 2502783,
+      "memory_mib": 1734
+    },
+    {
+      "gpu_uuid": "GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0",
+      "pid": 2517738,
+      "memory_mib": 9144
+    },
+    {
+      "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "pid": 2477241,
+      "memory_mib": 4588
+    },
+    {
+      "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "pid": 2500342,
+      "memory_mib": 2720
+    },
+    {
+      "gpu_uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "pid": 2517739,
+      "memory_mib": 10100
+    },
+    {
+      "gpu_uuid": "GPU-0a406c11-e9be-15de-5021-703653156417",
+      "pid": 2477242,
+      "memory_mib": 4582
+    },
+    {
+      "gpu_uuid": "GPU-0a406c11-e9be-15de-5021-703653156417",
+      "pid": 2502827,
+      "memory_mib": 2420
+    },
+    {
+      "gpu_uuid": "GPU-0a406c11-e9be-15de-5021-703653156417",
+      "pid": 2517739,
+      "memory_mib": 9144
+    }
+  ],
+  "hardware_match": true,
+  "eligible": false,
+  "eligibility_rule": "Same UUID/model/index, zero compute processes, 0% utilization, <128 MiB used, >4096 MiB free (historical GPU replay preflight)",
+  "CUDA_VISIBLE_DEVICES": "",
+  "torch_cuda_initialized": false
+}

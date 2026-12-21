@@ -1,0 +1,7 @@
+scene,seed,status,initial_step,final_step,checkpoints_verified,sample_steps,training_rows,train_poses,val_poses,C2,reason
+office_0,101,PASS,0,5000,21,5000,5000,210,45,existing_CPU_and_GPU_verified,
+office_0,202,PASS,0,5000,21,5000,5000,210,45,awaiting_training,
+office_0,303,PASS,0,5000,21,5000,5000,210,45,awaiting_training,
+office_1,101,PASS,0,5000,21,5000,5000,210,45,awaiting_training,
+office_1,202,PASS,0,5000,21,5000,5000,210,45,awaiting_training,
+office_1,303,PASS,0,5000,21,5000,5000,210,45,awaiting_training,

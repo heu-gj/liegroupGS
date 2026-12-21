@@ -1,0 +1,16 @@
+{
+  "baseline": "229f03b00edc138f18ca17e7ed33b582253fed80",
+  "required": 6,
+  "passed": 6,
+  "blocked": 0,
+  "invalid": 0,
+  "all_six_assets_passed": true,
+  "historical_C2_verified": true,
+  "five_cells_strictly_paired": true,
+  "physical_gpu_2_ready_at_snapshot": false,
+  "next_action": "Wait for user confirmation and recheck the historical GPU before any training",
+  "test_opened": false,
+  "cuda_context_initialized": false,
+  "optimizer_updates": 0,
+  "training_started": false
+}

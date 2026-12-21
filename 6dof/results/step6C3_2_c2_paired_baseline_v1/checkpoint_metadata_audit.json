@@ -1,0 +1,1831 @@
+{
+  "checkpoints": [
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 0,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step0000.pt",
+      "sha256": "a251b749024aa79d33ff56e9a68121ad7a10a2457d4727d574627e9c77def39b",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": []
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step0250.pt",
+      "sha256": "35ad13d640ec69d9570226f93167d8553547237155293c662bcbe39954f3a3e5",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step0500.pt",
+      "sha256": "d8c14d0ca265c8314332af5aba21cf0d19aaba42af17d604ea4c5ce3b3464bf6",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step0750.pt",
+      "sha256": "dd5079dfb9710127b0c0a4f3fbfb189c173e93c256670ead81cc9821a011bc3f",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 1000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step1000.pt",
+      "sha256": "2358d793a7c70ba48cadec8d763d9e21415457909b35d91aed405c42af1e8e98",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 1250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step1250.pt",
+      "sha256": "bb46f53cbbf3a7bcc50df0bdb9cd70b267ee562c14f9fda42a4471862ad410cb",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 1500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step1500.pt",
+      "sha256": "de0c5c5b7f5e915175807ec531e9cbb2882978d197767e1c3dd7b4804d05436c",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 1750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step1750.pt",
+      "sha256": "7b095b0a54655e3944b1e6480b37acdbeda860eb2703fc6286401dafc36588e0",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 2000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step2000.pt",
+      "sha256": "f806c9dc958ffb74c9f5265cf438640f1545acb498ec7a84cb2d8d7bb2226444",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 2250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step2250.pt",
+      "sha256": "4ab1b885548cfbddd70f732e43c51e3a22937a5f21305a406c2832755e4c36cd",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 2500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step2500.pt",
+      "sha256": "376f7d8b172a8d9eb83454849d9a7a28f336393e1b7cc1ef08fe6981ccbf859c",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 2750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step2750.pt",
+      "sha256": "96d41116a509a5cd21eb1284c0b4f77adc48d29087142af767cda1bde7e085be",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 3000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step3000.pt",
+      "sha256": "024c893fd44630782f6f68951c9b3e421600afb96600fda99bc52566576b0668",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 3250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step3250.pt",
+      "sha256": "e73ad7f3fa358bfcf7b31e23dc55d4495bc722d20b615c097a4f9d9dad637138",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 3500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step3500.pt",
+      "sha256": "185dc620908f9dabb41ea7b0733d8470f2af65d6da8d4f550502568ca3a9d1c8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 3750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step3750.pt",
+      "sha256": "c5ee73c13a03c10ece5eeebd73e6df569dea7fbaec0da0f88240e7fd8b774ced",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 4000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step4000.pt",
+      "sha256": "34c828e01f1e5c5a70586d862faa1c8b23684809da7619091f899f8e7aa2db21",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 4250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step4250.pt",
+      "sha256": "fdfb4e4e388218e4a4fd3533a2714916a8e3e73f81484594aa64ded8b15d121a",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 4500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step4500.pt",
+      "sha256": "2aecfd9428b182d794032fa19ec1c88ce52a11fde011ac1199a4c4c2b7400473",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 4750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step4750.pt",
+      "sha256": "2aa9c3468630d29cc8621ebd55daeaa24c334a08142de181813ddc59c13432df",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 5000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed101/C1/step5000.pt",
+      "sha256": "717e16d01e86e4cb93c6721d857290012f7c750fbfe007248fa476bfd6573b79",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 100,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step0100.pt",
+      "sha256": "4ef61d1496fef7d0899157d58cc743ee769d5a4a6296d3020499cf153f9a5025",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        100
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 500,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step0500.pt",
+      "sha256": "4e88c19ee70ac9b5205e04f78d20ff21ad4c2a61437ed5fdc7b41c91d100d716",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 1000,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step1000.pt",
+      "sha256": "6dc9b178c40c1d090150da0ec8330d66a6339dd37c598414244de84bff5567d4",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 2000,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step2000.pt",
+      "sha256": "be7e04fd5d127d370372bad585ce857b1dbc8a7b154d2ad32da5812985c1a234",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 3000,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step3000.pt",
+      "sha256": "5e286343c71edbc382063117f113d9e6524ccac5968eb1d8b26d9eb74aeaed43",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 4000,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step4000.pt",
+      "sha256": "2fa2736cafdb3e19c53487e57487204b893db784a5b28afc05ba29079b4a470d",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 5000,
+      "method": "C2",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_paired_v1/checkpoints/step5000.pt",
+      "sha256": "44851250353d4ba9f3c1de393399b85e2b9f72bd549f162b1bbd819241df79ed",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 100,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step0100.pt",
+      "sha256": "48447e6265b54127cf5b87fdf1141942c10c24a4e4416f10ca53e514d014b9ac",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        100
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 500,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step0500.pt",
+      "sha256": "a6cdcd66d67d62bc34b1ca7dfa2ac31856fe06d4b3cc16bf57ca1a6cce9c9348",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 1000,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step1000.pt",
+      "sha256": "d5cebc980a2e8a3488f5cafbe8d0ad5292d8b36faf9ba585199524ff25888e9f",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 2000,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step2000.pt",
+      "sha256": "92f5ececb00e6e0edf2885c8ba641bc154cb48eb102f2fb19f2b41515ffe9a0b",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 3000,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step3000.pt",
+      "sha256": "b95bd9bee3be468592caea78f93ec31b2c9f15d373dece91d6df370d903b53ff",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 4000,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step4000.pt",
+      "sha256": "0b0573cfab48c35ec9fc0bfc746d85d4ac85b83046d4d427b6e6871e87c16e17",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "step": 5000,
+      "method": "C2-GPU",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6B_C2_office0_seed101_gpu_reproduction_v1/checkpoints/step5000.pt",
+      "sha256": "74f6ee31c44329fdc77f249ba72b5312a3731a3b0c1b6a306366bfaf7ea2b643",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 0,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step0000.pt",
+      "sha256": "35b6ea6b3a11b25be7902ed714961c2eb48df435eddef5bc33f530ba9d77cf41",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": []
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step0250.pt",
+      "sha256": "ee7b270a51742bf93cc236fdf8c6d4dbafb05bd54528fde40f65d820d933ea5f",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step0500.pt",
+      "sha256": "d59ef49359118908b4c3072690cbb4c807565c6345842192f0567b709343c7fc",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step0750.pt",
+      "sha256": "0fb9fff0ae9703a3cdd0be645275d9412a99af51563311800a59d2bae037e2c8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 1000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step1000.pt",
+      "sha256": "d6f0b7d8c62f843506581ff269610778a029ae5cc4e6d01bfff21cf06d212b35",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 1250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step1250.pt",
+      "sha256": "f4b7195048bdf8adce0d293614be4f32c2c9a2a1845e02137e54da65aef010b5",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 1500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step1500.pt",
+      "sha256": "3f020876f4397786807250b7494edbed6f0d30454177bd1777328cc7bf5d20be",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 1750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step1750.pt",
+      "sha256": "2b4c711e6b97d60dda9d947909739ec4c2d6585b629a29acf2b825d2a1b12b6a",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 2000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step2000.pt",
+      "sha256": "c10a2d7cbe8536743e2b31bde0915a66d0aa8f2165145847c8387489dd3f69b3",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 2250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step2250.pt",
+      "sha256": "0fb638e3cea4bf10e0b50cb3f8012fa5feebd4fc9ae451062f2378feb0952261",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 2500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step2500.pt",
+      "sha256": "6a3364027916f3681116614fdde6717cd6e99b4a02cc2fbf6619fcd20ea16984",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 2750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step2750.pt",
+      "sha256": "7a24b4c616ac3741a1c11a4fc4887ed8b3ed22917236b3682799122ed48e466f",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 3000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step3000.pt",
+      "sha256": "9ba308cb2d523708cf9cf5d8aaedb1ea448178539528ed2af86bd4c00b104b6c",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 3250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step3250.pt",
+      "sha256": "71ca5395b41b9648ee9859f15e6de58cef8c58ef32a9577c9f9db9962d9392c9",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 3500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step3500.pt",
+      "sha256": "437ec4dc7c1eb390529b24781723b72047ff285827a920836571cd80f74f36b8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 3750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step3750.pt",
+      "sha256": "7e5edb910db562c7afde404749887c1e05258e482a0d48219d09ccdde78a77f7",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 4000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step4000.pt",
+      "sha256": "d49be868a2a79e2412d52c81186df1f8014e865639e802422067190f1f65ce00",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 4250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step4250.pt",
+      "sha256": "6384b39189b887507eafc7cb2d5a9793181070852d138584a72eec7555cdf15c",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 4500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step4500.pt",
+      "sha256": "0dc8aea24a196d3992a6ccbfcce34cf10c32e496f721e02568164f3fef501ee2",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 4750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step4750.pt",
+      "sha256": "f4c2360fa0b742c06e1519962cb82975aae10d91875cbf6f3fc47c1b82da3c20",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "step": 5000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed202/C1/step5000.pt",
+      "sha256": "cc13c3b9d9b6166698b71f2f0f4409ddf46337e9af540314ed34c5a7c4cefd28",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 0,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step0000.pt",
+      "sha256": "bcbdba66138d43eda1cbac86c5f85ed455a3a367de4e4ddee9d7fc60acdc2626",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": []
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step0250.pt",
+      "sha256": "f9e674e988f6ba94f83185e66b30ad140a5f155a2e00e67c86413e18ac7e7bf8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step0500.pt",
+      "sha256": "1aad8e44e409252f75820846fc6e562f8296b4cea26b55cb2e6566c515b68c2f",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step0750.pt",
+      "sha256": "c8103ec6c1f1fe95d38d9aa0bee5dee4a5e84d70ae55e7c52a6d050f80e0eecd",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 1000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step1000.pt",
+      "sha256": "2d56dcffa5bde320708e401a7d2bba06bd2f4ede64cbc819334bdb52602c87a1",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 1250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step1250.pt",
+      "sha256": "10913f03da68081d69f334b699e82d79d6654965e3b6dcfc0fa202fc3ae347cd",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 1500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step1500.pt",
+      "sha256": "cfdbbe21a4d31a9f06857c6cb188dada7368a9af5d09157482ac0c7ce103ffd5",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 1750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step1750.pt",
+      "sha256": "2ab41ab75df676cbb2eff3d9271be8dccd04f477851b514d737eec9c6ab36271",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 2000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step2000.pt",
+      "sha256": "46048dbd7a62e0dc98a32086787d34c7b0ac2e991116a9bb5e8ad6f3c4bb1381",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 2250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step2250.pt",
+      "sha256": "f5bae6452838ff964fa1f14f3d2997e2cc3855edc38f1feeed6522d38c664439",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 2500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step2500.pt",
+      "sha256": "ced59fcc1ff52ef19d3320b7739ebac204d27d5e99ecd4709d5ed75dba803b97",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 2750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step2750.pt",
+      "sha256": "9276e836b722cca8c183b0e6cf4d2cb6e17ee94c071b00bbca33326d67eb6e18",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 3000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step3000.pt",
+      "sha256": "3370a4110eff7317ca96400ea83825b3fe009b8e3beebd98e8fdcdf09e953db9",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 3250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step3250.pt",
+      "sha256": "bd5080cf9fb55292ae3f6a28726bdfb78428830a935a6e5f0459b8aca8cc4c24",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 3500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step3500.pt",
+      "sha256": "443da9bbc043abf73f8f4bbf97ba0745a49c9b0a485688962ed7efaffb1b91a2",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 3750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step3750.pt",
+      "sha256": "0c349d2b4c1fd3d3f3d1a3db4f4f731e8685cb8cb4a757902eb8699ebe8ccc91",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 4000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step4000.pt",
+      "sha256": "715f51cee158cc1b2eff143ef51bd6f73f9e5807cc7b75ca3630e00bb7b9d5c0",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 4250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step4250.pt",
+      "sha256": "611b31026025ce163bfd7f2746e90d44455d9b1a24f970b36537d148c36221f9",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4250
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 4500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step4500.pt",
+      "sha256": "31d57388f40c101ddf742a585672c7f020b6eb0d5a4768beaaf7eb689ddee749",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4500
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 4750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step4750.pt",
+      "sha256": "307bc1eecb227863553799517c22fd9d9b212fa97d78cea0df95a6e920a156f1",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4750
+      ]
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "step": 5000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_0/seed303/C1/step5000.pt",
+      "sha256": "15d5a62eeefff0f314adb0a7e42407f3d9e31949471da0f32e0f2f5f368f63b6",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 0,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step0000.pt",
+      "sha256": "62d205e65eba57e716af19165d74f2174bc7cbc03c59321ed7b9f57e3e95cac8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": []
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step0250.pt",
+      "sha256": "a125b3f1803605f57d2fed8473d4ccf7eb3a09385709bda64b864960f884eaa8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step0500.pt",
+      "sha256": "c89990a34f0cf498eafcfdcbc9d992e5a77e91a0475021debeec1f35b46ef317",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step0750.pt",
+      "sha256": "6625c3bcd81ba16e8626c9df45f1f7fdc8598c5268df82924f70fed788ca1598",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 1000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step1000.pt",
+      "sha256": "3c4167d974e98986f34ea890c890a0a674f8a74e280758d0b40455d230c0df41",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 1250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step1250.pt",
+      "sha256": "1d7d3bef96421beee5ce61a5f0679dbc28068ae7af4ebfa013244f8845491427",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 1500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step1500.pt",
+      "sha256": "c6e9131c516c5de50f80a46ab396dad0793e6dee6e798c2db8021f8d6561330a",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 1750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step1750.pt",
+      "sha256": "957e023d7d5b53ccd77d6ebeec5bb357dc4804e639cff6cdbf5483f328dac0e0",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 2000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step2000.pt",
+      "sha256": "0de3e72ea2878ce5b09b159ed18b580b4a4aeab2c10af4feed76f86955a77172",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 2250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step2250.pt",
+      "sha256": "92239ddd440beff735392acc37ea75106be2ce7df458fa2ba9244dd23fcda414",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 2500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step2500.pt",
+      "sha256": "54c3308b70a6581d17bb36606f0a6697917edd64a596b6aba89397d6c237d780",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 2750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step2750.pt",
+      "sha256": "0decabffd5bd4c02cbd4ed9e051851a13d3f4aced3a1ed07a7f0614fe1a50465",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 3000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step3000.pt",
+      "sha256": "d4ba92c0f2109c2da0ca280ccfc3ac0000de933a8529369ee92896a8a830b0a5",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 3250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step3250.pt",
+      "sha256": "f51c167d181449499a3611b31c6b61198a35190462fd3e71d5bc52628ec99ba2",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 3500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step3500.pt",
+      "sha256": "93a93ef68deb67c33f13a197312d6cebdab73a8fba3bdba356998240b7eb01b0",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 3750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step3750.pt",
+      "sha256": "d7deb17aa25824d0974c6bf1a0a5b61d6ebc79b3c0baa1deabeb2391a047fb94",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 4000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step4000.pt",
+      "sha256": "f978ed6658387052ad47a192b9e0e3bd849da9b015ddb47e957c027602a70729",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 4250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step4250.pt",
+      "sha256": "cbb95c9189aa24affbba4601ddf7cf98241a7dc8b379335078e4d645528fee43",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 4500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step4500.pt",
+      "sha256": "ec078a1f2677f069a0df1ffadbac4a266e966739cf2fec8d96b475626eb61c14",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 4750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step4750.pt",
+      "sha256": "bba5538110c1c8721713b8a6580bf39a989f491f1085a2a42a0092196c956444",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "step": 5000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed101/C1/step5000.pt",
+      "sha256": "c7dabe1e74975f229c9bd83b561b97cc51be052079874a25a4bf2a7183ed89cf",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 0,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step0000.pt",
+      "sha256": "670b7769470310a9e510957251e884316e4fd1f741e682b0ec52848a62dc046c",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": []
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step0250.pt",
+      "sha256": "d847f6158d87704c6865ac3ba624bd6bd2988a12fdc7d2ea29937e3e5979ccaf",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step0500.pt",
+      "sha256": "dd396daec9fec60352dfec4b02ca1eed08abe570de4ba9884e42311b5a5601eb",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step0750.pt",
+      "sha256": "44fb05d9d354a7a7f919b154f456781c46748a137e5a4c46033ebef8ce9f3305",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 1000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step1000.pt",
+      "sha256": "aac65e390119b12c178c5e17f84073cb399081324b13b8686379268cd1e16517",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 1250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step1250.pt",
+      "sha256": "c299f48526bf72a584557132a65d32db9a7068febf9017df7989388f844a3f21",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 1500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step1500.pt",
+      "sha256": "181a8e64fc75061fe71573b588d820ab2bbf9991e3a05eee412574263b32753d",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 1750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step1750.pt",
+      "sha256": "371593f462f4bf9c258e7e10af265ad753b679c5cbb2d1778444be62eb466f8e",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 2000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step2000.pt",
+      "sha256": "8f32df542db821b9c180fdc6879555b81805d8606c00dcc013bb619703aaca94",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 2250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step2250.pt",
+      "sha256": "37e448d4db257bc14a0ed9e52b3effeec7fbb3e02e4bc0869df62756577682be",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 2500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step2500.pt",
+      "sha256": "677a383d7ee7eb054ccdab6531caf467c46a8d18787c4f8a5b4babe42435848f",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 2750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step2750.pt",
+      "sha256": "92d8254b2002b2c4a8c6bd3594814f9007a2c67ab332abe7db14454ce62a17c5",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 3000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step3000.pt",
+      "sha256": "0f502f29496368504600a1dc2d10bcccddffab51a8e58e7bfb45a0c7ccaeca7d",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 3250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step3250.pt",
+      "sha256": "c10af4997ea86267f72fa6f883e5a7bda6b535182af4ae22e25e49279190a69a",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 3500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step3500.pt",
+      "sha256": "e61a7e21a2b4ad69e54f06b059457be81ac5308c7d25588ba36777f6a2896c70",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 3750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step3750.pt",
+      "sha256": "88ebc6aea494df62d20ad634ef0a751be3209317aa43cfbfac668f472ff91cde",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 4000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step4000.pt",
+      "sha256": "634a5b40ffeb526f8ea09de990cece96fe3ae9c9b3d08e4429d2668fa09e4266",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 4250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step4250.pt",
+      "sha256": "abaf7236b9305af2752cdce3e40ceede6a687181eb9b34d025485197d55d98de",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 4500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step4500.pt",
+      "sha256": "7be32a01866e98f3fd5c4944876078917c8ec8e1c7cdce4e7878d56d489a3a22",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 4750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step4750.pt",
+      "sha256": "ca914b81bb68d0d251d0fc331af000f5cdd8360400c18575e1436ece62d5bdd3",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "step": 5000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed202/C1/step5000.pt",
+      "sha256": "afde9dd625aef7c18e159cc99fc8daa1fd18a50c69696136fb04d885109e9fcb",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 0,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step0000.pt",
+      "sha256": "e52790d62279b2eeae1a3a39506fcd332ea7ab48df597c89fc724e81be0dcda4",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": []
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step0250.pt",
+      "sha256": "bfad7253bfddfac8366556c0e788358b11a0fb863027b8914940424122ee400b",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step0500.pt",
+      "sha256": "528303cc72b706cb9a4baa14dd681ecb269f275745ebb83aa5cbcbb9f9215389",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step0750.pt",
+      "sha256": "7326a2cc83bb4cd53bdedd6066e8386a270b033b49972d29ed979fa0aa26cfe3",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 1000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step1000.pt",
+      "sha256": "553c382264e22012a95f7c14364cfd17fc0044956027686c16e6b5cf3593e953",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 1250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step1250.pt",
+      "sha256": "53c3b2aa938aca9fc370ec8db820b47573367523644c2ff36293ef086a4dcc44",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 1500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step1500.pt",
+      "sha256": "19f7f226ab4b6e157999afd261ffce7fa173e9de786fc0f042a5d7832614936a",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 1750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step1750.pt",
+      "sha256": "c456c8a3ae81b84f865ff05885bccb3dabbe50bec085a798e649da5d7efba50e",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        1750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 2000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step2000.pt",
+      "sha256": "e4c848523380558942984fe2b8fadd2cb1f9b4a0de8f0c4cdfca3bf27a80c21d",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 2250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step2250.pt",
+      "sha256": "b9eafda42b9435ba7389b89343a2bd47d7ad22f621b4040bb6648283a90d8fe3",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 2500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step2500.pt",
+      "sha256": "e52ce26db1eea04bd73b9e21775c17e72b9774df96eb3c07bcb0ff65be4be988",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 2750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step2750.pt",
+      "sha256": "a1f6b966c13bd0502ff2be407f0cf91548803df4792ebb33a84efa8109585645",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        2750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 3000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step3000.pt",
+      "sha256": "7edaecc558a736f00256a604675f8629497fccce9c948bee51aa475693f4b7b4",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 3250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step3250.pt",
+      "sha256": "56a32022fbd070028245f8e05f99d082376be1b15ababb94293852a498298ca8",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 3500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step3500.pt",
+      "sha256": "0def5b925ba9b9684aa5106a5273978258c0b2ca2616ed384c442dee2c3667d1",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 3750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step3750.pt",
+      "sha256": "851ac57449983c514d93b63cf5eed661b0ffbc46fa83303be1bc799d4e22df21",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        3750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 4000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step4000.pt",
+      "sha256": "f8ed51f0ff8e6dc5bc9b9d776052592c75490e73828daa3534e0a432c5631af0",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4000
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 4250,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step4250.pt",
+      "sha256": "a1ed6dc81474c24aca8d231262048a9b463d656ba2b1a48e87a73f1dac78daaa",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4250
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 4500,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step4500.pt",
+      "sha256": "9ff1445c18abda4d11d4481acdb32fae9c2ac64d50e885b35689ab5d7d93c102",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4500
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 4750,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step4750.pt",
+      "sha256": "0380abc38fdcb917a981f3fd84dcc6dbff840d6f195d3f083817350d75887da0",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        4750
+      ]
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "step": 5000,
+      "method": "C1",
+      "path": "/shares2/zhangqun/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal/office_1/seed303/C1/step5000.pt",
+      "sha256": "1e7d0e18213364933c81ba60c5110325e620feb6bda08525ac3b95eec5b57f26",
+      "train_normalizer_matches": true,
+      "cpu_load": true,
+      "adam_steps": [
+        5000
+      ]
+    }
+  ],
+  "existing_C2": {
+    "results": {
+      "CPU": {
+        "status": "PASS",
+        "logged_steps": 5000,
+        "checkpoint_count": 7,
+        "final_sha256": "44851250353d4ba9f3c1de393399b85e2b9f72bd549f162b1bbd819241df79ed"
+      },
+      "GPU": {
+        "status": "PASS",
+        "logged_steps": 5000,
+        "checkpoint_count": 7,
+        "final_sha256": "74f6ee31c44329fdc77f249ba72b5312a3731a3b0c1b6a306366bfaf7ea2b643"
+      }
+    },
+    "same_seed_pair": true,
+    "independent_cells": 1,
+    "replay_sha256": "6e3876e050b3db482db0aca7432f280d24e9c4630ef1cf76244c9599a17a89f5"
+  }
+}
