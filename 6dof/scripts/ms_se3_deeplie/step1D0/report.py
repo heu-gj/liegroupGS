@@ -9,7 +9,7 @@ def main():
 
 ## 1. 坐标和实际代码
 
-根目录是 `/shares2/zhangqun/LiePoseGS`。根 `src/scripts/outputs` 都链接到 3dof；本轮写入的只有 `6dof/scripts/ms_se3_deeplie/step1D0/` 与 `6dof/outputs/MS_SE3_DeepLie/step1D.0/`。
+根目录是 `/data1/users/zhangqun/projects/LiePoseGS`。根 `src/scripts/outputs` 都链接到 3dof；本轮写入的只有 `6dof/scripts/ms_se3_deeplie/step1D0/` 与 `6dof/outputs/MS_SE3_DeepLie/step1D.0/`。
 
 统一 `xi=[omega_x,omega_y,omega_z,v_x,v_y,v_z]`，旋转 rad，平移 m，列向量，`T=T_c2w=[R,t;0,1]`。t 是相机原点的世界坐标，v 是 twist 平移分量，耦合运动中 `t=V(omega)v`，两者不能互换。所有新计算只导入 `6dof/src/ms_se3_deeplie_v1/se3_ops.py`，没有重写其 Exp/Log 或改变生成元。
 

@@ -42,7 +42,7 @@ principal Log在pi有不可避免的轴符号分支；用矩阵往返检查近pi
 
 ## 可以直接复用的数学/数据构件
 
-- `/shares2/zhangqun/LiePoseGS/6dof/src/ms_se3_deeplie_v1/se3_ops.py`：omega_v SE3 Exp/Log、inverse、compose、Adjoint、左右relative、SO3 geodesic。保持物理单位及principal chart限制。
+- `/data1/users/zhangqun/projects/LiePoseGS/6dof/src/ms_se3_deeplie_v1/se3_ops.py`：omega_v SE3 Exp/Log、inverse、compose、Adjoint、左右relative、SO3 geodesic。保持物理单位及principal chart限制。
 - `6dof/src/ms_se3_deeplie_v1/analytical.py`：精确vec_c及左右群作用；可作新模型数学参考，不能借它宣称任意Grid Cell自动SE3等变。
 - `6dof/src/cameras/se3.py`：全6DoF右回缩、pose_errors；旧rho_phi顺序要显式适配。数据读取优先保持float64审计，旧ReplicaDataset.camera返回float32是精度接口差异。
 - `6dof/src/data/replica_dataset.py`：读取RGB/Depth/K/T_c2w的机制；不能直接让它的`f['split']`硬编码代替新split-proposal ID清单。未来需在新命名空间写只读adapter，而非改旧loader。

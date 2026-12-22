@@ -1,7 +1,7 @@
 """Snapshot all pre-existing project files; exclude only this phase's namespaces."""
 import hashlib,json,sys,time
 from pathlib import Path
-ROOT=Path('/shares2/zhangqun/LiePoseGS');OUT=ROOT/'6dof/outputs/se3_deeplie_v1'
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');OUT=ROOT/'6dof/outputs/se3_deeplie_v1'
 EXCLUDE=[ROOT/'6dof'/part/'se3_deeplie_v1' for part in ['src','scripts','configs','outputs']]
 def sha(p):
  h=hashlib.sha256()

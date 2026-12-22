@@ -3,7 +3,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 export PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}"
 export LIEPOSEGS_3DOF_ROOT="$ROOT"
-PYTHON_BIN="${LIEPOSEGS_PYTHON:-python}"
+PYTHON_BIN="${LIEPOSEGS_PYTHON:-/data1/users/zhangqun/conda-envs/py310/bin/python}"
 cd "$ROOT"
 if [[ "${1:-}" == "--check" ]]; then
   shift

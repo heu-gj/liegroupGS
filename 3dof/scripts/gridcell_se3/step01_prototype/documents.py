@@ -178,9 +178,9 @@ Python executable `{env['executable']}`，Torch {env['torch']}，NumPy {env['num
 
 完成后停止，等待下一条指令。
 
-![原型总览](/shares2/zhangqun/LiePoseGS/outputs/GridCell_SE3/step01_prototype/figures/prototype_overview.png)
+![原型总览](/data1/users/zhangqun/projects/LiePoseGS/outputs/GridCell_SE3/step01_prototype/figures/prototype_overview.png)
 
-![近pi连续性](/shares2/zhangqun/LiePoseGS/outputs/GridCell_SE3/step01_prototype/figures/near_pi_continuity.png)
+![近pi连续性](/data1/users/zhangqun/projects/LiePoseGS/outputs/GridCell_SE3/step01_prototype/figures/near_pi_continuity.png)
 ''')
     print('DESIGN DOCUMENTS AND STEP01 REPORT GENERATED',flush=True)
 if __name__=='__main__':main()

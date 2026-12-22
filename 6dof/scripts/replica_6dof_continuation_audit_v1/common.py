@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np,torch
 from src.cameras.se3 import inverse,se3_exp,se3_log,so3_exp,so3_log,rotation_geodesic,hat
 from src.se3_deeplie_v1.representation import PoseRepresentation,physical_embedding
-ROOT=Path('/shares2/zhangqun/LiePoseGS');SIX=ROOT/'6dof';NS='replica_6dof_continuation_audit_v1';OUT=SIX/'outputs'/NS;CFG=SIX/'configs'/NS;PRE=SIX/'outputs/se3_deeplie_pretrain_v1';IM=SIX/'outputs/se3_deeplie_equivariance_improve_v1';D1=SIX/'outputs/se3_deeplie_diagnosis_v1';D2=SIX/'outputs/se3_deeplie_equivariance_attribution_v1'
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');SIX=ROOT/'6dof';NS='replica_6dof_continuation_audit_v1';OUT=SIX/'outputs'/NS;CFG=SIX/'configs'/NS;PRE=SIX/'outputs/se3_deeplie_pretrain_v1';IM=SIX/'outputs/se3_deeplie_equivariance_improve_v1';D1=SIX/'outputs/se3_deeplie_diagnosis_v1';D2=SIX/'outputs/se3_deeplie_equivariance_attribution_v1'
 SCALE=[.05]*3+[math.radians(5)]*3
 
 def read(p):return json.loads(Path(p).read_text())

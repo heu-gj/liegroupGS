@@ -2,13 +2,13 @@
 import os,sys,json,csv,hashlib,math,time,itertools
 from pathlib import Path
 os.environ['CUDA_VISIBLE_DEVICES']='';os.environ['PYTHONDONTWRITEBYTECODE']='1';sys.dont_write_bytecode=True
-ROOT=Path('/shares2/zhangqun/LiePoseGS');CODE=Path(__file__).resolve().parent
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');CODE=Path(__file__).resolve().parent
 OUT=ROOT/'outputs/GridCell_SE3/step00_replica_audit'
 NEW_LOGICAL=[ROOT/'src/gridcell',ROOT/'scripts/gridcell_se3',ROOT/'configs/gridcell_se3',ROOT/'outputs/GridCell_SE3',ROOT/'results/GridCell_SE3']
 NEW_REAL={p.resolve() for p in NEW_LOGICAL}
 EXTERNAL=Path('/shares/zhangqun/Camera_pose_representation/replica_dataset')
 DATA=ROOT/'6dof/data/processed/replica_office0_6dof_v2'
-PYTHON='/shares2/zhangqun/conda-envs/py310/bin/python'
+PYTHON='/data1/users/zhangqun/conda-envs/py310/bin/python'
 sys.path.insert(0,str(ROOT/'6dof/src'))
 import numpy as np
 import torch

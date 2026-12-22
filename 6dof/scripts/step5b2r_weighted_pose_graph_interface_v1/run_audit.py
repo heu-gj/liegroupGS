@@ -143,7 +143,7 @@ def run():
         synthetic_weights=[[1,1,1],[.01,.01,100],[100,.01,.01]],D=pilot.SCALE.tolist(),
         scipy_solver={**pilot.SOLVER,'loss':'per-edge external weighted Huber'},
         chart_gates=RULE,solves='validation unit reproduction and synthetic only',
-        commands='CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python '+str(Path(__file__).relative_to(ROOT)),
+        commands='CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /data1/users/zhangqun/conda-envs/py310/bin/python '+str(Path(__file__).relative_to(ROOT)),
         scripts_sha256={p.name:pilot.sha256(p) for p in Path(__file__).parent.glob('*.py')})
     write('protocol_lock.json',protocol)
     (OUT/'protocol_lock.sha256').write_text(pilot.sha256(OUT/'protocol_lock.json')+'\n')

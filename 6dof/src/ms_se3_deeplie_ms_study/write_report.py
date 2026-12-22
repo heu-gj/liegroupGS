@@ -241,7 +241,7 @@ SPD全程没有训练；1134条确定性谱/尺度压力路径及一阶、二阶
 复现脚本均在新代码目录，不修改旧入口；使用新的运行子目录避免覆盖结果：
 
 ```bash
-MS_STUDY_RUN=runs/new_recheck PYTHONPATH=6dof/src CUDA_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python -B -m ms_se3_deeplie_ms_study.run_study
+MS_STUDY_RUN=runs/new_recheck PYTHONPATH=6dof/src CUDA_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /data1/users/zhangqun/conda-envs/py310/bin/python -B -m ms_se3_deeplie_ms_study.run_study
 ```
 
 `supplement.py`、`matched_controls.py`产生额外的明确标注控制与解释性诊断；`plots.py`只读已保存数值，不拟合数据。本阶段没有训练checkpoint产物；旧checkpoint只按保护要求读字节哈希，不作反序列化。

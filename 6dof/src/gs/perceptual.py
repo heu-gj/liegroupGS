@@ -5,7 +5,7 @@ import torch
 def make_lpips(device):
     import lpips
     from common import sha
-    pretrained=Path('/home/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth')
+    pretrained=Path.home() / '.cache/torch/hub/checkpoints/vgg16-397923af.pth'
     assert pretrained.is_file(),f'Missing local ImageNet VGG16 weights: {pretrained}'
     metric=lpips.LPIPS(net='vgg',pnet_rand=True,verbose=False).eval()
     weights=torch.load(pretrained,map_location='cpu',weights_only=False)

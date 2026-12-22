@@ -268,7 +268,7 @@ def main():
             'evaluated':False},
         'preflight_required':'supervision, matched checkpoint, valid and compatible feature mapping, and weighted physical graph interface',
         'failure_action':'stop before training, do not reinterpret as outcome A/B/C/D',
-        'reproduce':f'CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python 6dof/scripts/{NAME}/preflight.py',
+        'reproduce':f'CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /data1/users/zhangqun/conda-envs/py310/bin/python 6dof/scripts/{NAME}/preflight.py',
         'execution_note':'Requires original input assets, preflight base HEAD, and a fresh output directory.',
     }
     write_json('protocol_lock.json',protocol)

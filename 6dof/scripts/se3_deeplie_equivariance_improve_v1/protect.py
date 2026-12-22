@@ -1,7 +1,7 @@
 import os,json,hashlib,sys,time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-ROOT=Path('/shares2/zhangqun/LiePoseGS');N='se3_deeplie_equivariance_improve_v1';OUT=ROOT/'6dof/outputs'/N
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');N='se3_deeplie_equivariance_improve_v1';OUT=ROOT/'6dof/outputs'/N
 EXCLUDE=[OUT,ROOT/'6dof/scripts'/N,ROOT/'6dof/configs'/N]
 def files():
  for top in ['3dof','6dof']:

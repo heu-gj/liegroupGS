@@ -19,7 +19,7 @@ def main():
 
 主数据是：
 
-`/shares2/zhangqun/LiePoseGS/6dof/data/processed/replica_office0_6dof_v2/`
+`/data1/users/zhangqun/projects/LiePoseGS/6dof/data/processed/replica_office0_6dof_v2/`
 
 逐帧元数据是该目录的`transforms.json`；RGB为`rgb/000000.png`…，深度为`depth/000000.npy`…，相机ID通过manifest逐条对应，不能按假定文件名盲配。该集由Habitat-Sim 0.3.3从本地Replica office_0源资产采集，**不是下载的官方预录RGB-D轨迹**。
 

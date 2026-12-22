@@ -6,9 +6,9 @@ from src.cameras.se3 import inverse,se3_exp,se3_log,so3_exp,so3_log,rotation_geo
 from src.se3_deeplie_v1.representation import PoseRepresentation,physical_embedding
 from src.se3_deeplie_v1.losses import representation_loss
 from src.se3_deeplie_pretrain_v1.common import state_digest
-ROOT=Path('/shares2/zhangqun/LiePoseGS/6dof');NS='se3_deeplie_equivariance_improve_v1';OUT=ROOT/'outputs'/NS;CFG=ROOT/'configs'/NS;SCRIPT=ROOT/'scripts'/NS;PRE=ROOT/'outputs/se3_deeplie_pretrain_v1';D1=ROOT/'outputs/se3_deeplie_diagnosis_v1';D2=ROOT/'outputs/se3_deeplie_equivariance_attribution_v1'
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS/6dof');NS='se3_deeplie_equivariance_improve_v1';OUT=ROOT/'outputs'/NS;CFG=ROOT/'configs'/NS;SCRIPT=ROOT/'scripts'/NS;PRE=ROOT/'outputs/se3_deeplie_pretrain_v1';D1=ROOT/'outputs/se3_deeplie_diagnosis_v1';D2=ROOT/'outputs/se3_deeplie_equivariance_attribution_v1'
 SCALES=[.05]*3+[math.radians(5)]*3
-GPU_UUID='GPU-571575bc-1876-a6f1-c787-a0ee8675a3c0'
+GPU_UUID='GPU-a37b4a9f-8755-d5a4-2720-a7ecfc600ba5'
 def read(p):return json.loads(Path(p).read_text())
 def native(x):
  if isinstance(x,dict):return {k:native(v) for k,v in x.items()}

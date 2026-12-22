@@ -11,7 +11,7 @@ def main():
 
 2026-11-27，Asia/Singapore。状态：**本阶段完成并停止。正式关闭当前多尺度结构路线，保留原单非线性SPD主基线；下一主线转向无GT观测筛选、SE(3)物理相对约束及异常图边处理。观测驱动pilot仅设计，未运行。**
 
-所有新结果在本目录，新代码在`/shares2/zhangqun/LiePoseGS/6dof/scripts/ms_se3_deeplie/step1D1/`。根scripts/outputs/src仍链接3dof，不在其下写文件。没有新训练、网络/相机图优化、checkpoint覆盖、Gaussian更新、3DGS、下载或GPU工作。
+所有新结果在本目录，新代码在`/data1/users/zhangqun/projects/LiePoseGS/6dof/scripts/ms_se3_deeplie/step1D1/`。根scripts/outputs/src仍链接3dof，不在其下写文件。没有新训练、网络/相机图优化、checkpoint覆盖、Gaussian更新、3DGS、下载或GPU工作。
 
 ## 1. A的恢复与三个对象
 

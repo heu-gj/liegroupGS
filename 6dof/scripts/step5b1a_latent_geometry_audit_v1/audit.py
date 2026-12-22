@@ -174,7 +174,7 @@ def prepare():
             train_edge_count=len(es), perturbations=make_probes(),fd_multipliers=FD, axes=AXES))
         write('protocol_lock.json',dict(rules=RULE,manifest_sha256=sha256(OUT/'probe_manifest.json'),
             edge_sha256=EDGE_SHA,git=state,teacher_assets=models,source_sha256=sha256(Path(__file__)),
-            commands=['CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /shares2/zhangqun/conda-envs/py310/bin/python 6dof/scripts/'+NAME+'/audit.py '+mode for mode in ('prepare','run')],
+            commands=['CUDA_VISIBLE_DEVICES= PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /data1/users/zhangqun/conda-envs/py310/bin/python 6dof/scripts/'+NAME+'/audit.py '+mode for mode in ('prepare','run')],
             decision=dict(C='Numerics, separated metrics for every paired seed/val trajectory beyond 5% and 10x FD noise; all train-to-val paired contrast cosines >=0.8; P1 val cross-seed mean-metric distances <=0.10; all validation seed/trajectory/size bins normalized whitened orbit error <=0.35 and >=10% lower than P2 fitted orbit error',
                           B='All paired train and val contrasts resolved, but at least one C stability or orbit gate fails',
                           A='No val trajectory/seed contrast resolved and no consistent orbit advantage',

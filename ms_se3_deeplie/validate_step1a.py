@@ -1,7 +1,7 @@
 """Deterministic CPU mathematical validation; no datasets/checkpoints/optimizer.
 
 Run from repository root:
-CUDA_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 /shares2/zhangqun/conda-envs/py310/bin/python -B -m ms_se3_deeplie.validate_step1a --output 6dof/outputs/MS_SE3_DeepLie/step1A
+CUDA_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 /data1/users/zhangqun/conda-envs/py310/bin/python -B -m ms_se3_deeplie.validate_step1a --output 6dof/outputs/MS_SE3_DeepLie/step1A
 """
 from __future__ import annotations
 import argparse

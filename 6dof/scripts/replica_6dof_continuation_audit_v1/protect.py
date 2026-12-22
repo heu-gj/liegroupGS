@@ -1,7 +1,7 @@
 import os,json,hashlib,time,sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-ROOT=Path('/shares2/zhangqun/LiePoseGS');NS='replica_6dof_continuation_audit_v1';OUT=ROOT/'6dof/outputs'/NS
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');NS='replica_6dof_continuation_audit_v1';OUT=ROOT/'6dof/outputs'/NS
 EX=[ROOT/'6dof'/x/NS for x in ['outputs','scripts','configs']];NEWREPORTS={ROOT/'results'/('6DOF_'+n+'.md') for n in ['HISTORY_AUDIT','MATHEMATICAL_AUDIT','RANK_DIAGNOSIS','MOTION_VALIDATION','CONTINUATION_REPORT']}
 def paths():
  for name in ['3dof','6dof','results','configs','ms_se3_deeplie']:

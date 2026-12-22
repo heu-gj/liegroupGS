@@ -2,7 +2,7 @@
 import os,sys,json,hashlib
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-ROOT=Path('/shares2/zhangqun/LiePoseGS');OUT=ROOT/'outputs/GridCell_SE3/step01_prototype'
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');OUT=ROOT/'outputs/GridCell_SE3/step01_prototype'
 ALLOWED=[(ROOT/x).resolve() for x in ['src/gridcell','scripts/gridcell_se3','configs/gridcell_se3','outputs/GridCell_SE3/step01_prototype']]
 def sha(p):
     h=hashlib.sha256()

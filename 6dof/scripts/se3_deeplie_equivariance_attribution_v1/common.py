@@ -2,7 +2,7 @@ import os,json,csv,hashlib,math
 from pathlib import Path
 import numpy as np,torch
 from src.cameras.se3 import inverse,se3_exp,se3_log,so3_log,so3_exp,rotation_geodesic,hat
-ROOT=Path('/shares2/zhangqun/LiePoseGS/6dof');NS='se3_deeplie_equivariance_attribution_v1';OUT=ROOT/'outputs'/NS;CFG=ROOT/'configs'/NS;SCRIPT=ROOT/'scripts'/NS
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS/6dof');NS='se3_deeplie_equivariance_attribution_v1';OUT=ROOT/'outputs'/NS;CFG=ROOT/'configs'/NS;SCRIPT=ROOT/'scripts'/NS
 PRE=ROOT/'outputs/se3_deeplie_pretrain_v1';B4=ROOT/'outputs/se3_deeplie_constraint_audit_v1';C4=ROOT/'outputs/se3_deeplie_crossview_loop_v1';D1=ROOT/'outputs/se3_deeplie_diagnosis_v1'
 SCALES=[.05,.05,.05,math.radians(5),math.radians(5),math.radians(5)]
 def read(p):return json.loads(Path(p).read_text())

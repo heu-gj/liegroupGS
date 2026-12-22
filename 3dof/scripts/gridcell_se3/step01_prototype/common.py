@@ -1,7 +1,7 @@
 import os,sys,json,math,hashlib,platform,time
 from pathlib import Path
 os.environ['CUDA_VISIBLE_DEVICES']='';os.environ['PYTHONDONTWRITEBYTECODE']='1';sys.dont_write_bytecode=True
-ROOT=Path('/shares2/zhangqun/LiePoseGS');OUT=ROOT/'outputs/GridCell_SE3/step01_prototype';PREV=ROOT/'outputs/GridCell_SE3/step00_replica_audit';CODE=Path(__file__).resolve().parent
+ROOT=Path('/data1/users/zhangqun/projects/LiePoseGS');OUT=ROOT/'outputs/GridCell_SE3/step01_prototype';PREV=ROOT/'outputs/GridCell_SE3/step00_replica_audit';CODE=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/'src'))
 import numpy as np
 import torch

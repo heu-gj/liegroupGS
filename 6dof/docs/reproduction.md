@@ -2,9 +2,9 @@
 
 Python environments already installed:
 
-- Capture: `/shares2/zhangqun/conda-envs/habitat39/bin/python` with Habitat-Sim 0.3.3.
-- Mathematics/rendering/training: `/shares2/zhangqun/conda-envs/py310/bin/python`, PyTorch 2.2.2+cu121 and gsplat 1.4.0.
-- Physical GPU 2 is exposed as `cuda:0` to the PyTorch runner. Habitat selects physical GPU 2 directly.
+- Capture requires Habitat-Sim 0.3.3 and the upstream Replica assets. Set `LIEPOSEGS_HABITAT_PYTHON` to the Habitat environment's Python.
+- Mathematics/rendering/training: `/data1/users/zhangqun/conda-envs/py310/bin/python`, PyTorch 2.2.2+cu121 and gsplat 1.4.0.
+- The PyTorch runner exposes A100 GPU 0 by default. Set `CUDA_VISIBLE_DEVICES` to choose another GPU. Habitat uses the GPU index in its capture configuration.
 
 Run from the project root:
 

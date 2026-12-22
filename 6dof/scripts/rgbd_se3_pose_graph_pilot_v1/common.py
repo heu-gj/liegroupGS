@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-ROOT = Path('/shares2/zhangqun/LiePoseGS')
+ROOT = Path('/data1/users/zhangqun/projects/LiePoseGS')
 SIX = ROOT / '6dof'
 DATA = SIX / 'data/processed/replica_office0_6dof_v2'
 OUT = SIX / 'outputs/rgbd_se3_pose_graph_pilot_v1'
