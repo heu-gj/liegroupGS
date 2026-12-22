@@ -1,0 +1,23 @@
+{
+  "GPU": {
+    "index": "0",
+    "name": "NVIDIA A100 80GB PCIe",
+    "uuid": "GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa",
+    "memory.free": "81137",
+    "driver_version": "580.178.04"
+  },
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "cudnn": 8902,
+  "numpy": "1.26.4",
+  "python": "3.10.20",
+  "precision": {
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "float32_matmul_precision": "highest",
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false
+  },
+  "amp": false
+}

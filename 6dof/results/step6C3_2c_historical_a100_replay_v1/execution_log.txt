@@ -1,0 +1,15 @@
+2026-12-22T08:29:52.811974+00:00 Start office_0/seed101 replay from 337592c315da34c78a8b64aa5019ed2e53f4b2f9
+Frozen initialization and sample hashes matched, historical Q replay exact
+Selected physical GPU 0 (NVIDIA A100 80GB PCIe, 81137 MiB free)
+office_0/seed101 step 100 loss=0.25218469
+office_0/seed101 Smoke PASS
+office_0/seed101 step 500 loss=0.00338605
+office_0/seed101 step 1000 loss=0.00107674
+office_0/seed101 step 2000 loss=0.00041504
+office_0/seed101 step 3000 loss=0.00022031
+office_0/seed101 step 4000 loss=0.00019588
+office_0/seed101 step 5000 loss=0.00016013
+Training subprocess exit code 0
+All checkpoints independently loaded and hashed. Training Q replay matches the historical sequence.
+2026-12-22T08:32:32.297035+00:00 CPU evaluation and archive checks completed
+Re-generated the comparison report with TRAIN latent RMS and per-trajectory diagnostics from the same CPU evaluations.

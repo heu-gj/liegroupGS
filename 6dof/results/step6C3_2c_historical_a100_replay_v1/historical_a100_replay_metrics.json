@@ -1,0 +1,450 @@
+{
+  "scene": "office_0",
+  "seed": 101,
+  "outcome": "B",
+  "joint_regression_recurred": true,
+  "cpu_metrics": {
+    "C1": {
+      "translation_rmse_m": 0.05733576789498329,
+      "rotation_rmse_deg": 2.7657411098480225,
+      "k1": 0.018206056192708094,
+      "k3": 0.05337309415867616,
+      "k5": 0.08668678377270236,
+      "k8": 0.13323361261388167,
+      "k10": 0.163085243263757,
+      "chart_mean": 0.5599881436117515,
+      "chart_p95": 0.8650813942388041,
+      "jacobian_rank": 6.0,
+      "validation_effective_rank": 2.3070058900918378,
+      "condition_max": 2.9462549481020286,
+      "singular_min": 0.3479336424605285,
+      "jacobian_fd_max": 5.372589595431521e-10,
+      "motion_composition_max": 1.6166984551091446e-06,
+      "k1_raw_l2_rmse": 0.020014078666766483,
+      "k3_raw_l2_rmse": 0.05867351467410723,
+      "k5_raw_l2_rmse": 0.09529554843902588,
+      "k8_raw_l2_rmse": 0.1464648892482122,
+      "k10_raw_l2_rmse": 0.17928105096022287
+    },
+    "C2-RTX4090D": {
+      "translation_rmse_m": 0.004100741818547249,
+      "rotation_rmse_deg": 0.35761013627052307,
+      "k1": 0.023728252386517424,
+      "k3": 0.0682074326587562,
+      "k5": 0.10772632990726443,
+      "k8": 0.1564306348189341,
+      "k10": 0.1826556014240454,
+      "chart_mean": 0.5438113314270642,
+      "chart_p95": 0.7865093318261392,
+      "jacobian_rank": 6.0,
+      "validation_effective_rank": 2.3410696942549105,
+      "condition_max": 2.3038138655222,
+      "singular_min": 0.2184902210395098,
+      "jacobian_fd_max": 2.4512990942637813e-10,
+      "motion_composition_max": 1.0737622915257816e-06,
+      "k1_raw_l2_rmse": 0.012365848446885744,
+      "k3_raw_l2_rmse": 0.035545929024616875,
+      "k5_raw_l2_rmse": 0.05614098533987999,
+      "k8_raw_l2_rmse": 0.08152296642462413,
+      "k10_raw_l2_rmse": 0.09518996377786
+    },
+    "C2-A100": {
+      "translation_rmse_m": 0.004009209107607603,
+      "rotation_rmse_deg": 0.3661576211452484,
+      "k1": 0.023730796214847548,
+      "k3": 0.0682141733151022,
+      "k5": 0.10773447851694186,
+      "k8": 0.1564294293658886,
+      "k10": 0.18263496881702165,
+      "chart_mean": 0.5438600191208021,
+      "chart_p95": 0.7865394007880312,
+      "jacobian_rank": 6.0,
+      "validation_effective_rank": 2.3411939359317473,
+      "condition_max": 2.3042898159605048,
+      "singular_min": 0.21853413359289575,
+      "jacobian_fd_max": 2.495356699050433e-10,
+      "motion_composition_max": 3.0930839329812443e-06,
+      "k1_raw_l2_rmse": 0.012367076550920805,
+      "k3_raw_l2_rmse": 0.03554916133483251,
+      "k5_raw_l2_rmse": 0.05614478886127472,
+      "k8_raw_l2_rmse": 0.08152169485886891,
+      "k10_raw_l2_rmse": 0.09517846008141835
+    }
+  },
+  "comparison": {
+    "translation_rmse_m": {
+      "metric": "translation_rmse_m",
+      "C1": 0.05733576789498329,
+      "C2-RTX4090D": 0.004100741818547249,
+      "C2-A100": 0.004009209107607603,
+      "rtx4090d_vs_c1_pct": -92.8478470436496,
+      "a100_vs_c1_pct": -93.00749034189111,
+      "a100_vs_rtx4090d_pct": -2.2321012877634105
+    },
+    "rotation_rmse_deg": {
+      "metric": "rotation_rmse_deg",
+      "C1": 2.7657411098480225,
+      "C2-RTX4090D": 0.35761013627052307,
+      "C2-A100": 0.3661576211452484,
+      "rtx4090d_vs_c1_pct": -87.07000684202964,
+      "a100_vs_c1_pct": -86.76095821689657,
+      "a100_vs_rtx4090d_pct": 2.390168512522073
+    },
+    "k1": {
+      "metric": "k1",
+      "C1": 0.018206056192708094,
+      "C2-RTX4090D": 0.023728252386517424,
+      "C2-A100": 0.023730796214847548,
+      "rtx4090d_vs_c1_pct": 30.33164423616952,
+      "a100_vs_c1_pct": 30.345616665471063,
+      "a100_vs_rtx4090d_pct": 0.010720672928998809
+    },
+    "k3": {
+      "metric": "k3",
+      "C1": 0.05337309415867616,
+      "C2-RTX4090D": 0.0682074326587562,
+      "C2-A100": 0.0682141733151022,
+      "rtx4090d_vs_c1_pct": 27.79366408096582,
+      "a100_vs_c1_pct": 27.80629339626457,
+      "a100_vs_rtx4090d_pct": 0.00988258329517322
+    },
+    "k5": {
+      "metric": "k5",
+      "C1": 0.08668678377270236,
+      "C2-RTX4090D": 0.10772632990726443,
+      "C2-A100": 0.10773447851694186,
+      "rtx4090d_vs_c1_pct": 24.27076564488646,
+      "a100_vs_c1_pct": 24.280165704875767,
+      "a100_vs_rtx4090d_pct": 0.007564176450136628
+    },
+    "k8": {
+      "metric": "k8",
+      "C1": 0.13323361261388167,
+      "C2-RTX4090D": 0.1564306348189341,
+      "C2-A100": 0.1564294293658886,
+      "rtx4090d_vs_c1_pct": 17.410788276287814,
+      "a100_vs_c1_pct": 17.409883509823977,
+      "a100_vs_rtx4090d_pct": -0.0007705990881401448
+    },
+    "k10": {
+      "metric": "k10",
+      "C1": 0.163085243263757,
+      "C2-RTX4090D": 0.1826556014240454,
+      "C2-A100": 0.18263496881702165,
+      "rtx4090d_vs_c1_pct": 12.00007908050722,
+      "a100_vs_c1_pct": 11.987427655638317,
+      "a100_vs_rtx4090d_pct": -0.011295907085739909
+    },
+    "chart_mean": {
+      "metric": "chart_mean",
+      "C1": 0.5599881436117515,
+      "C2-RTX4090D": 0.5438113314270642,
+      "C2-A100": 0.5438600191208021,
+      "rtx4090d_vs_c1_pct": -2.8887776231032114,
+      "a100_vs_c1_pct": -2.8800832079993732,
+      "a100_vs_rtx4090d_pct": 0.008953048773396866
+    },
+    "chart_p95": {
+      "metric": "chart_p95",
+      "C1": 0.8650813942388041,
+      "C2-RTX4090D": 0.7865093318261392,
+      "C2-A100": 0.7865394007880312,
+      "rtx4090d_vs_c1_pct": -9.082620772557648,
+      "a100_vs_c1_pct": -9.079144919060822,
+      "a100_vs_rtx4090d_pct": 0.003823090289611919
+    },
+    "jacobian_rank": {
+      "metric": "jacobian_rank",
+      "C1": 6.0,
+      "C2-RTX4090D": 6.0,
+      "C2-A100": 6.0,
+      "rtx4090d_vs_c1_pct": 0.0,
+      "a100_vs_c1_pct": 0.0,
+      "a100_vs_rtx4090d_pct": 0.0
+    },
+    "validation_effective_rank": {
+      "metric": "validation_effective_rank",
+      "C1": 2.3070058900918378,
+      "C2-RTX4090D": 2.3410696942549105,
+      "C2-A100": 2.3411939359317473,
+      "rtx4090d_vs_c1_pct": 1.476537372937381,
+      "a100_vs_c1_pct": 1.4819227808104296,
+      "a100_vs_rtx4090d_pct": 0.005307047335745274
+    },
+    "condition_max": {
+      "metric": "condition_max",
+      "C1": 2.9462549481020286,
+      "C2-RTX4090D": 2.3038138655222,
+      "C2-A100": 2.3042898159605048,
+      "rtx4090d_vs_c1_pct": -21.805345901707785,
+      "a100_vs_c1_pct": -21.789191480359715,
+      "a100_vs_rtx4090d_pct": 0.02065924011602771
+    },
+    "singular_min": {
+      "metric": "singular_min",
+      "C1": 0.3479336424605285,
+      "C2-RTX4090D": 0.2184902210395098,
+      "C2-A100": 0.21853413359289575,
+      "rtx4090d_vs_c1_pct": -37.203479521444514,
+      "a100_vs_c1_pct": -37.19085856502438,
+      "a100_vs_rtx4090d_pct": 0.020098177930827354
+    },
+    "jacobian_fd_max": {
+      "metric": "jacobian_fd_max",
+      "C1": 5.372589595431521e-10,
+      "C2-RTX4090D": 2.4512990942637813e-10,
+      "C2-A100": 2.495356699050433e-10,
+      "rtx4090d_vs_c1_pct": -54.37397458484086,
+      "a100_vs_c1_pct": -53.55393047009748,
+      "a100_vs_rtx4090d_pct": 1.7973165693957682
+    },
+    "motion_composition_max": {
+      "metric": "motion_composition_max",
+      "C1": 1.6166984551091446e-06,
+      "C2-RTX4090D": 1.0737622915257816e-06,
+      "C2-A100": 3.0930839329812443e-06,
+      "rtx4090d_vs_c1_pct": -33.58301988027254,
+      "a100_vs_c1_pct": 91.32101742327872,
+      "a100_vs_rtx4090d_pct": 188.06039822706677
+    },
+    "k1_raw_l2_rmse": {
+      "metric": "k1_raw_l2_rmse",
+      "C1": 0.020014078666766483,
+      "C2-RTX4090D": 0.012365848446885744,
+      "C2-A100": 0.012367076550920805,
+      "rtx4090d_vs_c1_pct": -38.21425081425646,
+      "a100_vs_c1_pct": -38.2081146135574,
+      "a100_vs_rtx4090d_pct": 0.009931417486930272
+    },
+    "k3_raw_l2_rmse": {
+      "metric": "k3_raw_l2_rmse",
+      "C1": 0.05867351467410723,
+      "C2-RTX4090D": 0.035545929024616875,
+      "C2-A100": 0.03554916133483251,
+      "rtx4090d_vs_c1_pct": -39.41741990052732,
+      "a100_vs_c1_pct": -39.41191092389008,
+      "a100_vs_rtx4090d_pct": 0.009093334467080716
+    },
+    "k5_raw_l2_rmse": {
+      "metric": "k5_raw_l2_rmse",
+      "C1": 0.09529554843902588,
+      "C2-RTX4090D": 0.05614098533987999,
+      "C2-A100": 0.05614478886127472,
+      "rtx4090d_vs_c1_pct": -41.087504863040515,
+      "a100_vs_c1_pct": -41.083513573355916,
+      "a100_vs_rtx4090d_pct": 0.006774945918208708
+    },
+    "k8_raw_l2_rmse": {
+      "metric": "k8_raw_l2_rmse",
+      "C1": 0.1464648892482122,
+      "C2-RTX4090D": 0.08152296642462413,
+      "C2-A100": 0.08152169485886891,
+      "rtx4090d_vs_c1_pct": -44.33958415353171,
+      "a100_vs_c1_pct": -44.340452324573754,
+      "a100_vs_rtx4090d_pct": -0.0015597638444497797
+    },
+    "k10_raw_l2_rmse": {
+      "metric": "k10_raw_l2_rmse",
+      "C1": 0.17928105096022287,
+      "C2-RTX4090D": 0.09518996377786,
+      "C2-A100": 0.09517846008141835,
+      "rtx4090d_vs_c1_pct": -46.90461525742627,
+      "a100_vs_c1_pct": -46.911031828714776,
+      "a100_vs_rtx4090d_pct": -0.012084988779381689
+    }
+  },
+  "a100_training": {
+    "updates": 5000,
+    "seconds": 150.9350803392008,
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "gpu_index": 0,
+    "uuid": "GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa",
+    "peak_allocated_mib": 27.72509765625,
+    "peak_reserved_mib": 46.0
+  },
+  "smoke_passed": true,
+  "verification": {
+    "checkpoint_count": 7,
+    "checkpoint_hashes_verified": true,
+    "historical_q_exact": true,
+    "historical_q_sha256": "6e3876e050b3db482db0aca7432f280d24e9c4630ef1cf76244c9599a17a89f5",
+    "replay_q_sha256": "6e3876e050b3db482db0aca7432f280d24e9c4630ef1cf76244c9599a17a89f5",
+    "initialization_sha256": "a251b749024aa79d33ff56e9a68121ad7a10a2457d4727d574627e9c77def39b",
+    "sample_schedule_sha256": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e"
+  },
+  "historical_cpu_core_metrics_reproduced": true,
+  "source_evaluation_tolerance": 5e-06,
+  "historical_gpu_environment": {
+    "snapshot": {
+      "physical_gpu": 2,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "total_mib": 24564,
+      "used_mib": 11,
+      "utilization_pct": 0,
+      "driver": "535.230.02",
+      "uuid": "GPU-94ddd528-9daf-947e-5d08-d0b2b503e8cf",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-c9de0d85-7b72-4bb8-5285-107df8815b82",
+          "pid": 817589,
+          "used_memory": "3628 MiB"
+        }
+      ],
+      "historical_model_and_index_match": true,
+      "eligible": true
+    },
+    "process_device": "cuda:0",
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "cudnn": 8902,
+    "precision": {
+      "parameter_dtype": "torch.float32",
+      "amp_used": false,
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "float32_matmul_precision": "highest",
+      "deterministic_algorithms": false,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "historical_C1": "Float32; source does not set AMP or TF32. Runtime flags were not archived.",
+      "historical_C2_CPU": "Float32; source does not set AMP. TF32 does not apply to CPU."
+    },
+    "cpu_threads": 2,
+    "full_nvidia_smi_local_only": true
+  },
+  "a100_gpu_environment": {
+    "GPU": {
+      "index": "0",
+      "name": "NVIDIA A100 80GB PCIe",
+      "uuid": "GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa",
+      "memory.free": "81137",
+      "driver_version": "580.178.04"
+    },
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "cudnn": 8902,
+    "numpy": "1.26.4",
+    "python": "3.10.20",
+    "precision": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "float32_matmul_precision": "highest",
+      "deterministic_algorithms": false,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false
+    },
+    "amp": false
+  },
+  "a100_campaign_sensitivity": {
+    "a100_c2_paired_units": 6,
+    "per_metric_improved_count": {
+      "translation_rmse_m": 6,
+      "rotation_rmse_deg": 6,
+      "k1": 5,
+      "k3": 5,
+      "k5": 5,
+      "k8": 5,
+      "k10": 5,
+      "chart_mean": 6,
+      "chart_p95": 6
+    },
+    "joint_k1_k3_k5_improved_count": 5,
+    "group_mean_relative_change_pct": {
+      "office_0": {
+        "translation_rmse_m": -90.18510160388784,
+        "rotation_rmse_deg": -87.81357648102505,
+        "k1": -11.79719291818001,
+        "k3": -14.118895073554462,
+        "k5": -16.67876967922108,
+        "k8": -20.751739652326883,
+        "k10": -23.564858696176568,
+        "chart_mean": -20.938475989105054,
+        "chart_p95": -24.642230319801246
+      },
+      "office_1": {
+        "translation_rmse_m": -86.30232470502416,
+        "rotation_rmse_deg": -91.29945083545276,
+        "k1": -34.248197336681756,
+        "k3": -34.970021352855746,
+        "k5": -35.46045210575375,
+        "k8": -35.759193607245976,
+        "k10": -35.8489680513271,
+        "chart_mean": -38.84610804027432,
+        "chart_p95": -36.30199674343191
+      },
+      "seed202": {
+        "translation_rmse_m": -87.95804062955236,
+        "rotation_rmse_deg": -93.67485274199376,
+        "k1": -33.17642123642629,
+        "k3": -34.57306499840998,
+        "k5": -35.78220838085906,
+        "k8": -37.12918614644967,
+        "k10": -37.80722177375106,
+        "chart_mean": -41.472912113564504,
+        "chart_p95": -44.86923763512298
+      },
+      "seed303": {
+        "translation_rmse_m": -86.58341613988605,
+        "rotation_rmse_deg": -86.15512802973879,
+        "k1": -41.678532530716254,
+        "k3": -43.088811470492004,
+        "k5": -44.252525300386445,
+        "k8": -45.375360788212646,
+        "k10": -45.74269428858379,
+        "chart_mean": -27.189144381636922,
+        "chart_p95": -24.54916382256482
+      },
+      "seed101": {
+        "translation_rmse_m": -90.18968269392957,
+        "rotation_rmse_deg": -88.83956020298412,
+        "k1": 5.786868384849896,
+        "k3": 4.028501829286668,
+        "k5": 1.8259010037832528,
+        "k8": -2.261852954696968,
+        "k10": -5.570824058920643,
+        "chart_mean": -21.014819548867628,
+        "chart_p95": -21.99793913716194
+      }
+    },
+    "a100_mean_relative_change_pct": {
+      "translation_rmse_m": -88.24371315445599,
+      "rotation_rmse_deg": -89.5565136582389,
+      "k1": -23.02269512743088,
+      "k3": -24.5444582132051,
+      "k5": -26.069610892487415,
+      "k8": -28.25546662978643,
+      "k10": -29.706913373751828,
+      "chart_mean": -29.892292014689687,
+      "chart_p95": -30.472113531616582
+    },
+    "multistep_improvement_stable": false,
+    "geometry_healthy_in_all_pairs": true,
+    "formal_c2_baseline_supported": false,
+    "c3r_protocol_design_supported": false
+  },
+  "train_centered_latent_rms": {
+    "C1": 1.0993088483810425,
+    "C2-RTX4090D": 0.5211445093154907,
+    "C2-A100": 0.5211403965950012
+  },
+  "a100_vs_c1_normalized_change_pct_by_trajectory": {
+    "traj_005": {
+      "k1": 49.7567922136966,
+      "k3": 56.320314018879046,
+      "k5": 62.37102435227091
+    },
+    "traj_016": {
+      "k1": 38.55818260370813,
+      "k3": 34.61829285133078,
+      "k5": 29.087037588999287
+    },
+    "traj_019": {
+      "k1": 5.610274169609686,
+      "k3": -4.183664069420468,
+      "k5": -14.921379677589163
+    }
+  },
+  "recommendation": "Keep C2 as a comparison arm and defer a formal baseline decision and Step6C3-R. Investigate the replayed cell's raw errors, latent scale, and trajectory-level deviations.",
+  "test_access": false,
+  "c3r_trained": false
+}

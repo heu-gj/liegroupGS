@@ -1,0 +1,46 @@
+{
+  "checkpoints": [
+    {
+      "step": 100,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step0100.pt",
+      "sha256": "a44b1869222dc99967a61aaac704716e6ef6d5598fbe33896690443b48cf8da2",
+      "standalone_reload": true
+    },
+    {
+      "step": 500,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step0500.pt",
+      "sha256": "4f5bf0c80bcd7a1640de581e638caaa0f28cc49f055b33295527db7cc5ccc15b",
+      "standalone_reload": true
+    },
+    {
+      "step": 1000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step1000.pt",
+      "sha256": "2d398a6269bc769ad78a92905110c330d1aa9f9ce44881ac957b3d42e86ea273",
+      "standalone_reload": true
+    },
+    {
+      "step": 2000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step2000.pt",
+      "sha256": "c417af36931f07cba2a112e3ecb26a61ea9447b10ed29636f779b2a33f2b03cd",
+      "standalone_reload": true
+    },
+    {
+      "step": 3000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step3000.pt",
+      "sha256": "9675fdc7bbe6bb8ea981224c13f81a426c3209aeb663372042d4c44146139e5e",
+      "standalone_reload": true
+    },
+    {
+      "step": 4000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step4000.pt",
+      "sha256": "29dc17f38cd49f21c4d6d3d4d930f5eb53aac5e2b4f211dbbf9fab574c24088c",
+      "standalone_reload": true
+    },
+    {
+      "step": 5000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2c_historical_a100_replay_v1/checkpoints/step5000.pt",
+      "sha256": "56272f14c6cfa864c869cc58f129b0ce1bfe4f0bbbdc2bd4135850fc2cd6d157",
+      "standalone_reload": true
+    }
+  ]
+}
