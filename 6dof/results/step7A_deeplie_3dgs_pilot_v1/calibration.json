@@ -1,0 +1,83 @@
+{
+  "photo_pose_gradient": [
+    {
+      "train_index": 154,
+      "l2": 0.26693353056907654,
+      "translation_l2": 0.1466214805841446,
+      "rotation_l2": 0.2230597585439682
+    },
+    {
+      "train_index": 59,
+      "l2": 0.14029985666275024,
+      "translation_l2": 0.13028593361377716,
+      "rotation_l2": 0.05205405130982399
+    },
+    {
+      "train_index": 74,
+      "l2": 0.1399373561143875,
+      "translation_l2": 0.06292831897735596,
+      "rotation_l2": 0.12498995661735535
+    },
+    {
+      "train_index": 191,
+      "l2": 0.19659170508384705,
+      "translation_l2": 0.05594036728143692,
+      "rotation_l2": 0.18846477568149567
+    },
+    {
+      "train_index": 22,
+      "l2": 0.09103983640670776,
+      "translation_l2": 0.05076366662979126,
+      "rotation_l2": 0.0755731537938118
+    },
+    {
+      "train_index": 172,
+      "l2": 0.0652167946100235,
+      "translation_l2": 0.02360042743384838,
+      "rotation_l2": 0.060796793550252914
+    },
+    {
+      "train_index": 171,
+      "l2": 0.15073995292186737,
+      "translation_l2": 0.06150049716234207,
+      "rotation_l2": 0.13762348890304565
+    },
+    {
+      "train_index": 61,
+      "l2": 0.2976837158203125,
+      "translation_l2": 0.10362692922353745,
+      "rotation_l2": 0.2790645956993103
+    }
+  ],
+  "photo_median_l2": 0.1455199047923088,
+  "geo": {
+    "l2": 0.4716569483280182,
+    "translation_l2": 0.3970523774623871,
+    "rotation_l2": 0.25457748770713806
+  },
+  "lambda_geo": 0.04627936850336793,
+  "latent": {
+    "G2": {
+      "l2": 0.018634874373674393,
+      "translation_l2": 0.006905479356646538,
+      "rotation_l2": 0.017308173701167107,
+      "lambda_latent": 0.780900916605511,
+      "train_latent_rms": 1.0993088483810425,
+      "left_action_pose_max_abs": 4.76837158203125e-07,
+      "zero_physical_residual_max": 4.842304406338371e-07,
+      "latent_loss_at_zero_physical_residual": 0.0005193124525249004
+    },
+    "G3": {
+      "l2": 0.01894884929060936,
+      "translation_l2": 0.013860359787940979,
+      "rotation_l2": 0.012920886278152466,
+      "lambda_latent": 0.7679616981513772,
+      "train_latent_rms": 0.5211403965950012,
+      "left_action_pose_max_abs": 4.76837158203125e-07,
+      "zero_physical_residual_max": 4.842304406338371e-07,
+      "latent_loss_at_zero_physical_residual": 0.003415835089981556
+    }
+  },
+  "paired_initialization": true,
+  "validation_used": false
+}

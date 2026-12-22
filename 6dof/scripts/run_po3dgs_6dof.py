@@ -65,16 +65,17 @@ def checkpoint_payload(model,pose,opt,poseopt,step,cfg,initial_digest,best):
          'rng_cpu':torch.get_rng_state(),'rng_cuda':torch.cuda.get_rng_state_all(),'best_val_render_loss':best,
          'camera_update':'right-local Tcurrent@Exp(xi); optimizer moments persist while tangent increments are reset after retraction'}
 
-def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out,smoke=False):
+def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out,smoke=False,pose_constraints=None):
  d=out/method;d.mkdir(exist_ok=False);write_json(d/'config.json',{**cfg,'method':method})
  model=GaussianModel(initial_state['xyz'],initial_state['color'].sigmoid(),initial_state['log_scale'].exp());model.load_state_dict(initial_state)
  opt=torch.optim.Adam(model.groups(cfg));pose=(gt if method=='E0' else noisy).clone().detach();initial=pose.clone();delta=torch.nn.Parameter(torch.zeros(len(images),6,device=images.device));po=None
- if method=='E2':po=torch.optim.Adam([delta],lr=1.)
+ if method=='E2' or pose_constraints is not None:po=torch.optim.Adam([delta],lr=1.)
  best=float('inf');best_step=0;logs=[];start=time.monotonic();digest=state_digest(initial_state);steps=cfg['iterations'];warmup=cfg['warmup'];schedule=np.random.default_rng(cfg['seed']+91).integers(0,len(images),size=steps)
  write_json(d/'protocol.json',{'initial_gaussian_digest':digest,'initial_cameras_sha256':state_digest({'camera':initial}),
      'train_schedule_sha256':hashlib.sha256(schedule.tobytes()).hexdigest(),'train_counts':len(images),'val_counts':len(valimages),
      'GT_training_pose_use':'E0 render cameras only; E1/E2 controlled noise generation and final metrics only',
-     'E2_objective':'0.8 L1+0.2 DSSIM; no GT pose term, no depth loss, no Deep Lie, no pose encoder',
+     **({'E2_objective':'configured photometric L1+DSSIM, no GT pose term'}
+        if pose_constraints is None else {'objective':pose_constraints.description()}),
      'depth_use':'training RGB-D Gaussian initialization only, shared across methods and mapped by same noisy training cameras',
      'selection':'minimum frozen GT-camera validation render loss, all test cameras and RGB excluded',
      'pose_constraints':'norm clipping of accumulated right-local correction relative to noisy initialization; no GT prior',
@@ -86,6 +87,9 @@ def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out
    if po:po.zero_grad(set_to_none=True)
    cam=update_pose(pose[idx],delta[idx]) if po and step>warmup else pose[idx]
    pred=render_gaussians(model.values(),cam,k,cfg['width'],cfg['height'])[0];loss,parts=render_loss(pred,images[idx:idx+1],cfg['loss_dssim_weight'])
+   if pose_constraints is not None and step>warmup:
+    loss,aux=pose_constraints.loss(loss,pose,delta)
+   else:aux={}
    if not torch.isfinite(loss):raise RuntimeError(f'Nonfinite loss {method} {step}')
    loss.backward();torch.nn.utils.clip_grad_norm_(model.parameters(),10.)
    if po and step>warmup:
@@ -102,6 +106,10 @@ def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out
    opt.step()
    if step==1 or step%50==0 or step==steps:
     row={'step':step,'loss':float(loss),'L1':float(parts['l1']),'DSSIM':float(parts['dssim']),'seconds':time.monotonic()-start,'pose_enabled':bool(po and step>warmup)}
+    if pose_constraints is not None:
+     row.update({'photometric_loss':float((1-cfg['loss_dssim_weight'])*parts['l1']+cfg['loss_dssim_weight']*parts['dssim']),
+                 **{key:float(value) for key,value in aux.items()},
+                 **pose_errors(pose,gt)})
     log.write(json.dumps(row)+'\n');log.flush();logs.append(row)
    if step%cfg['validation_every']==0 or step==steps:
     val=evaluate(model,valimages,valposes,k,cfg);score=val['mean']['render_loss']

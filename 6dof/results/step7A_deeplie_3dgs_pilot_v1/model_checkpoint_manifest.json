@@ -1,0 +1,58 @@
+{
+  "G0": {
+    "selected": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G0/checkpoint_003000.pt",
+      "sha256": "874ceb007320647b42c990a352323f2e71ea3d169aefa1b29596b6a3c1d7b512",
+      "loaded_on_cpu": true
+    },
+    "final": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G0/final.pt",
+      "sha256": "ff8d7059bbfa1fd6c58f523eb461558366a5cb96ac3f0a7e1a4082684f83ddfb",
+      "loaded_on_cpu": true
+    }
+  },
+  "G1": {
+    "selected": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G1/checkpoint_003000.pt",
+      "sha256": "1c6bada35ff9ebc0919590c5b3873cf0533a71766a7c230fac3a6f5fe5103c80",
+      "loaded_on_cpu": true
+    },
+    "final": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G1/final.pt",
+      "sha256": "7801a52685925e70ecba937ce232c2a2eb76da16b61f385b6198b2475b38051d",
+      "loaded_on_cpu": true
+    }
+  },
+  "G2": {
+    "selected": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G2/checkpoint_003000.pt",
+      "sha256": "2235ad4591b311d67b9f7f13ba8b9dcde68ec56ec964ae62c20ac4b8e37eba4d",
+      "loaded_on_cpu": true
+    },
+    "final": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G2/final.pt",
+      "sha256": "e54eddaf3bb670426701c69a80f72f5457df76915f2c80f85c86b2963c9830de",
+      "loaded_on_cpu": true
+    }
+  },
+  "G3": {
+    "selected": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G3/checkpoint_003000.pt",
+      "sha256": "c64b0f21952a89102e6d9a5e5070cb889fd9362af5458877a0045f73bbb69add",
+      "loaded_on_cpu": true
+    },
+    "final": {
+      "step": 3000,
+      "path": "6dof/outputs/step7A_deeplie_3dgs_pilot_v1/G3/final.pt",
+      "sha256": "d9991cf13f467343b5ba6dd0a1337a117851b2699aa79f074bfad4a4d7e8a73e",
+      "loaded_on_cpu": true
+    }
+  }
+}

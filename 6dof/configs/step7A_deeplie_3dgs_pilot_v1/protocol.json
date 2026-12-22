@@ -1,0 +1,15 @@
+{
+  "baseline": "5fd5ea622c7a28c3bfc1811f462912bca5d2b2a3",
+  "c2_seed": 101,
+  "base_config": "replica_6dof_baseline.yaml",
+  "groups": ["G0", "G1", "G2", "G3"],
+  "pose_grad_calibration": {
+    "photo_camera_count": 8,
+    "geo_target_fraction": 0.15,
+    "latent_target_fraction": 0.10
+  },
+  "smoke_iterations": 30,
+  "smoke_warmup": 15,
+  "selection": "Historical E2 minimum photometric VAL loss using fixed known VAL cameras",
+  "test_access": false
+}

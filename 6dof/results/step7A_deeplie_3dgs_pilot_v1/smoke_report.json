@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "groups": {
+    "G0": {
+      "iterations": 30,
+      "pose_gradient_nonzero": true
+    },
+    "G1": {
+      "iterations": 30,
+      "pose_gradient_nonzero": true
+    },
+    "G2": {
+      "iterations": 30,
+      "pose_gradient_nonzero": true
+    },
+    "G3": {
+      "iterations": 30,
+      "pose_gradient_nonzero": true
+    }
+  },
+  "initial_gaussian_digest": "f194c80f020d7cfa0045c05266bcd5eacc61591a289305db3ea77f3454cc18b6",
+  "initial_cameras_sha256": "72f03bd4c4ad4c21002205633d5704047167beada8cf9ab240ca71448c9093ff",
+  "train_schedule_sha256": "d77e4a7720a743929b6a8b15e9a74b91f7c155389826b708f0c3009c21a65ecc"
+}
