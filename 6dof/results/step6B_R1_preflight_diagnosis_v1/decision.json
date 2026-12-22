@@ -1,0 +1,13 @@
+{
+  "observation": "C",
+  "encoder_input": "B",
+  "primary_support_reproduced": true,
+  "eligible_observation_strategies": [],
+  "rerun_step6b_ready": false,
+  "next_step": "\u66f4\u6362\u9a8c\u8bc1\u8f68\u8ff9",
+  "stage": "diagnostics_only",
+  "test_access": false,
+  "models_updated": 0,
+  "G0_G5_runs": 0,
+  "step6c_started": false
+}

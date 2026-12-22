@@ -1,0 +1,26 @@
+{
+  "phase": "Step6A",
+  "baseline_commit": "4e830a6db8277c7e23903ce65c2fa2112e8f2b8c",
+  "scenes": ["office_0","office_1"],
+  "seeds": [101,202,303],
+  "methods": ["A","B","C0","C1"],
+  "model": {"width":64,"latent_dim":16,"activation":"SiLU","implementation":"existing 2B PoseRepresentation"},
+  "training": {"steps":5000,"smoke_steps":200,"batch":96,"learning_rate":0.001,"optimizer":"Adam","clip":10,"validate_every":250,"variance_floor":0.01,
+    "loss_weights":{"reconstruction":1,"metric":0.1,"variance_floor":0.1,"lie_equivariance_C_only":1},
+    "equal_halves":"C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+    "sampling":"Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+    "checkpoint_rule":"final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+    "device":"physical GPU 2 when idle, 2 CPU threads, no process eviction"},
+  "evaluation":{"lengths":[1,2,3,5,8,10],"aggregation":"RMSE over windows within trajectory, then equal trajectory macro; primary average of k=3 and k=5 trajectory macro normalized orbit RMSE, six scene-seed relative gains averaged",
+    "normalization":"L2 residual divided by RMS centered train latent norm; also raw L2, common physical train RMS denominator, and covariance ridge whitening divided by sqrt(16)",
+    "white_ridge_ratios":[0.00001,0.0001,0.001],
+    "B_operator":"native historical analytic action probe on all methods; secondary fair report of 2B train-only Procrustes-aligned action for B and C, no group loss for B",
+    "loop":"real windows, exact retrace by inverses plus an encoded turnaround probe; empirical observed near-returns <=0.05m and <=5deg with k>=5 counted separately",
+    "collapse":"centered latent variance >=1e-4, covariance entropy rank >1.05 as numerical near-rank-one check, and six-column Jacobian rank at all validation frames (relative singular cutoff 1e-7); rank 2 is not an outcome gate",
+    "smoke":{"math_max_abs":1e-9,"jacobian_fd_abs":1e-6,"eq_gradient_min":1e-10,"required_checkpoint_steps":[0,200]},
+    "pass":{"k3_k5_mean_gain":0.05,"paired_wins_min":5,"mean_k1_non_degradation":0.02,"mean_pose_rmse_non_degradation":0.02,
+      "scene_direction":"mean primary gains must be positive in both scenes",
+      "long":"k8/k10 held-out horizons reported separately; never used to choose models"}
+  },
+  "limits":{"dataset":"Replica only","train_synthetic_pairs":false,"test":"no assets read","3DGS":false,"pose_graph":false,"rgb_pose_encoder":false,"automatic_step6B":false}
+}

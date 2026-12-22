@@ -1,0 +1,20 @@
+{
+  "status": "NO_INDEPENDENT_REPLACEMENT_AVAILABLE",
+  "capture_trajectories": 20,
+  "train_trajectories": 14,
+  "validation_trajectories": 3,
+  "sealed_trajectories": 3,
+  "independent_candidates": 0,
+  "candidate_gate_passes": 0,
+  "c2_formal_training_eligible": false,
+  "g0_g5_started": false,
+  "gaussian_started": false,
+  "c1_support": {
+    "numerator": 419,
+    "denominator": 468,
+    "minimum": 0.9
+  },
+  "c2_augmented_support_at_historical_radius": 0.9572649572649573,
+  "c2_augmented_support_at_recalibrated_radius": 0.8525641025641025,
+  "c2_multistep_metrics": null
+}

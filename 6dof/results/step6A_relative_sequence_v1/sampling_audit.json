@@ -1,0 +1,608 @@
+{
+  "office_0/101": {
+    "C0_eq": 480000,
+    "C1_eq": 480000,
+    "base_pair_samples_per_method": 480000,
+    "validation_windows": {
+      "1": 42,
+      "2": 39,
+      "3": 36,
+      "5": 30,
+      "8": 21,
+      "10": 15
+    },
+    "joint_starts_equal": true,
+    "no_validation_or_test_in_training": true,
+    "events": {
+      "adjacent_ids": {
+        "count": 480000,
+        "unique": 196,
+        "tracks": {
+          "traj_017": 34136,
+          "traj_009": 34229,
+          "traj_010": 34358,
+          "traj_003": 34222,
+          "traj_008": 34364,
+          "traj_011": 34576,
+          "traj_006": 34487,
+          "traj_000": 34192,
+          "traj_004": 34106,
+          "traj_002": 34232,
+          "traj_012": 34056,
+          "traj_013": 34227,
+          "traj_007": 34111,
+          "traj_018": 34704
+        },
+        "max_repeat": 2816
+      },
+      "long_k2_ids": {
+        "count": 80000,
+        "unique": 182,
+        "tracks": {
+          "traj_004": 5713,
+          "traj_017": 5637,
+          "traj_000": 5670,
+          "traj_002": 5776,
+          "traj_007": 5733,
+          "traj_006": 5795,
+          "traj_009": 5806,
+          "traj_012": 5567,
+          "traj_010": 5711,
+          "traj_003": 5632,
+          "traj_008": 5651,
+          "traj_011": 5876,
+          "traj_018": 5745,
+          "traj_013": 5688
+        },
+        "max_repeat": 486
+      },
+      "long_k3_ids": {
+        "count": 80000,
+        "unique": 168,
+        "tracks": {
+          "traj_006": 5792,
+          "traj_017": 5792,
+          "traj_007": 5670,
+          "traj_003": 5822,
+          "traj_004": 5549,
+          "traj_013": 5762,
+          "traj_009": 5626,
+          "traj_018": 5787,
+          "traj_012": 5644,
+          "traj_000": 5782,
+          "traj_011": 5700,
+          "traj_010": 5692,
+          "traj_002": 5615,
+          "traj_008": 5767
+        },
+        "max_repeat": 531
+      },
+      "long_k5_ids": {
+        "count": 80000,
+        "unique": 140,
+        "tracks": {
+          "traj_006": 5783,
+          "traj_011": 5799,
+          "traj_017": 5617,
+          "traj_002": 5696,
+          "traj_013": 5607,
+          "traj_007": 5664,
+          "traj_010": 5733,
+          "traj_004": 5782,
+          "traj_018": 5830,
+          "traj_003": 5722,
+          "traj_000": 5712,
+          "traj_008": 5572,
+          "traj_009": 5779,
+          "traj_012": 5704
+        },
+        "max_repeat": 641
+      }
+    }
+  },
+  "office_0/202": {
+    "C0_eq": 480000,
+    "C1_eq": 480000,
+    "base_pair_samples_per_method": 480000,
+    "validation_windows": {
+      "1": 42,
+      "2": 39,
+      "3": 36,
+      "5": 30,
+      "8": 21,
+      "10": 15
+    },
+    "joint_starts_equal": true,
+    "no_validation_or_test_in_training": true,
+    "events": {
+      "adjacent_ids": {
+        "count": 480000,
+        "unique": 196,
+        "tracks": {
+          "traj_018": 34499,
+          "traj_002": 34185,
+          "traj_017": 34139,
+          "traj_000": 34335,
+          "traj_008": 34475,
+          "traj_010": 34101,
+          "traj_012": 34397,
+          "traj_013": 34189,
+          "traj_006": 34276,
+          "traj_003": 34307,
+          "traj_004": 34203,
+          "traj_009": 34406,
+          "traj_007": 34195,
+          "traj_011": 34293
+        },
+        "max_repeat": 2810
+      },
+      "long_k2_ids": {
+        "count": 80000,
+        "unique": 182,
+        "tracks": {
+          "traj_009": 5747,
+          "traj_004": 5632,
+          "traj_012": 5753,
+          "traj_003": 5613,
+          "traj_017": 5777,
+          "traj_002": 5760,
+          "traj_006": 5815,
+          "traj_008": 5595,
+          "traj_018": 5705,
+          "traj_011": 5646,
+          "traj_000": 5786,
+          "traj_010": 5623,
+          "traj_013": 5701,
+          "traj_007": 5847
+        },
+        "max_repeat": 495
+      },
+      "long_k3_ids": {
+        "count": 80000,
+        "unique": 168,
+        "tracks": {
+          "traj_007": 5599,
+          "traj_018": 5720,
+          "traj_004": 5782,
+          "traj_012": 5739,
+          "traj_010": 5676,
+          "traj_013": 5705,
+          "traj_009": 5802,
+          "traj_003": 5624,
+          "traj_006": 5819,
+          "traj_008": 5762,
+          "traj_011": 5829,
+          "traj_017": 5712,
+          "traj_002": 5602,
+          "traj_000": 5629
+        },
+        "max_repeat": 534
+      },
+      "long_k5_ids": {
+        "count": 80000,
+        "unique": 140,
+        "tracks": {
+          "traj_000": 5763,
+          "traj_017": 5652,
+          "traj_011": 5668,
+          "traj_007": 5694,
+          "traj_006": 5621,
+          "traj_012": 5717,
+          "traj_002": 5741,
+          "traj_008": 5868,
+          "traj_004": 5712,
+          "traj_018": 5749,
+          "traj_009": 5706,
+          "traj_013": 5739,
+          "traj_010": 5678,
+          "traj_003": 5692
+        },
+        "max_repeat": 637
+      }
+    }
+  },
+  "office_0/303": {
+    "C0_eq": 480000,
+    "C1_eq": 480000,
+    "base_pair_samples_per_method": 480000,
+    "validation_windows": {
+      "1": 42,
+      "2": 39,
+      "3": 36,
+      "5": 30,
+      "8": 21,
+      "10": 15
+    },
+    "joint_starts_equal": true,
+    "no_validation_or_test_in_training": true,
+    "events": {
+      "adjacent_ids": {
+        "count": 480000,
+        "unique": 196,
+        "tracks": {
+          "traj_013": 34411,
+          "traj_008": 34388,
+          "traj_004": 34210,
+          "traj_007": 34267,
+          "traj_002": 34463,
+          "traj_012": 34129,
+          "traj_006": 34165,
+          "traj_010": 34390,
+          "traj_000": 34337,
+          "traj_011": 33957,
+          "traj_009": 34243,
+          "traj_003": 34325,
+          "traj_017": 34397,
+          "traj_018": 34318
+        },
+        "max_repeat": 2835
+      },
+      "long_k2_ids": {
+        "count": 80000,
+        "unique": 182,
+        "tracks": {
+          "traj_011": 5644,
+          "traj_010": 5645,
+          "traj_013": 5740,
+          "traj_008": 5737,
+          "traj_006": 5724,
+          "traj_018": 5828,
+          "traj_017": 5719,
+          "traj_009": 5704,
+          "traj_000": 5791,
+          "traj_002": 5779,
+          "traj_012": 5628,
+          "traj_004": 5577,
+          "traj_007": 5752,
+          "traj_003": 5732
+        },
+        "max_repeat": 498
+      },
+      "long_k3_ids": {
+        "count": 80000,
+        "unique": 168,
+        "tracks": {
+          "traj_006": 5651,
+          "traj_002": 5821,
+          "traj_000": 5713,
+          "traj_009": 5599,
+          "traj_003": 5635,
+          "traj_008": 5719,
+          "traj_004": 5785,
+          "traj_011": 5584,
+          "traj_013": 5799,
+          "traj_010": 5765,
+          "traj_017": 5686,
+          "traj_007": 5686,
+          "traj_012": 5704,
+          "traj_018": 5853
+        },
+        "max_repeat": 543
+      },
+      "long_k5_ids": {
+        "count": 80000,
+        "unique": 140,
+        "tracks": {
+          "traj_009": 5701,
+          "traj_007": 5594,
+          "traj_008": 5752,
+          "traj_004": 5766,
+          "traj_003": 5800,
+          "traj_012": 5740,
+          "traj_017": 5646,
+          "traj_002": 5775,
+          "traj_000": 5647,
+          "traj_010": 5787,
+          "traj_013": 5768,
+          "traj_011": 5680,
+          "traj_018": 5596,
+          "traj_006": 5748
+        },
+        "max_repeat": 634
+      }
+    }
+  },
+  "office_1/101": {
+    "C0_eq": 480000,
+    "C1_eq": 480000,
+    "base_pair_samples_per_method": 480000,
+    "validation_windows": {
+      "1": 42,
+      "2": 39,
+      "3": 36,
+      "5": 30,
+      "8": 21,
+      "10": 15
+    },
+    "joint_starts_equal": true,
+    "no_validation_or_test_in_training": true,
+    "events": {
+      "adjacent_ids": {
+        "count": 480000,
+        "unique": 196,
+        "tracks": {
+          "traj_007": 34215,
+          "traj_011": 34442,
+          "traj_000": 34111,
+          "traj_002": 34100,
+          "traj_017": 34475,
+          "traj_018": 34267,
+          "traj_012": 34074,
+          "traj_008": 34557,
+          "traj_010": 34377,
+          "traj_009": 34189,
+          "traj_003": 34216,
+          "traj_004": 34233,
+          "traj_013": 34510,
+          "traj_006": 34234
+        },
+        "max_repeat": 2945
+      },
+      "long_k2_ids": {
+        "count": 80000,
+        "unique": 182,
+        "tracks": {
+          "traj_007": 5599,
+          "traj_008": 5840,
+          "traj_010": 5734,
+          "traj_012": 5739,
+          "traj_017": 5693,
+          "traj_006": 5834,
+          "traj_009": 5790,
+          "traj_003": 5645,
+          "traj_002": 5657,
+          "traj_018": 5619,
+          "traj_013": 5688,
+          "traj_000": 5671,
+          "traj_004": 5701,
+          "traj_011": 5790
+        },
+        "max_repeat": 492
+      },
+      "long_k3_ids": {
+        "count": 80000,
+        "unique": 168,
+        "tracks": {
+          "traj_017": 5703,
+          "traj_011": 5727,
+          "traj_003": 5653,
+          "traj_004": 5713,
+          "traj_002": 5779,
+          "traj_010": 5709,
+          "traj_009": 5700,
+          "traj_018": 5756,
+          "traj_006": 5565,
+          "traj_013": 5919,
+          "traj_012": 5697,
+          "traj_000": 5658,
+          "traj_007": 5737,
+          "traj_008": 5684
+        },
+        "max_repeat": 532
+      },
+      "long_k5_ids": {
+        "count": 80000,
+        "unique": 140,
+        "tracks": {
+          "traj_004": 5641,
+          "traj_013": 5685,
+          "traj_007": 5790,
+          "traj_017": 5754,
+          "traj_002": 5574,
+          "traj_018": 5731,
+          "traj_012": 5590,
+          "traj_008": 5717,
+          "traj_009": 5679,
+          "traj_011": 5854,
+          "traj_010": 5786,
+          "traj_000": 5749,
+          "traj_003": 5750,
+          "traj_006": 5700
+        },
+        "max_repeat": 630
+      }
+    }
+  },
+  "office_1/202": {
+    "C0_eq": 480000,
+    "C1_eq": 480000,
+    "base_pair_samples_per_method": 480000,
+    "validation_windows": {
+      "1": 42,
+      "2": 39,
+      "3": 36,
+      "5": 30,
+      "8": 21,
+      "10": 15
+    },
+    "joint_starts_equal": true,
+    "no_validation_or_test_in_training": true,
+    "events": {
+      "adjacent_ids": {
+        "count": 480000,
+        "unique": 196,
+        "tracks": {
+          "traj_008": 34646,
+          "traj_018": 34136,
+          "traj_002": 34447,
+          "traj_000": 34153,
+          "traj_017": 34143,
+          "traj_010": 34228,
+          "traj_013": 34330,
+          "traj_006": 34534,
+          "traj_011": 34009,
+          "traj_007": 34006,
+          "traj_003": 34159,
+          "traj_012": 34477,
+          "traj_009": 34327,
+          "traj_004": 34405
+        },
+        "max_repeat": 2822
+      },
+      "long_k2_ids": {
+        "count": 80000,
+        "unique": 182,
+        "tracks": {
+          "traj_000": 5687,
+          "traj_017": 5657,
+          "traj_006": 5802,
+          "traj_013": 5645,
+          "traj_008": 5854,
+          "traj_018": 5666,
+          "traj_011": 5631,
+          "traj_007": 5717,
+          "traj_012": 5706,
+          "traj_003": 5713,
+          "traj_009": 5784,
+          "traj_004": 5651,
+          "traj_010": 5764,
+          "traj_002": 5723
+        },
+        "max_repeat": 510
+      },
+      "long_k3_ids": {
+        "count": 80000,
+        "unique": 168,
+        "tracks": {
+          "traj_010": 5669,
+          "traj_002": 5715,
+          "traj_013": 5913,
+          "traj_006": 5652,
+          "traj_012": 5772,
+          "traj_011": 5656,
+          "traj_007": 5734,
+          "traj_003": 5645,
+          "traj_008": 5812,
+          "traj_017": 5726,
+          "traj_009": 5691,
+          "traj_018": 5689,
+          "traj_004": 5688,
+          "traj_000": 5638
+        },
+        "max_repeat": 545
+      },
+      "long_k5_ids": {
+        "count": 80000,
+        "unique": 140,
+        "tracks": {
+          "traj_010": 5672,
+          "traj_017": 5615,
+          "traj_018": 5602,
+          "traj_006": 5789,
+          "traj_013": 5706,
+          "traj_000": 5815,
+          "traj_007": 5633,
+          "traj_002": 5755,
+          "traj_011": 5837,
+          "traj_008": 5697,
+          "traj_004": 5755,
+          "traj_009": 5653,
+          "traj_003": 5656,
+          "traj_012": 5815
+        },
+        "max_repeat": 630
+      }
+    }
+  },
+  "office_1/303": {
+    "C0_eq": 480000,
+    "C1_eq": 480000,
+    "base_pair_samples_per_method": 480000,
+    "validation_windows": {
+      "1": 42,
+      "2": 39,
+      "3": 36,
+      "5": 30,
+      "8": 21,
+      "10": 15
+    },
+    "joint_starts_equal": true,
+    "no_validation_or_test_in_training": true,
+    "events": {
+      "adjacent_ids": {
+        "count": 480000,
+        "unique": 196,
+        "tracks": {
+          "traj_009": 34402,
+          "traj_011": 34303,
+          "traj_010": 34533,
+          "traj_003": 34416,
+          "traj_002": 34747,
+          "traj_012": 34402,
+          "traj_000": 33994,
+          "traj_018": 34122,
+          "traj_007": 34175,
+          "traj_004": 34024,
+          "traj_008": 34250,
+          "traj_006": 34402,
+          "traj_017": 34088,
+          "traj_013": 34142
+        },
+        "max_repeat": 2847
+      },
+      "long_k2_ids": {
+        "count": 80000,
+        "unique": 182,
+        "tracks": {
+          "traj_013": 5605,
+          "traj_007": 5727,
+          "traj_011": 5730,
+          "traj_006": 5719,
+          "traj_009": 5693,
+          "traj_018": 5716,
+          "traj_010": 5753,
+          "traj_002": 5692,
+          "traj_003": 5775,
+          "traj_000": 5643,
+          "traj_004": 5742,
+          "traj_017": 5798,
+          "traj_012": 5676,
+          "traj_008": 5731
+        },
+        "max_repeat": 487
+      },
+      "long_k3_ids": {
+        "count": 80000,
+        "unique": 168,
+        "tracks": {
+          "traj_011": 5767,
+          "traj_009": 5829,
+          "traj_007": 5724,
+          "traj_002": 5863,
+          "traj_000": 5583,
+          "traj_010": 5729,
+          "traj_004": 5615,
+          "traj_008": 5605,
+          "traj_003": 5651,
+          "traj_017": 5634,
+          "traj_006": 5806,
+          "traj_012": 5813,
+          "traj_013": 5639,
+          "traj_018": 5742
+        },
+        "max_repeat": 540
+      },
+      "long_k5_ids": {
+        "count": 80000,
+        "unique": 140,
+        "tracks": {
+          "traj_008": 5785,
+          "traj_012": 5844,
+          "traj_006": 5727,
+          "traj_018": 5634,
+          "traj_003": 5721,
+          "traj_007": 5735,
+          "traj_011": 5764,
+          "traj_004": 5630,
+          "traj_010": 5716,
+          "traj_017": 5663,
+          "traj_009": 5698,
+          "traj_000": 5670,
+          "traj_002": 5680,
+          "traj_013": 5733
+        },
+        "max_repeat": 637
+      }
+    }
+  }
+}

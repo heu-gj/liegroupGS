@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": {
+    "gain": true,
+    "paired": true,
+    "both_scenes": true,
+    "k1": true,
+    "pose": true,
+    "noncollapse": true
+  },
+  "gains": {
+    "mean_primary_gain": 0.40524349556254324,
+    "paired_wins": 6,
+    "mean_k1_gain": 0.4067229928676124,
+    "mean_k8k10_gain": 0.4041820346588941,
+    "scene_gains": {
+      "office_0": 0.43036666266933254,
+      "office_1": 0.38012032845575394
+    },
+    "mean_pose_degradation": {
+      "translation_rmse_m": -0.31102141599102023,
+      "rotation_rmse_deg": -0.3390689481833573
+    },
+    "mean_vs_B_calibrated_k3k5_gain": 0.1934882386452652,
+    "mean_vs_B_native_k3k5_gain": 0.748708969867546,
+    "collapse_runs": []
+  },
+  "primary_metric": "normalized_rmse",
+  "control": "C0-local",
+  "selected_step": 5000,
+  "step6B_started": false
+}

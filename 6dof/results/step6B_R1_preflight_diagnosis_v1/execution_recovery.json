@@ -1,0 +1,5 @@
+{
+  "failure":"Historical support reproduction completed. Candidate graph aggregation used B_geometry_points instead of B_eval_depth_points in the detailed record.",
+  "recovery":"Use the existing detailed field for the B-depth count. The partial first-run audit remains in first_attempt.",
+  "protocol_or_thresholds_changed":false
+}

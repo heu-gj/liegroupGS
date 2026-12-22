@@ -1,0 +1,19 @@
+{
+  "phase": "Step6B-R1",
+  "historical_commit": "a460bec5638b50d458581db3dc9828aae9722adc",
+  "trajectories": {"office_0":"traj_005","office_1":"traj_005"},
+  "graph_coverage_min_frames": 14,
+  "support_floor": 0.90,
+  "legacy": "Replay existing offsets 1/2/3 and original A/B component membership; exact same depth validation and PnP acceptance",
+  "candidate_strategies": {
+    "A_adjacent": "offset 1, original component split",
+    "B_window_1_3": "offsets 1/2/3, original component split",
+    "C_appearance": "legacy offsets 1/2/3 plus each frame's three nearest nonlocal frames by centered unit-norm grayscale 20x15 thumbnail, tie by frame ID",
+    "D_exhaustive": "all 105 unordered pairs in each 15-frame trajectory"
+  },
+  "expanded_split": "Whole ORB connected component over all 105 candidate pairs using historical hash salt and A fraction. C and D share this assignment. A and B share the original partition. No search over seeds or fractions.",
+  "feature_control": "OpenCV SIFT(nfeatures=1500), L2 mutual ratio 0.75, same PnP, same component hash function, run full four strategies separately; no new weights or dependencies",
+  "support": "Exact Step6B candidate table and Chain, both endpoints required, train-real leave-trajectory-out joint nearest threshold 95th percentile, original normalization, original D and fixed A. Preserve 90% gate and MMD, record per-edge unrounded results. Reference origins are not re-aligned.",
+  "output_axes": "Absolute pose distribution is normalized xyz with rotation vector of A^-1*T in the fixed chart axes, degrees. Observed right-local SE(3) log [rho,phi] in metres and degrees. Compare with signed true train temporal offsets as observational statistics, no GT in matching.",
+  "limits": {"cpu_threads":2,"GPU":false,"train":false,"test":false,"pose_graph_solve":false,"3DGS":false,"cross_fitting":"design only, no actual fold selection or deployment"}
+}

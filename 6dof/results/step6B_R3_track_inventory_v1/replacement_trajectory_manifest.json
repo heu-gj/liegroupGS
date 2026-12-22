@@ -1,0 +1,13 @@
+{
+  "status": "NO_INDEPENDENT_REPLACEMENT_AVAILABLE",
+  "registered": false,
+  "selected": null,
+  "ordering": "lowest eligible passing trajectory ID",
+  "existing_validation_retained": [
+    "traj_005",
+    "traj_016",
+    "traj_019"
+  ],
+  "original_split_modified": false,
+  "note": "This receipt does not register a new validation track."
+}

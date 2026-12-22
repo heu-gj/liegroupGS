@@ -1,0 +1,1 @@
+trajectory_id,frames,orb_keypoints,mutual_matches,ransac_inliers,ab_component_overlap,a_largest_component,a_prefix_chain,b_evaluation_edges,graph_pass,status

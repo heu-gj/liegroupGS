@@ -1,0 +1,649 @@
+{
+  "verified_sha256": 1788,
+  "predecessor_sha256": 1754,
+  "verified_historical_file_stat": 44163,
+  "sealed_file_stat_verified": 91,
+  "sealed_metadata": {
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000015.npy": [
+      76928,
+      1794362863440311466,
+      1794362863440311466,
+      33204,
+      5360869723
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000016.npy": [
+      76928,
+      1794362863444311555,
+      1794362863444311555,
+      33204,
+      5360869724
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000017.npy": [
+      76928,
+      1794362863452311734,
+      1794362863452311734,
+      33204,
+      5360869725
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000018.npy": [
+      76928,
+      1794362863456311824,
+      1794362863456311824,
+      33204,
+      5360869726
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000019.npy": [
+      76928,
+      1794362863464312004,
+      1794362863464312004,
+      33204,
+      5360869727
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000020.npy": [
+      76928,
+      1794362863468312093,
+      1794362863468312093,
+      33204,
+      5360869728
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000021.npy": [
+      76928,
+      1794362863476312272,
+      1794362863476312272,
+      33204,
+      5360869729
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000022.npy": [
+      76928,
+      1794362863484312451,
+      1794362863484312451,
+      33204,
+      5360869730
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000023.npy": [
+      76928,
+      1794362863492312630,
+      1794362863492312630,
+      33204,
+      5360869731
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000024.npy": [
+      76928,
+      1794362863496312721,
+      1794362863496312721,
+      33204,
+      5360869732
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000025.npy": [
+      76928,
+      1794362863504312900,
+      1794362863504312900,
+      33204,
+      5360869733
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000026.npy": [
+      76928,
+      1794362863512313079,
+      1794362863512313079,
+      33204,
+      5360869734
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000027.npy": [
+      76928,
+      1794362863520313258,
+      1794362863520313258,
+      33204,
+      5360869735
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000028.npy": [
+      76928,
+      1794362863540313706,
+      1794362863540313706,
+      33204,
+      5360869736
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000029.npy": [
+      76928,
+      1794362863548313885,
+      1794362863548313885,
+      33204,
+      5360869737
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000210.npy": [
+      76928,
+      1794362865404355457,
+      1794362865404355457,
+      33204,
+      5360870174
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000211.npy": [
+      76928,
+      1794362865408355546,
+      1794362865408355546,
+      33204,
+      5360870175
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000212.npy": [
+      76928,
+      1794362865416355725,
+      1794362865416355725,
+      33204,
+      5360870176
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000213.npy": [
+      76928,
+      1794362865420355814,
+      1794362865420355814,
+      33204,
+      5360870177
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000214.npy": [
+      76928,
+      1794362865424355904,
+      1794362865424355904,
+      33204,
+      5360870178
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000215.npy": [
+      76928,
+      1794362865428355994,
+      1794362865428355994,
+      33204,
+      5360870179
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000216.npy": [
+      76928,
+      1794362865432356084,
+      1794362865432356084,
+      33204,
+      5360870180
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000217.npy": [
+      76928,
+      1794362865440356263,
+      1794362865440356263,
+      33204,
+      5360870181
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000218.npy": [
+      76928,
+      1794362865444356352,
+      1794362865444356352,
+      33204,
+      5360870182
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000219.npy": [
+      76928,
+      1794362865448356442,
+      1794362865448356442,
+      33204,
+      5360870183
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000220.npy": [
+      76928,
+      1794362865452356531,
+      1794362865452356531,
+      33204,
+      5360870184
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000221.npy": [
+      76928,
+      1794362865456356621,
+      1794362865456356621,
+      33204,
+      5360870185
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000222.npy": [
+      76928,
+      1794362865460356711,
+      1794362865460356711,
+      33204,
+      5360870186
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000223.npy": [
+      76928,
+      1794362865464356800,
+      1794362865464356800,
+      33204,
+      5360870187
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000224.npy": [
+      76928,
+      1794362865468356890,
+      1794362865468356890,
+      33204,
+      5360870188
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000225.npy": [
+      76928,
+      1794362865536358413,
+      1794362865536358413,
+      33204,
+      5360870189
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000226.npy": [
+      76928,
+      1794362865540358502,
+      1794362865540358502,
+      33204,
+      5360870190
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000227.npy": [
+      76928,
+      1794362865544358591,
+      1794362865544358591,
+      33204,
+      5360870191
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000228.npy": [
+      76928,
+      1794362865548358681,
+      1794362865548358681,
+      33204,
+      5360870192
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000229.npy": [
+      76928,
+      1794362865552358771,
+      1794362865552358771,
+      33204,
+      5360870193
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000230.npy": [
+      76928,
+      1794362865556358861,
+      1794362865556358861,
+      33204,
+      5360870194
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000231.npy": [
+      76928,
+      1794362865560358950,
+      1794362865560358950,
+      33204,
+      5360870195
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000232.npy": [
+      76928,
+      1794362865564359040,
+      1794362865564359040,
+      33204,
+      5360870196
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000233.npy": [
+      76928,
+      1794362865568359129,
+      1794362865568359129,
+      33204,
+      5360870197
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000234.npy": [
+      76928,
+      1794362865572359219,
+      1794362865572359219,
+      33204,
+      5360870198
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000235.npy": [
+      76928,
+      1794362865576359308,
+      1794362865576359308,
+      33204,
+      5360870199
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000236.npy": [
+      76928,
+      1794362865584359488,
+      1794362865584359488,
+      33204,
+      5360870200
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000237.npy": [
+      76928,
+      1794362865588359577,
+      1794362865588359577,
+      33204,
+      5360870201
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000238.npy": [
+      76928,
+      1794362865592359667,
+      1794362865592359667,
+      33204,
+      5360870202
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/depth/000239.npy": [
+      76928,
+      1794362865596359756,
+      1794362865596359756,
+      33204,
+      5360870203
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000015.png": [
+      34538,
+      1794362863440311466,
+      1794362863440311466,
+      33204,
+      3346098542
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000016.png": [
+      34264,
+      1794362863444311555,
+      1794362863444311555,
+      33204,
+      3346098543
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000017.png": [
+      33851,
+      1794362863452311734,
+      1794362863452311734,
+      33204,
+      3346098544
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000018.png": [
+      33458,
+      1794362863456311824,
+      1794362863456311824,
+      33204,
+      3346098545
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000019.png": [
+      32608,
+      1794362863464312004,
+      1794362863464312004,
+      33204,
+      3346098546
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000020.png": [
+      31454,
+      1794362863468312093,
+      1794362863468312093,
+      33204,
+      3346098547
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000021.png": [
+      30156,
+      1794362863476312272,
+      1794362863476312272,
+      33204,
+      3346098548
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000022.png": [
+      29283,
+      1794362863484312451,
+      1794362863484312451,
+      33204,
+      3346098549
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000023.png": [
+      29017,
+      1794362863488312541,
+      1794362863488312541,
+      33204,
+      3346098550
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000024.png": [
+      28671,
+      1794362863496312721,
+      1794362863496312721,
+      33204,
+      3346098551
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000025.png": [
+      28290,
+      1794362863504312900,
+      1794362863504312900,
+      33204,
+      3346098552
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000026.png": [
+      27745,
+      1794362863512313079,
+      1794362863512313079,
+      33204,
+      3346098553
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000027.png": [
+      27531,
+      1794362863520313258,
+      1794362863520313258,
+      33204,
+      3346098554
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000028.png": [
+      27461,
+      1794362863540313706,
+      1794362863540313706,
+      33204,
+      3346098555
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000029.png": [
+      27301,
+      1794362863548313885,
+      1794362863548313885,
+      33204,
+      3346098556
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000210.png": [
+      34110,
+      1794362865404355457,
+      1794362865404355457,
+      33204,
+      3346113329
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000211.png": [
+      34338,
+      1794362865408355546,
+      1794362865408355546,
+      33204,
+      3346113330
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000212.png": [
+      34445,
+      1794362865412355635,
+      1794362865412355635,
+      33204,
+      3346113331
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000213.png": [
+      34634,
+      1794362865420355814,
+      1794362865420355814,
+      33204,
+      3346113332
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000214.png": [
+      34891,
+      1794362865424355904,
+      1794362865424355904,
+      33204,
+      3346113333
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000215.png": [
+      35093,
+      1794362865428355994,
+      1794362865428355994,
+      33204,
+      3346113334
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000216.png": [
+      35381,
+      1794362865432356084,
+      1794362865432356084,
+      33204,
+      3346113335
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000217.png": [
+      35627,
+      1794362865440356263,
+      1794362865440356263,
+      33204,
+      3346113336
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000218.png": [
+      35805,
+      1794362865444356352,
+      1794362865444356352,
+      33204,
+      3346113337
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000219.png": [
+      35989,
+      1794362865448356442,
+      1794362865448356442,
+      33204,
+      3346113338
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000220.png": [
+      36145,
+      1794362865452356531,
+      1794362865452356531,
+      33204,
+      3346113339
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000221.png": [
+      36169,
+      1794362865456356621,
+      1794362865456356621,
+      33204,
+      3346113340
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000222.png": [
+      36110,
+      1794362865460356711,
+      1794362865460356711,
+      33204,
+      3346113341
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000223.png": [
+      35957,
+      1794362865464356800,
+      1794362865464356800,
+      33204,
+      3346113342
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000224.png": [
+      35938,
+      1794362865468356890,
+      1794362865468356890,
+      33204,
+      3346113343
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000225.png": [
+      10354,
+      1794362865536358413,
+      1794362865536358413,
+      33204,
+      3346113344
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000226.png": [
+      10206,
+      1794362865540358502,
+      1794362865540358502,
+      33204,
+      3346113345
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000227.png": [
+      10154,
+      1794362865544358591,
+      1794362865544358591,
+      33204,
+      3346113346
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000228.png": [
+      10609,
+      1794362865548358681,
+      1794362865548358681,
+      33204,
+      3346113347
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000229.png": [
+      12022,
+      1794362865552358771,
+      1794362865552358771,
+      33204,
+      3346113348
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000230.png": [
+      13808,
+      1794362865556358861,
+      1794362865556358861,
+      33204,
+      3346113349
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000231.png": [
+      15162,
+      1794362865560358950,
+      1794362865560358950,
+      33204,
+      3346113350
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000232.png": [
+      15957,
+      1794362865564359040,
+      1794362865564359040,
+      33204,
+      3346113351
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000233.png": [
+      16206,
+      1794362865568359129,
+      1794362865568359129,
+      33204,
+      3346113352
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000234.png": [
+      16417,
+      1794362865572359219,
+      1794362865572359219,
+      33204,
+      3346113353
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000235.png": [
+      16450,
+      1794362865576359308,
+      1794362865576359308,
+      33204,
+      3346113354
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000236.png": [
+      16431,
+      1794362865584359488,
+      1794362865584359488,
+      33204,
+      3346113355
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000237.png": [
+      16451,
+      1794362865588359577,
+      1794362865588359577,
+      33204,
+      3346113356
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000238.png": [
+      16765,
+      1794362865592359667,
+      1794362865592359667,
+      33204,
+      3346113357
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/rgb/000239.png": [
+      16971,
+      1794362865596359756,
+      1794362865596359756,
+      33204,
+      3346113358
+    ],
+    "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/transforms.json": [
+      694140,
+      1794362866188373014,
+      1794362866188373014,
+      33204,
+      699993860
+    ]
+  },
+  "seal_policy": "lstat only on sealed payloads and mixed transforms; no hashes read from these files",
+  "train_rgbd_and_models_unchanged": true,
+  "test_rgb_depth_gt_content_opened": false,
+  "history_files_modified": 0
+}

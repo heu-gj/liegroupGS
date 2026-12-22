@@ -1,0 +1,96 @@
+{
+  "partitions": {
+    "office_0/ORB/legacy": {
+      "A_track_components": 612,
+      "B_track_components": 262,
+      "A_match_instances": 2522,
+      "B_match_instances": 1000,
+      "B_valid_depth_pair_instances": 1000,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_0/ORB/expanded": {
+      "A_track_components": 543,
+      "B_track_components": 232,
+      "A_match_instances": 3223,
+      "B_match_instances": 1269,
+      "B_valid_depth_pair_instances": 1269,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_0/SIFT/legacy": {
+      "A_track_components": 87,
+      "B_track_components": 38,
+      "A_match_instances": 485,
+      "B_match_instances": 206,
+      "B_valid_depth_pair_instances": 206,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_0/SIFT/expanded": {
+      "A_track_components": 85,
+      "B_track_components": 40,
+      "A_match_instances": 746,
+      "B_match_instances": 289,
+      "B_valid_depth_pair_instances": 289,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_1/ORB/legacy": {
+      "A_track_components": 38,
+      "B_track_components": 19,
+      "A_match_instances": 118,
+      "B_match_instances": 56,
+      "B_valid_depth_pair_instances": 56,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_1/ORB/expanded": {
+      "A_track_components": 34,
+      "B_track_components": 19,
+      "A_match_instances": 143,
+      "B_match_instances": 60,
+      "B_valid_depth_pair_instances": 60,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_1/SIFT/legacy": {
+      "A_track_components": 17,
+      "B_track_components": 4,
+      "A_match_instances": 120,
+      "B_match_instances": 28,
+      "B_valid_depth_pair_instances": 28,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    },
+    "office_1/SIFT/expanded": {
+      "A_track_components": 9,
+      "B_track_components": 8,
+      "A_match_instances": 112,
+      "B_match_instances": 130,
+      "B_valid_depth_pair_instances": 130,
+      "same_observed_track_in_both": 0,
+      "uses_GT": false,
+      "hash_salt": "Step6B-match-v1",
+      "A_or_B_covers_entire_component": true
+    }
+  },
+  "overlap_observed_components": 0,
+  "all_methods_retain_same_gate": true,
+  "cross_fitting_executed": false,
+  "limits": "Possible hidden correspondences across detectors are not used to combine results. Each detector and protocol remains isolated."
+}

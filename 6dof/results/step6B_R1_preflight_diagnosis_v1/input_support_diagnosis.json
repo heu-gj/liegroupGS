@@ -1,0 +1,277 @@
+{
+  "office_0/train": {
+    "scored_routes": 13,
+    "per_route": [
+      {
+        "trajectory": "traj_000",
+        "chain_fraction": 0.9333333333333333,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_002",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_003",
+        "chain_fraction": 1.0,
+        "support": 0.4473684210526316
+      },
+      {
+        "trajectory": "traj_004",
+        "chain_fraction": 0.5333333333333333,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_006",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_007",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_008",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_010",
+        "chain_fraction": 1.0,
+        "support": 0.8974358974358975
+      },
+      {
+        "trajectory": "traj_011",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_012",
+        "chain_fraction": 1.0,
+        "support": 0.6153846153846154
+      },
+      {
+        "trajectory": "traj_013",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_017",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_018",
+        "chain_fraction": 1.0,
+        "support": 0.7692307692307693
+      }
+    ],
+    "routes_without_endpoints": [
+      "traj_009"
+    ],
+    "descriptive_chain_support_spearman": -0.277413239854608,
+    "descriptive_abs_axis_distance_spearman": {
+      "x_m": -0.2731079524840911,
+      "y_m": 0.052599206007752135,
+      "z_m": 0.3573433395415561,
+      "rx_deg": 0.7789611605009987,
+      "ry_deg": 0.622291980341135,
+      "rz_deg": 0.6787639794766899,
+      "rho_x_m": 0.06189690650683332,
+      "rho_y_m": 0.11663978153798858,
+      "rho_z_m": 0.07436322400047671,
+      "phi_x_deg": 0.20717131100972067,
+      "phi_y_deg": 0.1486378260004774,
+      "phi_z_deg": 0.13504564618374582,
+      "physical_translation_m": 0.1679862213276512,
+      "rotation_deg": 0.22718817611591427,
+      "offset": 0.08095069292382087
+    },
+    "supported_vs_unsupported_axis_mean_delta_in_train_sd": {
+      "x_m": 1.130505069611159,
+      "y_m": 0.6880592659056523,
+      "z_m": 1.1748791941381262,
+      "rx_deg": 0.5985679049888634,
+      "ry_deg": 0.17314187363644268,
+      "rz_deg": 1.03673915780106
+    },
+    "caveat": "Correlated edges and small number of trajectories; descriptive only. Zero coverage is missing support, not zero support."
+  },
+  "office_0/val": {
+    "scored_routes": 3,
+    "per_route": [
+      {
+        "trajectory": "traj_005",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_016",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_019",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      }
+    ],
+    "routes_without_endpoints": [],
+    "descriptive_chain_support_spearman": null,
+    "descriptive_abs_axis_distance_spearman": {
+      "x_m": 0.16688782915198008,
+      "y_m": 0.7001969728384824,
+      "z_m": 0.8654053493676134,
+      "rx_deg": -0.0030478955007256893,
+      "ry_deg": 0.6662036077130417,
+      "rz_deg": 0.2174165457184325,
+      "rho_x_m": -0.45408459465063233,
+      "rho_y_m": 0.1440078789135393,
+      "rho_z_m": 0.35382541986315574,
+      "phi_x_deg": -0.05207339829981339,
+      "phi_y_deg": 0.38745594028612895,
+      "phi_z_deg": -0.16470039394567695,
+      "physical_translation_m": 0.14317851959361394,
+      "rotation_deg": -0.03133941530167945,
+      "offset": -0.0354234825981068
+    },
+    "supported_vs_unsupported_axis_mean_delta_in_train_sd": null,
+    "caveat": "Correlated edges and small number of trajectories; descriptive only. Zero coverage is missing support, not zero support."
+  },
+  "office_1/train": {
+    "scored_routes": 12,
+    "per_route": [
+      {
+        "trajectory": "traj_000",
+        "chain_fraction": 1.0,
+        "support": 0.9743589743589743
+      },
+      {
+        "trajectory": "traj_002",
+        "chain_fraction": 1.0,
+        "support": 0.9444444444444444
+      },
+      {
+        "trajectory": "traj_003",
+        "chain_fraction": 1.0,
+        "support": 0.3076923076923077
+      },
+      {
+        "trajectory": "traj_004",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_006",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_007",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_009",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_010",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_011",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_012",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_017",
+        "chain_fraction": 0.8666666666666667,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_018",
+        "chain_fraction": 1.0,
+        "support": 0.7948717948717948
+      }
+    ],
+    "routes_without_endpoints": [
+      "traj_008",
+      "traj_013"
+    ],
+    "descriptive_chain_support_spearman": -0.20785648999259854,
+    "descriptive_abs_axis_distance_spearman": {
+      "x_m": -0.3766033727634769,
+      "y_m": 0.2499465389800567,
+      "z_m": 0.27020072887303603,
+      "rx_deg": 0.7039730201461408,
+      "ry_deg": 0.46783083496392963,
+      "rz_deg": 0.5504890380256472,
+      "rho_x_m": -0.01861570472048832,
+      "rho_y_m": 0.09309303344448154,
+      "rho_z_m": -0.17307917161480454,
+      "phi_x_deg": 0.14860332204946586,
+      "phi_y_deg": 0.15901293629897598,
+      "phi_z_deg": 0.06559589667302,
+      "physical_translation_m": -0.13386160428138952,
+      "rotation_deg": 0.15088700213984954,
+      "offset": 0.062079437269269296
+    },
+    "supported_vs_unsupported_axis_mean_delta_in_train_sd": {
+      "x_m": 0.5935564609229735,
+      "y_m": 2.1798991320285057,
+      "z_m": 2.952784881145244,
+      "rx_deg": 1.764316477027032,
+      "ry_deg": 0.11877245674107899,
+      "rz_deg": 0.7142222568401043
+    },
+    "caveat": "Correlated edges and small number of trajectories; descriptive only. Zero coverage is missing support, not zero support."
+  },
+  "office_1/val": {
+    "scored_routes": 2,
+    "per_route": [
+      {
+        "trajectory": "traj_016",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      },
+      {
+        "trajectory": "traj_019",
+        "chain_fraction": 1.0,
+        "support": 1.0
+      }
+    ],
+    "routes_without_endpoints": [
+      "traj_005"
+    ],
+    "descriptive_chain_support_spearman": null,
+    "descriptive_abs_axis_distance_spearman": {
+      "x_m": -0.21655559630243174,
+      "y_m": -0.423310866348841,
+      "z_m": 0.8809797797139569,
+      "rx_deg": 0.4304682659113039,
+      "ry_deg": 0.7002491179706369,
+      "rz_deg": 0.7835835051024924,
+      "rho_x_m": -0.05051910115201254,
+      "rho_y_m": -0.12151139999241264,
+      "rho_z_m": 0.06771709303354873,
+      "phi_x_deg": -0.49607354670645804,
+      "phi_y_deg": 0.13271538587994283,
+      "phi_z_deg": -0.44771684012190344,
+      "physical_translation_m": -0.004413308210776565,
+      "rotation_deg": -0.4739943600703094,
+      "offset": 0.013018849119337997
+    },
+    "supported_vs_unsupported_axis_mean_delta_in_train_sd": null,
+    "caveat": "Correlated edges and small number of trajectories; descriptive only. Zero coverage is missing support, not zero support."
+  }
+}
