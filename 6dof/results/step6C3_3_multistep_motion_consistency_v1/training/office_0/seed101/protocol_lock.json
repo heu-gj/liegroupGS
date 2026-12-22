@@ -1,0 +1,113 @@
+{
+  "baseline": "8fe6a7ee49e6e8df3473d3057e4e7cfd1632fbd3",
+  "training_protocol_sha256": "24518bc2ef4446a8c2653a09a41a55b6c522555a50c459e60e24ea335694e546",
+  "historical_gpu_reference": "39fde5ede640463d38b73f843017c23bdd1c46b1",
+  "historical_cell": [
+    "office_0",
+    101
+  ],
+  "training_order": [
+    [
+      "office_0",
+      202
+    ],
+    [
+      "office_0",
+      303
+    ],
+    [
+      "office_1",
+      101
+    ],
+    [
+      "office_1",
+      202
+    ],
+    [
+      "office_1",
+      303
+    ]
+  ],
+  "checkpoints": [
+    100,
+    500,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ],
+  "augmentation": {
+    "seed_sequence_spawn_key": [
+      0
+    ],
+    "rotations": 24,
+    "long_windows": [
+      2,
+      3,
+      5
+    ],
+    "long_prefix_start": 48,
+    "long_batch_size": 16
+  },
+  "validation_trajectories": [
+    "traj_005",
+    "traj_016",
+    "traj_019"
+  ],
+  "historical_precision": {
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "float32_matmul_precision": "highest",
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false
+  },
+  "precision": "FP32",
+  "amp": false,
+  "hardware": "NVIDIA A100, shared compute allowed",
+  "bootstrap": {
+    "seed": 602,
+    "draws": 10000,
+    "unit": "scene-seed"
+  },
+  "test_access": false,
+  "scene": "office_0",
+  "seed": 101,
+  "training": {
+    "steps": 5000,
+    "smoke_steps": 200,
+    "batch": 96,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "clip": 10,
+    "validate_every": 250,
+    "variance_floor": 0.01,
+    "loss_weights": {
+      "reconstruction": 1,
+      "metric": 0.1,
+      "variance_floor": 0.1,
+      "lie_equivariance_C_only": 1
+    },
+    "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+    "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+    "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+    "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+  },
+  "auxiliary": {
+    "method": "C3-M",
+    "horizons": [
+      3,
+      5
+    ],
+    "eps": 1e-08,
+    "lambda_MC": 6e-05
+  },
+  "checkpoint_lineage": {
+    "protocol_sha256": "6682df870db7f96bd3e0ba8a18674c31871d5925f9f0fd8f73e7bb841f5a7be6",
+    "initialization_sha256": "a251b749024aa79d33ff56e9a68121ad7a10a2457d4727d574627e9c77def39b",
+    "schedule_sha256": "711d51ed9d985ed7ad0771743460d9ad8d881ee4ce2ad31c4092d46437f74e3e",
+    "augmentation_schedule_sha256": "6e3876e050b3db482db0aca7432f280d24e9c4630ef1cf76244c9599a17a89f5",
+    "auxiliary_protocol_sha256": "447ab51e54a3f0c93296540764796bb558e95402c1da93d92d13b977d896f1e1"
+  }
+}

@@ -1,0 +1,4 @@
+scene,seed,updates,seconds,GPU,gpu_index,uuid,peak_allocated_mib,peak_reserved_mib,smoke_passed,checkpoints_verified,geometry_healthy
+office_0,101,5000,207.878178011626,NVIDIA A100 80GB PCIe,0,GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa,27.802734375,46.0,True,7,True
+office_0,202,5000,238.2214896325022,NVIDIA A100 80GB PCIe,0,GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa,28.69140625,46.0,True,7,True
+office_1,101,5000,242.8226633761078,NVIDIA A100 80GB PCIe,0,GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa,28.69140625,46.0,True,7,True

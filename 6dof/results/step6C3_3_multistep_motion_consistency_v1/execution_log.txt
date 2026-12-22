@@ -1,0 +1,29 @@
+{'lambda_MC': 6e-05, 'candidate_median_gradient_ratios': {'0.001': 1.250063783526878, '0.01': 12.500637835268778, '0.05': 62.503189176343895}, 'unweighted_median_gradient_ratio': 1250.0637835268778, 'selected_median_gradient_ratio': 0.07500382701161268, 'candidate_meets_target': False, 'used_approved_weight': True, 'selection': 'Median over fixed TRAIN batches at frozen initialization. The approved 0.00006 is used when the three candidates miss the target.', 'validation_used': False}
+GPU 0 NVIDIA A100 80GB PCIe, 81137 MiB free
+office_0/seed101 step 100 loss=0.26278239
+office_0/seed101 Smoke PASS
+office_0/seed101 step 500 loss=0.00348717
+office_0/seed101 step 1000 loss=0.00101028
+office_0/seed101 step 2000 loss=0.00033985
+office_0/seed101 step 3000 loss=0.00018825
+office_0/seed101 step 4000 loss=0.00016776
+office_0/seed101 step 5000 loss=0.00013112
+office_0/seed202 step 100 loss=0.30320638
+office_0/seed202 Smoke PASS
+office_0/seed202 step 500 loss=0.00386752
+office_0/seed202 step 1000 loss=0.00133482
+office_0/seed202 step 2000 loss=0.00037475
+office_0/seed202 step 3000 loss=0.00025801
+office_0/seed202 step 4000 loss=0.00021236
+office_0/seed202 step 5000 loss=0.00008008
+office_1/seed101 step 100 loss=0.25263980
+office_1/seed101 Smoke PASS
+office_1/seed101 step 500 loss=0.00289295
+office_1/seed101 step 1000 loss=0.00113623
+office_1/seed101 step 2000 loss=0.00041572
+office_1/seed101 step 3000 loss=0.00026525
+office_1/seed101 step 4000 loss=0.00023236
+office_1/seed101 step 5000 loss=0.00017906
+office_0/seed101 C1/C2/C3-M CPU evaluation complete
+office_0/seed202 C1/C2/C3-M CPU evaluation complete
+office_1/seed101 C1/C2/C3-M CPU evaluation complete

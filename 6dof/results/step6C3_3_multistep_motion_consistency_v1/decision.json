@@ -1,0 +1,16 @@
+{
+  "focus_improved_on_both_motion_measures": true,
+  "both_motion_measures_improved_count": 2,
+  "geometry_healthy_count": 3,
+  "pose_and_chart_still_better_than_c1": {
+    "office_0/101": true,
+    "office_0/202": true,
+    "office_1/101": true
+  },
+  "recommend_completing_other_three_cells": false,
+  "motion_improved_scenes": [
+    "office_0"
+  ],
+  "expansion_rule": "The focus cell and at least one cell in each scene must improve on both primary motion measures, with healthy geometry and retained pose/chart gains over C1 in all three cells.",
+  "test_access": false
+}

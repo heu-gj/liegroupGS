@@ -1,0 +1,46 @@
+{
+  "checkpoints": [
+    {
+      "step": 100,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step0100.pt",
+      "sha256": "f429a545cf19a4659404da8774e8566c10dfe0afa611254bb8fe65dcf740e645",
+      "standalone_reload": true
+    },
+    {
+      "step": 500,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step0500.pt",
+      "sha256": "e3ba7e027ac376520c95227bdaa03f2fbf4ae39a46add86bb3f099f80bd18432",
+      "standalone_reload": true
+    },
+    {
+      "step": 1000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step1000.pt",
+      "sha256": "eff998f41a959fa5232547f855cbe483a56fd6ea2f6012a032ced79d828894a1",
+      "standalone_reload": true
+    },
+    {
+      "step": 2000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step2000.pt",
+      "sha256": "0f7aaac3ac36de3c03f34bf449396cc7e3f6ff4df6f2b66916c27f08946484e8",
+      "standalone_reload": true
+    },
+    {
+      "step": 3000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step3000.pt",
+      "sha256": "936f7c8562566ff4b01e5d3b2eb0f07caea3b5ed2eb7d9b9803aa4d6a52e01ec",
+      "standalone_reload": true
+    },
+    {
+      "step": 4000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step4000.pt",
+      "sha256": "712b432ca97dc0297df3c7ffa99a0287b7ec981453ddac6f7a035993554705f1",
+      "standalone_reload": true
+    },
+    {
+      "step": 5000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_3_multistep_motion_consistency_v1/office_1/seed101/checkpoints/step5000.pt",
+      "sha256": "29f4f3466828d274867215bb2edb3875ecd4f71afa00a54910e05b6f09eae6e0",
+      "standalone_reload": true
+    }
+  ]
+}

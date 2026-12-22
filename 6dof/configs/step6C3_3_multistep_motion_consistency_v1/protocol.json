@@ -1,0 +1,11 @@
+{
+  "baseline": "ffd77205ff6003e4d4fae3e8163f78a8ea74885f",
+  "method": "C3-M",
+  "cells": [["office_0", 101], ["office_0", 202], ["office_1", 101]],
+  "epsilon": 1e-8,
+  "horizons": [3, 5],
+  "candidates": [0.001, 0.01, 0.05],
+  "calibration_steps": [1, 2, 3, 4, 5, 6, 7, 8],
+  "gradient_target": [0.05, 0.10],
+  "approved_lambda_MC": 0.00006
+}

@@ -1,0 +1,14 @@
+{
+  "lambda_MC": 6e-05,
+  "candidate_median_gradient_ratios": {
+    "0.001": 1.250063783526878,
+    "0.01": 12.500637835268778,
+    "0.05": 62.503189176343895
+  },
+  "unweighted_median_gradient_ratio": 1250.0637835268778,
+  "selected_median_gradient_ratio": 0.07500382701161268,
+  "candidate_meets_target": false,
+  "used_approved_weight": true,
+  "selection": "Median over fixed TRAIN batches at frozen initialization. The approved 0.00006 is used when the three candidates miss the target.",
+  "validation_used": false
+}

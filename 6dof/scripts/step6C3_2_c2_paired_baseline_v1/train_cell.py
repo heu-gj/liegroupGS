@@ -1,5 +1,7 @@
 """Train one C2 cell with the frozen Step6A loss and Step6B Q replay."""
 import csv
+import hashlib
+import json
 import os
 import platform
 import subprocess
@@ -20,12 +22,12 @@ def gpu_details():
     return snapshot
 
 
-def save_checkpoint(history, folder, model, opt, step, scene, seed, train, hashes):
+def save_checkpoint(history, folder, model, opt, step, scene, seed, train, hashes, method="C2-GPU"):
     path = folder / f"step{step:04d}.pt"
     with path.open("xb") as file:
         torch.save({
             "model": model.state_dict(), "optimizer": opt.state_dict(),
-            "step": step, "scene": scene, "seed": seed, "method": "C2-GPU",
+            "step": step, "scene": scene, "seed": seed, "method": method,
             "torch_rng": torch.get_rng_state(), "cuda_rng": torch.cuda.get_rng_state(),
             **hashes,
         }, file)
@@ -58,7 +60,7 @@ def smoke(history, model, train, val, metrics, threshold):
     }
 
 
-def train_cell(history, scene, seed, reports, checkpoints):
+def train_cell(history, scene, seed, reports, checkpoints, *, auxiliary=None, expected_q_sha=None):
     reports.mkdir(parents=True, exist_ok=False)
     checkpoints.mkdir(parents=True, exist_ok=False)
     steps_done = 0
@@ -104,8 +106,16 @@ def train_cell(history, scene, seed, reports, checkpoints):
             writer.writerow(["step", *(f"adjacent_slot_{i}_Q" for i in range(params["batch"]))])
             writer.writerows((step, *row) for step, row in enumerate(q, 1))
         hashes["augmentation_schedule_sha256"] = sha(q_path)
+        if expected_q_sha is not None:
+            require(hashes["augmentation_schedule_sha256"] == expected_q_sha, "Q replay differs from paired C2")
+        auxiliary_protocol = auxiliary.protocol() if auxiliary is not None else None
+        if auxiliary_protocol is not None:
+            hashes["auxiliary_protocol_sha256"] = hashlib.sha256(
+                json.dumps(auxiliary_protocol, sort_keys=True).encode()
+            ).hexdigest()
         write(reports / "protocol_lock.json", {
             **history.config, "scene": scene, "seed": seed, "training": params,
+            **({"auxiliary": auxiliary_protocol} if auxiliary_protocol is not None else {}),
             "checkpoint_lineage": hashes,
         })
         write(reports / "asset_hash_audit.json", {
@@ -147,8 +157,10 @@ def train_cell(history, scene, seed, reports, checkpoints):
         started = time.perf_counter()
         with (reports / "training_log.csv").open("x", newline="") as log:
             writer = csv.writer(log, lineterminator="\n")
+            auxiliary_columns = auxiliary.columns if auxiliary is not None else ()
             writer.writerow(["step", "loss", "reconstruction", "metric", "variance_floor",
-                             "mean_variance", "base_eq", "extra_eq", "grad_norm", "elapsed_seconds"])
+                             "mean_variance", "base_eq", "extra_eq", "grad_norm", "elapsed_seconds",
+                             *auxiliary_columns])
             for step, adjacent in enumerate(ids["adjacent_ids"], 1):
                 idx = draw[step - 1]
                 batch = orient(tensors[1][adjacent], transforms, idx)
@@ -160,8 +172,14 @@ def train_cell(history, scene, seed, reports, checkpoints):
                                 for seq, slots in zip(extra.values(), prefix)), "Q prefix misalignment")
                 opt.zero_grad(set_to_none=True)
                 loss, parts, eq0, eq1 = history.run.losses(model, "C1", batch, extra, params)
+                extra_values = ()
+                if auxiliary is not None:
+                    weighted, terms = auxiliary(model, extra)
+                    extra_values = (loss, *terms.values())
+                    loss = loss + weighted
                 values = torch.stack([loss, parts["reconstruction"], parts["metric"],
-                                      parts["variance_floor"], parts["mean_variance"], eq0, eq1])
+                                      parts["variance_floor"], parts["mean_variance"], eq0, eq1,
+                                      *extra_values])
                 require(bool(torch.isfinite(values).all()), f"Nonfinite loss at step {step}")
                 if step == 1:
                     for term in (eq0, eq1):
@@ -175,7 +193,8 @@ def train_cell(history, scene, seed, reports, checkpoints):
                 steps_done = step
                 require(all(bool(torch.isfinite(p).all()) for p in model.parameters()),
                         f"Nonfinite parameters after step {step}")
-                writer.writerow((step, *values.detach().tolist(), float(grad_norm), time.perf_counter() - started))
+                logged = values.detach().tolist()
+                writer.writerow((step, *logged[:7], float(grad_norm), time.perf_counter() - started, *logged[7:]))
                 if step % 100 == 0:
                     log.flush()
                 if step == 100 or step % params["validate_every"] == 0:
@@ -184,7 +203,9 @@ def train_cell(history, scene, seed, reports, checkpoints):
                     cpu_model.eval().requires_grad_(False)
                     curve.append({"step": step, **history.core.evaluate(cpu_model, train, val, val_pools, full=False)})
                 if step in history.config["checkpoints"]:
-                    records.append(save_checkpoint(history, checkpoints, model, opt, step, scene, seed, train, hashes))
+                    method = auxiliary.method if auxiliary is not None else "C2-GPU"
+                    records.append(save_checkpoint(history, checkpoints, model, opt, step, scene, seed, train,
+                                                   hashes, method))
                     print(f"{scene}/seed{seed} step {step} loss={float(loss.detach()):.8f}", flush=True)
                 if step == 100:
                     report = smoke(history, cpu_model, train, val, curve[-1], threshold)
@@ -200,7 +221,8 @@ def train_cell(history, scene, seed, reports, checkpoints):
             "peak_allocated_mib": torch.cuda.max_memory_allocated() / 2**20,
             "peak_reserved_mib": torch.cuda.max_memory_reserved() / 2**20,
         })
-        history.recheck()
+        if auxiliary is None:
+            history.recheck()
     except Exception as error:
         write(reports / "failure.json", {"updates": steps_done, "error": repr(error)})
         raise
