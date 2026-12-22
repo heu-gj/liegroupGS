@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "core_metrics_passed": true,
+  "device": "CPU",
+  "absolute_tolerance": 5e-06,
+  "replayed_seed_q_matches_every_slot": true,
+  "axis_differences_above_tolerance": [
+    {
+      "model": "C2-GPU",
+      "metric": "rx_rmse_deg",
+      "chart": "original",
+      "trajectory": "traj_019",
+      "horizon": 10,
+      "measure": "relative_motion",
+      "current": 0.3490046560764313,
+      "archived": 0.3490104675292969,
+      "absolute_delta": 5.811452865600586e-06
+    }
+  ],
+  "verified": [
+    "multistep_equivariance.csv",
+    "global_chart_equivariance.csv",
+    "pose_recovery.csv",
+    "c1_c2_cpu_gpu_comparison.csv"
+  ]
+}

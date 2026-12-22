@@ -1,0 +1,99 @@
+{
+  "pose_improvement_stable": true,
+  "chart_improvement_stable": true,
+  "joint_k3_k5_degradation_in_majority": false,
+  "recommended_as_formal_improvement_baseline": false,
+  "ready_for_c3r": false,
+  "prioritize_multistep_degradation": false,
+  "recommend_historical_cell_a100_replay": true,
+  "pose_improved_pairs": 6,
+  "pose_noninferior_pairs": 6,
+  "chart_mean_and_p95_improved_pairs": 6,
+  "chart_all_three_trajectories_improved_pairs": 5,
+  "both_k3_and_k5_degraded_pairs": 1,
+  "k1_noninferior_pairs": 5,
+  "geometry_passed_pairs": 6,
+  "pairs": 6,
+  "a100_only_sensitivity": {
+    "pairs": 5,
+    "pose_improved": 5,
+    "chart_improved": 5,
+    "joint_k3_k5_degraded": 0,
+    "mean_relative_change_pct": {
+      "k1": -33.696357486011266,
+      "k3": -35.014608535099036,
+      "k5": -36.13956621196005
+    }
+  },
+  "by_cell": [
+    {
+      "scene": "office_0",
+      "seed": 101,
+      "pose_improves": true,
+      "pose_within_2_percent": true,
+      "chart_mean_and_p95_improve": true,
+      "chart_all_validation_trajectories_improve": false,
+      "both_k3_k5_degrade": true,
+      "k1_within_2_percent": false,
+      "geometry_pass": true
+    },
+    {
+      "scene": "office_0",
+      "seed": 202,
+      "pose_improves": true,
+      "pose_within_2_percent": true,
+      "chart_mean_and_p95_improve": true,
+      "chart_all_validation_trajectories_improve": true,
+      "both_k3_k5_degrade": false,
+      "k1_within_2_percent": true,
+      "geometry_pass": true
+    },
+    {
+      "scene": "office_0",
+      "seed": 303,
+      "pose_improves": true,
+      "pose_within_2_percent": true,
+      "chart_mean_and_p95_improve": true,
+      "chart_all_validation_trajectories_improve": true,
+      "both_k3_k5_degrade": false,
+      "k1_within_2_percent": true,
+      "geometry_pass": true
+    },
+    {
+      "scene": "office_1",
+      "seed": 101,
+      "pose_improves": true,
+      "pose_within_2_percent": true,
+      "chart_mean_and_p95_improve": true,
+      "chart_all_validation_trajectories_improve": true,
+      "both_k3_k5_degrade": false,
+      "k1_within_2_percent": true,
+      "geometry_pass": true
+    },
+    {
+      "scene": "office_1",
+      "seed": 202,
+      "pose_improves": true,
+      "pose_within_2_percent": true,
+      "chart_mean_and_p95_improve": true,
+      "chart_all_validation_trajectories_improve": true,
+      "both_k3_k5_degrade": false,
+      "k1_within_2_percent": true,
+      "geometry_pass": true
+    },
+    {
+      "scene": "office_1",
+      "seed": 303,
+      "pose_improves": true,
+      "pose_within_2_percent": true,
+      "chart_mean_and_p95_improve": true,
+      "chart_all_validation_trajectories_improve": true,
+      "both_k3_k5_degrade": false,
+      "k1_within_2_percent": true,
+      "geometry_pass": true
+    }
+  ],
+  "statistical_unit": "one scene-seed pair; two scenes and three seeds",
+  "stability_rule": "At least five joint improvements and negative mean changes for the metrics in each scene and seed group",
+  "mixed_C2_training_hardware": true
+}

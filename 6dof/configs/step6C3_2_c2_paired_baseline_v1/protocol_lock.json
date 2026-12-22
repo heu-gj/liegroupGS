@@ -1,0 +1,23 @@
+{
+  "baseline": "8fe6a7ee49e6e8df3473d3057e4e7cfd1632fbd3",
+  "training_protocol_sha256": "24518bc2ef4446a8c2653a09a41a55b6c522555a50c459e60e24ea335694e546",
+  "historical_gpu_reference": "39fde5ede640463d38b73f843017c23bdd1c46b1",
+  "historical_cell": ["office_0", 101],
+  "training_order": [["office_0", 202], ["office_0", 303], ["office_1", 101], ["office_1", 202], ["office_1", 303]],
+  "checkpoints": [100, 500, 1000, 2000, 3000, 4000, 5000],
+  "augmentation": {"seed_sequence_spawn_key": [0], "rotations": 24, "long_windows": [2, 3, 5], "long_prefix_start": 48, "long_batch_size": 16},
+  "validation_trajectories": ["traj_005", "traj_016", "traj_019"],
+  "historical_precision": {
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "float32_matmul_precision": "highest",
+    "deterministic_algorithms": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false
+  },
+  "precision": "FP32",
+  "amp": false,
+  "hardware": "NVIDIA A100, shared compute allowed",
+  "bootstrap": {"seed": 602, "draws": 10000, "unit": "scene-seed"},
+  "test_access": false
+}

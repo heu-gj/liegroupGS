@@ -1,0 +1,7 @@
+{
+  "C1_initial": "35b6ea6b3a11b25be7902ed714961c2eb48df435eddef5bc33f530ba9d77cf41",
+  "C1_final": "cc13c3b9d9b6166698b71f2f0f4409ddf46337e9af540314ed34c5a7c4cefd28",
+  "sample_schedule": "a27425e2049a85894f82c21522be89e83d2da0223122f0c95540f4ef06556c77",
+  "C1_optimizer_initially_empty": true,
+  "train_val_pose_fingerprints_match": true
+}

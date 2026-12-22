@@ -1,0 +1,9 @@
+{
+  "updates": 5000,
+  "seconds": 149.99045020714402,
+  "GPU": "NVIDIA A100 80GB PCIe",
+  "gpu_index": 0,
+  "uuid": "GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa",
+  "peak_allocated_mib": 28.61376953125,
+  "peak_reserved_mib": 46.0
+}

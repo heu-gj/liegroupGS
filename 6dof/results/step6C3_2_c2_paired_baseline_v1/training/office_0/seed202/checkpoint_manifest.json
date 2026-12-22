@@ -1,0 +1,46 @@
+{
+  "checkpoints": [
+    {
+      "step": 100,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step0100.pt",
+      "sha256": "8db8f636f154654840c9f0da0a7a5e0dd334b8ef4e9e5502c8f47f3940f50408",
+      "standalone_reload": true
+    },
+    {
+      "step": 500,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step0500.pt",
+      "sha256": "f4b6cb46ae0fce5a53676f856b47e1055047f39d81289434f40406d8023b19d9",
+      "standalone_reload": true
+    },
+    {
+      "step": 1000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step1000.pt",
+      "sha256": "8ec52d044a835e8578847c4c691e228898c39c2c38462d3046bd2f9bce63d34a",
+      "standalone_reload": true
+    },
+    {
+      "step": 2000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step2000.pt",
+      "sha256": "3b05e9d34470348b524722f8ee0f52e455f72770a7038a014cb008eae1860c34",
+      "standalone_reload": true
+    },
+    {
+      "step": 3000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step3000.pt",
+      "sha256": "304e848bcf96044b319751c1efb5701769658339c199285dfca25a93378c0ed8",
+      "standalone_reload": true
+    },
+    {
+      "step": 4000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step4000.pt",
+      "sha256": "bdc19be5bf9294f21e3104cecad29f6561c6c26d5a286d2d74ba3cf1a7f07250",
+      "standalone_reload": true
+    },
+    {
+      "step": 5000,
+      "path": "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs/MS_SE3_DeepLie/step6C3_2_c2_paired_baseline_v1/office_0/seed202/checkpoints/step5000.pt",
+      "sha256": "ffb0fdcf2e11bb94272dcd60b1cff835e543c92d1bb63edd6ed6bc72528d7843",
+      "standalone_reload": true
+    }
+  ]
+}

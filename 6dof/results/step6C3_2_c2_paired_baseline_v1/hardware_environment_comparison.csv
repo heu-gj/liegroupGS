@@ -1,0 +1,13 @@
+scene,seed,method,origin,GPU,driver,torch,cuda,cudnn,seconds,python,numpy
+office_0,101,C2,historical Step6B GPU,NVIDIA GeForce RTX 4090 D,535.230.02,2.2.2+cu121,12.1,8902,213.6312252706848,,
+office_0,101,C1,historical Step6A campaign preflight,NVIDIA GeForce RTX 4090 D,,2.2.2+cu121,12.1,,,,
+office_0,202,C2,A100,NVIDIA A100 80GB PCIe,580.178.04,2.2.2+cu121,12.1,8902,124.68570555187762,3.10.20,1.26.4
+office_0,202,C1,historical Step6A campaign preflight,NVIDIA GeForce RTX 4090 D,,2.2.2+cu121,12.1,,,,
+office_0,303,C2,A100,NVIDIA A100 80GB PCIe,580.178.04,2.2.2+cu121,12.1,8902,144.75015454925597,3.10.20,1.26.4
+office_0,303,C1,historical Step6A campaign preflight,NVIDIA GeForce RTX 4090 D,,2.2.2+cu121,12.1,,,,
+office_1,101,C2,A100,NVIDIA A100 80GB PCIe,580.178.04,2.2.2+cu121,12.1,8902,128.82662315294147,3.10.20,1.26.4
+office_1,101,C1,historical Step6A campaign preflight,NVIDIA GeForce RTX 4090 D,,2.2.2+cu121,12.1,,,,
+office_1,202,C2,A100,NVIDIA A100 80GB PCIe,580.178.04,2.2.2+cu121,12.1,8902,149.99045020714402,3.10.20,1.26.4
+office_1,202,C1,historical Step6A campaign preflight,NVIDIA GeForce RTX 4090 D,,2.2.2+cu121,12.1,,,,
+office_1,303,C2,A100,NVIDIA A100 80GB PCIe,580.178.04,2.2.2+cu121,12.1,8902,125.41940503008664,3.10.20,1.26.4
+office_1,303,C1,historical Step6A campaign preflight,NVIDIA GeForce RTX 4090 D,,2.2.2+cu121,12.1,,,,
