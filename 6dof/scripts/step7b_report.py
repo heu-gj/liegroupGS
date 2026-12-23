@@ -159,8 +159,9 @@ def chart_comparisons(runs, cells, comparison):
         values = [direction * row[f"{key}_delta"] for row in focus]
         ax.bar(range(len(focus)), values, color=["#478787" if value > 0 else "#A34E4A" for value in values])
         ax.axhline(0, color="#626262", linewidth=.7)
-        ax.set(title=title, xticks=range(len(focus)),
-               xticklabels=[f"{r['scene'][-1]}/{r['prior_seed']}" for r in focus])
+        ax.set(title=title.replace("TRAIN ", "").replace("adjacent ", ""), xticks=range(len(focus)),
+               xticklabels=[f"{r['scene']}\n{r['prior_seed']}" for r in focus])
+        ax.tick_params(axis="x", labelsize=7)
     axes.flat[-1].set_visible(False)
     fig.suptitle("G3 improvement over G2 · positive is better")
     save(fig, "five_cell_c2_vs_c1.png")
@@ -171,7 +172,8 @@ def chart_comparisons(runs, cells, comparison):
             y = [np.mean([r[key] for r in runs if r["scene"] == scene and r["group"] == group])
                  for scene in ("office_0", "office_1")]
             ax.bar(np.arange(2) + (i - 1.5) * .19, y, .18, color=COLORS[i], label=group)
-        ax.set(title=title, xticks=range(2), xticklabels=("office_0", "office_1"))
+        ax.set(title=title.replace("TRAIN ", "").replace("adjacent ", ""),
+               xticks=range(2), xticklabels=("office_0", "office_1"))
     axes.flat[-1].set_visible(False)
     axes.flat[0].legend(frameon=False, ncol=2)
     fig.suptitle("Scene means across three prior seeds")
