@@ -1,0 +1,48 @@
+{
+  "baseline": "8d2cd16364e050f786a46f2a3af1149b2577775a",
+  "step7a": "47ca881f3ba6e49131b5d9ba0e7c3d8ef9f9d12d",
+  "cells": [
+    [
+      "office_0",
+      101
+    ],
+    [
+      "office_0",
+      202
+    ],
+    [
+      "office_0",
+      303
+    ],
+    [
+      "office_1",
+      101
+    ],
+    [
+      "office_1",
+      202
+    ],
+    [
+      "office_1",
+      303
+    ]
+  ],
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "torch": "2.2.2+cu121",
+  "test_access": false,
+  "optimizer_steps": 0,
+  "gradient_scope": "right-local delta=[rho in m, phi in rad]; the same 8 calibration cameras, per camera and averaged, plus all TRAIN cameras",
+  "motion_classes": "TRAIN GT right-log translation/0.05m, rotation/5deg; one dominates at >2x; otherwise coupled",
+  "pose_stages": [
+    "selected",
+    "final"
+  ],
+  "optimization_focus_steps": [
+    650,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000
+  ]
+}

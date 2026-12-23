@@ -1,0 +1,83 @@
+{
+  "assessment": "C_no_stable_c2_downstream_advantage",
+  "cells": 6,
+  "normalized_gt_residual_higher_c2": 6,
+  "normalized_rgbd_residual_higher_c2": 6,
+  "valid_edge_pairs": 6,
+  "normalized_observation_response_higher_c2": 4,
+  "rgbd_minus_gt_normalized_rms_increase_larger_c2": 0,
+  "gradient_alignment": {
+    "calibration_8_camera_mean": {
+      "photo/C1": {
+        "median": 0.32453403547135257,
+        "negative": 0,
+        "count": 6
+      },
+      "photo/C2": {
+        "median": 0.3970582009318935,
+        "negative": 0,
+        "count": 6
+      },
+      "geo/C1": {
+        "median": 0.7111669890929122,
+        "negative": 0,
+        "count": 6
+      },
+      "geo/C2": {
+        "median": 0.8596588037443782,
+        "negative": 0,
+        "count": 6
+      },
+      "C1/C2": {
+        "median": 0.8705445489031716,
+        "negative": 0,
+        "count": 6
+      }
+    },
+    "full_210_camera_mean": {
+      "photo/C1": {
+        "median": 0.31207172769381086,
+        "negative": 0,
+        "count": 6
+      },
+      "photo/C2": {
+        "median": 0.29547119464713667,
+        "negative": 0,
+        "count": 6
+      },
+      "geo/C1": {
+        "median": 0.785325187730532,
+        "negative": 0,
+        "count": 6
+      },
+      "geo/C2": {
+        "median": 0.8671743548592044,
+        "negative": 0,
+        "count": 6
+      },
+      "C1/C2": {
+        "median": 0.8968287911497623,
+        "negative": 0,
+        "count": 6
+      }
+    }
+  },
+  "single_calibration_camera_sign_counts": {
+    "C1": {
+      "negative": 5,
+      "defined": 39
+    },
+    "C2": {
+      "negative": 6,
+      "defined": 39
+    }
+  },
+  "pose_and_render_majority_improvement_c2_over_c1": 0,
+  "main_learned_method_candidate": "C1",
+  "keep_c2_as_control": true,
+  "continue_c3": false,
+  "next_experiment": "Paired new-scene and independent-noise comparison of G1, C1, and an equally supervised plain MLP prior.",
+  "missing": [],
+  "optimizer_steps": 0,
+  "test_access": false
+}
