@@ -1,0 +1,258 @@
+{
+  "result": "BLOCKED_INSUFFICIENT_NEW_SCENES",
+  "minimum_new_scenes": 3,
+  "eligible_new_scenes": [],
+  "excluded_scenes": [
+    "office_0",
+    "office_1"
+  ],
+  "processed_inventory": [
+    {
+      "scene": "office_0",
+      "manifest": "6dof/data/processed/replica_office0_6dof_v1/transforms.json",
+      "width": 160,
+      "height": 120,
+      "rgb_directory_present": true,
+      "depth_directory_present": true,
+      "used_in_step7_step8": true,
+      "eligible": false,
+      "reason": "scene already used in Step7/8"
+    },
+    {
+      "scene": "office_0",
+      "manifest": "6dof/data/processed/replica_office0_6dof_v2/transforms.json",
+      "width": 160,
+      "height": 120,
+      "rgb_directory_present": true,
+      "depth_directory_present": true,
+      "used_in_step7_step8": true,
+      "eligible": false,
+      "reason": "scene already used in Step7/8",
+      "official_processed_version": true,
+      "counts_source": "frozen data sampling manifest",
+      "train_frames": 210,
+      "val_frames": 45,
+      "valid_train_rgbd_edges": 508
+    },
+    {
+      "scene": "office_1",
+      "manifest": "6dof/outputs/replica_6dof_baseline_v1b/office_1/data/processed/transforms.json",
+      "width": 160,
+      "height": 120,
+      "rgb_directory_present": true,
+      "depth_directory_present": true,
+      "used_in_step7_step8": true,
+      "eligible": false,
+      "reason": "scene already used in Step7/8",
+      "official_processed_version": true,
+      "counts_source": "frozen data sampling manifest",
+      "train_frames": 210,
+      "val_frames": 45,
+      "valid_train_rgbd_edges": 477
+    },
+    {
+      "scene": "office_0",
+      "manifest": "6dof/outputs/rgb_pose_trainonly_augmentation_v1/augmentation/data/transforms.json",
+      "width": 160,
+      "height": 120,
+      "rgb_directory_present": true,
+      "depth_directory_present": true,
+      "used_in_step7_step8": true,
+      "eligible": false,
+      "reason": "scene already used in Step7/8"
+    }
+  ],
+  "search_scope": [
+    "/data1/users/zhangqun/projects/LiePoseGS/6dof/data",
+    "/data1/users/zhangqun/projects/LiePoseGS/6dof/outputs",
+    "/data1/users/zhangqun/projects/LiePoseGS/3dof/data",
+    "/data1/datasets",
+    "/shares/zhangqun/Camera_pose_representation/replica_dataset"
+  ],
+  "additional_dataset_root_exists": true,
+  "additional_dataset_root_entries": [],
+  "historical_replica_root": "/shares/zhangqun/Camera_pose_representation/replica_dataset",
+  "historical_replica_root_available": false,
+  "historical_inventory_only_candidates": [
+    {
+      "scene": "apartment_0",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "apartment_1",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "apartment_2",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "frl_apartment_0",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "frl_apartment_1",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "frl_apartment_2",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "frl_apartment_3",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "frl_apartment_4",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "frl_apartment_5",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "hotel_0",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "office_2",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "office_3",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "office_4",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "room_0",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "room_1",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    },
+    {
+      "scene": "room_2",
+      "historical_assets": [
+        "mesh",
+        "navmesh",
+        "stage",
+        "textures"
+      ],
+      "current_processed_train_val_found": false,
+      "current_train_rgbd_edge_graph_found": false
+    }
+  ],
+  "historical_candidates_evidence": "Old inventory documents simulator assets only; it is not a TRAIN/VAL RGB-D dataset manifest.",
+  "scene_selection_used_model_results": false,
+  "test_frames_decoded": 0,
+  "test_metrics_read": false
+}

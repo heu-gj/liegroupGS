@@ -1,0 +1,8 @@
+{
+  "status": "BLOCKED_INSUFFICIENT_NEW_SCENES",
+  "eligible_new_scene_count": 0,
+  "minimum_required": 3,
+  "scientific_result": null,
+  "optimizer_steps": 0,
+  "resume_condition": "Verify at least three new scenes with TRAIN/VAL 6DoF poses and RGB-D data; verify or build observed TRAIN edge graphs before locking the training protocol."
+}
