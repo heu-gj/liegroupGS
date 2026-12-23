@@ -1,0 +1,7 @@
+{
+  "scene": "office_1",
+  "prior_seed": 303,
+  "initial_gaussian_digest": "4f793a50d3c907475ce4862d26ddd7aa710f25a22dcdbbb854881d525578d33a",
+  "initial_cameras_sha256": "79f67a9ed60ccf8a97d855547732c960ee6fa9d4d07a0380740fa961892ec69d",
+  "train_schedule_sha256": "51161b397fa354c31882aa9ad96f6a9ef53d7bd93199f83b3106f6196680322b"
+}

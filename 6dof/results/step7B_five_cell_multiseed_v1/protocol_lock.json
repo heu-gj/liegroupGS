@@ -1,0 +1,98 @@
+{
+  "protocol": {
+    "baseline": "47ca881f3ba6e49131b5d9ba0e7c3d8ef9f9d12d",
+    "branch": "exp/step7b-five-cell-multiseed",
+    "cells": [
+      [
+        "office_0",
+        202
+      ],
+      [
+        "office_0",
+        303
+      ],
+      [
+        "office_1",
+        101
+      ],
+      [
+        "office_1",
+        202
+      ],
+      [
+        "office_1",
+        303
+      ]
+    ],
+    "office_1_dataset": "outputs/replica_6dof_baseline_v1b/office_1/data/processed",
+    "office_1_observations": "outputs/MS_SE3_DeepLie/step6B_multiview_geometry_v1",
+    "test_access": false
+  },
+  "step7a_training": {
+    "version": "replica_6dof_baseline_v1",
+    "seed": 0,
+    "replica_root": "/shares/zhangqun/Camera_pose_representation/replica_dataset",
+    "scene": "office_0",
+    "physical_gpu": 2,
+    "width": 160,
+    "height": 120,
+    "hfov_deg": 80.0,
+    "trajectory_count": 20,
+    "frames_per_trajectory": 15,
+    "split_trajectory_counts": [
+      14,
+      3,
+      3
+    ],
+    "camera_height_range_m": [
+      1.1,
+      1.7
+    ],
+    "roll_limit_deg": 15.0,
+    "pitch_limit_deg": 20.0,
+    "dataset_dir": "data/processed/replica_office0_6dof_v2",
+    "output_dir": "outputs/replica_6dof_baseline_v1",
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "validation_every": 300,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_translation_correction_m": 0.2,
+    "pose_max_rotation_correction_deg": 20.0,
+    "translation_noise_rms_m": 0.05,
+    "rotation_noise_rms_deg": 5.0,
+    "loss_dssim_weight": 0.2,
+    "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+    "validation_selection": "minimum validation photometric loss using frozen validation GT oracle cameras; test excluded",
+    "lpips_net": "vgg",
+    "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+    "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+    "scene_dataset_config": "configs/replica_yup.scene_dataset_config.json",
+    "stage_config": "configs/office0_yup.stage_config.json"
+  },
+  "calibration": {
+    "photo_camera_count": 8,
+    "geo_target_fraction": 0.15,
+    "latent_target_fraction": 0.1
+  },
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "LPIPS": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "precision": "FP32",
+  "val_selection": "Historical E2 minimum photometric VAL loss using fixed known VAL cameras"
+}

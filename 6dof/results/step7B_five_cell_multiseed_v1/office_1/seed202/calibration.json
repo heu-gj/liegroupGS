@@ -1,0 +1,104 @@
+{
+  "photo_pose_gradient": [
+    {
+      "train_index": 154,
+      "l2": 0.15819008648395538,
+      "translation_l2": 0.07604507356882095,
+      "rotation_l2": 0.1387128233909607
+    },
+    {
+      "train_index": 59,
+      "l2": 0.14663806557655334,
+      "translation_l2": 0.09575153887271881,
+      "rotation_l2": 0.11106017231941223
+    },
+    {
+      "train_index": 74,
+      "l2": 0.09876139461994171,
+      "translation_l2": 0.051277756690979004,
+      "rotation_l2": 0.08440618962049484
+    },
+    {
+      "train_index": 191,
+      "l2": 0.16939407587051392,
+      "translation_l2": 0.10368949174880981,
+      "rotation_l2": 0.13395088911056519
+    },
+    {
+      "train_index": 22,
+      "l2": 0.08445373177528381,
+      "translation_l2": 0.05050794407725334,
+      "rotation_l2": 0.06768590211868286
+    },
+    {
+      "train_index": 172,
+      "l2": 0.10349871963262558,
+      "translation_l2": 0.06868303567171097,
+      "rotation_l2": 0.07742496579885483
+    },
+    {
+      "train_index": 171,
+      "l2": 0.14301198720932007,
+      "translation_l2": 0.09423362463712692,
+      "rotation_l2": 0.10757533460855484
+    },
+    {
+      "train_index": 61,
+      "l2": 0.11672791093587875,
+      "translation_l2": 0.08214548975229263,
+      "rotation_l2": 0.08293084055185318
+    }
+  ],
+  "photo_median_l2": 0.1298699490725994,
+  "geo": {
+    "l2": 0.48158320784568787,
+    "translation_l2": 0.40564340353012085,
+    "rotation_l2": 0.25956854224205017
+  },
+  "lambda_geo": 0.04045093774767159,
+  "latent": {
+    "G2": {
+      "l2": 0.03133902698755264,
+      "translation_l2": 0.026683684438467026,
+      "rotation_l2": 0.01643519103527069,
+      "lambda_latent": 0.41440325867226724,
+      "train_latent_rms": 1.183576226234436,
+      "left_action_pose_max_abs": 3.5762786865234375e-07,
+      "zero_physical_residual_max": 3.674277024856565e-07,
+      "latent_loss_at_zero_physical_residual": 0.0005253860726952553
+    },
+    "G3": {
+      "l2": 0.029448864981532097,
+      "translation_l2": 0.021521037444472313,
+      "rotation_l2": 0.02010175585746765,
+      "lambda_latent": 0.44100154336692826,
+      "train_latent_rms": 0.514308512210846,
+      "left_action_pose_max_abs": 3.5762786865234375e-07,
+      "zero_physical_residual_max": 3.674277024856565e-07,
+      "latent_loss_at_zero_physical_residual": 0.0014284163480624557
+    }
+  },
+  "paired_initialization": true,
+  "validation_used": false,
+  "priors": {
+    "G2": {
+      "method": "C1",
+      "step": 5000,
+      "sha256": "afde9dd625aef7c18e159cc99fc8daa1fd18a50c69696136fb04d885109e9fcb",
+      "train_latent_rms": 1.183576226234436,
+      "supervision": "The frozen encoder was trained using real TRAIN camera poses of this scene."
+    },
+    "G3": {
+      "method": "C2-GPU",
+      "step": 5000,
+      "sha256": "16799b52a1cee8165ea681a1c1016174e4d7788991792c8ea4b0c7d3a8efbe1b",
+      "train_latent_rms": 0.514308512210846,
+      "supervision": "The frozen encoder was trained using real TRAIN camera poses of this scene."
+    }
+  },
+  "start_hashes": {
+    "initial_gaussian_digest": "4f793a50d3c907475ce4862d26ddd7aa710f25a22dcdbbb854881d525578d33a",
+    "initial_cameras_sha256": "79f67a9ed60ccf8a97d855547732c960ee6fa9d4d07a0380740fa961892ec69d",
+    "train_schedule_sha256": "51161b397fa354c31882aa9ad96f6a9ef53d7bd93199f83b3106f6196680322b"
+  }
+}

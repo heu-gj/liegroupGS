@@ -14,8 +14,12 @@ class Observations:
         manifest = read(path)
         require(sha(path) == lock["manifest_sha256"] and lock["frozen_before_GT_evaluation"]
                 and not manifest["GT_loaded"] and not manifest["test_loaded"], "Unexpected Step5A edge archive")
-        lookup = {frame["frame_id"]: n for n, frame in enumerate(train.frames)}
         edges = [e for e in manifest["edges"] if e["split"] == "train" and e["accepted"]]
+        self.set_edges(train, device, edges, sha(path), "Step5A frozen RGB-D feature matching and PnP",
+                       sum(row["split"] == "train" for row in manifest["attempts"]))
+
+    def set_edges(self, train, device, edges, manifest_sha, source, candidates):
+        lookup = {frame["frame_id"]: n for n, frame in enumerate(train.frames)}
         require(edges and all(not e["GT_used"] and e["edge_weight"] == 1.0 for e in edges),
                 "TRAIN edges must be uniformly weighted RGB-D observations")
         require(len({edge["edge_id"] for edge in edges}) == len(edges), "Duplicate TRAIN edges")
@@ -29,9 +33,9 @@ class Observations:
         self.z_inverse = inverse(self.z)
         self.scale = self.z.new_tensor([0.05] * 3 + [torch.pi / 36] * 3)
         self.provenance = {
-            "source": "Step5A frozen RGB-D feature matching and PnP",
-            "manifest_sha256": sha(path),
-            "train_candidates": sum(row["split"] == "train" for row in manifest["attempts"]),
+            "source": source,
+            "manifest_sha256": manifest_sha,
+            "train_candidates": candidates,
             "train_valid_edges": len(edges),
             "accepted_offsets": {str(k): sum(e["temporal_offset"] == k for e in edges)
                                  for k in sorted({e["temporal_offset"] for e in edges})},

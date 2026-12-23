@@ -86,14 +86,17 @@ def calibration(initializer, noisy, images, intrinsic, cfg, edges, priors, proto
     return fixed
 
 
-def frozen_priors(core, source, train, scene, seed, gpu):
+def frozen_priors(core, source, train, scene, seed, gpu, *, c2_manifest=None):
     relative_c1 = Path("6dof/outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/formal") / scene / f"seed{seed}/C1/step5000.pt"
     audit = read(ROOT / "results" / C2_CAMPAIGN / "asset_hash_audit.json")["files"]
     c1_expected, = [item["expected"] for path, item in audit.items() if path.endswith(str(relative_c1))]
     c1 = source / relative_c1
     require(sha(c1) == c1_expected, "C1 checkpoint differs from Step6C3-2A receipt")
-    c2_receipt = read(ROOT / "results" / A100_REPLAY / "a100/checkpoint_manifest.json")["checkpoints"][-1]
-    c2 = source / "6dof/outputs/MS_SE3_DeepLie" / A100_REPLAY / "checkpoints/step5000.pt"
+    paired = c2_manifest is not None
+    if c2_manifest is None:
+        c2_manifest = ROOT / "results" / A100_REPLAY / "a100/checkpoint_manifest.json"
+    c2_receipt = read(c2_manifest)["checkpoints"][-1]
+    c2 = Path(c2_receipt["path"]) if paired else (source / "6dof/outputs/MS_SE3_DeepLie" / A100_REPLAY / "checkpoints/step5000.pt")
     require(sha(c2) == c2_receipt["sha256"], "C2 A100 replay checkpoint differs")
     models, provenance = {}, {}
     for group, path, method in (("G2", c1, "C1"), ("G3", c2, "C2-GPU")):

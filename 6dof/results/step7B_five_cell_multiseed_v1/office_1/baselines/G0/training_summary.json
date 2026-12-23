@@ -1,0 +1,38 @@
+{
+  "method": "G0",
+  "selected_step": 3000,
+  "iterations": 3000,
+  "best_validation_render_loss": 0.052465030385388266,
+  "initial_pose_errors": {
+    "translation_rmse_m": 0.05000000074505806,
+    "translation_mae_m": 0.04607655107975006,
+    "rotation_geodesic_rmse_deg": 5.0,
+    "rotation_geodesic_mae_deg": 4.594679832458496
+  },
+  "selected_pose_errors": {
+    "translation_rmse_m": 0.04751056805253029,
+    "translation_mae_m": 0.04363192617893219,
+    "rotation_geodesic_rmse_deg": 3.7982966899871826,
+    "rotation_geodesic_mae_deg": 3.302910566329956
+  },
+  "final_pose_errors": {
+    "translation_rmse_m": 0.04751056805253029,
+    "translation_mae_m": 0.04363192617893219,
+    "rotation_geodesic_rmse_deg": 3.7982966899871826,
+    "rotation_geodesic_mae_deg": 3.302910566329956
+  },
+  "seconds": 28.533607276156545,
+  "pose_gradient_nonzero": true,
+  "nan_or_inf": false,
+  "checkpoint": "outputs/step7B_five_cell_multiseed_v1/office_1/baselines/G0/checkpoint_003000.pt",
+  "checkpoint_sha256": "ad6355d110b418325fa0bf573ee1d4e3045ee77d42b1ee7e836c17f3aff8d88e",
+  "initial_gaussian_digest": "4f793a50d3c907475ce4862d26ddd7aa710f25a22dcdbbb854881d525578d33a",
+  "test_used_for_selection": false,
+  "smoke": false,
+  "train_observation_fit": {
+    "translation_tangent_rmse_m": 0.08411799371242523,
+    "rotation_rmse_deg": 5.614702224731445,
+    "count": 477
+  },
+  "final_checkpoint": "outputs/step7B_five_cell_multiseed_v1/office_1/baselines/G0/final.pt"
+}

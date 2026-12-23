@@ -1,0 +1,8 @@
+{
+  "baseline": "47ca881f3ba6e49131b5d9ba0e7c3d8ef9f9d12d",
+  "branch": "exp/step7b-five-cell-multiseed",
+  "cells": [["office_0", 202], ["office_0", 303], ["office_1", 101], ["office_1", 202], ["office_1", 303]],
+  "office_1_dataset": "outputs/replica_6dof_baseline_v1b/office_1/data/processed",
+  "office_1_observations": "outputs/MS_SE3_DeepLie/step6B_multiview_geometry_v1",
+  "test_access": false
+}

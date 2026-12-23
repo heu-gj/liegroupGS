@@ -1,0 +1,24 @@
+{
+  "initial_gaussian_digest": "f194c80f020d7cfa0045c05266bcd5eacc61591a289305db3ea77f3454cc18b6",
+  "initial_cameras_sha256": "72f03bd4c4ad4c21002205633d5704047167beada8cf9ab240ca71448c9093ff",
+  "train_schedule_sha256": "51161b397fa354c31882aa9ad96f6a9ef53d7bd93199f83b3106f6196680322b",
+  "train_counts": 210,
+  "val_counts": 45,
+  "GT_training_pose_use": "E0 render cameras only; E1/E2 controlled noise generation and final metrics only",
+  "objective": {
+    "photo": "Historical E2 L1 and DSSIM",
+    "geo": "Huber (unit threshold) of Log(Z^-1 T_i^-1 T_j) scaled by 0.05 m and 5 degrees",
+    "latent": "Mean per-edge squared Euclidean DeepLie residual divided by TRAIN latent RMS squared + 1e-8",
+    "lambda_geo": 0.04627936850336793,
+    "lambda_latent": 0.6868820202294443,
+    "train_latent_rms": 1.131527304649353,
+    "edge_manifest_sha256": "60aef14d291fe86f4bce15bd477a1715b8221b2c33768bec2ee8c628708065c8",
+    "GT_pose_used_in_loss": false
+  },
+  "depth_use": "training RGB-D Gaussian initialization only, shared across methods and mapped by same noisy training cameras",
+  "selection": "minimum frozen GT-camera validation render loss, all test cameras and RGB excluded",
+  "pose_constraints": "norm clipping of accumulated right-local correction relative to noisy initialization; no GT prior",
+  "steps": 3000,
+  "warmup": 600,
+  "same_scene_gauge": "un-aligned world-frame pose errors; common scene/pose gauge drift may remain"
+}
