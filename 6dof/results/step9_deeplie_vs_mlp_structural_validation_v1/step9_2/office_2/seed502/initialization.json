@@ -1,0 +1,18 @@
+{
+  "scene": "office_2",
+  "seed": 502,
+  "rng_streams": {
+    "train_noise": 2866360172,
+    "val_noise": 1052514268,
+    "gaussian_init": 797153834,
+    "train_images": 1458724754,
+    "val_images": 2320713030
+  },
+  "train_noisy_cameras": "c7da4d6d0a93b3aaab19f17358b1cf5294320146a412d7e27db7180f087f8846",
+  "val_noisy_cameras": "4c49065eb6062f328033a7209ca4a20fa019762061ef513741339159f2c67d87",
+  "initial_gaussians": "8b27162c4fdcef43a24bb66baa30c76e3cb237d956aba5d84c96ad12bb0a76fc",
+  "train_schedule": "c7c576ee9c635b0581af366d35493454aa4928e4fb88780dc81e1097852249e0",
+  "val_schedule": "6efc41b7d25b62d7003f6a5b95a8b4212fb50579defb8574a2bb4653439858b9",
+  "train_edge_sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c",
+  "val_edge_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24"
+}

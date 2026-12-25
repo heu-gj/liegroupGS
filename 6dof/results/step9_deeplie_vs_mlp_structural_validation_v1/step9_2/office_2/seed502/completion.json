@@ -1,0 +1,11 @@
+{
+  "scene": "office_2",
+  "seed": 502,
+  "methods": [
+    "G1",
+    "C1",
+    "MLP"
+  ],
+  "complete": true,
+  "test_access": false
+}

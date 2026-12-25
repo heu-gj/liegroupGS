@@ -1,5 +1,7 @@
 """Frozen RGB-D constraints and independent validation-camera optimization."""
+import hashlib
 import json
+import time
 from collections import Counter
 
 import cv2
@@ -7,7 +9,7 @@ import numpy as np
 import torch
 
 from common import sha, write_json
-from run_po3dgs_6dof import evaluate, render_gaussians, render_loss, retract_pose, state_digest
+from run_po3dgs_6dof import atomic_save, evaluate, render_gaussians, render_loss, retract_pose, state_digest
 from src.cameras.se3 import pose_errors, update_pose
 from step7a_constraints import Observations, PoseConstraints
 from step9_prepare import measure_edges
@@ -66,7 +68,7 @@ def prepare_val_graph(dataset, reference, path):
     return graph
 
 
-def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k, cfg, schedule):
+def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k, cfg, schedule, *, resume_path=None):
     """Estimate poses from images, noisy cameras, and relative measurements, with a frozen map."""
     pose = initial.detach().clone()
     delta = torch.nn.Parameter(torch.zeros(len(images), 6, device=images.device))
@@ -74,8 +76,21 @@ def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k
     gaussians.eval().requires_grad_(False)
     map_before = state_digest(gaussians.state_dict())
     values = gaussians.values()
+    identity = dict(map=map_before, initial=state_digest({"camera": initial}), geo_weight=geo_weight,
+                    edge_sha=observations.provenance["manifest_sha256"],
+                    schedule=hashlib.sha256(schedule.tobytes()).hexdigest())
     log = []
-    for step, i in enumerate(schedule, 1):
+    start, elapsed = 0, 0.
+    clock = time.monotonic()
+    if resume_path is not None and resume_path.exists():
+        progress = torch.load(resume_path, map_location=images.device, weights_only=True)
+        if progress["identity"] != identity:
+            raise ValueError("VAL optimization identity changed on resume")
+        log, elapsed = progress["log"], progress["seconds"]
+        start = len(log)
+        pose.copy_(progress["pose"])
+        optimizer.load_state_dict(progress["optimizer"])
+    for step, i in enumerate(schedule[start:], start + 1):
         optimizer.zero_grad(set_to_none=True)
         updated = update_pose(pose, delta)
         pred = render_gaussians(values, updated[i], k, cfg["width"], cfg["height"])[0]
@@ -91,17 +106,21 @@ def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k
                         pose_grad_l2=float(delta.grad.norm())))
         optimizer.step()
         retract_pose(pose, initial, delta, cfg)
+        if resume_path is not None and (step % 50 == 0 or step == len(schedule)):
+            atomic_save(resume_path, dict(identity=identity, pose=pose, optimizer=optimizer.state_dict(), log=log,
+                                          seconds=elapsed + time.monotonic() - clock))
     if not torch.isfinite(pose).all() or state_digest(gaussians.state_dict()) != map_before:
         raise ValueError("VAL pose fit changed the map or produced a nonfinite pose")
     return pose, log
 
 
-def validation_report(gaussians, estimated, initial, reference, dataset, images, metric, k, cfg, output):
+def validation_report(gaussians, estimated, initial, reference, dataset, images, metric, k, cfg, output, *, example_root=None):
     """This scoring entry point is the only consumer of VAL GT after noise generation."""
     ids = [frame["frame_id"] for frame in dataset.frames]
     renderings = {}
     for name, cameras in (("gt_camera", reference), ("estimated_camera", estimated)):
-        results = evaluate(gaussians, images, cameras, k, cfg, metric=metric, ids=ids)
+        examples = example_root / name if example_root is not None else None
+        results = evaluate(gaussians, images, cameras, k, cfg, metric=metric, ids=ids, example_dir=examples)
         renderings[name] = dict(results, camera_mode=name)
     per_trajectory = {}
     for track in sorted({f["trajectory_id"] for f in dataset.frames}):

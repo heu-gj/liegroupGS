@@ -1,0 +1,28 @@
+{
+  "schedule_sha256": "1405ef5f11f366fb84fa1fcad6d2038a07b9168dff0aeeb2061dd7e476145f9c",
+  "schedule_prefix_shared": true,
+  "shared_initialization": {
+    "encoder": {
+      "C1": "335d6531ff9badbaa4fdf6838864b444ec7bf332e9d21ad745984eb5ab76d92f",
+      "MLP": "335d6531ff9badbaa4fdf6838864b444ec7bf332e9d21ad745984eb5ab76d92f"
+    },
+    "decoder": {
+      "C1": "700815791c0b22c537f28ca1f1dfded29f2071eba7bbe9c475da8ad5443f9fff",
+      "MLP": "700815791c0b22c537f28ca1f1dfded29f2071eba7bbe9c475da8ad5443f9fff"
+    }
+  },
+  "train_window_counts": {
+    "1": 196,
+    "2": 182,
+    "3": 168,
+    "5": 140
+  },
+  "normalization": {
+    "center": [
+      -0.06351642310619354,
+      0.3946491479873657,
+      -1.786770224571228
+    ],
+    "scale": 1.769039511680603
+  }
+}
