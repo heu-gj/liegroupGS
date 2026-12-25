@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "C1": {
+      "curve": [
+        {
+          "step": 1,
+          "latent": {
+            "train_rms_per_coordinate": 0.0939846334544989,
+            "train_centered_L2_rms": 0.0800741615878646,
+            "train_effective_rank": 3.1369455633648387,
+            "train_trace_covariance": 0.006442550164305667,
+            "val_rms_per_coordinate": 0.09837503506493804,
+            "val_centered_L2_rms": 0.04470122657775751,
+            "val_effective_rank": 2.8151352360574524,
+            "val_trace_covariance": 0.0020436132861368327
+          },
+          "val_window_macro_L2_RMSE": {
+            "1": 0.020288060729702313,
+            "2": 0.0405286488433679,
+            "3": 0.060623119274775185,
+            "5": 0.09992918868859609,
+            "8": 0.15527080992857614,
+            "10": 0.1886004755894343
+          },
+          "val_window_macro_L2_RMSE_per_TRAIN_centered_L2_RMS": {
+            "1": 0.25336588391800297,
+            "2": 0.5061389097267813,
+            "3": 0.7570871561140734,
+            "5": 1.2479579767931102,
+            "8": 1.939087551459393,
+            "10": 2.355322514148148
+          },
+          "jacobian": {
+            "min_rank": 6,
+            "fd_max": 8.775048396247875e-11
+          }
+        },
+        {
+          "step": 100,
+          "latent": {
+            "train_rms_per_coordinate": 0.4725714830448191,
+            "train_centered_L2_rms": 1.169276951503357,
+            "train_effective_rank": 1.4787953695447063,
+            "train_trace_covariance": 1.3737502572084526,
+            "val_rms_per_coordinate": 0.5262777704258813,
+            "val_centered_L2_rms": 0.4947346103280326,
+            "val_effective_rank": 1.5771138355234213,
+            "val_trace_covariance": 0.25032511498953103
+          },
+          "val_window_macro_L2_RMSE": {
+            "1": 0.09785962104797363,
+            "2": 0.1948765069246292,
+            "3": 0.2910870313644409,
+            "5": 0.4803743561108907,
+            "8": 0.7520183523495992,
+            "10": 0.9203595121701559
+          },
+          "val_window_macro_L2_RMSE_per_TRAIN_centered_L2_RMS": {
+            "1": 0.08369242284486497,
+            "2": 0.1666641138133045,
+            "3": 0.2489461807916302,
+            "5": 0.4108302618068937,
+            "8": 0.6431481877605797,
+            "10": 0.7871184931737821
+          },
+          "jacobian": {
+            "min_rank": 6,
+            "fd_max": 5.412743517285712e-10
+          }
+        },
+        {
+          "step": 200,
+          "latent": {
+            "train_rms_per_coordinate": 0.5521388275267635,
+            "train_centered_L2_rms": 1.6111678573993893,
+            "train_effective_rank": 3.3558241783831146,
+            "train_trace_covariance": 2.6082822564141486,
+            "val_rms_per_coordinate": 0.5254061590659205,
+            "val_centered_L2_rms": 0.9251386186956589,
+            "val_effective_rank": 1.8859298865971341,
+            "val_trace_covariance": 0.8753333152521596
+          },
+          "val_window_macro_L2_RMSE": {
+            "1": 0.10008468975623448,
+            "2": 0.19829307993253073,
+            "3": 0.2945343355337779,
+            "5": 0.47962260246276855,
+            "8": 0.7340778311093649,
+            "10": 0.8844055334726969
+          },
+          "val_window_macro_L2_RMSE_per_TRAIN_centered_L2_RMS": {
+            "1": 0.062119343615619736,
+            "2": 0.12307412850986155,
+            "3": 0.1828079763266816,
+            "5": 0.29768630267794366,
+            "8": 0.4556184681428856,
+            "10": 0.5489220315630113
+          },
+          "jacobian": {
+            "min_rank": 6,
+            "fd_max": 5.726235596803519e-10
+          }
+        }
+      ],
+      "steps": 200,
+      "first_motion_encoder_gradient": {
+        "adjacent": 0.0001654750813031569,
+        "multi": 0.002012878190726042
+      },
+      "checkpoint_sha256": "5f5fa6c27df83ac6b1046c7ec324f1aa1a43d045472da5906eecd5f8604a77f3",
+      "frozen": true
+    },
+    "MLP": {
+      "curve": [
+        {
+          "step": 1,
+          "latent": {
+            "train_rms_per_coordinate": 0.08941731376491162,
+            "train_centered_L2_rms": 0.0777499143496636,
+            "train_effective_rank": 3.242595557077695,
+            "train_trace_covariance": 0.006073972861673711,
+            "val_rms_per_coordinate": 0.09313043311434131,
+            "val_centered_L2_rms": 0.04387693451429578,
+            "val_effective_rank": 2.860673319306776,
+            "val_trace_covariance": 0.001968939595607522
+          },
+          "val_window_macro_L2_RMSE": {
+            "1": 0.7607971628506979,
+            "2": 0.7451777656873068,
+            "3": 0.7495102882385254,
+            "5": 0.7502829432487488,
+            "8": 0.752011756102244,
+            "10": 0.7531459728876749
+          },
+          "val_window_macro_L2_RMSE_per_TRAIN_centered_L2_RMS": {
+            "1": 9.785183292024932,
+            "2": 9.584290502701124,
+            "3": 9.640014326803799,
+            "5": 9.649952022770234,
+            "8": 9.672187582358381,
+            "10": 9.686775595668982
+          },
+          "jacobian": {
+            "min_rank": 6,
+            "fd_max": 5.758970730851409e-11
+          }
+        },
+        {
+          "step": 100,
+          "latent": {
+            "train_rms_per_coordinate": 0.2366444504266938,
+            "train_centered_L2_rms": 0.4399439664316657,
+            "train_effective_rank": 1.648278982288519,
+            "train_trace_covariance": 0.19447677347330905,
+            "val_rms_per_coordinate": 0.24545259430124072,
+            "val_centered_L2_rms": 0.19046969923097398,
+            "val_effective_rank": 1.523587810808128,
+            "val_trace_covariance": 0.03710322237798172
+          },
+          "val_window_macro_L2_RMSE": {
+            "1": 0.2503818521896998,
+            "2": 0.323408767580986,
+            "3": 0.3612251232067744,
+            "5": 0.3923761546611786,
+            "8": 0.4156639178593953,
+            "10": 0.43095547954241437
+          },
+          "val_window_macro_L2_RMSE_per_TRAIN_centered_L2_RMS": {
+            "1": 0.5691221412138411,
+            "2": 0.7351135423088464,
+            "3": 0.8210707516610111,
+            "5": 0.8918775675995647,
+            "8": 0.9448110431671491,
+            "10": 0.9795690188408402
+          },
+          "jacobian": {
+            "min_rank": 6,
+            "fd_max": 2.3262796897127735e-10
+          }
+        },
+        {
+          "step": 200,
+          "latent": {
+            "train_rms_per_coordinate": 0.3023289420067065,
+            "train_centered_L2_rms": 0.6898052865214512,
+            "train_effective_rank": 3.6228681421370075,
+            "train_trace_covariance": 0.4781080382570226,
+            "val_rms_per_coordinate": 0.28277178680664555,
+            "val_centered_L2_rms": 0.4872659444321004,
+            "val_effective_rank": 1.884818902037881,
+            "val_trace_covariance": 0.24282419379883663
+          },
+          "val_window_macro_L2_RMSE": {
+            "1": 0.4688258270422618,
+            "2": 0.4879000286261241,
+            "3": 0.49238210916519165,
+            "5": 0.49436578154563904,
+            "8": 0.4894808828830719,
+            "10": 0.4857519070307414
+          },
+          "val_window_macro_L2_RMSE_per_TRAIN_centered_L2_RMS": {
+            "1": 0.6796495129900435,
+            "2": 0.7073010864942851,
+            "3": 0.7137986889723261,
+            "5": 0.7166743879836379,
+            "8": 0.7095928263342619,
+            "10": 0.7041869880126466
+          },
+          "jacobian": {
+            "min_rank": 6,
+            "fd_max": 2.6859988538907587e-10
+          }
+        }
+      ],
+      "steps": 200,
+      "first_motion_encoder_gradient": {
+        "adjacent": 0.1248992532491684,
+        "multi": 0.1183306872844696
+      },
+      "checkpoint_sha256": "1f5c90d752d280e25bfa3ad2227ffc1e88f036b702282c05f6718581363726a4",
+      "frozen": true
+    }
+  },
+  "schedule_sha256": "1405ef5f11f366fb84fa1fcad6d2038a07b9168dff0aeeb2061dd7e476145f9c",
+  "schedule_prefix_shared": true,
+  "shared_initialization": {
+    "encoder": {
+      "C1": "335d6531ff9badbaa4fdf6838864b444ec7bf332e9d21ad745984eb5ab76d92f",
+      "MLP": "335d6531ff9badbaa4fdf6838864b444ec7bf332e9d21ad745984eb5ab76d92f"
+    },
+    "decoder": {
+      "C1": "700815791c0b22c537f28ca1f1dfded29f2071eba7bbe9c475da8ad5443f9fff",
+      "MLP": "700815791c0b22c537f28ca1f1dfded29f2071eba7bbe9c475da8ad5443f9fff"
+    }
+  },
+  "train_window_counts": {
+    "1": 196,
+    "2": 182,
+    "3": 168,
+    "5": 140
+  },
+  "normalization": {
+    "center": [
+      -0.06351642310619354,
+      0.3946491479873657,
+      -1.786770224571228
+    ],
+    "scale": 1.769039511680603
+  }
+}

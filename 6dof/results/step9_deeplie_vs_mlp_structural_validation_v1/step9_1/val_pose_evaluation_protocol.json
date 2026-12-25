@@ -1,0 +1,39 @@
+{
+  "input": "Noisy VAL cameras and VAL RGB-D image-only measurements, plus frozen TRAIN-optimized Gaussians.",
+  "controlled_noise": "Generated outside estimator from sealed split GT with the Step7 0.05 m / 5 deg protocol. This is controlled pose recovery in the same scene coordinate frame.",
+  "optimizer_inputs": [
+    "noisy camera matrices",
+    "VAL RGB",
+    "intrinsics",
+    "observed VAL RGB-D relative edges",
+    "frozen TRAIN Gaussians",
+    "same-cell TRAIN-derived lambda_geo"
+  ],
+  "pose_optimizer": "Same right-local Adam, learning rates and correction caps as TRAIN. Camera variables only.",
+  "objective": "L_photo + lambda_geo * L_geo; evaluator shared, no learned prior at validation inference.",
+  "schedule": "Deterministically shuffled full VAL passes; take prefix of fixed length.",
+  "smoke_steps": 30,
+  "formal_steps": 300,
+  "rgbd": {
+    "offsets": [
+      1,
+      2,
+      3
+    ],
+    "step5a_protocol_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4",
+    "opencv_rng": 0,
+    "opencv_threads": 2,
+    "measurement": "ORB mutual ratio + depth unprojection + PnP; frame index stripped of all poses."
+  },
+  "pose_scoring": "World-frame translation and geodesic rotation RMSE and MAE without alignment; all VAL cameras. Report per-trajectory scores alongside global errors.",
+  "rendering_scoring": "Same 45 VAL RGB frames and intrinsics for both rendering modes; PSNR, SSIM, VGG LPIPS.",
+  "gt_inputs_to_optimizer": false,
+  "gt_used_for_scoring": true,
+  "use_val_for_weight_calibration": false,
+  "checkpoint_selection": "All methods fixed final checkpoints. No VAL-driven tuning.",
+  "render_outputs": [
+    "GT camera rendering",
+    "Estimated camera rendering"
+  ],
+  "test_access": false
+}

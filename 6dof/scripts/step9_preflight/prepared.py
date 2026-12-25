@@ -1,7 +1,10 @@
 """Load only the verified Step9 TRAIN/VAL capture and its pose-free observations."""
 import json
 
+import numpy as np
+
 from common import sha
+from src.data.replica_dataset import ReplicaDataset
 
 
 def read(path):
@@ -29,3 +32,13 @@ def read_train_edges(root, receipt):
     ):
         raise ValueError(f"Expected pose-free TRAIN observations: {path}")
     return graph
+
+
+class PreparedReplica(ReplicaDataset):
+    def __init__(self, root, manifest, split):
+        if split not in {"train", "val"}:
+            raise ValueError("PreparedReplica accepts TRAIN or VAL only")
+        self.root, self.metadata = root, manifest
+        self.K = np.asarray(manifest["K"], dtype=np.float32)
+        self.width, self.height = manifest["width"], manifest["height"]
+        self.frames = [f for f in manifest["frames"] if f["split"] == split]

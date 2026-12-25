@@ -1,0 +1,88 @@
+{
+  "photo_pose_gradient": [
+    {
+      "train_index": 205,
+      "l2": 0.09395526349544525,
+      "translation_l2": 0.05882091820240021,
+      "rotation_l2": 0.07326453179121017
+    },
+    {
+      "train_index": 123,
+      "l2": 0.14683271944522858,
+      "translation_l2": 0.08316992223262787,
+      "rotation_l2": 0.12100666016340256
+    },
+    {
+      "train_index": 173,
+      "l2": 0.22010201215744019,
+      "translation_l2": 0.06940517574548721,
+      "rotation_l2": 0.2088727205991745
+    },
+    {
+      "train_index": 159,
+      "l2": 0.18475300073623657,
+      "translation_l2": 0.08162391185760498,
+      "rotation_l2": 0.16574440896511078
+    },
+    {
+      "train_index": 89,
+      "l2": 0.06627315282821655,
+      "translation_l2": 0.029195548966526985,
+      "rotation_l2": 0.05949581041932106
+    },
+    {
+      "train_index": 117,
+      "l2": 0.06001421809196472,
+      "translation_l2": 0.03262835741043091,
+      "rotation_l2": 0.05036960169672966
+    },
+    {
+      "train_index": 83,
+      "l2": 0.11130543053150177,
+      "translation_l2": 0.0504208467900753,
+      "rotation_l2": 0.09923022240400314
+    },
+    {
+      "train_index": 71,
+      "l2": 0.06378747522830963,
+      "translation_l2": 0.04879702255129814,
+      "rotation_l2": 0.041081540286540985
+    }
+  ],
+  "photo_median_l2": 0.10263034701347351,
+  "geo": {
+    "l2": 0.5688462257385254,
+    "translation_l2": 0.4847666621208191,
+    "rotation_l2": 0.2976362705230713
+  },
+  "lambda_geo": 0.027062765569085892,
+  "latent": {
+    "C1": {
+      "l2": 0.023258524015545845,
+      "translation_l2": 0.005612301640212536,
+      "rotation_l2": 0.022571243345737457,
+      "lambda_latent": 0.44125907106089823,
+      "train_latent_rms": 1.6111678573993893,
+      "left_action_pose_max_abs": 4.76837158203125e-07,
+      "zero_physical_residual_max": 4.951133405484143e-07,
+      "latent_loss_at_zero_physical_residual": 0.02104591391980648,
+      "achieved_fraction": 0.10000000000000002
+    },
+    "MLP": {
+      "l2": 0.1038225069642067,
+      "translation_l2": 0.050560347735881805,
+      "rotation_l2": 0.09067945927381516,
+      "lambda_latent": 0.09885173264873659,
+      "train_latent_rms": 0.6898052865214512,
+      "left_action_pose_max_abs": 4.76837158203125e-07,
+      "zero_physical_residual_max": 4.951133405484143e-07,
+      "latent_loss_at_zero_physical_residual": 0.5148369073867798,
+      "achieved_fraction": 0.10000000000000002
+    }
+  },
+  "paired_initialization": true,
+  "validation_used": false,
+  "achieved_geo_fraction": 0.15,
+  "scope": "office_2/seed401 Smoke priors only",
+  "locked_before_downstream_smoke": true
+}

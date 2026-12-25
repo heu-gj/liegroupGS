@@ -1,0 +1,94 @@
+{
+  "seed_streams": {
+    "office_2": {
+      "401": {
+        "train_noise": 3333075769,
+        "val_noise": 3703843600,
+        "gaussian_init": 2125424453,
+        "train_images": 3054721922,
+        "val_images": 3186084692
+      },
+      "502": {
+        "train_noise": 2866360172,
+        "val_noise": 1052514268,
+        "gaussian_init": 797153834,
+        "train_images": 1458724754,
+        "val_images": 2320713030
+      },
+      "603": {
+        "train_noise": 1107645408,
+        "val_noise": 2335611110,
+        "gaussian_init": 2304749657,
+        "train_images": 4071941273,
+        "val_images": 292738711
+      }
+    },
+    "office_3": {
+      "401": {
+        "train_noise": 16690794,
+        "val_noise": 87727491,
+        "gaussian_init": 1283700048,
+        "train_images": 1556258734,
+        "val_images": 604815720
+      },
+      "502": {
+        "train_noise": 2159101964,
+        "val_noise": 2386917221,
+        "gaussian_init": 4060497981,
+        "train_images": 1929134714,
+        "val_images": 565409870
+      },
+      "603": {
+        "train_noise": 199837724,
+        "val_noise": 1734966150,
+        "gaussian_init": 1134885007,
+        "train_images": 395559324,
+        "val_images": 281400592
+      }
+    },
+    "office_4": {
+      "401": {
+        "train_noise": 4271790886,
+        "val_noise": 3835221954,
+        "gaussian_init": 4065139343,
+        "train_images": 3869161321,
+        "val_images": 2277541768
+      },
+      "502": {
+        "train_noise": 2365963872,
+        "val_noise": 4067960285,
+        "gaussian_init": 3995761279,
+        "train_images": 4157686065,
+        "val_images": 4081295398
+      },
+      "603": {
+        "train_noise": 3071699159,
+        "val_noise": 113323494,
+        "gaussian_init": 491419987,
+        "train_images": 913246925,
+        "val_images": 2430860258
+      }
+    }
+  },
+  "generation": "NumPy SeedSequence([office_index, cell_seed]); Step7 Gaussian twist generator uses stream + 1701.",
+  "train_pose_initialization": "TRAIN GT right-composed with independent controlled noise; only noisy poses enter loss.",
+  "val_pose_initialization": "Same noise magnitude, independently seeded on VAL, shared across methods.",
+  "rms_m": 0.05,
+  "rms_deg": 5.0,
+  "train_sampler": "Step7 fixed PCG64 integer sampling with replacement",
+  "gaussian_initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+  "realized_smoke_cell": {
+    "scene": "office_2",
+    "seed": 401,
+    "hashes": {
+      "train_noisy_cameras": "7b624de9ad83779d58cbecb00cabb565e004d435bd2c3c5522e2ebb0b0ad26cc",
+      "val_noisy_cameras": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "initial_gaussians": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+      "train_schedule_formal_length": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+      "train_schedule_smoke_prefix": "8a98abce1c084a19e1182426125ea39640694572740b5957bbaabcd20ca02500",
+      "val_schedule_formal_length": "2f8c13786b095d7c1ce8241836e5f5efce2e89b349867b90e3c88e86a357b758",
+      "val_schedule_smoke_prefix": "6468cc08d1d4d232bfc695b18dcbe172296a043dfeccc3dddc3252e76dd95396"
+    },
+    "initialization_sha256": "95d3bfb71a97cd5b4129047904112ec85701c4ea2dc66df10e6f32981a9737c1"
+  }
+}

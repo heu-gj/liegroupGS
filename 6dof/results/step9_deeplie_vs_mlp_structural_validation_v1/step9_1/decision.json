@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "formal_started": false,
+  "waits_for_formal_instruction": true,
+  "remaining_cells_started": 0,
+  "formal_weights_measured": false,
+  "evidence_scope": "office_2/seed401 short-run functional acceptance"
+}

@@ -1,0 +1,26 @@
+{
+  "latent_dim": 16,
+  "pose_features": "Step6A TRAIN normalization and 12D features (translation + rotation entries)",
+  "encoder": [
+    12,
+    64,
+    64,
+    16
+  ],
+  "decoder": [
+    16,
+    64,
+    64,
+    9
+  ],
+  "motion_predictor": [
+    22,
+    16,
+    16
+  ],
+  "activations": "SiLU between linear layers; linear outputs",
+  "explicit_group_matrices": false,
+  "motion_input": "Concat(z_i, Log(T_i^-1 T_j)) during TRAIN, Concat(z_i, Log(Z_ij)) downstream",
+  "prediction": "Recursive application without intermediate pose re-encoding or intermediate target supervision",
+  "deep_lie": "Original C1 encoder + 120-parameter orthogonal gauge and structured world-left SE(3) action."
+}

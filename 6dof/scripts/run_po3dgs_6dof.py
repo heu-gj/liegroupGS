@@ -65,19 +65,27 @@ def checkpoint_payload(model,pose,opt,poseopt,step,cfg,initial_digest,best):
          'rng_cpu':torch.get_rng_state(),'rng_cuda':torch.cuda.get_rng_state_all(),'best_val_render_loss':best,
          'camera_update':'right-local Tcurrent@Exp(xi); optimizer moments persist while tangent increments are reset after retraction'}
 
+def retract_pose(pose,initial,delta,cfg):
+ with torch.no_grad():
+  delta[:,:3]*=cfg['pose_translation_lr'];delta[:,3:]*=cfg['pose_rotation_lr']
+  candidate=update_pose(pose,delta);total=se3_log(inverse(initial)@candidate)
+  for sl,limit in [(slice(0,3),cfg['pose_max_translation_correction_m']),(slice(3,6),math.radians(cfg['pose_max_rotation_correction_deg']))]:
+   norm=total[:,sl].norm(dim=-1,keepdim=True);total[:,sl]*=(limit/norm.clamp_min(limit)).clamp_max(1.)
+  pose.copy_(initial@se3_exp(total));delta.zero_()
+
 def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out,smoke=False,pose_constraints=None,resumable=False):
  d=out/method;d.mkdir(exist_ok=resumable)
  model=GaussianModel(initial_state['xyz'],initial_state['color'].sigmoid(),initial_state['log_scale'].exp());model.load_state_dict(initial_state)
  opt=torch.optim.Adam(model.groups(cfg));pose=(gt if method=='E0' else noisy).clone().detach();initial=pose.clone();delta=torch.nn.Parameter(torch.zeros(len(images),6,device=images.device));po=None
  if method=='E2' or pose_constraints is not None:po=torch.optim.Adam([delta],lr=1.)
- best=float('inf');best_step=0;logs=[];start=time.monotonic();digest=state_digest(initial_state);steps=cfg['iterations'];warmup=cfg['warmup'];schedule=np.random.default_rng(cfg['seed']+91).integers(0,len(images),size=steps)
+ best=None if cfg.get('fixed_final') else float('inf');best_step=0;logs=[];start=time.monotonic();digest=state_digest(initial_state);steps=cfg['iterations'];warmup=cfg['warmup'];schedule=np.random.default_rng(cfg.get('photometric_schedule_seed',cfg['seed']+91)).integers(0,len(images),size=steps)
  protocol={'initial_gaussian_digest':digest,'initial_cameras_sha256':state_digest({'camera':initial}),
      'train_schedule_sha256':hashlib.sha256(schedule.tobytes()).hexdigest(),'train_counts':len(images),'val_counts':len(valimages),
      'GT_training_pose_use':'E0 render cameras only; E1/E2 controlled noise generation and final metrics only',
      **({'E2_objective':'configured photometric L1+DSSIM, no GT pose term'}
         if pose_constraints is None else {'objective':pose_constraints.description()}),
      'depth_use':'training RGB-D Gaussian initialization only, shared across methods and mapped by same noisy training cameras',
-     'selection':'minimum frozen GT-camera validation render loss, all test cameras and RGB excluded',
+     'selection':('fixed final step' if cfg.get('fixed_final') else 'minimum frozen GT-camera validation render loss, all test cameras and RGB excluded'),
      'pose_constraints':'norm clipping of accumulated right-local correction relative to noisy initialization; no GT prior',
      'steps':steps,'warmup':warmup,'same_scene_gauge':'un-aligned world-frame pose errors; common scene/pose gauge drift may remain'}
  locked_config={**cfg,'method':method}; latest=d/'resume.pt'; log_path=d/'train.jsonl'
@@ -105,30 +113,33 @@ def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out
     loss,aux=pose_constraints.loss(loss,pose,delta)
    else:aux={}
    if not torch.isfinite(loss):raise RuntimeError(f'Nonfinite loss {method} {step}')
-   loss.backward();torch.nn.utils.clip_grad_norm_(model.parameters(),10.)
+   loss.backward();torch.nn.utils.clip_grad_norm_(model.parameters(),10.,error_if_nonfinite=cfg.get('check_finite_gradients',False))
+   pose_grad_norm=None
    if po and step>warmup:
     assert delta.grad is not None and torch.isfinite(delta.grad).all()
     # Adam normalizes gradients, therefore separate unit-scaled lr is applied after its step.
     pose_grad_nonzero=pose_grad_nonzero or float(delta.grad.abs().sum())>0
+    if cfg.get('record_pose_grad_norm'):pose_grad_norm=float(delta.grad.norm())
     po.step()
-    with torch.no_grad():
-     delta[:,:3]*=cfg['pose_translation_lr'];delta[:,3:]*=cfg['pose_rotation_lr']
-     candidate=update_pose(pose,delta);total=se3_log(inverse(initial)@candidate)
-     for sl,limit in [(slice(0,3),cfg['pose_max_translation_correction_m']),(slice(3,6),math.radians(cfg['pose_max_rotation_correction_deg']))]:
-      norm=total[:,sl].norm(dim=-1,keepdim=True);total[:,sl]*=(limit/norm.clamp_min(limit)).clamp_max(1.)
-     pose.copy_(initial@se3_exp(total));delta.zero_()
+    retract_pose(pose,initial,delta,cfg)
    opt.step()
-   if step==1 or step%50==0 or step==steps:
+   if step==1 or step%cfg.get('log_every',50)==0 or step==steps:
     row={'step':step,'loss':float(loss),'L1':float(parts['l1']),'DSSIM':float(parts['dssim']),'seconds':prior_seconds+time.monotonic()-start,'pose_enabled':bool(po and step>warmup)}
+    if cfg.get('record_pose_grad_norm'):row['pose_grad_l2']=pose_grad_norm
     if pose_constraints is not None:
      row.update({'photometric_loss':float((1-cfg['loss_dssim_weight'])*parts['l1']+cfg['loss_dssim_weight']*parts['dssim']),
                  **{key:float(value) for key,value in aux.items()},
                  **pose_errors(pose,gt)})
     log.write(json.dumps(row)+'\n');log.flush();logs.append(row)
    if step%cfg['validation_every']==0 or step==steps:
-    val=evaluate(model,valimages,valposes,k,cfg);score=val['mean']['render_loss']
-    if score<best:
-     best=score;best_step=step;atomic_save(d/f'checkpoint_{step:06d}.pt',checkpoint_payload(model,pose,opt,po,step,cfg,digest,best));write_json(d/f'validation_{step:06d}.json',val)
+    if cfg.get('fixed_final'):
+     score=None
+     if step==steps:
+      best_step=step;atomic_save(d/f'checkpoint_{step:06d}.pt',checkpoint_payload(model,pose,opt,po,step,cfg,digest,None))
+    else:
+     val=evaluate(model,valimages,valposes,k,cfg);score=val['mean']['render_loss']
+     if score<best:
+      best=score;best_step=step;atomic_save(d/f'checkpoint_{step:06d}.pt',checkpoint_payload(model,pose,opt,po,step,cfg,digest,best));write_json(d/f'validation_{step:06d}.json',val)
     if resumable:
      progress=checkpoint_payload(model,pose,opt,po,step,cfg,digest,best)
      atomic_save(latest,{**progress,'best_step':best_step,'pose_gradient_nonzero':pose_grad_nonzero,

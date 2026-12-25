@@ -53,6 +53,9 @@ class Observations:
     def latent(self, poses, model, rms):
         return latent_loss(poses[self.i], poses[self.j], self.z, model, rms)
 
+    def latent_at_observed_endpoints(self, ti, tj, model, rms):
+        return latent_loss(ti, tj, self.z, model, rms)
+
 
 def latent_loss(ti, tj, z, model, rms):
     left = ti @ z @ inverse(ti)

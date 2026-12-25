@@ -1,0 +1,36 @@
+{
+  "pretrain_model_seed": "Independent 401/502/603 per scene; paired encoder/decoder tensors identical at initialization.",
+  "same_trajectory_window_ids": true,
+  "same_order": true,
+  "latent_dim": 16,
+  "sampling": "Step6A shared schedule; base 48 adjacent pairs and 16 windows each at k=2,3,5. Representation loss uses 96 adjacent pairs, same inherited alignment to long windows.",
+  "motion_supervision": "Same endpoint latent targets; adjacent and multistep per-coordinate MSE averaged equally. C1 uses world-left T_next T_prev^-1, MLP uses body-right T_prev^-1 T_next from same poses.",
+  "c1_downstream": "Original Step7 action: T_i Z_ij T_i^-1 applied to z_i.",
+  "mlp_downstream": "Direct h(z_i, Log(Z_ij)); no group representation, no decoder in downstream use.",
+  "downstream_latent_scaling": "Squared L2 per edge, normalized by respective TRAIN centered latent vector L2 RMS\u00b2 + 1e-8, as in Step7.",
+  "representation": "Identical reconstruction, physical latent metric and variance floor via Step6A shared terms.",
+  "pretrain_training": {
+    "steps": 5000,
+    "smoke_steps": 200,
+    "batch": 96,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "clip": 10,
+    "validate_every": 250,
+    "variance_floor": 0.01,
+    "loss_weights": {
+      "reconstruction": 1,
+      "metric": 0.1,
+      "variance_floor": 0.1,
+      "lie_equivariance_C_only": 1
+    },
+    "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+    "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+    "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+    "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+  },
+  "collapse_checks": "centered latent variance >=1e-4, covariance entropy rank >1.05 as numerical near-rank-one check, and six-column Jacobian rank at all validation frames (relative singular cutoff 1e-7); rank 2 is not an outcome gate",
+  "parameter_gap_max_fraction": 0.1,
+  "gt_used_to_construct_rgbd_edges": false,
+  "test_access": false
+}

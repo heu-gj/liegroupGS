@@ -121,16 +121,17 @@ def connectivity(group, edges):
     return sorted(sizes, reverse=True)
 
 
-def build_edges(root, meta, reference):
+def measure_edges(root, meta, reference, split):
+    if split not in {"train", "val"}:
+        raise ValueError("Only TRAIN and VAL RGB-D matching is supported")
     cfg = dict(reference, K=np.asarray(meta["K"]), width=meta["width"], height=meta["height"])
     allowed = {"frame_id", "trajectory_id", "trajectory_frame", "split", "rgb", "depth"}
-    train = [{key: frame[key] for key in allowed} for frame in meta["frames"] if frame["split"] == "train"]
-    assert len(train) == 210
-    # Only the pose-free TRAIN index reaches the matcher.
+    frames_in_split = [{key: frame[key] for key in allowed} for frame in meta["frames"] if frame["split"] == split]
+    # Only the pose-free index reaches the matcher.
     index = defaultdict(list)
-    for frame in train:
+    for frame in frames_in_split:
         index[frame["trajectory_id"]].append(frame)
-    features = feature_cache(train, root, cfg, matcher)
+    features = feature_cache(frames_in_split, root, cfg, matcher)
     records, full = [], []
     for track, frames in sorted(index.items()):
         for k in cfg["pairs"]["offsets"]:
@@ -142,11 +143,10 @@ def build_edges(root, meta, reference):
                 ui, pj, valid = fi["uv"][ij[:, 0]], fj["points"][ij[:, 1]], fj["valid"][ij[:, 1]]
                 result, _, z = pnp(ui, pj, valid, cfg)
                 row = {"edge_id": f"{i:06d}_{j:06d}", "trajectory_id": track, "frame_i": i, "frame_j": j,
-                       "split": "train", "temporal_offset": k, "descriptor_matches": len(matched), **result}
+                       "split": split, "temporal_offset": k, "descriptor_matches": len(matched), **result}
                 records.append(row)
                 if z is not None:
                     full.append(dict(row, GT_used=False, edge_weight=1.0, T_ij_obs=z.tolist()))
-    assert len(records) == 546
     components = {track: connectivity(group, [(e["frame_i"], e["frame_j"]) for e in full if e["trajectory_id"] == track])
                   for track, group in index.items()}
     offset = {str(k): {"accepted": sum(e["temporal_offset"] == k for e in full),
@@ -154,16 +154,22 @@ def build_edges(root, meta, reference):
               for k in cfg["pairs"]["offsets"]}
     quality = {key: stats([e[key] for e in full]) for key in ("inliers", "ratio", "rmse")} if full else {}
     summary = {"accepted": len(full), "candidates": len(records), "by_offset": offset, "quality": quality,
-               "connected_components_by_train_trajectory": components,
-               "train_cameras_with_edges": len({n for e in full for n in (e["frame_i"], e["frame_j"])}),
+               f"connected_components_by_{split}_trajectory": components,
+               f"{split}_cameras_with_edges": len({n for e in full for n in (e["frame_i"], e["frame_j"])}),
                "opencv_version": cv2.__version__, "GT_used": False, "test_access": False,
                "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds"}
-    write_json(root / "train_rgbd_edges.json", dict(summary, edges=full))
+    return dict(summary, edges=full), records
+
+
+def build_edges(root, meta, reference):
+    graph, records = measure_edges(root, meta, reference, "train")
+    assert len(records) == 546
+    write_json(root / "train_rgbd_edges.json", graph)
     with (root / "train_rgbd_matching.csv").open("w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=records[0])
         writer.writeheader()
         writer.writerows(records)
-    return summary
+    return {key: value for key, value in graph.items() if key != "edges"}
 
 
 def main():

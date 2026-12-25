@@ -14,27 +14,17 @@ import numpy as np
 import torch
 
 from common import ROOT, sha, write_json
-from run_po3dgs_6dof import ReplicaDataset, initialize, noisy_cameras, render_gaussians, render_loss
+from run_po3dgs_6dof import initialize, noisy_cameras, render_gaussians, render_loss
 from src.cameras.se3 import inverse, update_pose
 from src.se3_deeplie_v1.representation import PoseRepresentation
 from step6C3_2_c2_paired_baseline_v1.shared import table
 from step7a_constraints import Observations, PoseConstraints
 from step9_prepare import check_capture, connectivity, rotation_degrees, stats
-from prepared import load_capture, read, read_train_edges
+from step9_preflight.prepared import PreparedReplica, load_capture, read, read_train_edges
 
 NAME = "step9_preflight_replica_recovery_v1"
 CONFIG = ROOT / "configs" / NAME / "protocol.json"
 COLORS = {"train": "#3B708D", "val": "#B55743"}
-
-
-class PreparedReplica(ReplicaDataset):
-    def __init__(self, root, manifest, split):
-        if split not in {"train", "val"}:
-            raise ValueError("PreparedReplica accepts TRAIN or VAL only")
-        self.root, self.metadata = root, manifest
-        self.K = np.asarray(manifest["K"], dtype=np.float32)
-        self.width, self.height = manifest["width"], manifest["height"]
-        self.frames = [f for f in manifest["frames"] if f["split"] == split]
 
 
 def inventory(root, protocol, runtime):

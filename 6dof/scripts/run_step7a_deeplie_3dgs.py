@@ -14,7 +14,7 @@ from run_po3dgs_6dof import (
 )
 from src.cameras.se3 import inverse, se3_log
 from step6C3_2_c2_paired_baseline_v1.shared import NAME as C2_CAMPAIGN, git, read, require
-from step7a_constraints import Observations, PoseConstraints, latent_loss
+from step7a_constraints import Observations, PoseConstraints
 import step7a_report as report
 
 NAME = "step7A_deeplie_3dgs_pilot_v1"
@@ -78,7 +78,7 @@ def calibration(initializer, noisy, images, intrinsic, cfg, edges, priors, proto
             physical_zero = float(se3_log(edges.z_inverse @ inverse(ti) @ tj).square().sum(-1).sqrt().max())
             require(direction_error < 1e-5 and physical_zero < 1e-5, "Observation/action convention mismatch")
             require(not any(p.requires_grad for p in model.parameters()), "DeepLie parameters must be frozen")
-            value = float(latent_loss(ti, tj, edges.z, model, rms))
+            value = float(edges.latent_at_observed_endpoints(ti, tj, model, rms))
         fixed["latent"][group] = {**probes, "lambda_latent": weight, "train_latent_rms": rms,
                                    "left_action_pose_max_abs": direction_error,
                                    "zero_physical_residual_max": physical_zero,

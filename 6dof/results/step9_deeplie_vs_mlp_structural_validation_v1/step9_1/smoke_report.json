@@ -1,0 +1,240 @@
+{
+  "scene": "office_2",
+  "seed": 401,
+  "passed": true,
+  "methods": {
+    "G1": {
+      "training": {
+        "method": "G1",
+        "selected_step": 30,
+        "iterations": 30,
+        "best_validation_render_loss": null,
+        "initial_pose_errors": {
+          "translation_rmse_m": 0.05000000074505806,
+          "translation_mae_m": 0.04613235592842102,
+          "rotation_geodesic_rmse_deg": 5.0,
+          "rotation_geodesic_mae_deg": 4.540679931640625
+        },
+        "selected_pose_errors": {
+          "translation_rmse_m": 0.04863818734884262,
+          "translation_mae_m": 0.04472983255982399,
+          "rotation_geodesic_rmse_deg": 4.897700309753418,
+          "rotation_geodesic_mae_deg": 4.43608283996582
+        },
+        "final_pose_errors": {
+          "translation_rmse_m": 0.04863818734884262,
+          "translation_mae_m": 0.04472983255982399,
+          "rotation_geodesic_rmse_deg": 4.897700309753418,
+          "rotation_geodesic_mae_deg": 4.43608283996582
+        },
+        "seconds": 0.42421762086451054,
+        "pose_gradient_nonzero": true,
+        "nan_or_inf": false,
+        "checkpoint": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_1/office_2/seed401/G1/checkpoint_000030.pt",
+        "checkpoint_sha256": "fb4773a13684c0a3a52bf559c3fe96b8e1f2557461bec8c47979ad55eb3b1e4f",
+        "initial_gaussian_digest": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+        "test_used_for_selection": false,
+        "smoke": true
+      },
+      "checks": {
+        "data_loaded": true,
+        "steps_and_warmup": true,
+        "train_pose_gradient": true,
+        "prior_frozen": true,
+        "gaussians_updated": true,
+        "gaussians_finite": true,
+        "finite_losses": true,
+        "val_pose_gradient": true,
+        "val_cameras_updated": true,
+        "initial_assets_matched": true
+      },
+      "passed": true,
+      "frozen_prior_sha256": null,
+      "final_gaussians_sha256": "b6ee9ba19fca10803954efa5f80af55b22b41bbc11523cda6d9166bc5b9ce3b3",
+      "val_schedule_sha256": "6468cc08d1d4d232bfc695b18dcbe172296a043dfeccc3dddc3252e76dd95396",
+      "val_initial_cameras_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "val_edges_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24",
+      "val_pose_estimated": {
+        "translation_rmse_m": 0.04763083532452583,
+        "translation_mae_m": 0.04386723041534424,
+        "rotation_geodesic_rmse_deg": 4.826999664306641,
+        "rotation_geodesic_mae_deg": 4.579280853271484
+      },
+      "gt_camera_rendering": {
+        "PSNR": 21.383107291327583,
+        "SSIM": 0.6464342017968495,
+        "render_loss": 0.08755574350555738,
+        "LPIPS": 0.5965211033821106
+      },
+      "estimated_camera_rendering": {
+        "PSNR": 21.08571866353353,
+        "SSIM": 0.6281345963478089,
+        "render_loss": 0.09280430492427615,
+        "LPIPS": 0.6077595194180806
+      }
+    },
+    "C1": {
+      "training": {
+        "method": "C1",
+        "selected_step": 30,
+        "iterations": 30,
+        "best_validation_render_loss": null,
+        "initial_pose_errors": {
+          "translation_rmse_m": 0.05000000074505806,
+          "translation_mae_m": 0.04613235592842102,
+          "rotation_geodesic_rmse_deg": 5.0,
+          "rotation_geodesic_mae_deg": 4.540679931640625
+        },
+        "selected_pose_errors": {
+          "translation_rmse_m": 0.048643190413713455,
+          "translation_mae_m": 0.04471439868211746,
+          "rotation_geodesic_rmse_deg": 4.901034832000732,
+          "rotation_geodesic_mae_deg": 4.43989372253418
+        },
+        "final_pose_errors": {
+          "translation_rmse_m": 0.048643190413713455,
+          "translation_mae_m": 0.04471439868211746,
+          "rotation_geodesic_rmse_deg": 4.901034832000732,
+          "rotation_geodesic_mae_deg": 4.43989372253418
+        },
+        "seconds": 0.5141148054972291,
+        "pose_gradient_nonzero": true,
+        "nan_or_inf": false,
+        "checkpoint": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_1/office_2/seed401/C1/checkpoint_000030.pt",
+        "checkpoint_sha256": "143f93b1ee8a12c87f582d15b06863ad1eb0b8585764d2eedc3cd7ee224a41fe",
+        "initial_gaussian_digest": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+        "test_used_for_selection": false,
+        "smoke": true
+      },
+      "checks": {
+        "data_loaded": true,
+        "steps_and_warmup": true,
+        "train_pose_gradient": true,
+        "prior_frozen": true,
+        "gaussians_updated": true,
+        "gaussians_finite": true,
+        "finite_losses": true,
+        "val_pose_gradient": true,
+        "val_cameras_updated": true,
+        "initial_assets_matched": true
+      },
+      "passed": true,
+      "frozen_prior_sha256": "34ae7ccfe13eca1f013ffc489a4139b740e5f2452e4b672ea1be8429860d43cc",
+      "final_gaussians_sha256": "a5eaaacc8de108cb4038b95be32b16a18d37506e34113a563460911eac0c0ee9",
+      "val_schedule_sha256": "6468cc08d1d4d232bfc695b18dcbe172296a043dfeccc3dddc3252e76dd95396",
+      "val_initial_cameras_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "val_edges_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24",
+      "val_pose_estimated": {
+        "translation_rmse_m": 0.04763071611523628,
+        "translation_mae_m": 0.04386702924966812,
+        "rotation_geodesic_rmse_deg": 4.827033519744873,
+        "rotation_geodesic_mae_deg": 4.579308986663818
+      },
+      "gt_camera_rendering": {
+        "PSNR": 21.38307859632704,
+        "SSIM": 0.6464294407102796,
+        "render_loss": 0.08755681986610095,
+        "LPIPS": 0.5965501917733087
+      },
+      "estimated_camera_rendering": {
+        "PSNR": 21.085556496514215,
+        "SSIM": 0.628129533264372,
+        "render_loss": 0.09280552938580514,
+        "LPIPS": 0.6077721397082011
+      }
+    },
+    "MLP": {
+      "training": {
+        "method": "MLP",
+        "selected_step": 30,
+        "iterations": 30,
+        "best_validation_render_loss": null,
+        "initial_pose_errors": {
+          "translation_rmse_m": 0.05000000074505806,
+          "translation_mae_m": 0.04613235592842102,
+          "rotation_geodesic_rmse_deg": 5.0,
+          "rotation_geodesic_mae_deg": 4.540679931640625
+        },
+        "selected_pose_errors": {
+          "translation_rmse_m": 0.04876141622662544,
+          "translation_mae_m": 0.044872529804706573,
+          "rotation_geodesic_rmse_deg": 4.917630672454834,
+          "rotation_geodesic_mae_deg": 4.463303565979004
+        },
+        "final_pose_errors": {
+          "translation_rmse_m": 0.04876141622662544,
+          "translation_mae_m": 0.044872529804706573,
+          "rotation_geodesic_rmse_deg": 4.917630672454834,
+          "rotation_geodesic_mae_deg": 4.463303565979004
+        },
+        "seconds": 0.4779387079179287,
+        "pose_gradient_nonzero": true,
+        "nan_or_inf": false,
+        "checkpoint": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_1/office_2/seed401/MLP/checkpoint_000030.pt",
+        "checkpoint_sha256": "fac3184721356e787292f03be6ed23ad57917bfba8f0cdebd88d938b708a09b7",
+        "initial_gaussian_digest": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+        "test_used_for_selection": false,
+        "smoke": true
+      },
+      "checks": {
+        "data_loaded": true,
+        "steps_and_warmup": true,
+        "train_pose_gradient": true,
+        "prior_frozen": true,
+        "gaussians_updated": true,
+        "gaussians_finite": true,
+        "finite_losses": true,
+        "val_pose_gradient": true,
+        "val_cameras_updated": true,
+        "initial_assets_matched": true
+      },
+      "passed": true,
+      "frozen_prior_sha256": "63f43e40be86a7d203bf9acab42d91a70d790c981042f42e43e4687396679a4b",
+      "final_gaussians_sha256": "d6b9c0af463f7bde5562897f2ec9d6a544e6447a09c47465cfe27c12d40931a9",
+      "val_schedule_sha256": "6468cc08d1d4d232bfc695b18dcbe172296a043dfeccc3dddc3252e76dd95396",
+      "val_initial_cameras_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "val_edges_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24",
+      "val_pose_estimated": {
+        "translation_rmse_m": 0.04763057455420494,
+        "translation_mae_m": 0.04386700317263603,
+        "rotation_geodesic_rmse_deg": 4.826975345611572,
+        "rotation_geodesic_mae_deg": 4.57927131652832
+      },
+      "gt_camera_rendering": {
+        "PSNR": 21.383361307779946,
+        "SSIM": 0.6464436623785231,
+        "render_loss": 0.0875542181233565,
+        "LPIPS": 0.5964860094918145
+      },
+      "estimated_camera_rendering": {
+        "PSNR": 21.085816192626954,
+        "SSIM": 0.6281353036562601,
+        "render_loss": 0.09280393636888928,
+        "LPIPS": 0.6077231340938144
+      }
+    }
+  },
+  "prior_steps": 200,
+  "total_seconds": 27.57013837620616,
+  "environment": {
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "cudnn": 8902,
+    "gsplat": "1.4.0",
+    "python": "3.10.20",
+    "tf32": false,
+    "amp": false,
+    "lpips": {
+      "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+      "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+      "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+      "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+      "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+      "downloads": false
+    },
+    "CUDA_peak_MiB": 200.236328125
+  },
+  "test_access": false,
+  "formal_started": false
+}

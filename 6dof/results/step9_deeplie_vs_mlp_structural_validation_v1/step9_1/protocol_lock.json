@@ -1,0 +1,144 @@
+{
+  "baseline": "9c8e5da575e81d3dcf6fd73ab7666324d7ec9f26",
+  "phase": "Step9-1 Smoke only",
+  "smoke_cell": [
+    "office_2",
+    401
+  ],
+  "formal_cells": [
+    {
+      "scene": "office_2",
+      "seed": 401
+    },
+    {
+      "scene": "office_2",
+      "seed": 502
+    },
+    {
+      "scene": "office_2",
+      "seed": 603
+    },
+    {
+      "scene": "office_3",
+      "seed": 401
+    },
+    {
+      "scene": "office_3",
+      "seed": 502
+    },
+    {
+      "scene": "office_3",
+      "seed": 603
+    },
+    {
+      "scene": "office_4",
+      "seed": 401
+    },
+    {
+      "scene": "office_4",
+      "seed": 502
+    },
+    {
+      "scene": "office_4",
+      "seed": 603
+    }
+  ],
+  "formal_training_authorized": false,
+  "methods": [
+    "G1",
+    "C1",
+    "MLP"
+  ],
+  "test_access": false,
+  "c2_used": false,
+  "source_split": {
+    "path": "results/step9_preflight_replica_recovery_v1/train_val_split_manifest.json",
+    "sha256": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755"
+  },
+  "pretrain_source_root": "/data1/users/zhangqun/projects/LiePoseGS/6dof",
+  "pretrain_source_sha256": {
+    "scripts/step6A_relative_sequence_v1/core.py": "33704ba165a399f31a7ad933ba44821be334bfd06be6ce7658face68a7ba9133",
+    "scripts/step6A_relative_sequence_v1/run.py": "e13bc0277188a81ae9fd0479215d6ba279c3491325425c41a14114214309c30a",
+    "outputs/MS_SE3_DeepLie/step6A_relative_sequence_v1/protocol.json": "24518bc2ef4446a8c2653a09a41a55b6c522555a50c459e60e24ea335694e546"
+  },
+  "pretrain": {
+    "steps": 5000,
+    "smoke_steps": 200,
+    "batch": 96,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "clip": 10,
+    "validate_every": 250,
+    "variance_floor": 0.01,
+    "loss_weights": {
+      "reconstruction": 1,
+      "metric": 0.1,
+      "variance_floor": 0.1,
+      "lie_equivariance_C_only": 1
+    },
+    "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+    "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+    "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+    "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+  },
+  "pretrain_checkpoint_rule": "Fixed final step 5000; Smoke fixed step 200.",
+  "downstream": {
+    "version": "replica_6dof_baseline_v1",
+    "seed": 0,
+    "width": 160,
+    "height": 120,
+    "hfov_deg": 80.0,
+    "trajectory_count": 20,
+    "frames_per_trajectory": 15,
+    "split_trajectory_counts": [
+      14,
+      3,
+      3
+    ],
+    "camera_height_range_m": [
+      1.1,
+      1.7
+    ],
+    "roll_limit_deg": 15.0,
+    "pitch_limit_deg": 20.0,
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "validation_every": 300,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_translation_correction_m": 0.2,
+    "pose_max_rotation_correction_deg": 20.0,
+    "translation_noise_rms_m": 0.05,
+    "rotation_noise_rms_deg": 5.0,
+    "loss_dssim_weight": 0.2,
+    "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+    "lpips_net": "vgg",
+    "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+    "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+    "scene_dataset_config": "configs/replica_yup.scene_dataset_config.json",
+    "stage_config": "configs/office0_yup.stage_config.json",
+    "fixed_final": true,
+    "precision": "FP32",
+    "tf32": false
+  },
+  "downstream_checkpoint_rule": "Fixed final step 3000, Smoke fixed step 30.",
+  "downstream_smoke": {
+    "iterations": 30,
+    "warmup": 15,
+    "gaussian_count": 24000
+  },
+  "step7a_calibration": {
+    "photo_camera_count": 8,
+    "geo_target_fraction": 0.15,
+    "latent_target_fraction": 0.1
+  },
+  "formal_calibration": "For each cell, use finalized paired priors, initial TRAIN scene and median pose gradient from the first 8 distinct cameras of the fixed TRAIN sampling schedule. Freeze weights before its formal downstream runs. No VAL inputs; no measured formal weights in this Smoke phase.",
+  "val_protocol_sha256": "b76568d44516faefadc78882c0d346a2841b6d3e316fd382a158fb7563d43410"
+}
