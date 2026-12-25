@@ -1,8 +1,17 @@
 {
-  "status": "BLOCKED_INSUFFICIENT_NEW_SCENES",
-  "eligible_new_scene_count": 0,
-  "minimum_required": 3,
-  "scientific_result": null,
+  "status": "DATA_READY_PRETRAINING_AUDIT_PENDING",
+  "data_conditions_met": true,
+  "eligible_scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
+  "can_start_formal_training": false,
+  "remaining_gates": [
+    "lock MLP architecture, parameter parity and equal supervision",
+    "lock matched TRAIN gradient calibration and VAL pose-estimation protocols",
+    "next training instruction and passing Smoke"
+  ],
   "optimizer_steps": 0,
-  "resume_condition": "Verify at least three new scenes with TRAIN/VAL 6DoF poses and RGB-D data; verify or build observed TRAIN edge graphs before locking the training protocol."
+  "test_access": false
 }

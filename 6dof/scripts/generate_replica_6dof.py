@@ -51,8 +51,10 @@ def capture(cfg,probe=False):
    p1=pf.get_random_navigable_point();p2=pf.get_random_navigable_point()
    path=habitat_sim.ShortestPath();path.requested_start=p1;path.requested_end=p2
    if not pf.find_path(path) or not .7<path.geodesic_distance<2.8:continue
-   if abs(p1[1]+.968869)>.08 or abs(p2[1]+.968869)>.08:continue
+   floor=cfg.get('capture_floor_y',-.968869)
+   if floor is not None and (abs(p1[1]-floor)>.08 or abs(p2[1]-floor)>.08):continue
    positions=path_samples(np.array(path.points),cfg['frames_per_trajectory'])
+   if floor is None and np.ptp(positions[:,1])>.16:continue
    if not all(pf.is_navigable(np.array(p,dtype=np.float32)) for p in positions):continue
    yaw0=rng.uniform(-np.pi,np.pi);yawspan=rng.uniform(-.5,.5)
    phase=rng.uniform(0,2*np.pi,3);height0=rng.uniform(1.30,1.50)
@@ -77,6 +79,14 @@ def capture(cfg,probe=False):
     tcv=t@np.diag([1.,-1.,-1.,1.])
     traj.append((rgb.copy(),depth.copy(),tcv,t,[math.degrees(roll),math.degrees(pitch),math.degrees(yaw)],height))
    if len(traj)!=len(positions):rejected+=1;continue
+   if cfg.get('avoid_cross_split_near_poses'):
+    prior=np.array([f['T_c2w'] for f in frames if f['split']!=splitlabels[tid]])
+    if len(prior):
+     current=np.array([entry[2] for entry in traj])
+     separation=np.linalg.norm(current[:,None,:3,3]-prior[None,:,:3,3],axis=-1)
+     trace=np.einsum('iab,jab->ij',current[:,:3,:3],prior[:,:3,:3])
+     if np.any((separation<.05)&(trace>1+2*np.cos(np.radians(5)))):
+      rejected+=1;continue
    accepted=True;break
   if not accepted:raise RuntimeError(f'Unable to produce valid trajectory {tid}')
   for fi,(rgb,depth,t,tgl,angles,height) in enumerate(traj):
@@ -90,10 +100,11 @@ def capture(cfg,probe=False):
  fx=cfg['width']/(2*np.tan(np.radians(cfg['hfov_deg'])/2));k=[[fx,0,cfg['width']/2],[0,fx,cfg['height']/2],[0,0,1]]
  meta={'local_stage_override':cfg['stage_config'],'local_stage_override_sha256':sha(ROOT/cfg['stage_config']),'version':cfg['version'],'scene_id':cfg['scene'],'source_root':cfg['replica_root'],'habitat_version':habitat_sim.__version__,
        'T_sim_from_canonical_world':SIM_FROM_WORLD.tolist(),'width':cfg['width'],'height':cfg['height'],'K':k,'seed':cfg['seed'],'coordinate_convention':'Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)',
-       'split_rule':'whole independent shortest-path trajectories, seeded assignment 14/3/3; no adjacent-frame random split',
+       'split_rule':f"whole independent shortest-path trajectories, seeded TRAIN/VAL/TEST assignment {cfg['split_trajectory_counts']}; no adjacent-frame random split",
        'trajectory_rejections':rejected,'collision_checks':'navmesh floor path; six-direction actual depth clearance >=0.12m for every accepted frame; forward >=98% valid depth and RGB std>=15; physics raycast unavailable','frames':frames}
  write_json(dataset/'transforms.json',meta)
- write_json(ROOT/'data/manifests/replica_office0_6dof_v2.json',{'transforms':str((dataset/'transforms.json').relative_to(ROOT)),'sha256':sha(dataset/'transforms.json'),'frame_count':len(frames),'source_assets':{str(p):sha(p) for p in [Path(cfg['replica_root'])/'replica.scene_dataset_config.json',Path(cfg['replica_root'])/cfg['scene']/'habitat/replica_stage.stage_config.json',Path(cfg['replica_root'])/cfg['scene']/'habitat/mesh_semantic.navmesh']}})
+ receipt=ROOT/cfg.get('capture_manifest','data/manifests/replica_office0_6dof_v2.json')
+ write_json(receipt,{'transforms':str((dataset/'transforms.json').relative_to(ROOT)),'sha256':sha(dataset/'transforms.json'),'frame_count':len(frames),'source_assets':{str(p):sha(p) for p in [Path(cfg['replica_root'])/'replica.scene_dataset_config.json',Path(cfg['replica_root'])/cfg['scene']/'habitat/replica_stage.stage_config.json',Path(cfg['replica_root'])/cfg['scene']/'habitat/mesh_semantic.navmesh']}})
  sim.close()
 
 def audit_clearance(cfg):

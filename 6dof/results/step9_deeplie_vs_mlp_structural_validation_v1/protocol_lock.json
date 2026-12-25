@@ -2,8 +2,8 @@
   "experiment": "step9_deeplie_vs_mlp_structural_validation_v1",
   "branch": "exp/step9-deeplie-vs-mlp-structural-validation",
   "baseline": "9014b096a56f9637d634a7afe7e0f113ca095803",
-  "phase": "scene_availability",
-  "status": "BLOCKED_INSUFFICIENT_NEW_SCENES",
+  "phase": "data_preparation_complete",
+  "status": "DATA_READY_PRETRAINING_AUDIT_PENDING",
   "training_protocol_finalized": false,
   "method_groups": [
     "G1",
@@ -11,7 +11,11 @@
     "MLP"
   ],
   "minimum_new_scenes": 3,
-  "eligible_new_scenes": [],
+  "eligible_new_scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
   "requested_seed_labels": [
     401,
     502,
@@ -33,12 +37,13 @@
   },
   "step7_reference_review": "Median pose-tangent gradient norm over eight one-image photometric losses; geometry and latent use the full TRAIN edge set. Matched-scope Step9 calibration remains pending.",
   "pending_before_smoke": [
-    "qualifying new TRAIN/VAL data and observed TRAIN RGB-D edges",
-    "MLP architecture, equal-supervision audit and parameter count",
-    "matched-scope TRAIN gradient calibration and VAL pose evaluation protocol"
+    "lock MLP architecture, parameter parity and equal supervision",
+    "lock matched TRAIN gradient calibration and VAL pose-estimation protocols"
   ],
-  "gpu_context_initialized": false,
+  "gpu_context_initialized": true,
   "smoke_started": false,
   "optimizer_steps": 0,
-  "test_access": false
+  "test_access": false,
+  "resumed_from": "9a9c50302a4aeed27f6e5fc77cf9f8c724a74e8c",
+  "capture_context": "Habitat-Sim only"
 }

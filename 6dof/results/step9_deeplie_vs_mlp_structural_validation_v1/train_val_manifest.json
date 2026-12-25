@@ -1,0 +1,2113 @@
+{
+  "data_root_relative_to_6dof": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data",
+  "scene_capture_seeds_are_not_downstream_experiment_seeds": true,
+  "scenes": [
+    {
+      "scene": "office_2",
+      "path_relative_to_6dof": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_2",
+      "files": {
+        "transforms.json": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_2/transforms.json",
+          "sha256": "568519afbd0c8c658e74ade6010a61b19bfcf82fbaff385bbdf208ec8a9ab9c6"
+        },
+        "train_rgbd_edges.json": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_2/train_rgbd_edges.json",
+          "sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c"
+        },
+        "train_rgbd_matching.csv": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_2/train_rgbd_matching.csv",
+          "sha256": "c5d630b49f5355eb148c513815e2c26f4d4370631c2d43a66579da9dcb96ebff"
+        }
+      },
+      "intrinsics": [
+        [
+          95.3402874075368,
+          0,
+          80.0
+        ],
+        [
+          0,
+          95.3402874075368,
+          60.0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "image_size_wh": [
+        160,
+        120
+      ],
+      "coordinate_convention": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)",
+      "split_frame_ids": {
+        "train": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254
+        ],
+        "val": [
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209
+        ]
+      },
+      "split_trajectory_ids": {
+        "train": [
+          "traj_000",
+          "traj_001",
+          "traj_002",
+          "traj_003",
+          "traj_004",
+          "traj_005",
+          "traj_007",
+          "traj_009",
+          "traj_010",
+          "traj_011",
+          "traj_012",
+          "traj_014",
+          "traj_015",
+          "traj_016"
+        ],
+        "val": [
+          "traj_006",
+          "traj_008",
+          "traj_013"
+        ]
+      },
+      "training_points_available_to_rgbd_initializer": 161279,
+      "capture": {
+        "version": "step9_deeplie_vs_mlp_structural_validation_v1",
+        "seed": 9202,
+        "replica_root": "/data1/users/zhangqun/datasets/replica_dataset",
+        "scene": "office_2",
+        "physical_gpu": 0,
+        "width": 160,
+        "height": 120,
+        "hfov_deg": 80.0,
+        "trajectory_count": 17,
+        "frames_per_trajectory": 15,
+        "split_trajectory_counts": [
+          14,
+          3,
+          0
+        ],
+        "camera_height_range_m": [
+          1.1,
+          1.7
+        ],
+        "roll_limit_deg": 15.0,
+        "pitch_limit_deg": 20.0,
+        "dataset_dir": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_2",
+        "output_dir": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_2",
+        "gaussian_count": 24000,
+        "iterations": 3000,
+        "warmup": 600,
+        "validation_every": 300,
+        "batch_size": 1,
+        "xyz_lr": 0.0005,
+        "color_lr": 0.0025,
+        "scale_lr": 0.002,
+        "rotation_lr": 0.001,
+        "opacity_lr": 0.01,
+        "pose_translation_lr": 0.00015,
+        "pose_rotation_lr": 0.00015,
+        "pose_max_translation_correction_m": 0.2,
+        "pose_max_rotation_correction_deg": 20.0,
+        "translation_noise_rms_m": 0.05,
+        "rotation_noise_rms_deg": 5.0,
+        "loss_dssim_weight": 0.2,
+        "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+        "validation_selection": "minimum validation photometric loss using frozen validation GT oracle cameras; test excluded",
+        "lpips_net": "vgg",
+        "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+        "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+        "scene_dataset_config": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_2/replica.scene_dataset_config.json",
+        "stage_config": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_2/replica.stage_config.json",
+        "capture_floor_y": null,
+        "avoid_cross_split_near_poses": true,
+        "capture_manifest": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_2/capture_manifest.json"
+      },
+      "capture_rejections": 10,
+      "habitat_version": "0.3.3",
+      "camera_clearance_checks": "navmesh floor path; six-direction actual depth clearance >=0.12m for every accepted frame; forward >=98% valid depth and RGB std>=15; physics raycast unavailable",
+      "navmesh": {
+        "navigation_load_passed": true,
+        "navigable_area_m2": 12.547796249389648,
+        "bounds_m": [
+          [
+            -3.4271740913391113,
+            -1.2265045642852783,
+            -5.297982692718506
+          ],
+          [
+            3.0453484058380127,
+            3.14138126373291,
+            2.8455357551574707
+          ]
+        ]
+      },
+      "source_assets": {
+        "mesh_sha256": "b5cd58e54584a5f244ea0c8e02e0a0e1853de287acc95327a8c863f7b8c3e4e8",
+        "navmesh_sha256": "d97764c479a7159847f31efb315c6b2d62d558ad00910540253634a89878ef6a",
+        "texture_parameters_sha256": "7ba6d867f40840147b2c3c5ac5d1c1fe7407c0af334966b03b48ec69adece868",
+        "ptex_files": [
+          {
+            "file": "0-color-ptex.hdr",
+            "bytes": 300079104
+          },
+          {
+            "file": "1-color-ptex.hdr",
+            "bytes": 194666496
+          },
+          {
+            "file": "2-color-ptex.hdr",
+            "bytes": 219469824
+          },
+          {
+            "file": "3-color-ptex.hdr",
+            "bytes": 297369600
+          },
+          {
+            "file": "4-color-ptex.hdr",
+            "bytes": 12166656
+          },
+          {
+            "file": "5-color-ptex.hdr",
+            "bytes": 89212416
+          },
+          {
+            "file": "6-color-ptex.hdr",
+            "bytes": 181764096
+          },
+          {
+            "file": "7-color-ptex.hdr",
+            "bytes": 25958400
+          }
+        ]
+      },
+      "data_audit": {
+        "passed": true,
+        "split_frames": {
+          "train": 210,
+          "val": 45
+        },
+        "split_trajectories": {
+          "train": 14,
+          "val": 3
+        },
+        "coverage": {
+          "train": {
+            "adjacent_translation_m": {
+              "min": 0.0669882634255807,
+              "p10": 0.07275973552475686,
+              "median": 0.13590204582548032,
+              "p90": 0.1947154227021252,
+              "max": 0.19675831679471184
+            },
+            "adjacent_rotation_deg": {
+              "min": 0.5171513885297094,
+              "p10": 1.313157504028367,
+              "median": 2.5809742312855284,
+              "p90": 3.5910927872948535,
+              "max": 4.038484888298251
+            },
+            "trajectory_translation_m": {
+              "min": 0.9732052010147066,
+              "p10": 1.1623066445281747,
+              "median": 1.8977239835238426,
+              "p90": 2.7170873503636925,
+              "max": 2.741566103487692
+            },
+            "trajectory_rotation_deg": {
+              "min": 26.13802145431136,
+              "p10": 28.675473764151292,
+              "median": 34.38365490665696,
+              "p90": 43.59309668606311,
+              "max": 47.31967656155102
+            },
+            "adjacent_depth_overlap": {
+              "min": 0.5388888888888889,
+              "p10": 0.7407407407407407,
+              "median": 0.8870370370370371,
+              "p90": 0.9981481481481481,
+              "max": 1.0
+            },
+            "capture_rpy_std_deg": [
+              10.025461425495257,
+              14.110620250427408,
+              72.34972562222916
+            ],
+            "position_std_m": [
+              1.3498174820418274,
+              0.13305848045285018,
+              1.1356889885733927
+            ]
+          },
+          "val": {
+            "adjacent_translation_m": {
+              "min": 0.0755393455622463,
+              "p10": 0.07638010986153326,
+              "median": 0.1472378557354675,
+              "p90": 0.17947713925767797,
+              "max": 0.18032476058421906
+            },
+            "adjacent_rotation_deg": {
+              "min": 1.389527181546484,
+              "p10": 1.921027683447103,
+              "median": 2.829693086203732,
+              "p90": 3.3348815074106084,
+              "max": 3.5191220968364085
+            },
+            "trajectory_translation_m": {
+              "min": 1.087666347629153,
+              "p10": 1.2824895889822632,
+              "median": 2.061782554394704,
+              "p90": 2.4179935075468615,
+              "max": 2.5070462458349008
+            },
+            "trajectory_rotation_deg": {
+              "min": 35.54344441408679,
+              "p10": 36.06427862445075,
+              "median": 38.14761546590659,
+              "p90": 38.979143410694434,
+              "max": 39.18702539689139
+            },
+            "adjacent_depth_overlap": {
+              "min": 0.7555555555555555,
+              "p10": 0.9425925925925925,
+              "median": 0.9666666666666667,
+              "p90": 0.9998148148148148,
+              "max": 1.0
+            },
+            "capture_rpy_std_deg": [
+              10.234996912954701,
+              10.92141865781633,
+              29.16739311086318
+            ],
+            "position_std_m": [
+              0.9637932219312749,
+              0.079133734190525,
+              0.41602356399228363
+            ]
+          }
+        },
+        "near_duplicate_train_val": 0,
+        "scene": "office_2",
+        "train_edges": {
+          "accepted": 295,
+          "candidates": 546,
+          "by_offset": {
+            "1": {
+              "accepted": 145,
+              "candidates": 196
+            },
+            "2": {
+              "accepted": 91,
+              "candidates": 182
+            },
+            "3": {
+              "accepted": 59,
+              "candidates": 168
+            }
+          },
+          "quality": {
+            "inliers": {
+              "min": 15.0,
+              "p10": 17.0,
+              "median": 39.0,
+              "p90": 101.20000000000005,
+              "max": 160.0
+            },
+            "ratio": {
+              "min": 0.53125,
+              "p10": 0.7023529411764706,
+              "median": 0.8333333333333334,
+              "p90": 0.9230769230769231,
+              "max": 1.0
+            },
+            "rmse": {
+              "min": 0.6208751680604391,
+              "p10": 0.8036204639741621,
+              "median": 0.9241859447746763,
+              "p90": 1.0713275468566985,
+              "max": 1.3721269952962227
+            }
+          },
+          "connected_components_by_train_trajectory": {
+            "traj_000": [
+              9,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_001": [
+              15
+            ],
+            "traj_002": [
+              15
+            ],
+            "traj_003": [
+              12,
+              1,
+              1,
+              1
+            ],
+            "traj_004": [
+              10,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_005": [
+              15
+            ],
+            "traj_007": [
+              15
+            ],
+            "traj_009": [
+              10,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_010": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_011": [
+              15
+            ],
+            "traj_012": [
+              10,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_014": [
+              15
+            ],
+            "traj_015": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_016": [
+              8,
+              4,
+              2,
+              1
+            ]
+          },
+          "train_cameras_with_edges": 161,
+          "opencv_version": "4.9.0",
+          "GT_used": false,
+          "test_access": false,
+          "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds"
+        },
+        "input_transforms_sha256": "568519afbd0c8c658e74ade6010a61b19bfcf82fbaff385bbdf208ec8a9ab9c6",
+        "train_edges_sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c",
+        "train_matching_sha256": "c5d630b49f5355eb148c513815e2c26f4d4370631c2d43a66579da9dcb96ebff"
+      },
+      "step5a_protocol_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4"
+    },
+    {
+      "scene": "office_3",
+      "path_relative_to_6dof": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_3",
+      "files": {
+        "transforms.json": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_3/transforms.json",
+          "sha256": "2f3a12ebee38da2b2255e0b811c897a41951f1715ab9ee11a133d2f5bfcbbade"
+        },
+        "train_rgbd_edges.json": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_3/train_rgbd_edges.json",
+          "sha256": "38de624a04e1ff6b09c03c311d98267fc4bcc48705d3b58dd35d53594dedcb84"
+        },
+        "train_rgbd_matching.csv": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_3/train_rgbd_matching.csv",
+          "sha256": "90b0ff04abdfd32691a3e078896463b93f8e2ced1cf227351603bad07a024281"
+        }
+      },
+      "intrinsics": [
+        [
+          95.3402874075368,
+          0,
+          80.0
+        ],
+        [
+          0,
+          95.3402874075368,
+          60.0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "image_size_wh": [
+        160,
+        120
+      ],
+      "coordinate_convention": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)",
+      "split_frame_ids": {
+        "train": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239
+        ],
+        "val": [
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254
+        ]
+      },
+      "split_trajectory_ids": {
+        "train": [
+          "traj_000",
+          "traj_001",
+          "traj_002",
+          "traj_003",
+          "traj_005",
+          "traj_006",
+          "traj_007",
+          "traj_008",
+          "traj_009",
+          "traj_010",
+          "traj_011",
+          "traj_012",
+          "traj_014",
+          "traj_015"
+        ],
+        "val": [
+          "traj_004",
+          "traj_013",
+          "traj_016"
+        ]
+      },
+      "training_points_available_to_rgbd_initializer": 161203,
+      "capture": {
+        "version": "step9_deeplie_vs_mlp_structural_validation_v1",
+        "seed": 9203,
+        "replica_root": "/data1/users/zhangqun/datasets/replica_dataset",
+        "scene": "office_3",
+        "physical_gpu": 0,
+        "width": 160,
+        "height": 120,
+        "hfov_deg": 80.0,
+        "trajectory_count": 17,
+        "frames_per_trajectory": 15,
+        "split_trajectory_counts": [
+          14,
+          3,
+          0
+        ],
+        "camera_height_range_m": [
+          1.1,
+          1.7
+        ],
+        "roll_limit_deg": 15.0,
+        "pitch_limit_deg": 20.0,
+        "dataset_dir": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_3",
+        "output_dir": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_3",
+        "gaussian_count": 24000,
+        "iterations": 3000,
+        "warmup": 600,
+        "validation_every": 300,
+        "batch_size": 1,
+        "xyz_lr": 0.0005,
+        "color_lr": 0.0025,
+        "scale_lr": 0.002,
+        "rotation_lr": 0.001,
+        "opacity_lr": 0.01,
+        "pose_translation_lr": 0.00015,
+        "pose_rotation_lr": 0.00015,
+        "pose_max_translation_correction_m": 0.2,
+        "pose_max_rotation_correction_deg": 20.0,
+        "translation_noise_rms_m": 0.05,
+        "rotation_noise_rms_deg": 5.0,
+        "loss_dssim_weight": 0.2,
+        "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+        "validation_selection": "minimum validation photometric loss using frozen validation GT oracle cameras; test excluded",
+        "lpips_net": "vgg",
+        "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+        "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+        "scene_dataset_config": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_3/replica.scene_dataset_config.json",
+        "stage_config": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_3/replica.stage_config.json",
+        "capture_floor_y": null,
+        "avoid_cross_split_near_poses": true,
+        "capture_manifest": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_3/capture_manifest.json"
+      },
+      "capture_rejections": 10,
+      "habitat_version": "0.3.3",
+      "camera_clearance_checks": "navmesh floor path; six-direction actual depth clearance >=0.12m for every accepted frame; forward >=98% valid depth and RGB std>=15; physics raycast unavailable",
+      "navmesh": {
+        "navigation_load_passed": true,
+        "navigable_area_m2": 20.34817123413086,
+        "bounds_m": [
+          [
+            -5.11159086227417,
+            -1.2206900119781494,
+            -3.2651798725128174
+          ],
+          [
+            3.5329151153564453,
+            3.4816293716430664,
+            5.939456462860107
+          ]
+        ]
+      },
+      "source_assets": {
+        "mesh_sha256": "fe7b647a968f76a4fb31b5a6628ed6b9ff9ed143b30491ed344bd1d1204deb38",
+        "navmesh_sha256": "ffd9f2577c3e6a4b9a50f53b976044b96af3c435bf7c361fc4d88f72b9bb5c33",
+        "texture_parameters_sha256": "7ba6d867f40840147b2c3c5ac5d1c1fe7407c0af334966b03b48ec69adece868",
+        "ptex_files": [
+          {
+            "file": "0-color-ptex.hdr",
+            "bytes": 195761664
+          },
+          {
+            "file": "1-color-ptex.hdr",
+            "bytes": 278747136
+          },
+          {
+            "file": "10-color-ptex.hdr",
+            "bytes": 554496
+          },
+          {
+            "file": "11-color-ptex.hdr",
+            "bytes": 231235584
+          },
+          {
+            "file": "12-color-ptex.hdr",
+            "bytes": 4478976
+          },
+          {
+            "file": "2-color-ptex.hdr",
+            "bytes": 259462656
+          },
+          {
+            "file": "3-color-ptex.hdr",
+            "bytes": 319389696
+          },
+          {
+            "file": "4-color-ptex.hdr",
+            "bytes": 3687936
+          },
+          {
+            "file": "5-color-ptex.hdr",
+            "bytes": 205756416
+          },
+          {
+            "file": "6-color-ptex.hdr",
+            "bytes": 25958400
+          },
+          {
+            "file": "7-color-ptex.hdr",
+            "bytes": 282686976
+          },
+          {
+            "file": "8-color-ptex.hdr",
+            "bytes": 16934400
+          },
+          {
+            "file": "9-color-ptex.hdr",
+            "bytes": 1204224
+          }
+        ]
+      },
+      "data_audit": {
+        "passed": true,
+        "split_frames": {
+          "train": 210,
+          "val": 45
+        },
+        "split_trajectories": {
+          "train": 14,
+          "val": 3
+        },
+        "coverage": {
+          "train": {
+            "adjacent_translation_m": {
+              "min": 0.05542180925622001,
+              "p10": 0.09078711856419117,
+              "median": 0.14192163707348693,
+              "p90": 0.17601412940598016,
+              "max": 0.1784101432087392
+            },
+            "adjacent_rotation_deg": {
+              "min": 0.5093239845838673,
+              "p10": 1.7519433617388511,
+              "median": 2.6630150445450984,
+              "p90": 3.4940361444114076,
+              "max": 4.154706609116672
+            },
+            "trajectory_translation_m": {
+              "min": 0.8221285841025596,
+              "p10": 1.2928421911398662,
+              "median": 1.9870610479332824,
+              "p90": 2.4367165077775743,
+              "max": 2.4843914414922237
+            },
+            "trajectory_rotation_deg": {
+              "min": 27.83804699897484,
+              "p10": 31.176041682278537,
+              "median": 37.478456707917566,
+              "p90": 42.88097721471846,
+              "max": 44.542904628479
+            },
+            "adjacent_depth_overlap": {
+              "min": 0.5370370370370371,
+              "p10": 0.8324074074074075,
+              "median": 0.937037037037037,
+              "p90": 0.999074074074074,
+              "max": 1.0
+            },
+            "capture_rpy_std_deg": [
+              9.756611912044589,
+              13.669645527709465,
+              65.01310076674388
+            ],
+            "position_std_m": [
+              1.8755188149967135,
+              0.11144742030952136,
+              1.9870275055891364
+            ]
+          },
+          "val": {
+            "adjacent_translation_m": {
+              "min": 0.0666187608700271,
+              "p10": 0.06749095156080599,
+              "median": 0.14300623090646047,
+              "p90": 0.16323665868749015,
+              "max": 0.1636468700446542
+            },
+            "adjacent_rotation_deg": {
+              "min": 1.9482571970887568,
+              "p10": 2.574529132023619,
+              "median": 2.9675984798883155,
+              "p90": 3.5776718384111144,
+              "max": 3.813532611399103
+            },
+            "trajectory_translation_m": {
+              "min": 0.9644827872376504,
+              "p10": 1.1724617134017588,
+              "median": 2.004377418058193,
+              "p90": 2.2191649941087164,
+              "max": 2.2728618881213474
+            },
+            "trajectory_rotation_deg": {
+              "min": 39.52619074140022,
+              "p10": 39.866639877731664,
+              "median": 41.22843642305745,
+              "p90": 43.81461898306194,
+              "max": 44.46116462306306
+            },
+            "adjacent_depth_overlap": {
+              "min": 0.7796296296296297,
+              "p10": 0.7894444444444444,
+              "median": 0.9333333333333333,
+              "p90": 0.9703703703703703,
+              "max": 0.9833333333333333
+            },
+            "capture_rpy_std_deg": [
+              10.141979028042162,
+              10.491637553011648,
+              65.32368472698012
+            ],
+            "position_std_m": [
+              1.6199196322163878,
+              0.15461276511336947,
+              2.0558056887564597
+            ]
+          }
+        },
+        "near_duplicate_train_val": 0,
+        "scene": "office_3",
+        "train_edges": {
+          "accepted": 319,
+          "candidates": 546,
+          "by_offset": {
+            "1": {
+              "accepted": 144,
+              "candidates": 196
+            },
+            "2": {
+              "accepted": 103,
+              "candidates": 182
+            },
+            "3": {
+              "accepted": 72,
+              "candidates": 168
+            }
+          },
+          "quality": {
+            "inliers": {
+              "min": 15.0,
+              "p10": 18.0,
+              "median": 44.0,
+              "p90": 88.0,
+              "max": 134.0
+            },
+            "ratio": {
+              "min": 0.575,
+              "p10": 0.7365325077399381,
+              "median": 0.86,
+              "p90": 0.9347826086956522,
+              "max": 0.9838709677419355
+            },
+            "rmse": {
+              "min": 0.5938492032977973,
+              "p10": 0.8112096015760843,
+              "median": 0.9328762112655985,
+              "p90": 1.0990646225567173,
+              "max": 1.3176234792821164
+            }
+          },
+          "connected_components_by_train_trajectory": {
+            "traj_000": [
+              6,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_001": [
+              15
+            ],
+            "traj_002": [
+              8,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_003": [
+              9,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_005": [
+              15
+            ],
+            "traj_006": [
+              15
+            ],
+            "traj_007": [
+              15
+            ],
+            "traj_008": [
+              15
+            ],
+            "traj_009": [
+              15
+            ],
+            "traj_010": [
+              15
+            ],
+            "traj_011": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_012": [
+              13,
+              1,
+              1
+            ],
+            "traj_014": [
+              7,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_015": [
+              8,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "train_cameras_with_edges": 160,
+          "opencv_version": "4.9.0",
+          "GT_used": false,
+          "test_access": false,
+          "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds"
+        },
+        "input_transforms_sha256": "2f3a12ebee38da2b2255e0b811c897a41951f1715ab9ee11a133d2f5bfcbbade",
+        "train_edges_sha256": "38de624a04e1ff6b09c03c311d98267fc4bcc48705d3b58dd35d53594dedcb84",
+        "train_matching_sha256": "90b0ff04abdfd32691a3e078896463b93f8e2ced1cf227351603bad07a024281"
+      },
+      "step5a_protocol_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4"
+    },
+    {
+      "scene": "office_4",
+      "path_relative_to_6dof": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_4",
+      "files": {
+        "transforms.json": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_4/transforms.json",
+          "sha256": "44f74c5e15357c13b1fd1ceb014d1d35fa9c71bad05b684790df5cac90fbdc4a"
+        },
+        "train_rgbd_edges.json": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_4/train_rgbd_edges.json",
+          "sha256": "70502faa1d97a6bd1c9f0b3529f90fa00235904804a53b1c7b75c622b76b19b8"
+        },
+        "train_rgbd_matching.csv": {
+          "path": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_4/train_rgbd_matching.csv",
+          "sha256": "7ed47c6d86cb3e8c3bdb10d3b94ae51f845f0bb0b23461626d043aad211e96ce"
+        }
+      },
+      "intrinsics": [
+        [
+          95.3402874075368,
+          0,
+          80.0
+        ],
+        [
+          0,
+          95.3402874075368,
+          60.0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "image_size_wh": [
+        160,
+        120
+      ],
+      "coordinate_convention": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)",
+      "split_frame_ids": {
+        "train": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254
+        ],
+        "val": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224
+        ]
+      },
+      "split_trajectory_ids": {
+        "train": [
+          "traj_000",
+          "traj_001",
+          "traj_002",
+          "traj_004",
+          "traj_005",
+          "traj_006",
+          "traj_007",
+          "traj_008",
+          "traj_009",
+          "traj_010",
+          "traj_011",
+          "traj_012",
+          "traj_015",
+          "traj_016"
+        ],
+        "val": [
+          "traj_003",
+          "traj_013",
+          "traj_014"
+        ]
+      },
+      "training_points_available_to_rgbd_initializer": 161279,
+      "capture": {
+        "version": "step9_deeplie_vs_mlp_structural_validation_v1",
+        "seed": 9204,
+        "replica_root": "/data1/users/zhangqun/datasets/replica_dataset",
+        "scene": "office_4",
+        "physical_gpu": 0,
+        "width": 160,
+        "height": 120,
+        "hfov_deg": 80.0,
+        "trajectory_count": 17,
+        "frames_per_trajectory": 15,
+        "split_trajectory_counts": [
+          14,
+          3,
+          0
+        ],
+        "camera_height_range_m": [
+          1.1,
+          1.7
+        ],
+        "roll_limit_deg": 15.0,
+        "pitch_limit_deg": 20.0,
+        "dataset_dir": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/data/office_4",
+        "output_dir": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_4",
+        "gaussian_count": 24000,
+        "iterations": 3000,
+        "warmup": 600,
+        "validation_every": 300,
+        "batch_size": 1,
+        "xyz_lr": 0.0005,
+        "color_lr": 0.0025,
+        "scale_lr": 0.002,
+        "rotation_lr": 0.001,
+        "opacity_lr": 0.01,
+        "pose_translation_lr": 0.00015,
+        "pose_rotation_lr": 0.00015,
+        "pose_max_translation_correction_m": 0.2,
+        "pose_max_rotation_correction_deg": 20.0,
+        "translation_noise_rms_m": 0.05,
+        "rotation_noise_rms_deg": 5.0,
+        "loss_dssim_weight": 0.2,
+        "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+        "validation_selection": "minimum validation photometric loss using frozen validation GT oracle cameras; test excluded",
+        "lpips_net": "vgg",
+        "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+        "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+        "scene_dataset_config": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_4/replica.scene_dataset_config.json",
+        "stage_config": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_4/replica.stage_config.json",
+        "capture_floor_y": null,
+        "avoid_cross_split_near_poses": true,
+        "capture_manifest": "outputs/step9_deeplie_vs_mlp_structural_validation_v1/capture/office_4/capture_manifest.json"
+      },
+      "capture_rejections": 2,
+      "habitat_version": "0.3.3",
+      "camera_clearance_checks": "navmesh floor path; six-direction actual depth clearance >=0.12m for every accepted frame; forward >=98% valid depth and RGB std>=15; physics raycast unavailable",
+      "navmesh": {
+        "navigation_load_passed": true,
+        "navigable_area_m2": 22.912677764892578,
+        "bounds_m": [
+          [
+            -1.2046505212783813,
+            -1.209289312362671,
+            -4.179439544677734
+          ],
+          [
+            5.341502666473389,
+            3.20782470703125,
+            2.325756549835205
+          ]
+        ]
+      },
+      "source_assets": {
+        "mesh_sha256": "bcc3aebb76cb5a5c802117554ba7231a4b2321554e814c74a0e4ff100e0295d4",
+        "navmesh_sha256": "2d431a3677fc7eeab945f6520489c063a20cfa67e55eff2f9e2c3bf5cb2cb9c7",
+        "texture_parameters_sha256": "7ba6d867f40840147b2c3c5ac5d1c1fe7407c0af334966b03b48ec69adece868",
+        "ptex_files": [
+          {
+            "file": "0-color-ptex.hdr",
+            "bytes": 339302400
+          },
+          {
+            "file": "1-color-ptex.hdr",
+            "bytes": 348020736
+          },
+          {
+            "file": "2-color-ptex.hdr",
+            "bytes": 282686976
+          },
+          {
+            "file": "3-color-ptex.hdr",
+            "bytes": 245760000
+          },
+          {
+            "file": "4-color-ptex.hdr",
+            "bytes": 91447296
+          },
+          {
+            "file": "5-color-ptex.hdr",
+            "bytes": 57808896
+          },
+          {
+            "file": "6-color-ptex.hdr",
+            "bytes": 58406400
+          },
+          {
+            "file": "7-color-ptex.hdr",
+            "bytes": 105437184
+          },
+          {
+            "file": "8-color-ptex.hdr",
+            "bytes": 75264
+          }
+        ]
+      },
+      "data_audit": {
+        "passed": true,
+        "split_frames": {
+          "train": 210,
+          "val": 45
+        },
+        "split_trajectories": {
+          "train": 14,
+          "val": 3
+        },
+        "coverage": {
+          "train": {
+            "adjacent_translation_m": {
+              "min": 0.05682930873642175,
+              "p10": 0.08269560836108049,
+              "median": 0.13095046389507264,
+              "p90": 0.19477714059035955,
+              "max": 0.1967815096232501
+            },
+            "adjacent_rotation_deg": {
+              "min": 0.851219488496078,
+              "p10": 1.4715633969681483,
+              "median": 2.583654920116563,
+              "p90": 3.5661707381141836,
+              "max": 4.007816432076994
+            },
+            "trajectory_translation_m": {
+              "min": 0.8401594150636686,
+              "p10": 1.224233184033146,
+              "median": 1.8295522630259797,
+              "p90": 2.69794775846961,
+              "max": 2.7423676051753216
+            },
+            "trajectory_rotation_deg": {
+              "min": 29.28810687385319,
+              "p10": 30.043888599846838,
+              "median": 34.051216557583004,
+              "p90": 40.585682030825275,
+              "max": 44.91400107577513
+            },
+            "adjacent_depth_overlap": {
+              "min": 0.7277777777777777,
+              "p10": 0.825925925925926,
+              "median": 0.9092592592592592,
+              "p90": 0.9935185185185185,
+              "max": 1.0
+            },
+            "capture_rpy_std_deg": [
+              9.675075687992877,
+              13.122807601085507,
+              94.50512127145032
+            ],
+            "position_std_m": [
+              1.421627754892665,
+              0.11304425426671258,
+              1.234207418406753
+            ]
+          },
+          "val": {
+            "adjacent_translation_m": {
+              "min": 0.09677341036403474,
+              "p10": 0.09747843306206891,
+              "median": 0.13445163902977708,
+              "p90": 0.19332496293387907,
+              "max": 0.1936722544790213
+            },
+            "adjacent_rotation_deg": {
+              "min": 0.7102653010141546,
+              "p10": 1.2236837709431636,
+              "median": 2.860393748594217,
+              "p90": 3.6259252930366532,
+              "max": 3.696762607060906
+            },
+            "trajectory_translation_m": {
+              "min": 1.3845690469763374,
+              "p10": 1.4844223157718264,
+              "median": 1.8838353909537826,
+              "p90": 2.5347259607088333,
+              "max": 2.697448603147596
+            },
+            "trajectory_rotation_deg": {
+              "min": 33.37789041293678,
+              "p10": 33.72767339738018,
+              "median": 35.1268053351538,
+              "p90": 39.45214258532042,
+              "max": 40.53347689786208
+            },
+            "adjacent_depth_overlap": {
+              "min": 0.8648148148148148,
+              "p10": 0.877962962962963,
+              "median": 0.8888888888888888,
+              "p90": 0.9811111111111112,
+              "max": 0.9981481481481481
+            },
+            "capture_rpy_std_deg": [
+              9.54091219507227,
+              12.512650548536191,
+              74.19738562687037
+            ],
+            "position_std_m": [
+              1.6110896882845374,
+              0.13602800408085097,
+              1.2642823337183682
+            ]
+          }
+        },
+        "near_duplicate_train_val": 0,
+        "scene": "office_4",
+        "train_edges": {
+          "accepted": 269,
+          "candidates": 546,
+          "by_offset": {
+            "1": {
+              "accepted": 131,
+              "candidates": 196
+            },
+            "2": {
+              "accepted": 87,
+              "candidates": 182
+            },
+            "3": {
+              "accepted": 51,
+              "candidates": 168
+            }
+          },
+          "quality": {
+            "inliers": {
+              "min": 15.0,
+              "p10": 16.8,
+              "median": 27.0,
+              "p90": 64.60000000000014,
+              "max": 244.0
+            },
+            "ratio": {
+              "min": 0.5769230769230769,
+              "p10": 0.7837837837837838,
+              "median": 0.8571428571428571,
+              "p90": 0.9416204217536072,
+              "max": 1.0
+            },
+            "rmse": {
+              "min": 0.6292173749931628,
+              "p10": 0.7814708644706183,
+              "median": 0.9249344046635222,
+              "p90": 1.1020007130886664,
+              "max": 1.2227176325236933
+            }
+          },
+          "connected_components_by_train_trajectory": {
+            "traj_000": [
+              15
+            ],
+            "traj_001": [
+              8,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_002": [
+              12,
+              1,
+              1,
+              1
+            ],
+            "traj_004": [
+              11,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_005": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_006": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_007": [
+              15
+            ],
+            "traj_008": [
+              11,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_009": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "traj_010": [
+              15
+            ],
+            "traj_011": [
+              15
+            ],
+            "traj_012": [
+              15
+            ],
+            "traj_015": [
+              15
+            ],
+            "traj_016": [
+              3,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "train_cameras_with_edges": 148,
+          "opencv_version": "4.9.0",
+          "GT_used": false,
+          "test_access": false,
+          "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds"
+        },
+        "input_transforms_sha256": "44f74c5e15357c13b1fd1ceb014d1d35fa9c71bad05b684790df5cac90fbdc4a",
+        "train_edges_sha256": "70502faa1d97a6bd1c9f0b3529f90fa00235904804a53b1c7b75c622b76b19b8",
+        "train_matching_sha256": "7ed47c6d86cb3e8c3bdb10d3b94ae51f845f0bb0b23461626d043aad211e96ce"
+      },
+      "step5a_protocol_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4"
+    }
+  ],
+  "test_created": false,
+  "test_access": false
+}

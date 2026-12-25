@@ -1,0 +1,17 @@
+scene,mesh,navmesh,stage_config,ptex_parameters,ptex_files,raw_rgb,raw_depth,raw_intrinsics,raw_6dof,raw_train_val,needs_mesh_render,selected,navmesh_load_passed,navigable_area_m2,validated_capture,train_frames,val_frames
+apartment_0,True,True,True,True,31,False,False,False,False,False,True,False,True,88.99565887451172,False,0,0
+apartment_1,True,True,True,True,12,False,False,False,False,False,True,False,True,52.880001068115234,False,0,0
+apartment_2,True,True,True,True,16,False,False,False,False,False,True,False,True,44.66961669921875,False,0,0
+frl_apartment_0,True,True,True,True,28,False,False,False,False,False,True,False,True,40.42732238769531,False,0,0
+frl_apartment_1,True,True,True,True,26,False,False,False,False,False,True,False,True,42.03260040283203,False,0,0
+frl_apartment_2,True,True,True,True,30,False,False,False,False,False,True,False,True,39.16686248779297,False,0,0
+frl_apartment_3,True,True,True,True,29,False,False,False,False,False,True,False,True,42.32855987548828,False,0,0
+frl_apartment_4,True,True,True,True,27,False,False,False,False,False,True,False,True,39.55199432373047,False,0,0
+frl_apartment_5,True,True,True,True,28,False,False,False,False,False,True,False,True,44.15202331542969,False,0,0
+hotel_0,True,True,True,True,6,False,False,False,False,False,True,False,True,15.951860427856445,False,0,0
+office_2,True,True,True,True,8,False,False,False,False,False,True,True,True,12.547796249389648,True,210,45
+office_3,True,True,True,True,13,False,False,False,False,False,True,True,True,20.34817123413086,True,210,45
+office_4,True,True,True,True,9,False,False,False,False,False,True,True,True,22.912677764892578,True,210,45
+room_0,True,True,True,True,6,False,False,False,False,False,True,False,True,17.117216110229492,False,0,0
+room_1,True,True,True,True,6,False,False,False,False,False,True,False,True,11.106249809265137,False,0,0
+room_2,True,True,True,True,10,False,False,False,False,False,True,False,True,13.178503036499023,False,0,0
