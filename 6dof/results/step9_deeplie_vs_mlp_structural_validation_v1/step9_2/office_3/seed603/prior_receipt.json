@@ -1,0 +1,12 @@
+{
+  "schedule_sha256": "c487a079ab122c446b2feea977a741192df94c739b175337f3359d2db7eab7cf",
+  "schedule_prefix_shared": true,
+  "normalization": {
+    "center": [
+      -1.4010300636291504,
+      0.3846890330314636,
+      1.6771975755691528
+    ],
+    "scale": 2.734642505645752
+  }
+}

@@ -139,6 +139,8 @@ def summarize(records, group=None):
         benefits = np.array([r["benefit"] for r in items])
         n = len(benefits)
         summaries.append(dict(zip(keys, index), n=n, mean_benefit=float(benefits.mean()),
+                              mean_method_value=float(np.mean([r["method_value"] for r in items])),
+                              mean_control_value=float(np.mean([r["control_value"] for r in items])),
                               median_benefit=float(np.median(benefits)),
                               sample_sd_benefit=float(benefits.std(ddof=1)) if n > 1 else None,
                               minimum=float(benefits.min()), maximum=float(benefits.max()),
@@ -167,7 +169,7 @@ def diagnosis(complete, tables, aggregate, scene, seed, criteria):
             "VAL 位姿由冻结高斯、独立 VAL RGB-D 观测和受控噪声初值估计 300 步。"
             "GT 相机渲染与估计相机渲染分别统计。每个单元的 GT 只用于允许的监督、受控初始化和评分。", "",
             "## 配对位姿差异", "",
-            "表中收益为对照误差减去方法误差，正值表示改善。每个场景和每个种子各包含三个配对单元。",
+            "表中收益为对照误差减去方法误差，正值表示改善。完整九组中，每个场景和每个种子各包含三个配对单元。",
             "主判断同时查看独立 VAL 的平移与旋转 RMSE、单元胜负及分场景和分种子的均值方向。结果是描述性的，"
             "每个场景的三个种子共享同一数据和运动图，九个单元不视为九个独立场景。", "",
             "| 对照 | 指标 | 平均收益 | 中位收益 | 胜/平/负 |", "| --- | --- | ---: | ---: | ---: |"]
@@ -227,6 +229,17 @@ def diagnosis(complete, tables, aggregate, scene, seed, criteria):
         else:
             text.append("这组结果尚不足以把额外的下游位姿收益归因于显式李群结构。"
                         "组合一致性可作为结构验证，论文中的端到端优越性仍需位姿对照支持。")
+        lookup = {(r["contrast"], r["scope"], r["metric"]): r for r in aggregate}
+        for control in ("G1", "MLP"):
+            contrast = f"C1_vs_{control}"
+            train_t = lookup[contrast, "train_ATE", PRIMARY[0]]["mean_benefit"] * 1000
+            val_t = lookup[contrast, "val_pose", PRIMARY[0]]["mean_benefit"] * 1000
+            val_r = lookup[contrast, "val_pose", PRIMARY[1]]["mean_benefit"]
+            oracle = lookup[contrast, "gt_camera", "PSNR"]["mean_benefit"]
+            end_to_end = lookup[contrast, "estimated_camera", "PSNR"]["mean_benefit"]
+            text.append(f"- C1 相对 {control} 的平均 TRAIN 平移 ATE 收益为 {train_t:+.3f} mm，"
+                        f"独立 VAL 平移与旋转 RMSE 收益为 {val_t:+.3f} mm 和 {val_r:+.4f}°。"
+                        f"GT 相机与估计相机的 PSNR 收益分别为 {oracle:+.4f} dB 和 {end_to_end:+.4f} dB。")
         text.append("所有九个单元均纳入统计。正式实验完成后停止。")
     text += ["", "原始 RGB-D 与模型 checkpoint 保留在 A100。TEST 未访问。", ""]
     return "\n".join(text)

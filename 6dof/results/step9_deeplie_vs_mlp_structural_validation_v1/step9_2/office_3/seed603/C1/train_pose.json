@@ -1,0 +1,78 @@
+{
+  "final": [
+    {
+      "metric_scope": "train_same_world_ATE",
+      "frames_or_pairs": 210,
+      "offset": 0,
+      "translation_rmse_m": 0.06961559504270554,
+      "translation_mae_m": 0.059841401875019073,
+      "rotation_geodesic_rmse_deg": 2.963804244995117,
+      "rotation_geodesic_mae_deg": 2.429701089859009
+    },
+    {
+      "metric_scope": "train_within_trajectory_RPE",
+      "frames_or_pairs": 196,
+      "offset": 1,
+      "translation_rmse_m": 0.07499592751264572,
+      "translation_mae_m": 0.062360189855098724,
+      "rotation_geodesic_rmse_deg": 3.6718199253082275,
+      "rotation_geodesic_mae_deg": 2.585448980331421
+    },
+    {
+      "metric_scope": "train_within_trajectory_RPE",
+      "frames_or_pairs": 182,
+      "offset": 2,
+      "translation_rmse_m": 0.08106077462434769,
+      "translation_mae_m": 0.06922931224107742,
+      "rotation_geodesic_rmse_deg": 3.921623945236206,
+      "rotation_geodesic_mae_deg": 2.982860803604126
+    },
+    {
+      "metric_scope": "train_within_trajectory_RPE",
+      "frames_or_pairs": 154,
+      "offset": 4,
+      "translation_rmse_m": 0.09776905179023743,
+      "translation_mae_m": 0.08422129601240158,
+      "rotation_geodesic_rmse_deg": 3.8681132793426514,
+      "rotation_geodesic_mae_deg": 3.0952327251434326
+    }
+  ],
+  "noisy": [
+    {
+      "metric_scope": "train_same_world_ATE",
+      "frames_or_pairs": 210,
+      "offset": 0,
+      "translation_rmse_m": 0.05000000447034836,
+      "translation_mae_m": 0.045889467000961304,
+      "rotation_geodesic_rmse_deg": 5.0,
+      "rotation_geodesic_mae_deg": 4.62494421005249
+    },
+    {
+      "metric_scope": "train_within_trajectory_RPE",
+      "frames_or_pairs": 196,
+      "offset": 1,
+      "translation_rmse_m": 0.07131655514240265,
+      "translation_mae_m": 0.06501799076795578,
+      "rotation_geodesic_rmse_deg": 6.964582443237305,
+      "rotation_geodesic_mae_deg": 6.407651424407959
+    },
+    {
+      "metric_scope": "train_within_trajectory_RPE",
+      "frames_or_pairs": 182,
+      "offset": 2,
+      "translation_rmse_m": 0.07285931706428528,
+      "translation_mae_m": 0.06738963723182678,
+      "rotation_geodesic_rmse_deg": 7.030735969543457,
+      "rotation_geodesic_mae_deg": 6.502315998077393
+    },
+    {
+      "metric_scope": "train_within_trajectory_RPE",
+      "frames_or_pairs": 154,
+      "offset": 4,
+      "translation_rmse_m": 0.08048786967992783,
+      "translation_mae_m": 0.07385670393705368,
+      "rotation_geodesic_rmse_deg": 7.163848400115967,
+      "rotation_geodesic_mae_deg": 6.625346660614014
+    }
+  ]
+}
