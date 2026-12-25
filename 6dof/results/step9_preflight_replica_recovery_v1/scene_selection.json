@@ -1,0 +1,14 @@
+{
+  "raw_scene_count": 16,
+  "raw_direct_use": 0,
+  "raw_requires_mesh_capture": 16,
+  "prepared_ready_scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
+  "pending_capture_count": 13,
+  "selection_basis": "Reuse the three remaining Replica office scenes selected before capture or model results by the existing data-preparation record; compare office category with Step7. Other building categories are available for a future planned expansion.",
+  "test_access": false,
+  "formal_training_ready": false
+}

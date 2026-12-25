@@ -1,0 +1,371 @@
+{
+  "apartment_0": {
+    "status": "mesh_capture_pending"
+  },
+  "apartment_1": {
+    "status": "mesh_capture_pending"
+  },
+  "apartment_2": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_0": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_1": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_2": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_3": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_4": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_5": {
+    "status": "mesh_capture_pending"
+  },
+  "hotel_0": {
+    "status": "mesh_capture_pending"
+  },
+  "office_2": {
+    "status": "prepared_verified",
+    "valid_se3": true,
+    "coordinate_convention": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)",
+    "split_frames": {
+      "train": 210,
+      "val": 45
+    },
+    "split_trajectories": {
+      "train": 14,
+      "val": 3
+    },
+    "near_duplicate_train_val": 0,
+    "coverage": {
+      "train": {
+        "adjacent_translation_m": {
+          "min": 0.0669882634255807,
+          "p10": 0.07275973552475686,
+          "median": 0.13590204582548032,
+          "p90": 0.1947154227021252,
+          "max": 0.19675831679471184
+        },
+        "adjacent_rotation_deg": {
+          "min": 0.5171513885297094,
+          "p10": 1.313157504028367,
+          "median": 2.5809742312855284,
+          "p90": 3.5910927872948535,
+          "max": 4.038484888298251
+        },
+        "trajectory_translation_m": {
+          "min": 0.9732052010147066,
+          "p10": 1.1623066445281747,
+          "median": 1.8977239835238426,
+          "p90": 2.7170873503636925,
+          "max": 2.741566103487692
+        },
+        "trajectory_rotation_deg": {
+          "min": 26.13802145431136,
+          "p10": 28.675473764151292,
+          "median": 34.38365490665696,
+          "p90": 43.59309668606311,
+          "max": 47.31967656155102
+        },
+        "adjacent_depth_overlap": {
+          "min": 0.5388888888888889,
+          "p10": 0.7407407407407407,
+          "median": 0.8870370370370371,
+          "p90": 0.9981481481481481,
+          "max": 1.0
+        },
+        "capture_rpy_std_deg": [
+          10.025461425495257,
+          14.110620250427408,
+          72.34972562222916
+        ],
+        "position_std_m": [
+          1.3498174820418274,
+          0.13305848045285018,
+          1.1356889885733927
+        ]
+      },
+      "val": {
+        "adjacent_translation_m": {
+          "min": 0.0755393455622463,
+          "p10": 0.07638010986153326,
+          "median": 0.1472378557354675,
+          "p90": 0.17947713925767797,
+          "max": 0.18032476058421906
+        },
+        "adjacent_rotation_deg": {
+          "min": 1.389527181546484,
+          "p10": 1.921027683447103,
+          "median": 2.829693086203732,
+          "p90": 3.3348815074106084,
+          "max": 3.5191220968364085
+        },
+        "trajectory_translation_m": {
+          "min": 1.087666347629153,
+          "p10": 1.2824895889822632,
+          "median": 2.061782554394704,
+          "p90": 2.4179935075468615,
+          "max": 2.5070462458349008
+        },
+        "trajectory_rotation_deg": {
+          "min": 35.54344441408679,
+          "p10": 36.06427862445075,
+          "median": 38.14761546590659,
+          "p90": 38.979143410694434,
+          "max": 39.18702539689139
+        },
+        "adjacent_depth_overlap": {
+          "min": 0.7555555555555555,
+          "p10": 0.9425925925925925,
+          "median": 0.9666666666666667,
+          "p90": 0.9998148148148148,
+          "max": 1.0
+        },
+        "capture_rpy_std_deg": [
+          10.234996912954701,
+          10.92141865781633,
+          29.16739311086318
+        ],
+        "position_std_m": [
+          0.9637932219312749,
+          0.079133734190525,
+          0.41602356399228363
+        ]
+      }
+    }
+  },
+  "office_3": {
+    "status": "prepared_verified",
+    "valid_se3": true,
+    "coordinate_convention": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)",
+    "split_frames": {
+      "train": 210,
+      "val": 45
+    },
+    "split_trajectories": {
+      "train": 14,
+      "val": 3
+    },
+    "near_duplicate_train_val": 0,
+    "coverage": {
+      "train": {
+        "adjacent_translation_m": {
+          "min": 0.05542180925622001,
+          "p10": 0.09078711856419117,
+          "median": 0.14192163707348693,
+          "p90": 0.17601412940598016,
+          "max": 0.1784101432087392
+        },
+        "adjacent_rotation_deg": {
+          "min": 0.5093239845838673,
+          "p10": 1.7519433617388511,
+          "median": 2.6630150445450984,
+          "p90": 3.4940361444114076,
+          "max": 4.154706609116672
+        },
+        "trajectory_translation_m": {
+          "min": 0.8221285841025596,
+          "p10": 1.2928421911398662,
+          "median": 1.9870610479332824,
+          "p90": 2.4367165077775743,
+          "max": 2.4843914414922237
+        },
+        "trajectory_rotation_deg": {
+          "min": 27.83804699897484,
+          "p10": 31.176041682278537,
+          "median": 37.478456707917566,
+          "p90": 42.88097721471846,
+          "max": 44.542904628479
+        },
+        "adjacent_depth_overlap": {
+          "min": 0.5370370370370371,
+          "p10": 0.8324074074074075,
+          "median": 0.937037037037037,
+          "p90": 0.999074074074074,
+          "max": 1.0
+        },
+        "capture_rpy_std_deg": [
+          9.756611912044589,
+          13.669645527709465,
+          65.01310076674388
+        ],
+        "position_std_m": [
+          1.8755188149967135,
+          0.11144742030952136,
+          1.9870275055891364
+        ]
+      },
+      "val": {
+        "adjacent_translation_m": {
+          "min": 0.0666187608700271,
+          "p10": 0.06749095156080599,
+          "median": 0.14300623090646047,
+          "p90": 0.16323665868749015,
+          "max": 0.1636468700446542
+        },
+        "adjacent_rotation_deg": {
+          "min": 1.9482571970887568,
+          "p10": 2.574529132023619,
+          "median": 2.9675984798883155,
+          "p90": 3.5776718384111144,
+          "max": 3.813532611399103
+        },
+        "trajectory_translation_m": {
+          "min": 0.9644827872376504,
+          "p10": 1.1724617134017588,
+          "median": 2.004377418058193,
+          "p90": 2.2191649941087164,
+          "max": 2.2728618881213474
+        },
+        "trajectory_rotation_deg": {
+          "min": 39.52619074140022,
+          "p10": 39.866639877731664,
+          "median": 41.22843642305745,
+          "p90": 43.81461898306194,
+          "max": 44.46116462306306
+        },
+        "adjacent_depth_overlap": {
+          "min": 0.7796296296296297,
+          "p10": 0.7894444444444444,
+          "median": 0.9333333333333333,
+          "p90": 0.9703703703703703,
+          "max": 0.9833333333333333
+        },
+        "capture_rpy_std_deg": [
+          10.141979028042162,
+          10.491637553011648,
+          65.32368472698012
+        ],
+        "position_std_m": [
+          1.6199196322163878,
+          0.15461276511336947,
+          2.0558056887564597
+        ]
+      }
+    }
+  },
+  "office_4": {
+    "status": "prepared_verified",
+    "valid_se3": true,
+    "coordinate_convention": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)",
+    "split_frames": {
+      "train": 210,
+      "val": 45
+    },
+    "split_trajectories": {
+      "train": 14,
+      "val": 3
+    },
+    "near_duplicate_train_val": 0,
+    "coverage": {
+      "train": {
+        "adjacent_translation_m": {
+          "min": 0.05682930873642175,
+          "p10": 0.08269560836108049,
+          "median": 0.13095046389507264,
+          "p90": 0.19477714059035955,
+          "max": 0.1967815096232501
+        },
+        "adjacent_rotation_deg": {
+          "min": 0.851219488496078,
+          "p10": 1.4715633969681483,
+          "median": 2.583654920116563,
+          "p90": 3.5661707381141836,
+          "max": 4.007816432076994
+        },
+        "trajectory_translation_m": {
+          "min": 0.8401594150636686,
+          "p10": 1.224233184033146,
+          "median": 1.8295522630259797,
+          "p90": 2.69794775846961,
+          "max": 2.7423676051753216
+        },
+        "trajectory_rotation_deg": {
+          "min": 29.28810687385319,
+          "p10": 30.043888599846838,
+          "median": 34.051216557583004,
+          "p90": 40.585682030825275,
+          "max": 44.91400107577513
+        },
+        "adjacent_depth_overlap": {
+          "min": 0.7277777777777777,
+          "p10": 0.825925925925926,
+          "median": 0.9092592592592592,
+          "p90": 0.9935185185185185,
+          "max": 1.0
+        },
+        "capture_rpy_std_deg": [
+          9.675075687992877,
+          13.122807601085507,
+          94.50512127145032
+        ],
+        "position_std_m": [
+          1.421627754892665,
+          0.11304425426671258,
+          1.234207418406753
+        ]
+      },
+      "val": {
+        "adjacent_translation_m": {
+          "min": 0.09677341036403474,
+          "p10": 0.09747843306206891,
+          "median": 0.13445163902977708,
+          "p90": 0.19332496293387907,
+          "max": 0.1936722544790213
+        },
+        "adjacent_rotation_deg": {
+          "min": 0.7102653010141546,
+          "p10": 1.2236837709431636,
+          "median": 2.860393748594217,
+          "p90": 3.6259252930366532,
+          "max": 3.696762607060906
+        },
+        "trajectory_translation_m": {
+          "min": 1.3845690469763374,
+          "p10": 1.4844223157718264,
+          "median": 1.8838353909537826,
+          "p90": 2.5347259607088333,
+          "max": 2.697448603147596
+        },
+        "trajectory_rotation_deg": {
+          "min": 33.37789041293678,
+          "p10": 33.72767339738018,
+          "median": 35.1268053351538,
+          "p90": 39.45214258532042,
+          "max": 40.53347689786208
+        },
+        "adjacent_depth_overlap": {
+          "min": 0.8648148148148148,
+          "p10": 0.877962962962963,
+          "median": 0.8888888888888888,
+          "p90": 0.9811111111111112,
+          "max": 0.9981481481481481
+        },
+        "capture_rpy_std_deg": [
+          9.54091219507227,
+          12.512650548536191,
+          74.19738562687037
+        ],
+        "position_std_m": [
+          1.6110896882845374,
+          0.13602800408085097,
+          1.2642823337183682
+        ]
+      }
+    }
+  },
+  "room_0": {
+    "status": "mesh_capture_pending"
+  },
+  "room_1": {
+    "status": "mesh_capture_pending"
+  },
+  "room_2": {
+    "status": "mesh_capture_pending"
+  }
+}

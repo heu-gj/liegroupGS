@@ -1,0 +1,17 @@
+scene,status,mesh_capture_required_from_raw,has_rgb,has_depth,has_intrinsics,has_6dof,has_train_val_split,frame_count,trajectory_count,width,height,depth_dtype,depth_unit,pose_convention
+apartment_0,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+apartment_1,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+apartment_2,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+frl_apartment_0,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+frl_apartment_1,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+frl_apartment_2,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+frl_apartment_3,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+frl_apartment_4,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+frl_apartment_5,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+hotel_0,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+office_2,prepared_verified,True,True,True,True,True,True,255,17,160,120,float32,m,"OpenCV T_c2w, canonical native navmesh Y-up"
+office_3,prepared_verified,True,True,True,True,True,True,255,17,160,120,float32,m,"OpenCV T_c2w, canonical native navmesh Y-up"
+office_4,prepared_verified,True,True,True,True,True,True,255,17,160,120,float32,m,"OpenCV T_c2w, canonical native navmesh Y-up"
+room_0,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+room_1,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,
+room_2,mesh_capture_pending,True,False,False,False,False,False,0,0,,,,,

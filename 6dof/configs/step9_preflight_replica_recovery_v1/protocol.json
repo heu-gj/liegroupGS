@@ -1,0 +1,10 @@
+{
+  "original_stop_commit": "9a9c50302a4aeed27f6e5fc77cf9f8c724a74e8c",
+  "capture_reference_commit": "722a2c8b75ee127250f0ef0a68e41f17d37dd590",
+  "excluded_scenes": ["office_0", "office_1"],
+  "prepared_candidates": ["office_2", "office_3", "office_4"],
+  "selection_basis": "Reuse the three remaining Replica office scenes selected before capture or model results by the existing data-preparation record; compare office category with Step7. Other building categories are available for a future planned expansion.",
+  "capture": {"width": 160, "height": 120, "hfov_deg": 80, "frames_per_trajectory": 15, "train_trajectories": 14, "val_trajectories": 3, "test_trajectories": 0},
+  "split": "Seeded allocation of entire independent trajectories, with no cross-split camera pair simultaneously closer than 0.05 m and 5 degrees.",
+  "execution": "Verify and adapt existing TRAIN and VAL data only; no optimization, no new full capture."
+}

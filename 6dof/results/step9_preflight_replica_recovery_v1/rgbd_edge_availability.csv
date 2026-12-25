@@ -1,0 +1,17 @@
+scene,status,accepted,candidates,adjacent_accepted,adjacent_candidates,cameras_with_edges,connected_train_trajectories,train_trajectories_without_edges,median_reprojection_rmse_px,median_pnp_inliers,gt_used,graph_sha256
+apartment_0,mesh_capture_pending,0,0,,,,,,,,,
+apartment_1,mesh_capture_pending,0,0,,,,,,,,,
+apartment_2,mesh_capture_pending,0,0,,,,,,,,,
+frl_apartment_0,mesh_capture_pending,0,0,,,,,,,,,
+frl_apartment_1,mesh_capture_pending,0,0,,,,,,,,,
+frl_apartment_2,mesh_capture_pending,0,0,,,,,,,,,
+frl_apartment_3,mesh_capture_pending,0,0,,,,,,,,,
+frl_apartment_4,mesh_capture_pending,0,0,,,,,,,,,
+frl_apartment_5,mesh_capture_pending,0,0,,,,,,,,,
+hotel_0,mesh_capture_pending,0,0,,,,,,,,,
+office_2,verified_TRAIN_only,295,546,145,196,161,6,0,0.9241859447746763,39.0,False,554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c
+office_3,verified_TRAIN_only,319,546,144,196,160,7,1,0.9328762112655985,44.0,False,38de624a04e1ff6b09c03c311d98267fc4bcc48705d3b58dd35d53594dedcb84
+office_4,verified_TRAIN_only,269,546,131,196,148,6,2,0.9249344046635222,27.0,False,70502faa1d97a6bd1c9f0b3529f90fa00235904804a53b1c7b75c622b76b19b8
+room_0,mesh_capture_pending,0,0,,,,,,,,,
+room_1,mesh_capture_pending,0,0,,,,,,,,,
+room_2,mesh_capture_pending,0,0,,,,,,,,,

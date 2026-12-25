@@ -1,0 +1,383 @@
+{
+  "Habitat-Sim": "0.3.3",
+  "capture_probes": {
+    "office_2": {
+      "frame_id": 0,
+      "split": "train",
+      "rgb_wh": [
+        160,
+        120
+      ],
+      "rgb_std": 32.127742941827655,
+      "valid_depth_fraction": 1.0,
+      "depth_dtype": "float32",
+      "max_abs_depth_difference_m": 0.0
+    },
+    "office_3": {
+      "frame_id": 0,
+      "split": "train",
+      "rgb_wh": [
+        160,
+        120
+      ],
+      "rgb_std": 26.298189092877987,
+      "valid_depth_fraction": 1.0,
+      "depth_dtype": "float32",
+      "max_abs_depth_difference_m": 0.0
+    },
+    "office_4": {
+      "frame_id": 0,
+      "split": "train",
+      "rgb_wh": [
+        160,
+        120
+      ],
+      "rgb_std": 29.931334820992618,
+      "valid_depth_fraction": 1.0,
+      "depth_dtype": "float32",
+      "max_abs_depth_difference_m": 0.0
+    }
+  },
+  "navmesh_probe": {
+    "apartment_0": {
+      "loaded": true,
+      "area_m2": 88.99565887451172,
+      "bounds_m": [
+        [
+          -3.292750597000122,
+          -1.5747652053833008,
+          -4.950381755828857
+        ],
+        [
+          6.073460102081299,
+          5.370980739593506,
+          9.816713333129883
+        ]
+      ]
+    },
+    "apartment_1": {
+      "loaded": true,
+      "area_m2": 52.880001068115234,
+      "bounds_m": [
+        [
+          -2.5994486808776855,
+          -1.8001365661621094,
+          -6.942721366882324
+        ],
+        [
+          8.14175796508789,
+          2.7437829971313477,
+          0.9603043794631958
+        ]
+      ]
+    },
+    "apartment_2": {
+      "loaded": true,
+      "area_m2": 44.66961669921875,
+      "bounds_m": [
+        [
+          -2.659834861755371,
+          -1.6610724925994873,
+          -8.483710289001465
+        ],
+        [
+          6.777131080627441,
+          2.7466979026794434,
+          1.7142574787139893
+        ]
+      ]
+    },
+    "frl_apartment_0": {
+      "loaded": true,
+      "area_m2": 40.42732238769531,
+      "bounds_m": [
+        [
+          -1.0419857501983643,
+          -1.6410627365112305,
+          -3.464556932449341
+        ],
+        [
+          6.204813003540039,
+          3.039714813232422,
+          9.1903076171875
+        ]
+      ]
+    },
+    "frl_apartment_1": {
+      "loaded": true,
+      "area_m2": 42.03260040283203,
+      "bounds_m": [
+        [
+          -3.6007566452026367,
+          -1.5150995254516602,
+          -6.295150279998779
+        ],
+        [
+          9.157113075256348,
+          3.2059755325317383,
+          1.0020129680633545
+        ]
+      ]
+    },
+    "frl_apartment_2": {
+      "loaded": true,
+      "area_m2": 39.16686248779297,
+      "bounds_m": [
+        [
+          -3.5717356204986572,
+          -1.4815583229064941,
+          -6.051211833953857
+        ],
+        [
+          9.355510711669922,
+          3.2686872482299805,
+          1.301871657371521
+        ]
+      ]
+    },
+    "frl_apartment_3": {
+      "loaded": true,
+      "area_m2": 42.32855987548828,
+      "bounds_m": [
+        [
+          -3.414775848388672,
+          -1.4977455139160156,
+          -6.136899948120117
+        ],
+        [
+          9.515002250671387,
+          3.1546554565429688,
+          1.1728394031524658
+        ]
+      ]
+    },
+    "frl_apartment_4": {
+      "loaded": true,
+      "area_m2": 39.55199432373047,
+      "bounds_m": [
+        [
+          -1.199357032775879,
+          -1.531857967376709,
+          -3.721954345703125
+        ],
+        [
+          6.6678571701049805,
+          3.188358783721924,
+          9.118942260742188
+        ]
+      ]
+    },
+    "frl_apartment_5": {
+      "loaded": true,
+      "area_m2": 44.15202331542969,
+      "bounds_m": [
+        [
+          -3.394496202468872,
+          -1.4733896255493164,
+          -6.0465216636657715
+        ],
+        [
+          9.587225914001465,
+          3.3072896003723145,
+          1.2499730587005615
+        ]
+      ]
+    },
+    "hotel_0": {
+      "loaded": true,
+      "area_m2": 15.951860427856445,
+      "bounds_m": [
+        [
+          -2.905801296234131,
+          -1.0352084636688232,
+          -2.515669822692871
+        ],
+        [
+          5.684931755065918,
+          3.3101344108581543,
+          1.6605881452560425
+        ]
+      ]
+    },
+    "office_2": {
+      "loaded": true,
+      "area_m2": 12.547796249389648,
+      "bounds_m": [
+        [
+          -3.4271740913391113,
+          -1.2265045642852783,
+          -5.297982692718506
+        ],
+        [
+          3.0453484058380127,
+          3.14138126373291,
+          2.8455357551574707
+        ]
+      ]
+    },
+    "office_3": {
+      "loaded": true,
+      "area_m2": 20.34817123413086,
+      "bounds_m": [
+        [
+          -5.11159086227417,
+          -1.2206900119781494,
+          -3.2651798725128174
+        ],
+        [
+          3.5329151153564453,
+          3.4816293716430664,
+          5.939456462860107
+        ]
+      ]
+    },
+    "office_4": {
+      "loaded": true,
+      "area_m2": 22.912677764892578,
+      "bounds_m": [
+        [
+          -1.2046505212783813,
+          -1.209289312362671,
+          -4.179439544677734
+        ],
+        [
+          5.341502666473389,
+          3.20782470703125,
+          2.325756549835205
+        ]
+      ]
+    },
+    "room_0": {
+      "loaded": true,
+      "area_m2": 17.117216110229492,
+      "bounds_m": [
+        [
+          -0.8793944120407104,
+          -1.5273629426956177,
+          -3.512251377105713
+        ],
+        [
+          6.8852057456970215,
+          2.8804068565368652,
+          1.1859793663024902
+        ]
+      ]
+    },
+    "room_1": {
+      "loaded": true,
+      "area_m2": 11.106249809265137,
+      "bounds_m": [
+        [
+          -5.402721881866455,
+          -1.4079537391662598,
+          -2.689094066619873
+        ],
+        [
+          1.2436305284500122,
+          2.945195436477661,
+          3.038546085357666
+        ]
+      ]
+    },
+    "room_2": {
+      "loaded": true,
+      "area_m2": 13.178503036499023,
+      "bounds_m": [
+        [
+          -0.817062258720398,
+          -2.9081308841705322,
+          -1.6999526023864746
+        ],
+        [
+          5.953264236450195,
+          2.286128282546997,
+          3.245447874069214
+        ]
+      ]
+    }
+  },
+  "gsplat": "1.4.0",
+  "GPU": "NVIDIA A100 80GB PCIe",
+  "torch": "2.2.2+cu121",
+  "checks": {
+    "office_2": {
+      "passed": true,
+      "camera_frame_id": 0,
+      "gaussians": 24000,
+      "model_parameters_frozen": true,
+      "left_action_convention_max_abs": 4.76837158203125e-07,
+      "terms": {
+        "photo": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.07780160009860992
+        },
+        "geo_loss": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.5463231205940247
+        },
+        "latent_loss": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.05746191740036011
+        }
+      }
+    },
+    "office_3": {
+      "passed": true,
+      "camera_frame_id": 0,
+      "gaussians": 24000,
+      "model_parameters_frozen": true,
+      "left_action_convention_max_abs": 9.5367431640625e-07,
+      "terms": {
+        "photo": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.04569872468709946
+        },
+        "geo_loss": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.5449009537696838
+        },
+        "latent_loss": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.031027087941765785
+        }
+      }
+    },
+    "office_4": {
+      "passed": true,
+      "camera_frame_id": 0,
+      "gaussians": 24000,
+      "model_parameters_frozen": true,
+      "left_action_convention_max_abs": 7.152557373046875e-07,
+      "terms": {
+        "photo": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.059926435351371765
+        },
+        "geo_loss": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.5522516965866089
+        },
+        "latent_loss": {
+          "loss_finite": true,
+          "pose_gradient_finite": true,
+          "pose_gradient_norm": 0.07495744526386261
+        }
+      }
+    }
+  },
+  "ReplicaDataset": "Read-only TRAIN/VAL adapter reuses RGB/NPY/camera methods.",
+  "observations": "Load verified TRAIN RGB-D archive via Step7 Observations.set_edges, using measured Z.",
+  "C1": "Existing untrained architecture used only to verify frozen differentiability and action convention.",
+  "G1": "Existing photo and SE(3) geometry losses tested.",
+  "MLP": "Separate differentiable prior interface and equal-supervision/parameter parity checks pending.",
+  "optimizer_steps": 0,
+  "test_access": false
+}

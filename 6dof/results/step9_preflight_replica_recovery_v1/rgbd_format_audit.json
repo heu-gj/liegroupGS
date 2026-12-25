@@ -1,0 +1,161 @@
+{
+  "apartment_0": {
+    "status": "mesh_capture_pending"
+  },
+  "apartment_1": {
+    "status": "mesh_capture_pending"
+  },
+  "apartment_2": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_0": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_1": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_2": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_3": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_4": {
+    "status": "mesh_capture_pending"
+  },
+  "frl_apartment_5": {
+    "status": "mesh_capture_pending"
+  },
+  "hotel_0": {
+    "status": "mesh_capture_pending"
+  },
+  "office_2": {
+    "status": "prepared_verified",
+    "resolution_wh": [
+      160,
+      120
+    ],
+    "intrinsics": [
+      [
+        95.3402874075368,
+        0,
+        80.0
+      ],
+      [
+        0,
+        95.3402874075368,
+        60.0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "rgb_format": "8-bit RGB PNG",
+    "depth_format": "float32 NumPy NPY",
+    "depth_unit": "meter, camera optical-axis depth",
+    "rgb_depth_sha256_checked": true,
+    "rerender_probe": {
+      "frame_id": 0,
+      "split": "train",
+      "rgb_wh": [
+        160,
+        120
+      ],
+      "rgb_std": 32.127742941827655,
+      "valid_depth_fraction": 1.0,
+      "depth_dtype": "float32",
+      "max_abs_depth_difference_m": 0.0
+    }
+  },
+  "office_3": {
+    "status": "prepared_verified",
+    "resolution_wh": [
+      160,
+      120
+    ],
+    "intrinsics": [
+      [
+        95.3402874075368,
+        0,
+        80.0
+      ],
+      [
+        0,
+        95.3402874075368,
+        60.0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "rgb_format": "8-bit RGB PNG",
+    "depth_format": "float32 NumPy NPY",
+    "depth_unit": "meter, camera optical-axis depth",
+    "rgb_depth_sha256_checked": true,
+    "rerender_probe": {
+      "frame_id": 0,
+      "split": "train",
+      "rgb_wh": [
+        160,
+        120
+      ],
+      "rgb_std": 26.298189092877987,
+      "valid_depth_fraction": 1.0,
+      "depth_dtype": "float32",
+      "max_abs_depth_difference_m": 0.0
+    }
+  },
+  "office_4": {
+    "status": "prepared_verified",
+    "resolution_wh": [
+      160,
+      120
+    ],
+    "intrinsics": [
+      [
+        95.3402874075368,
+        0,
+        80.0
+      ],
+      [
+        0,
+        95.3402874075368,
+        60.0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "rgb_format": "8-bit RGB PNG",
+    "depth_format": "float32 NumPy NPY",
+    "depth_unit": "meter, camera optical-axis depth",
+    "rgb_depth_sha256_checked": true,
+    "rerender_probe": {
+      "frame_id": 0,
+      "split": "train",
+      "rgb_wh": [
+        160,
+        120
+      ],
+      "rgb_std": 29.931334820992618,
+      "valid_depth_fraction": 1.0,
+      "depth_dtype": "float32",
+      "max_abs_depth_difference_m": 0.0
+    }
+  },
+  "room_0": {
+    "status": "mesh_capture_pending"
+  },
+  "room_1": {
+    "status": "mesh_capture_pending"
+  },
+  "room_2": {
+    "status": "mesh_capture_pending"
+  }
+}
