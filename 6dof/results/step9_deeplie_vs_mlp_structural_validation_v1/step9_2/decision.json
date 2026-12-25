@@ -1,7 +1,7 @@
 {
-  "status": "IN_PROGRESS",
-  "cells_completed": 6,
-  "supports_additional_downstream_group_structure_benefit": null,
+  "status": "COMPLETE",
+  "cells_completed": 9,
+  "supports_additional_downstream_group_structure_benefit": false,
   "tests_accessed": false,
   "automatic_followup": false
 }

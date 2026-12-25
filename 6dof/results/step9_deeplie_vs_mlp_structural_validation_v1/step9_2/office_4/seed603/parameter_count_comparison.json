@@ -1,0 +1,18 @@
+{
+  "C1": {
+    "total": 11985,
+    "encoder": 6032,
+    "decoder": 5833,
+    "motion": 120,
+    "downstream_active": 6152
+  },
+  "MLP": {
+    "total": 12505,
+    "encoder": 6032,
+    "decoder": 5833,
+    "motion": 640,
+    "downstream_active": 6672
+  },
+  "total_relative_gap": 0.04338756779307462,
+  "downstream_active_relative_gap": 0.08452535760728219
+}
