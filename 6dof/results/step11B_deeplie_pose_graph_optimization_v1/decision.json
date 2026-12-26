@@ -1,19 +1,7 @@
 {
   "status": "PARTIAL",
-  "cells_completed": 3,
+  "cells_completed": 6,
   "missing_cells": [
-    {
-      "scene": "office_3",
-      "seed": 401
-    },
-    {
-      "scene": "office_3",
-      "seed": 502
-    },
-    {
-      "scene": "office_3",
-      "seed": 603
-    },
     {
       "scene": "office_4",
       "seed": 401
@@ -27,12 +15,12 @@
       "seed": 603
     }
   ],
-  "configurations": 24,
-  "trajectory_solves": 72,
-  "converged": 72,
+  "configurations": 48,
+  "trajectory_solves": 144,
+  "converged": 144,
   "capped": 0,
   "no_edges": 0,
-  "rendering_cells": 3,
+  "rendering_cells": 6,
   "test_access": false,
   "authorized_replay_cells": [
     {
@@ -41,6 +29,18 @@
     },
     {
       "scene": "office_2",
+      "seed": 603
+    },
+    {
+      "scene": "office_3",
+      "seed": 401
+    },
+    {
+      "scene": "office_3",
+      "seed": 502
+    },
+    {
+      "scene": "office_3",
       "seed": 603
     }
   ],
