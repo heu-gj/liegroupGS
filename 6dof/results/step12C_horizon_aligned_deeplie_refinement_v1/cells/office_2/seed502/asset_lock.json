@@ -1,0 +1,71 @@
+{
+  "scene": "office_2",
+  "seed": 502,
+  "G1_file_sha256": "f4f5f0d865a8b45ea578925ae613fe35a5781cfcfc27abbad8cfb75c9fe7d141",
+  "G1_gaussian_sha256": "80faddba41c3d83179d733d22b12742a56b4e1e3f59e46fbc38bbb1fee25e8fd",
+  "priors": {
+    "D0": {
+      "checkpoint_sha256": "234d755bada40cc38f1357c979713216c56087f56538df7c6db43e6ebd962580",
+      "scene": "office_2",
+      "seed": 502,
+      "step": 8000,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "sigma": 1.769039511680603,
+      "center": [
+        -0.06351642310619354,
+        0.3946491479873657,
+        -1.786770224571228
+      ],
+      "train_latent_rms": 0.9739949954667022,
+      "replayed_train_latent_rms": 0.9739949954667022,
+      "model_sha256": "4fb9e6f61357b6dd8f43dbad924eddc8ea29a08afd511f5fb43a2e2cc5e3f285"
+    },
+    "D1": {
+      "checkpoint_sha256": "758fae76ba5f0c74489ec6931dbacf20cb79bda70ec9bf7a1c58d3a7805e6344",
+      "scene": "office_2",
+      "seed": 502,
+      "step": 8000,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "sigma": 1.769039511680603,
+      "center": [
+        -0.06351642310619354,
+        0.3946491479873657,
+        -1.786770224571228
+      ],
+      "train_latent_rms": 0.9511064854781418,
+      "replayed_train_latent_rms": 0.9511064854781418,
+      "model_sha256": "7e31b7754fbd58196c91288d3e9b044bcf966b6be3012566d1d2b226f886fc5b"
+    }
+  },
+  "frozen_initialization": {
+    "scene": "office_2",
+    "seed": 502,
+    "rng_streams": {
+      "train_noise": 2866360172,
+      "val_noise": 1052514268,
+      "gaussian_init": 797153834,
+      "train_images": 1458724754,
+      "val_images": 2320713030
+    },
+    "train_noisy_cameras": "c7da4d6d0a93b3aaab19f17358b1cf5294320146a412d7e27db7180f087f8846",
+    "val_noisy_cameras": "4c49065eb6062f328033a7209ca4a20fa019762061ef513741339159f2c67d87",
+    "initial_gaussians": "8b27162c4fdcef43a24bb66baa30c76e3cb237d956aba5d84c96ad12bb0a76fc",
+    "train_schedule": "c7c576ee9c635b0581af366d35493454aa4928e4fb88780dc81e1097852249e0",
+    "val_schedule": "6efc41b7d25b62d7003f6a5b95a8b4212fb50579defb8574a2bb4653439858b9",
+    "train_edge_sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c",
+    "val_edge_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24"
+  },
+  "phase": "formal"
+}

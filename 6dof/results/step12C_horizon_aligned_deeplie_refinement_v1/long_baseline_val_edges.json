@@ -1,0 +1,5223 @@
+{
+  "office_2": {
+    "accepted": 15,
+    "candidates": 66,
+    "by_offset": {
+      "5": {
+        "accepted": 15,
+        "candidates": 30
+      },
+      "8": {
+        "accepted": 0,
+        "candidates": 21
+      },
+      "10": {
+        "accepted": 0,
+        "candidates": 15
+      }
+    },
+    "quality": {
+      "inliers": {
+        "min": 15.0,
+        "p10": 15.4,
+        "median": 19.0,
+        "p90": 24.6,
+        "max": 26.0
+      },
+      "ratio": {
+        "min": 0.5882352941176471,
+        "p10": 0.693103448275862,
+        "median": 0.8333333333333334,
+        "p90": 0.88,
+        "max": 0.9166666666666666
+      },
+      "rmse": {
+        "min": 0.6333797418032276,
+        "p10": 0.665959434605259,
+        "median": 0.9050115328016317,
+        "p90": 1.0758088624899433,
+        "max": 1.3433005005753624
+      }
+    },
+    "connected_components_by_val_trajectory": {
+      "traj_006": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "traj_008": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "traj_013": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    "val_cameras_with_edges": 25,
+    "opencv_version": "4.9.0",
+    "GT_used": false,
+    "test_access": false,
+    "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds",
+    "edges": [
+      {
+        "edge_id": "000120_000125",
+        "trajectory_id": "traj_008",
+        "frame_i": 120,
+        "frame_j": 125,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 34,
+        "accepted": true,
+        "inliers": 20,
+        "ratio": 0.5882352941176471,
+        "rmse": 1.3433005005753624,
+        "valid_source": 34,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9992049089400421,
+            0.030768443130369142,
+            0.02535454313245308,
+            -0.0789016180526543
+          ],
+          [
+            -0.029679468710272005,
+            0.9986656640899259,
+            -0.04226133581541633,
+            -0.1578149010405384
+          ],
+          [
+            -0.02662102716271798,
+            0.041475224835564733,
+            0.9987848249936726,
+            -0.4745778864932493
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000121_000126",
+        "trajectory_id": "traj_008",
+        "frame_i": 121,
+        "frame_j": 126,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 31,
+        "accepted": true,
+        "inliers": 24,
+        "ratio": 0.7741935483870968,
+        "rmse": 0.9186410333979188,
+        "valid_source": 31,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9991856077012518,
+            -0.02342608314229185,
+            0.03285331020293903,
+            -0.08593206837219759
+          ],
+          [
+            0.02809196206878924,
+            0.9883416674136076,
+            -0.1496381974003142,
+            0.08087342511277092
+          ],
+          [
+            -0.028964858532466803,
+            0.15043924714880796,
+            0.9881948542101876,
+            -0.3425389210192899
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000122_000127",
+        "trajectory_id": "traj_008",
+        "frame_i": 122,
+        "frame_j": 127,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 29,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.6551724137931034,
+        "rmse": 1.026441533970918,
+        "valid_source": 29,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9979824881826612,
+            -0.055166780451527994,
+            0.03142577947095933,
+            -0.0699703264801105
+          ],
+          [
+            0.060237515148814244,
+            0.9791231809411252,
+            -0.19413716365608374,
+            0.09697602907360905
+          ],
+          [
+            -0.0200597868742625,
+            0.19563850050116816,
+            0.9804708981261063,
+            -0.3516368812233391
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000123_000128",
+        "trajectory_id": "traj_008",
+        "frame_i": 123,
+        "frame_j": 128,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 29,
+        "accepted": true,
+        "inliers": 25,
+        "ratio": 0.8620689655172413,
+        "rmse": 1.1087204148359602,
+        "valid_source": 29,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9964320264627528,
+            -0.07969622256502419,
+            0.027780006267065005,
+            -0.03821094769811124
+          ],
+          [
+            0.08317403549008155,
+            0.9831291934810854,
+            -0.16290816046326553,
+            -0.05714618755595371
+          ],
+          [
+            -0.014328170142300008,
+            0.16463748368490252,
+            0.9862500709790984,
+            -0.3533672289108828
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000124_000129",
+        "trajectory_id": "traj_008",
+        "frame_i": 124,
+        "frame_j": 129,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 25,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.76,
+        "rmse": 0.9805415597489602,
+        "valid_source": 25,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9911153042800108,
+            -0.1329946155174835,
+            -0.0016987834760104834,
+            0.07813451499018229
+          ],
+          [
+            0.13068542483579362,
+            0.9761228241709629,
+            -0.17350951520879657,
+            -0.09665864678576255
+          ],
+          [
+            0.024734052588077187,
+            0.17174592972137712,
+            0.9848307277226427,
+            -0.2759607860714057
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000125_000130",
+        "trajectory_id": "traj_008",
+        "frame_i": 125,
+        "frame_j": 130,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.7916666666666666,
+        "rmse": 0.9050115328016317,
+        "valid_source": 24,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9797534891286233,
+            -0.1961572488925914,
+            -0.040067870509655004,
+            0.21402246051506887
+          ],
+          [
+            0.18773817862293785,
+            0.9696705436355672,
+            -0.15650371590746784,
+            -0.20152460076661186
+          ],
+          [
+            0.06955197213329331,
+            0.14581279269115408,
+            0.9868643030629773,
+            -0.1503951296619118
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000195_000200",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 200,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.8464983518385505,
+        "valid_source": 18,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.983273187769796,
+            -0.17283009912501746,
+            -0.05747690883702819,
+            -0.1990271072678303
+          ],
+          [
+            0.15451816028548104,
+            0.958615701851254,
+            -0.23912355447805225,
+            0.29746061520202344
+          ],
+          [
+            0.09642601492861663,
+            0.226242553470085,
+            0.969286505964218,
+            -0.590666759596301
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000197_000202",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 202,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 22,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.8636363636363636,
+        "rmse": 0.6441097860548112,
+        "valid_source": 22,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9936231762773934,
+            -0.08997611092947996,
+            -0.06795059253921172,
+            -0.27665089936946397
+          ],
+          [
+            0.07361135939192096,
+            0.9741602299431533,
+            -0.21352567565886807,
+            0.15781295949542895
+          ],
+          [
+            0.08540697473214652,
+            0.2071621245766431,
+            0.9745714457175492,
+            -0.6088363589185007
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000198_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 30,
+        "accepted": true,
+        "inliers": 26,
+        "ratio": 0.8666666666666667,
+        "rmse": 0.894828847750129,
+        "valid_source": 30,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9928668119377982,
+            -0.06986982574283797,
+            -0.09661108219628949,
+            -0.2043318337321563
+          ],
+          [
+            0.04849133870574887,
+            0.9768934059319488,
+            -0.20815346145860972,
+            0.1262268120853389
+          ],
+          [
+            0.1089223752173863,
+            0.201983862962718,
+            0.9733131229361192,
+            -0.5766284610538324
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000199_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 28,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.75,
+        "rmse": 0.8711695423272432,
+        "valid_source": 28,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9974501677834093,
+            -0.04510312687333452,
+            -0.0553070586371803,
+            -0.32351450531836556
+          ],
+          [
+            0.033887079159127656,
+            0.981361649495797,
+            -0.18915860743024993,
+            0.04118065518552086
+          ],
+          [
+            0.06280787096305389,
+            0.18680209004488219,
+            0.9803877551764669,
+            -0.7410517168290338
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000200_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.6987339074309307,
+        "valid_source": 18,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9871096877322442,
+            -0.07095118769769197,
+            -0.1434586816802605,
+            -0.010513066268617635
+          ],
+          [
+            0.05033598318521016,
+            0.9885081950482707,
+            -0.1425406507603646,
+            -0.06262119244228609
+          ],
+          [
+            0.1519235109584085,
+            0.13348212347238436,
+            0.9793374135257845,
+            -0.40532824411057466
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000201_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 25,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.84,
+        "rmse": 0.9391742321966365,
+        "valid_source": 25,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.998605768774889,
+            0.01504056295063793,
+            -0.05059940746333614,
+            -0.3741417501948513
+          ],
+          [
+            -0.022107990941499067,
+            0.9895971783456597,
+            -0.14215717128178618,
+            -0.09864307402630838
+          ],
+          [
+            0.04793490696813143,
+            0.14307762255655632,
+            0.9885499676887962,
+            -0.6659669764132771
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000202_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 202,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 22,
+        "ratio": 0.9166666666666666,
+        "rmse": 0.8350824235811047,
+        "valid_source": 24,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.99974912966741,
+            0.014928493388072945,
+            -0.01669783861517583,
+            -0.45344471834236094
+          ],
+          [
+            -0.0163567390982167,
+            0.9959014900809336,
+            -0.08895324131614903,
+            -0.28307740504150786
+          ],
+          [
+            0.015301464483148789,
+            0.08920404777664763,
+            0.9958958294143683,
+            -0.6292662481924137
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000203_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 203,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.7916666666666666,
+        "rmse": 0.6333797418032276,
+        "valid_source": 24,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9969867289289539,
+            0.06426164586802263,
+            -0.04345000816889822,
+            -0.3700424019130475
+          ],
+          [
+            -0.0685438322588166,
+            0.9920475515261881,
+            -0.10556229710540804,
+            -0.16052826769253864
+          ],
+          [
+            0.03632086726414561,
+            0.10822243936092033,
+            0.9934629828131254,
+            -0.6010338397904038
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000204_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 204,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.8888888888888888,
+        "rmse": 0.91291727764295,
+        "valid_source": 18,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9932648104107179,
+            0.10967145633450463,
+            -0.03737897892170722,
+            -0.39595972394985496
+          ],
+          [
+            -0.11234976864076872,
+            0.9905010455495367,
+            -0.07927930531759546,
+            -0.18621946466856656
+          ],
+          [
+            0.0283292408321566,
+            0.08294486379965683,
+            0.9961513959650562,
+            -0.5751654387927811
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "attempts": [
+      {
+        "edge_id": "000090_000095",
+        "trajectory_id": "traj_006",
+        "frame_i": 90,
+        "frame_j": 95,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000091_000096",
+        "trajectory_id": "traj_006",
+        "frame_i": 91,
+        "frame_j": 96,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000092_000097",
+        "trajectory_id": "traj_006",
+        "frame_i": 92,
+        "frame_j": 97,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000093_000098",
+        "trajectory_id": "traj_006",
+        "frame_i": 93,
+        "frame_j": 98,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000094_000099",
+        "trajectory_id": "traj_006",
+        "frame_i": 94,
+        "frame_j": 99,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000095_000100",
+        "trajectory_id": "traj_006",
+        "frame_i": 95,
+        "frame_j": 100,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000096_000101",
+        "trajectory_id": "traj_006",
+        "frame_i": 96,
+        "frame_j": 101,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000097_000102",
+        "trajectory_id": "traj_006",
+        "frame_i": 97,
+        "frame_j": 102,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000098_000103",
+        "trajectory_id": "traj_006",
+        "frame_i": 98,
+        "frame_j": 103,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 4,
+        "accepted": false,
+        "inliers": 4,
+        "ratio": 1.0,
+        "rmse": 0.34258584287355986,
+        "valid_source": 4
+      },
+      {
+        "edge_id": "000099_000104",
+        "trajectory_id": "traj_006",
+        "frame_i": 99,
+        "frame_j": 104,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000090_000098",
+        "trajectory_id": "traj_006",
+        "frame_i": 90,
+        "frame_j": 98,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000091_000099",
+        "trajectory_id": "traj_006",
+        "frame_i": 91,
+        "frame_j": 99,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000092_000100",
+        "trajectory_id": "traj_006",
+        "frame_i": 92,
+        "frame_j": 100,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000093_000101",
+        "trajectory_id": "traj_006",
+        "frame_i": 93,
+        "frame_j": 101,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000094_000102",
+        "trajectory_id": "traj_006",
+        "frame_i": 94,
+        "frame_j": 102,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000095_000103",
+        "trajectory_id": "traj_006",
+        "frame_i": 95,
+        "frame_j": 103,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000096_000104",
+        "trajectory_id": "traj_006",
+        "frame_i": 96,
+        "frame_j": 104,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000090_000100",
+        "trajectory_id": "traj_006",
+        "frame_i": 90,
+        "frame_j": 100,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000091_000101",
+        "trajectory_id": "traj_006",
+        "frame_i": 91,
+        "frame_j": 101,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000092_000102",
+        "trajectory_id": "traj_006",
+        "frame_i": 92,
+        "frame_j": 102,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000093_000103",
+        "trajectory_id": "traj_006",
+        "frame_i": 93,
+        "frame_j": 103,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000094_000104",
+        "trajectory_id": "traj_006",
+        "frame_i": 94,
+        "frame_j": 104,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000120_000125",
+        "trajectory_id": "traj_008",
+        "frame_i": 120,
+        "frame_j": 125,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 34,
+        "accepted": true,
+        "inliers": 20,
+        "ratio": 0.5882352941176471,
+        "rmse": 1.3433005005753624,
+        "valid_source": 34
+      },
+      {
+        "edge_id": "000121_000126",
+        "trajectory_id": "traj_008",
+        "frame_i": 121,
+        "frame_j": 126,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 31,
+        "accepted": true,
+        "inliers": 24,
+        "ratio": 0.7741935483870968,
+        "rmse": 0.9186410333979188,
+        "valid_source": 31
+      },
+      {
+        "edge_id": "000122_000127",
+        "trajectory_id": "traj_008",
+        "frame_i": 122,
+        "frame_j": 127,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 29,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.6551724137931034,
+        "rmse": 1.026441533970918,
+        "valid_source": 29
+      },
+      {
+        "edge_id": "000123_000128",
+        "trajectory_id": "traj_008",
+        "frame_i": 123,
+        "frame_j": 128,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 29,
+        "accepted": true,
+        "inliers": 25,
+        "ratio": 0.8620689655172413,
+        "rmse": 1.1087204148359602,
+        "valid_source": 29
+      },
+      {
+        "edge_id": "000124_000129",
+        "trajectory_id": "traj_008",
+        "frame_i": 124,
+        "frame_j": 129,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 25,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.76,
+        "rmse": 0.9805415597489602,
+        "valid_source": 25
+      },
+      {
+        "edge_id": "000125_000130",
+        "trajectory_id": "traj_008",
+        "frame_i": 125,
+        "frame_j": 130,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.7916666666666666,
+        "rmse": 0.9050115328016317,
+        "valid_source": 24
+      },
+      {
+        "edge_id": "000126_000131",
+        "trajectory_id": "traj_008",
+        "frame_i": 126,
+        "frame_j": 131,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 17,
+        "accepted": false,
+        "inliers": 14,
+        "ratio": 0.8235294117647058,
+        "rmse": 0.8634943359577236,
+        "valid_source": 17
+      },
+      {
+        "edge_id": "000127_000132",
+        "trajectory_id": "traj_008",
+        "frame_i": 127,
+        "frame_j": 132,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 15,
+        "accepted": false,
+        "inliers": 13,
+        "ratio": 0.8666666666666667,
+        "rmse": 0.9355618192170809,
+        "valid_source": 15
+      },
+      {
+        "edge_id": "000128_000133",
+        "trajectory_id": "traj_008",
+        "frame_i": 128,
+        "frame_j": 133,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 21,
+        "accepted": false,
+        "inliers": 14,
+        "ratio": 0.6666666666666666,
+        "rmse": 0.8944819278741697,
+        "valid_source": 21
+      },
+      {
+        "edge_id": "000129_000134",
+        "trajectory_id": "traj_008",
+        "frame_i": 129,
+        "frame_j": 134,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 12,
+        "accepted": false,
+        "inliers": 10,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.6889401745392881,
+        "valid_source": 12
+      },
+      {
+        "edge_id": "000120_000128",
+        "trajectory_id": "traj_008",
+        "frame_i": 120,
+        "frame_j": 128,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 12,
+        "accepted": false,
+        "inliers": 9,
+        "ratio": 0.75,
+        "rmse": 1.2758110939939764,
+        "valid_source": 12
+      },
+      {
+        "edge_id": "000121_000129",
+        "trajectory_id": "traj_008",
+        "frame_i": 121,
+        "frame_j": 129,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 12,
+        "accepted": false,
+        "inliers": 10,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.9431973409425498,
+        "valid_source": 12
+      },
+      {
+        "edge_id": "000122_000130",
+        "trajectory_id": "traj_008",
+        "frame_i": 122,
+        "frame_j": 130,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 12,
+        "accepted": false,
+        "inliers": 9,
+        "ratio": 0.75,
+        "rmse": 1.116612593225856,
+        "valid_source": 12
+      },
+      {
+        "edge_id": "000123_000131",
+        "trajectory_id": "traj_008",
+        "frame_i": 123,
+        "frame_j": 131,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 9,
+        "accepted": false,
+        "inliers": 8,
+        "ratio": 0.8888888888888888,
+        "rmse": 1.189275708340413,
+        "valid_source": 9
+      },
+      {
+        "edge_id": "000124_000132",
+        "trajectory_id": "traj_008",
+        "frame_i": 124,
+        "frame_j": 132,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 13.031777844707184,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000125_000133",
+        "trajectory_id": "traj_008",
+        "frame_i": 125,
+        "frame_j": 133,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 6,
+        "accepted": false,
+        "inliers": 6,
+        "ratio": 1.0,
+        "rmse": 0.6852056192996123,
+        "valid_source": 6
+      },
+      {
+        "edge_id": "000126_000134",
+        "trajectory_id": "traj_008",
+        "frame_i": 126,
+        "frame_j": 134,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 1.402896617498605,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000120_000130",
+        "trajectory_id": "traj_008",
+        "frame_i": 120,
+        "frame_j": 130,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000121_000131",
+        "trajectory_id": "traj_008",
+        "frame_i": 121,
+        "frame_j": 131,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 9,
+        "accepted": false,
+        "inliers": 8,
+        "ratio": 0.8888888888888888,
+        "rmse": 0.907379002325601,
+        "valid_source": 9
+      },
+      {
+        "edge_id": "000122_000132",
+        "trajectory_id": "traj_008",
+        "frame_i": 122,
+        "frame_j": 132,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000123_000133",
+        "trajectory_id": "traj_008",
+        "frame_i": 123,
+        "frame_j": 133,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 4,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 4
+      },
+      {
+        "edge_id": "000124_000134",
+        "trajectory_id": "traj_008",
+        "frame_i": 124,
+        "frame_j": 134,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000195_000200",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 200,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.8464983518385505,
+        "valid_source": 18
+      },
+      {
+        "edge_id": "000196_000201",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 201,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 16,
+        "accepted": false,
+        "inliers": 13,
+        "ratio": 0.8125,
+        "rmse": 0.9263076401484176,
+        "valid_source": 16
+      },
+      {
+        "edge_id": "000197_000202",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 202,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 22,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.8636363636363636,
+        "rmse": 0.6441097860548112,
+        "valid_source": 22
+      },
+      {
+        "edge_id": "000198_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 30,
+        "accepted": true,
+        "inliers": 26,
+        "ratio": 0.8666666666666667,
+        "rmse": 0.894828847750129,
+        "valid_source": 30
+      },
+      {
+        "edge_id": "000199_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 28,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.75,
+        "rmse": 0.8711695423272432,
+        "valid_source": 28
+      },
+      {
+        "edge_id": "000200_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.6987339074309307,
+        "valid_source": 18
+      },
+      {
+        "edge_id": "000201_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 25,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.84,
+        "rmse": 0.9391742321966365,
+        "valid_source": 25
+      },
+      {
+        "edge_id": "000202_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 202,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 22,
+        "ratio": 0.9166666666666666,
+        "rmse": 0.8350824235811047,
+        "valid_source": 24
+      },
+      {
+        "edge_id": "000203_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 203,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 19,
+        "ratio": 0.7916666666666666,
+        "rmse": 0.6333797418032276,
+        "valid_source": 24
+      },
+      {
+        "edge_id": "000204_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 204,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.8888888888888888,
+        "rmse": 0.91291727764295,
+        "valid_source": 18
+      },
+      {
+        "edge_id": "000195_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 6,
+        "accepted": false,
+        "inliers": 6,
+        "ratio": 1.0,
+        "rmse": 0.9113427603481297,
+        "valid_source": 6
+      },
+      {
+        "edge_id": "000196_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 1.5352086176591682,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000197_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 8,
+        "accepted": false,
+        "inliers": 6,
+        "ratio": 0.75,
+        "rmse": 1.1010460868557066,
+        "valid_source": 8
+      },
+      {
+        "edge_id": "000198_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 11,
+        "accepted": false,
+        "inliers": 9,
+        "ratio": 0.8181818181818182,
+        "rmse": 0.7316869800102564,
+        "valid_source": 11
+      },
+      {
+        "edge_id": "000199_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 11,
+        "accepted": false,
+        "inliers": 11,
+        "ratio": 1.0,
+        "rmse": 0.9654395422840268,
+        "valid_source": 11
+      },
+      {
+        "edge_id": "000200_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 14,
+        "accepted": false,
+        "inliers": 14,
+        "ratio": 1.0,
+        "rmse": 0.6800219862482593,
+        "valid_source": 14
+      },
+      {
+        "edge_id": "000201_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 16,
+        "accepted": false,
+        "inliers": 12,
+        "ratio": 0.75,
+        "rmse": 0.7738822628496795,
+        "valid_source": 16
+      },
+      {
+        "edge_id": "000195_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000196_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 10.891953297537986,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000197_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 4,
+        "accepted": false,
+        "inliers": 4,
+        "ratio": 1.0,
+        "rmse": 0.18765364765553455,
+        "valid_source": 4
+      },
+      {
+        "edge_id": "000198_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 7,
+        "accepted": false,
+        "inliers": 7,
+        "ratio": 1.0,
+        "rmse": 0.6708499466491651,
+        "valid_source": 7
+      },
+      {
+        "edge_id": "000199_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 10,
+        "accepted": false,
+        "inliers": 10,
+        "ratio": 1.0,
+        "rmse": 0.7076786895225272,
+        "valid_source": 10
+      }
+    ],
+    "base_graph_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24"
+  },
+  "office_3": {
+    "accepted": 19,
+    "candidates": 66,
+    "by_offset": {
+      "5": {
+        "accepted": 15,
+        "candidates": 30
+      },
+      "8": {
+        "accepted": 4,
+        "candidates": 21
+      },
+      "10": {
+        "accepted": 0,
+        "candidates": 15
+      }
+    },
+    "quality": {
+      "inliers": {
+        "min": 15.0,
+        "p10": 15.8,
+        "median": 27.0,
+        "p90": 40.0,
+        "max": 45.0
+      },
+      "ratio": {
+        "min": 0.6451612903225806,
+        "p10": 0.6956521739130435,
+        "median": 0.8181818181818182,
+        "p90": 0.9164812942366025,
+        "max": 0.9411764705882353
+      },
+      "rmse": {
+        "min": 0.8096943967963922,
+        "p10": 0.8598172241686252,
+        "median": 0.9543154005788256,
+        "p90": 1.0787309338648394,
+        "max": 1.2446880906486177
+      }
+    },
+    "connected_components_by_val_trajectory": {
+      "traj_004": [
+        9,
+        3,
+        3
+      ],
+      "traj_013": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "traj_016": [
+        4,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "val_cameras_with_edges": 25,
+    "opencv_version": "4.9.0",
+    "GT_used": false,
+    "test_access": false,
+    "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds",
+    "edges": [
+      {
+        "edge_id": "000060_000065",
+        "trajectory_id": "traj_004",
+        "frame_i": 60,
+        "frame_j": 65,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 51,
+        "accepted": true,
+        "inliers": 40,
+        "ratio": 0.7843137254901961,
+        "rmse": 0.9927401674160226,
+        "valid_source": 51,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9813266893656691,
+            -0.17545694453102753,
+            0.07882124938397904,
+            0.16642427524410686
+          ],
+          [
+            0.18793523574975315,
+            0.9618876310970591,
+            -0.19862661530160686,
+            -0.008646308990585794
+          ],
+          [
+            -0.040966765826706344,
+            0.2097308888989024,
+            0.9769005468006331,
+            -0.30549729676249554
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000061_000066",
+        "trajectory_id": "traj_004",
+        "frame_i": 61,
+        "frame_j": 66,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 37,
+        "accepted": true,
+        "inliers": 29,
+        "ratio": 0.7837837837837838,
+        "rmse": 0.9327738512405337,
+        "valid_source": 37,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9837889030709753,
+            -0.16878679873727742,
+            0.0605839150800685,
+            0.2170127052874673
+          ],
+          [
+            0.1780998369642796,
+            0.9591030255514525,
+            -0.22000416916810178,
+            0.006320134219843381
+          ],
+          [
+            -0.020972416830307587,
+            0.2272276456553461,
+            0.9736158147761489,
+            -0.33458855943033267
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000062_000067",
+        "trajectory_id": "traj_004",
+        "frame_i": 62,
+        "frame_j": 67,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 33,
+        "accepted": true,
+        "inliers": 27,
+        "ratio": 0.8181818181818182,
+        "rmse": 1.0054611997747716,
+        "valid_source": 33,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9886843764412641,
+            -0.11739599788232949,
+            0.09338834757163668,
+            -0.07206520775249169
+          ],
+          [
+            0.13710309128507933,
+            0.9597913069020658,
+            -0.2449558930813866,
+            0.06956981516129852
+          ],
+          [
+            -0.06087648265975891,
+            0.2549878955488605,
+            0.9650260239923789,
+            -0.07973503775189741
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000063_000068",
+        "trajectory_id": "traj_004",
+        "frame_i": 63,
+        "frame_j": 68,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 42,
+        "accepted": true,
+        "inliers": 35,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.9298378258499457,
+        "valid_source": 42,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.99089900835488,
+            -0.09679427709688374,
+            0.09354155847861008,
+            -0.1851491571092596
+          ],
+          [
+            0.11735530261495472,
+            0.9615913527888909,
+            -0.24813263225497617,
+            0.07174269902238108
+          ],
+          [
+            -0.06593093499616053,
+            0.25685197714427377,
+            0.9641992396012401,
+            -0.2040008956715692
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000064_000069",
+        "trajectory_id": "traj_004",
+        "frame_i": 64,
+        "frame_j": 69,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 43,
+        "accepted": true,
+        "inliers": 40,
+        "ratio": 0.9302325581395349,
+        "rmse": 0.9063448678244536,
+        "valid_source": 43,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9961036847037227,
+            -0.07389280599616353,
+            0.04813836870605285,
+            0.14215105629966446
+          ],
+          [
+            0.08321966574245625,
+            0.9682397100008671,
+            -0.23576757879562382,
+            -0.022864937666583447
+          ],
+          [
+            -0.029187952195733176,
+            0.23885501292510103,
+            0.9706164774241005,
+            -0.28708905997674
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000065_000070",
+        "trajectory_id": "traj_004",
+        "frame_i": 65,
+        "frame_j": 70,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 50,
+        "accepted": true,
+        "inliers": 45,
+        "ratio": 0.9,
+        "rmse": 0.9468062911448445,
+        "valid_source": 50,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.998185047103828,
+            -0.048224362028155575,
+            0.03606969150555571,
+            0.15271814737177727
+          ],
+          [
+            0.0551488367650556,
+            0.972605415020981,
+            -0.22582584545469228,
+            -0.08231488382317542
+          ],
+          [
+            -0.024191269949918347,
+            0.2274051837114596,
+            0.9734996994757458,
+            -0.347806821501495
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000066_000071",
+        "trajectory_id": "traj_004",
+        "frame_i": 66,
+        "frame_j": 71,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 43,
+        "accepted": true,
+        "inliers": 37,
+        "ratio": 0.8604651162790697,
+        "rmse": 0.893974945253511,
+        "valid_source": 43,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9989674510933112,
+            0.004295697459032509,
+            0.04522807357685531,
+            0.09075151924840688
+          ],
+          [
+            0.0073758544462836535,
+            0.9669774811819087,
+            -0.25475507386169666,
+            0.17969412349803654
+          ],
+          [
+            -0.04482887938952092,
+            0.254825622476296,
+            0.9659473452017185,
+            -0.1542676820687669
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000067_000072",
+        "trajectory_id": "traj_004",
+        "frame_i": 67,
+        "frame_j": 72,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 37,
+        "accepted": true,
+        "inliers": 32,
+        "ratio": 0.8648648648648649,
+        "rmse": 0.8504086392015288,
+        "valid_source": 37,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9929913958105633,
+            0.05231886883002717,
+            0.10597558119932904,
+            -0.4322468378057978
+          ],
+          [
+            -0.026184570669150233,
+            0.971785305701163,
+            -0.23440923164877592,
+            0.13620216570469354
+          ],
+          [
+            -0.11524953841582813,
+            0.2299914250306816,
+            0.9663443942546026,
+            -0.25095478975263014
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000068_000073",
+        "trajectory_id": "traj_004",
+        "frame_i": 68,
+        "frame_j": 73,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 37,
+        "accepted": true,
+        "inliers": 28,
+        "ratio": 0.7567567567567568,
+        "rmse": 0.8096943967963922,
+        "valid_source": 37,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.993480270754737,
+            0.08628079362695881,
+            0.07451561092950033,
+            -0.13355063653659177
+          ],
+          [
+            -0.07037740694819797,
+            0.9783678721590633,
+            -0.1945336148797802,
+            -0.05937998894347518
+          ],
+          [
+            -0.08968819438667645,
+            0.18802109290728272,
+            0.97806139705522,
+            -0.2083442725912001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000069_000074",
+        "trajectory_id": "traj_004",
+        "frame_i": 69,
+        "frame_j": 74,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 23,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.9130434782608695,
+        "rmse": 0.982651118043585,
+        "valid_source": 23,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9950131801226152,
+            0.09665800183291089,
+            0.024617109171245717,
+            0.29831081867292214
+          ],
+          [
+            -0.09102821042252317,
+            0.9808750135296626,
+            -0.17204090426540172,
+            -0.08730631385665598
+          ],
+          [
+            -0.04077543733122772,
+            0.16894211587065336,
+            0.9847821714448296,
+            -0.11874722188878999
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000060_000068",
+        "trajectory_id": "traj_004",
+        "frame_i": 60,
+        "frame_j": 68,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 17,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8823529411764706,
+        "rmse": 0.9036017276430021,
+        "valid_source": 17,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9640408228338164,
+            -0.18643431076489023,
+            0.18938727433362143,
+            -0.32462405094307717
+          ],
+          [
+            0.24237007388939172,
+            0.909098663209768,
+            -0.3388161268786709,
+            0.08894742225205497
+          ],
+          [
+            -0.1090047668349822,
+            0.37253438541943096,
+            0.9215943209934716,
+            -0.38692077143608994
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000063_000071",
+        "trajectory_id": "traj_004",
+        "frame_i": 63,
+        "frame_j": 71,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 23,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.6956521739130435,
+        "rmse": 1.0557465105918018,
+        "valid_source": 23,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9626672408794719,
+            -0.05794146176278733,
+            0.264413634947777,
+            -1.1361544601984765
+          ],
+          [
+            0.14205254803024214,
+            0.9396434058522429,
+            -0.3112737435706918,
+            -0.37138502311349
+          ],
+          [
+            -0.23041887278523987,
+            0.3372136664596922,
+            0.9127946572023693,
+            -0.21638232617843253
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000065_000073",
+        "trajectory_id": "traj_004",
+        "frame_i": 65,
+        "frame_j": 73,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 22,
+        "accepted": true,
+        "inliers": 17,
+        "ratio": 0.7727272727272727,
+        "rmse": 1.037854791950295,
+        "valid_source": 22,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9982491570911065,
+            0.0222361722891843,
+            0.05481033669684021,
+            0.3487098955184282
+          ],
+          [
+            -0.002801361268851608,
+            0.9433800213289745,
+            -0.3317021069158064,
+            -0.04512973325666588
+          ],
+          [
+            -0.0590827618001787,
+            0.33096780507969265,
+            0.9417906026600573,
+            -0.4174593867155946
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000244_000249",
+        "trajectory_id": "traj_016",
+        "frame_i": 244,
+        "frame_j": 249,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 17,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8823529411764706,
+        "rmse": 1.1706686269569904,
+        "valid_source": 17,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9982159468301128,
+            0.05963010191272204,
+            0.003028933795855609,
+            0.16897779638721486
+          ],
+          [
+            -0.05725935202343893,
+            0.9704386240355997,
+            -0.23445733851971443,
+            0.18379742002296368
+          ],
+          [
+            -0.016920109335261203,
+            0.23386561937525244,
+            0.9721216909288221,
+            -0.5644635223740757
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000245_000250",
+        "trajectory_id": "traj_016",
+        "frame_i": 245,
+        "frame_j": 250,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 35,
+        "accepted": true,
+        "inliers": 26,
+        "ratio": 0.7428571428571429,
+        "rmse": 1.2446880906486177,
+        "valid_source": 35,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.999646606081607,
+            0.02483642218175282,
+            0.009477081973590798,
+            0.14720437472640727
+          ],
+          [
+            -0.0218838785167691,
+            0.9712554772443969,
+            -0.23703141940220135,
+            0.1354395668977483
+          ],
+          [
+            -0.015091680177757387,
+            0.23674025862951303,
+            0.9714557587113495,
+            -0.6223733763105661
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000246_000251",
+        "trajectory_id": "traj_016",
+        "frame_i": 246,
+        "frame_j": 251,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 31,
+        "accepted": true,
+        "inliers": 20,
+        "ratio": 0.6451612903225806,
+        "rmse": 1.0347171022808486,
+        "valid_source": 31,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9999395469172537,
+            -0.002247045362322021,
+            0.010763516992926412,
+            0.07148020020833047
+          ],
+          [
+            0.004701396972795445,
+            0.9722766335363119,
+            -0.23378632283733022,
+            0.07341981302093822
+          ],
+          [
+            -0.009939787594387437,
+            0.23382279329961794,
+            0.9722284206687966,
+            -0.7304890588131507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000247_000252",
+        "trajectory_id": "traj_016",
+        "frame_i": 247,
+        "frame_j": 252,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 38,
+        "accepted": true,
+        "inliers": 28,
+        "ratio": 0.7368421052631579,
+        "rmse": 0.9543154005788256,
+        "valid_source": 38,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9991339832858663,
+            -0.04013849231873218,
+            0.010962886376194036,
+            -0.02605364676424481
+          ],
+          [
+            0.04159323151869042,
+            0.9706547571398321,
+            -0.2368530040629551,
+            0.005118090066697771
+          ],
+          [
+            -0.0011342553287866392,
+            0.23710386727380192,
+            0.9714836435003198,
+            -0.746830013447697
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000248_000253",
+        "trajectory_id": "traj_016",
+        "frame_i": 248,
+        "frame_j": 253,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 23,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.6956521739130435,
+        "rmse": 1.0524575026098633,
+        "valid_source": 23,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9946553092190967,
+            -0.10316569608334641,
+            0.0042017846091391975,
+            -0.0374375402755289
+          ],
+          [
+            0.10124356007575314,
+            0.9665208062879462,
+            -0.23576953271295603,
+            0.026707147399181796
+          ],
+          [
+            0.020262215709303907,
+            0.23493482109754799,
+            0.971799913794199,
+            -0.6146077504430313
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000245_000253",
+        "trajectory_id": "traj_016",
+        "frame_i": 245,
+        "frame_j": 253,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 17,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.9411764705882353,
+        "rmse": 0.8621693704103993,
+        "valid_source": 17,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9994956940816845,
+            -0.03157325072188618,
+            0.0033892994887996736,
+            -0.0035609616280327136
+          ],
+          [
+            0.03091165275114496,
+            0.9429740281258963,
+            -0.3314278986509947,
+            -0.010347753667464082
+          ],
+          [
+            0.007268234748857265,
+            0.3313655264490775,
+            0.9434744621052343,
+            -1.0138526503183312
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "attempts": [
+      {
+        "edge_id": "000060_000065",
+        "trajectory_id": "traj_004",
+        "frame_i": 60,
+        "frame_j": 65,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 51,
+        "accepted": true,
+        "inliers": 40,
+        "ratio": 0.7843137254901961,
+        "rmse": 0.9927401674160226,
+        "valid_source": 51
+      },
+      {
+        "edge_id": "000061_000066",
+        "trajectory_id": "traj_004",
+        "frame_i": 61,
+        "frame_j": 66,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 37,
+        "accepted": true,
+        "inliers": 29,
+        "ratio": 0.7837837837837838,
+        "rmse": 0.9327738512405337,
+        "valid_source": 37
+      },
+      {
+        "edge_id": "000062_000067",
+        "trajectory_id": "traj_004",
+        "frame_i": 62,
+        "frame_j": 67,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 33,
+        "accepted": true,
+        "inliers": 27,
+        "ratio": 0.8181818181818182,
+        "rmse": 1.0054611997747716,
+        "valid_source": 33
+      },
+      {
+        "edge_id": "000063_000068",
+        "trajectory_id": "traj_004",
+        "frame_i": 63,
+        "frame_j": 68,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 42,
+        "accepted": true,
+        "inliers": 35,
+        "ratio": 0.8333333333333334,
+        "rmse": 0.9298378258499457,
+        "valid_source": 42
+      },
+      {
+        "edge_id": "000064_000069",
+        "trajectory_id": "traj_004",
+        "frame_i": 64,
+        "frame_j": 69,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 43,
+        "accepted": true,
+        "inliers": 40,
+        "ratio": 0.9302325581395349,
+        "rmse": 0.9063448678244536,
+        "valid_source": 43
+      },
+      {
+        "edge_id": "000065_000070",
+        "trajectory_id": "traj_004",
+        "frame_i": 65,
+        "frame_j": 70,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 50,
+        "accepted": true,
+        "inliers": 45,
+        "ratio": 0.9,
+        "rmse": 0.9468062911448445,
+        "valid_source": 50
+      },
+      {
+        "edge_id": "000066_000071",
+        "trajectory_id": "traj_004",
+        "frame_i": 66,
+        "frame_j": 71,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 43,
+        "accepted": true,
+        "inliers": 37,
+        "ratio": 0.8604651162790697,
+        "rmse": 0.893974945253511,
+        "valid_source": 43
+      },
+      {
+        "edge_id": "000067_000072",
+        "trajectory_id": "traj_004",
+        "frame_i": 67,
+        "frame_j": 72,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 37,
+        "accepted": true,
+        "inliers": 32,
+        "ratio": 0.8648648648648649,
+        "rmse": 0.8504086392015288,
+        "valid_source": 37
+      },
+      {
+        "edge_id": "000068_000073",
+        "trajectory_id": "traj_004",
+        "frame_i": 68,
+        "frame_j": 73,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 37,
+        "accepted": true,
+        "inliers": 28,
+        "ratio": 0.7567567567567568,
+        "rmse": 0.8096943967963922,
+        "valid_source": 37
+      },
+      {
+        "edge_id": "000069_000074",
+        "trajectory_id": "traj_004",
+        "frame_i": 69,
+        "frame_j": 74,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 23,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.9130434782608695,
+        "rmse": 0.982651118043585,
+        "valid_source": 23
+      },
+      {
+        "edge_id": "000060_000068",
+        "trajectory_id": "traj_004",
+        "frame_i": 60,
+        "frame_j": 68,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 17,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8823529411764706,
+        "rmse": 0.9036017276430021,
+        "valid_source": 17
+      },
+      {
+        "edge_id": "000061_000069",
+        "trajectory_id": "traj_004",
+        "frame_i": 61,
+        "frame_j": 69,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 11,
+        "accepted": false,
+        "inliers": 7,
+        "ratio": 0.6363636363636364,
+        "rmse": 0.9961418417540318,
+        "valid_source": 11
+      },
+      {
+        "edge_id": "000062_000070",
+        "trajectory_id": "traj_004",
+        "frame_i": 62,
+        "frame_j": 70,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 17,
+        "accepted": false,
+        "inliers": 13,
+        "ratio": 0.7647058823529411,
+        "rmse": 0.872035418459769,
+        "valid_source": 17
+      },
+      {
+        "edge_id": "000063_000071",
+        "trajectory_id": "traj_004",
+        "frame_i": 63,
+        "frame_j": 71,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 23,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.6956521739130435,
+        "rmse": 1.0557465105918018,
+        "valid_source": 23
+      },
+      {
+        "edge_id": "000064_000072",
+        "trajectory_id": "traj_004",
+        "frame_i": 64,
+        "frame_j": 72,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 15,
+        "accepted": false,
+        "inliers": 13,
+        "ratio": 0.8666666666666667,
+        "rmse": 0.9827472770100276,
+        "valid_source": 15
+      },
+      {
+        "edge_id": "000065_000073",
+        "trajectory_id": "traj_004",
+        "frame_i": 65,
+        "frame_j": 73,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 22,
+        "accepted": true,
+        "inliers": 17,
+        "ratio": 0.7727272727272727,
+        "rmse": 1.037854791950295,
+        "valid_source": 22
+      },
+      {
+        "edge_id": "000066_000074",
+        "trajectory_id": "traj_004",
+        "frame_i": 66,
+        "frame_j": 74,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 15,
+        "accepted": false,
+        "inliers": 12,
+        "ratio": 0.8,
+        "rmse": 1.0324101207448453,
+        "valid_source": 15
+      },
+      {
+        "edge_id": "000060_000070",
+        "trajectory_id": "traj_004",
+        "frame_i": 60,
+        "frame_j": 70,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 11,
+        "accepted": false,
+        "inliers": 9,
+        "ratio": 0.8181818181818182,
+        "rmse": 0.8947567915712917,
+        "valid_source": 11
+      },
+      {
+        "edge_id": "000061_000071",
+        "trajectory_id": "traj_004",
+        "frame_i": 61,
+        "frame_j": 71,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 10,
+        "accepted": false,
+        "inliers": 8,
+        "ratio": 0.8,
+        "rmse": 1.15886549686845,
+        "valid_source": 10
+      },
+      {
+        "edge_id": "000062_000072",
+        "trajectory_id": "traj_004",
+        "frame_i": 62,
+        "frame_j": 72,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 16,
+        "accepted": false,
+        "inliers": 11,
+        "ratio": 0.6875,
+        "rmse": 1.1618626733593618,
+        "valid_source": 16
+      },
+      {
+        "edge_id": "000063_000073",
+        "trajectory_id": "traj_004",
+        "frame_i": 63,
+        "frame_j": 73,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 10,
+        "accepted": false,
+        "inliers": 9,
+        "ratio": 0.9,
+        "rmse": 0.544936447139938,
+        "valid_source": 10
+      },
+      {
+        "edge_id": "000064_000074",
+        "trajectory_id": "traj_004",
+        "frame_i": 64,
+        "frame_j": 74,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 13.754026300794841,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000195_000200",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 200,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 2.8144924620692815,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000196_000201",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 201,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000197_000202",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 202,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000198_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 0.9170970125735224,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000199_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000200_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000201_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000202_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 202,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000203_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 203,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000204_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 204,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000195_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000196_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000197_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000198_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000199_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000200_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000201_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000195_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000196_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000197_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000198_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000199_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000240_000245",
+        "trajectory_id": "traj_016",
+        "frame_i": 240,
+        "frame_j": 245,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 6,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 6
+      },
+      {
+        "edge_id": "000241_000246",
+        "trajectory_id": "traj_016",
+        "frame_i": 241,
+        "frame_j": 246,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000242_000247",
+        "trajectory_id": "traj_016",
+        "frame_i": 242,
+        "frame_j": 247,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 13,
+        "accepted": false,
+        "inliers": 9,
+        "ratio": 0.6923076923076923,
+        "rmse": 0.9460643510690905,
+        "valid_source": 13
+      },
+      {
+        "edge_id": "000243_000248",
+        "trajectory_id": "traj_016",
+        "frame_i": 243,
+        "frame_j": 248,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 18,
+        "accepted": false,
+        "inliers": 12,
+        "ratio": 0.6666666666666666,
+        "rmse": 1.242988075716278,
+        "valid_source": 18
+      },
+      {
+        "edge_id": "000244_000249",
+        "trajectory_id": "traj_016",
+        "frame_i": 244,
+        "frame_j": 249,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 17,
+        "accepted": true,
+        "inliers": 15,
+        "ratio": 0.8823529411764706,
+        "rmse": 1.1706686269569904,
+        "valid_source": 17
+      },
+      {
+        "edge_id": "000245_000250",
+        "trajectory_id": "traj_016",
+        "frame_i": 245,
+        "frame_j": 250,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 35,
+        "accepted": true,
+        "inliers": 26,
+        "ratio": 0.7428571428571429,
+        "rmse": 1.2446880906486177,
+        "valid_source": 35
+      },
+      {
+        "edge_id": "000246_000251",
+        "trajectory_id": "traj_016",
+        "frame_i": 246,
+        "frame_j": 251,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 31,
+        "accepted": true,
+        "inliers": 20,
+        "ratio": 0.6451612903225806,
+        "rmse": 1.0347171022808486,
+        "valid_source": 31
+      },
+      {
+        "edge_id": "000247_000252",
+        "trajectory_id": "traj_016",
+        "frame_i": 247,
+        "frame_j": 252,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 38,
+        "accepted": true,
+        "inliers": 28,
+        "ratio": 0.7368421052631579,
+        "rmse": 0.9543154005788256,
+        "valid_source": 38
+      },
+      {
+        "edge_id": "000248_000253",
+        "trajectory_id": "traj_016",
+        "frame_i": 248,
+        "frame_j": 253,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 23,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.6956521739130435,
+        "rmse": 1.0524575026098633,
+        "valid_source": 23
+      },
+      {
+        "edge_id": "000249_000254",
+        "trajectory_id": "traj_016",
+        "frame_i": 249,
+        "frame_j": 254,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 16,
+        "accepted": false,
+        "inliers": 12,
+        "ratio": 0.75,
+        "rmse": 0.7563680323430297,
+        "valid_source": 16
+      },
+      {
+        "edge_id": "000240_000248",
+        "trajectory_id": "traj_016",
+        "frame_i": 240,
+        "frame_j": 248,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000241_000249",
+        "trajectory_id": "traj_016",
+        "frame_i": 241,
+        "frame_j": 249,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000242_000250",
+        "trajectory_id": "traj_016",
+        "frame_i": 242,
+        "frame_j": 250,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 2.5264860843436447,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000243_000251",
+        "trajectory_id": "traj_016",
+        "frame_i": 243,
+        "frame_j": 251,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 2.5946616878999174,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000244_000252",
+        "trajectory_id": "traj_016",
+        "frame_i": 244,
+        "frame_j": 252,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 7,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 0.7142857142857143,
+        "rmse": 0.7324395304409889,
+        "valid_source": 7
+      },
+      {
+        "edge_id": "000245_000253",
+        "trajectory_id": "traj_016",
+        "frame_i": 245,
+        "frame_j": 253,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 17,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.9411764705882353,
+        "rmse": 0.8621693704103993,
+        "valid_source": 17
+      },
+      {
+        "edge_id": "000246_000254",
+        "trajectory_id": "traj_016",
+        "frame_i": 246,
+        "frame_j": 254,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 13,
+        "accepted": false,
+        "inliers": 12,
+        "ratio": 0.9230769230769231,
+        "rmse": 0.9060112638319457,
+        "valid_source": 13
+      },
+      {
+        "edge_id": "000240_000250",
+        "trajectory_id": "traj_016",
+        "frame_i": 240,
+        "frame_j": 250,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000241_000251",
+        "trajectory_id": "traj_016",
+        "frame_i": 241,
+        "frame_j": 251,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000242_000252",
+        "trajectory_id": "traj_016",
+        "frame_i": 242,
+        "frame_j": 252,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000243_000253",
+        "trajectory_id": "traj_016",
+        "frame_i": 243,
+        "frame_j": 253,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000244_000254",
+        "trajectory_id": "traj_016",
+        "frame_i": 244,
+        "frame_j": 254,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 8,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 0.625,
+        "rmse": 0.9927124609991165,
+        "valid_source": 8
+      }
+    ],
+    "base_graph_sha256": "fe403b54ff70fcd87fee76976d1c4fcf72698a99b9a32f1460eaf5936530b70e"
+  },
+  "office_4": {
+    "accepted": 18,
+    "candidates": 66,
+    "by_offset": {
+      "5": {
+        "accepted": 10,
+        "candidates": 30
+      },
+      "8": {
+        "accepted": 7,
+        "candidates": 21
+      },
+      "10": {
+        "accepted": 1,
+        "candidates": 15
+      }
+    },
+    "quality": {
+      "inliers": {
+        "min": 16.0,
+        "p10": 16.0,
+        "median": 31.5,
+        "p90": 41.3,
+        "max": 43.0
+      },
+      "ratio": {
+        "min": 0.7272727272727273,
+        "p10": 0.7454081632653061,
+        "median": 0.8263988522238164,
+        "p90": 0.8982051282051282,
+        "max": 0.9166666666666666
+      },
+      "rmse": {
+        "min": 0.8646836163739374,
+        "p10": 0.9297025574759559,
+        "median": 1.0180008796269724,
+        "p90": 1.0933821805412627,
+        "max": 1.1668257607517658
+      }
+    },
+    "connected_components_by_val_trajectory": {
+      "traj_003": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "traj_013": [
+        15
+      ],
+      "traj_014": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "val_cameras_with_edges": 15,
+    "opencv_version": "4.9.0",
+    "GT_used": false,
+    "test_access": false,
+    "pnp_source": "Step5A ORB and Step6B full-match PnP with original Step5A thresholds",
+    "edges": [
+      {
+        "edge_id": "000195_000200",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 200,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 44,
+        "accepted": true,
+        "inliers": 34,
+        "ratio": 0.7727272727272727,
+        "rmse": 1.1668257607517658,
+        "valid_source": 44,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.976457733828343,
+            0.20631499566113579,
+            -0.06296361339823436,
+            0.12451348128501208
+          ],
+          [
+            -0.18666513281981725,
+            0.9544698718023302,
+            0.23268732670904824,
+            0.08765261136557062
+          ],
+          [
+            0.1081037568088028,
+            -0.21545622847109547,
+            0.9705113040953384,
+            0.593965771229575
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000196_000201",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 201,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 51,
+        "accepted": true,
+        "inliers": 40,
+        "ratio": 0.7843137254901961,
+        "rmse": 1.0706937246334072,
+        "valid_source": 51,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.976476450863825,
+            0.20919191379725324,
+            -0.052273168167145334,
+            0.008352846435696885
+          ],
+          [
+            -0.19323963572158856,
+            0.9565603479588457,
+            0.21829050345592202,
+            0.08578290208649533
+          ],
+          [
+            0.095667048112586,
+            -0.20305428809728374,
+            0.9744828228300022,
+            0.5091122127149932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000197_000202",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 202,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 41,
+        "accepted": true,
+        "inliers": 34,
+        "ratio": 0.8292682926829268,
+        "rmse": 1.0211980968613337,
+        "valid_source": 41,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9734273755549062,
+            0.21647856258608963,
+            -0.07467380036497522,
+            0.07006769977303196
+          ],
+          [
+            -0.19766505887720107,
+            0.9589569404019891,
+            0.20329808398981206,
+            0.1122066261871947
+          ],
+          [
+            0.11561863612480618,
+            -0.18313551920781648,
+            0.976265185584902,
+            0.5431741225168041
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000198_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 39,
+        "accepted": true,
+        "inliers": 35,
+        "ratio": 0.8974358974358975,
+        "rmse": 1.0067602786775163,
+        "valid_source": 39,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.978011553696712,
+            0.19939453551250053,
+            -0.06111644658762154,
+            -0.012817457982064621
+          ],
+          [
+            -0.18451342956439237,
+            0.9638846992646902,
+            0.19204447618664694,
+            0.08098070910364022
+          ],
+          [
+            0.09720182686621405,
+            -0.17654491137150274,
+            0.9794813418961582,
+            0.4982128997162511
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000199_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 52,
+        "accepted": true,
+        "inliers": 41,
+        "ratio": 0.7884615384615384,
+        "rmse": 1.1132613453468456,
+        "valid_source": 52,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9812521686828506,
+            0.17723211784471563,
+            -0.07571629850619561,
+            0.013572729308854468
+          ],
+          [
+            -0.1610828394631544,
+            0.9698861666797146,
+            0.18268317523465705,
+            0.04449061947648894
+          ],
+          [
+            0.10581351655478664,
+            -0.16706166552385865,
+            0.980251957216462,
+            0.4914209707667506
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000200_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 49,
+        "accepted": true,
+        "inliers": 38,
+        "ratio": 0.7755102040816326,
+        "rmse": 1.027800935316822,
+        "valid_source": 49,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9863759014545742,
+            0.1439558333428995,
+            -0.0796197153739421,
+            0.015075854610036372
+          ],
+          [
+            -0.13081683348734782,
+            0.9798450578066394,
+            0.1509656211468261,
+            0.04938176749922239
+          ],
+          [
+            0.09974736641144825,
+            -0.1384932515989673,
+            0.9853273984597838,
+            0.5156866436585178
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000201_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 34,
+        "accepted": true,
+        "inliers": 29,
+        "ratio": 0.8529411764705882,
+        "rmse": 0.8646836163739374,
+        "valid_source": 34,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9894942599152405,
+            0.12444196678700634,
+            -0.07358876610578512,
+            -0.005711944558466151
+          ],
+          [
+            -0.1132561107733468,
+            0.983592033415569,
+            0.14042708134089193,
+            -0.00306171236392525
+          ],
+          [
+            0.08985634628275142,
+            -0.13061741347771244,
+            0.9873524843383474,
+            0.46838680310024516
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000202_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 202,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 49,
+        "accepted": true,
+        "inliers": 36,
+        "ratio": 0.7346938775510204,
+        "rmse": 1.0357682453853518,
+        "valid_source": 49,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9934497045229932,
+            0.08377318188002586,
+            -0.07771575503637357,
+            -0.0016324634139794506
+          ],
+          [
+            -0.07576720257056624,
+            0.9920177113631787,
+            0.10079777456071079,
+            0.035254798201099294
+          ],
+          [
+            0.08553955574942099,
+            -0.09424921399914801,
+            0.9918669618768107,
+            0.5491583675176687
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000203_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 203,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 51,
+        "accepted": true,
+        "inliers": 42,
+        "ratio": 0.8235294117647058,
+        "rmse": 0.9980025245279713,
+        "valid_source": 51,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9957283153555373,
+            0.056489403761412545,
+            -0.07303471271870439,
+            0.01010140729551109
+          ],
+          [
+            -0.05113140930517466,
+            0.9960012775778092,
+            0.07326004399287944,
+            0.0007762926321733197
+          ],
+          [
+            0.07688108338005044,
+            -0.06921273239839648,
+            0.9946350570396449,
+            0.5133347727945184
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000204_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 204,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 48,
+        "accepted": true,
+        "inliers": 43,
+        "ratio": 0.8958333333333334,
+        "rmse": 0.9897887039302308,
+        "valid_source": 48,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9970009148754003,
+            0.01836761154490168,
+            -0.07517849814774404,
+            0.05015568331095631
+          ],
+          [
+            -0.015392190153769962,
+            0.9990824010928689,
+            0.039967941012491015,
+            -0.006648736614210688
+          ],
+          [
+            0.07584363005477089,
+            -0.03869091201617467,
+            0.9963687856950717,
+            0.5034256137188139
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000195_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.875,
+        "rmse": 1.0705843252152685,
+        "valid_source": 24,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9443866616831791,
+            0.31664478921896494,
+            -0.08871251712908293,
+            0.11322952843491702
+          ],
+          [
+            -0.27086271271802426,
+            0.9020190075113556,
+            0.33614743929898094,
+            0.21010711988633068
+          ],
+          [
+            0.18645971171793016,
+            -0.29342424499128605,
+            0.9376219858542995,
+            0.8686810192390261
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000196_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 20,
+        "accepted": true,
+        "inliers": 18,
+        "ratio": 0.9,
+        "rmse": 1.0848625384817272,
+        "valid_source": 20,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9454474745445733,
+            0.315985544099632,
+            -0.07926038605348731,
+            0.0037037631544745986
+          ],
+          [
+            -0.27686364751517145,
+            0.9075757532781255,
+            0.31567827411185273,
+            0.17890230215929234
+          ],
+          [
+            0.17168457578327537,
+            -0.2765129074414116,
+            0.9455501141961826,
+            0.8071083719112725
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000197_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 20,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.8,
+        "rmse": 1.0143722167697882,
+        "valid_source": 20,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.95644427491596,
+            0.27475323963667053,
+            -0.09861544650630422,
+            0.015457250215685232
+          ],
+          [
+            -0.23413454126324476,
+            0.9237904019867844,
+            0.3029724571385081,
+            0.12090298057365845
+          ],
+          [
+            0.17434266708965246,
+            -0.2666869897581236,
+            0.9478832649254955,
+            0.7801169460774245
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000198_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.8888888888888888,
+        "rmse": 1.0148036623926109,
+        "valid_source": 18,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9605673864013162,
+            0.2630894451759672,
+            -0.08996799441549394,
+            -0.020177326204280453
+          ],
+          [
+            -0.23315621174465492,
+            0.9384407937107,
+            0.25488636217835015,
+            0.13703052887171732
+          ],
+          [
+            0.15148754769625872,
+            -0.22385892999081627,
+            0.9627765588942954,
+            0.719880618610957
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000199_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 22,
+        "ratio": 0.9166666666666666,
+        "rmse": 0.9377420883432127,
+        "valid_source": 24,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9727087410752421,
+            0.20941633863927536,
+            -0.09991247242831167,
+            -0.02993295527547292
+          ],
+          [
+            -0.1838094496641838,
+            0.9582545930943074,
+            0.21900278771699083,
+            0.10108335200704563
+          ],
+          [
+            0.14160434756732465,
+            -0.19466106936052674,
+            0.9705953208343056,
+            0.7138743375486444
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000200_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 19,
+        "accepted": true,
+        "inliers": 17,
+        "ratio": 0.8947368421052632,
+        "rmse": 0.9109436521190231,
+        "valid_source": 19,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9782403275654316,
+            0.1590355316249376,
+            -0.1332424902403527,
+            0.08092835998861031
+          ],
+          [
+            -0.1347243095473829,
+            0.975309169184228,
+            0.17498967090131853,
+            0.12484895401001192
+          ],
+          [
+            0.1577821977970201,
+            -0.15323095048306748,
+            0.9755127133320189,
+            0.8296576369722135
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000201_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 18,
+        "ratio": 0.75,
+        "rmse": 0.975190799424332,
+        "valid_source": 24,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.989086571437074,
+            0.09566622893514999,
+            -0.11205233975326628,
+            0.012819588379297203
+          ],
+          [
+            -0.07811149040388517,
+            0.9853281013012923,
+            0.15174692040655746,
+            -0.0115462668899932
+          ],
+          [
+            0.12492537480327087,
+            -0.14133826596968635,
+            0.982047425180141,
+            0.7232544522017702
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "edge_id": "000196_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 22,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.7272727272727273,
+        "rmse": 1.0225202429270757,
+        "valid_source": 22,
+        "GT_used": false,
+        "edge_weight": 1.0,
+        "T_ij_obs": [
+          [
+            0.9314169602840868,
+            0.33689693962878,
+            -0.1377058392513328,
+            0.13644872089836318
+          ],
+          [
+            -0.2682497470625116,
+            0.8911727304050613,
+            0.36585958752407516,
+            0.22461601249004415
+          ],
+          [
+            0.24597666412903943,
+            -0.30382826835426296,
+            0.9204259144835067,
+            1.1476017442731292
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "attempts": [
+      {
+        "edge_id": "000045_000050",
+        "trajectory_id": "traj_003",
+        "frame_i": 45,
+        "frame_j": 50,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000046_000051",
+        "trajectory_id": "traj_003",
+        "frame_i": 46,
+        "frame_j": 51,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000047_000052",
+        "trajectory_id": "traj_003",
+        "frame_i": 47,
+        "frame_j": 52,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000048_000053",
+        "trajectory_id": "traj_003",
+        "frame_i": 48,
+        "frame_j": 53,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000049_000054",
+        "trajectory_id": "traj_003",
+        "frame_i": 49,
+        "frame_j": 54,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000050_000055",
+        "trajectory_id": "traj_003",
+        "frame_i": 50,
+        "frame_j": 55,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 5,
+        "accepted": false,
+        "inliers": 5,
+        "ratio": 1.0,
+        "rmse": 15.566590612548742,
+        "valid_source": 5
+      },
+      {
+        "edge_id": "000051_000056",
+        "trajectory_id": "traj_003",
+        "frame_i": 51,
+        "frame_j": 56,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 6,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 6
+      },
+      {
+        "edge_id": "000052_000057",
+        "trajectory_id": "traj_003",
+        "frame_i": 52,
+        "frame_j": 57,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 7,
+        "accepted": false,
+        "inliers": 6,
+        "ratio": 0.8571428571428571,
+        "rmse": 0.8359370069202167,
+        "valid_source": 7
+      },
+      {
+        "edge_id": "000053_000058",
+        "trajectory_id": "traj_003",
+        "frame_i": 53,
+        "frame_j": 58,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 10,
+        "accepted": false,
+        "inliers": 7,
+        "ratio": 0.7,
+        "rmse": 1.2572130109526907,
+        "valid_source": 10
+      },
+      {
+        "edge_id": "000054_000059",
+        "trajectory_id": "traj_003",
+        "frame_i": 54,
+        "frame_j": 59,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 8,
+        "accepted": false,
+        "inliers": 7,
+        "ratio": 0.875,
+        "rmse": 0.9975509987423467,
+        "valid_source": 8
+      },
+      {
+        "edge_id": "000045_000053",
+        "trajectory_id": "traj_003",
+        "frame_i": 45,
+        "frame_j": 53,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000046_000054",
+        "trajectory_id": "traj_003",
+        "frame_i": 46,
+        "frame_j": 54,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000047_000055",
+        "trajectory_id": "traj_003",
+        "frame_i": 47,
+        "frame_j": 55,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000048_000056",
+        "trajectory_id": "traj_003",
+        "frame_i": 48,
+        "frame_j": 56,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000049_000057",
+        "trajectory_id": "traj_003",
+        "frame_i": 49,
+        "frame_j": 57,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000050_000058",
+        "trajectory_id": "traj_003",
+        "frame_i": 50,
+        "frame_j": 58,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000051_000059",
+        "trajectory_id": "traj_003",
+        "frame_i": 51,
+        "frame_j": 59,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000045_000055",
+        "trajectory_id": "traj_003",
+        "frame_i": 45,
+        "frame_j": 55,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000046_000056",
+        "trajectory_id": "traj_003",
+        "frame_i": 46,
+        "frame_j": 56,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      },
+      {
+        "edge_id": "000047_000057",
+        "trajectory_id": "traj_003",
+        "frame_i": 47,
+        "frame_j": 57,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000048_000058",
+        "trajectory_id": "traj_003",
+        "frame_i": 48,
+        "frame_j": 58,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000049_000059",
+        "trajectory_id": "traj_003",
+        "frame_i": 49,
+        "frame_j": 59,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000195_000200",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 200,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 44,
+        "accepted": true,
+        "inliers": 34,
+        "ratio": 0.7727272727272727,
+        "rmse": 1.1668257607517658,
+        "valid_source": 44
+      },
+      {
+        "edge_id": "000196_000201",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 201,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 51,
+        "accepted": true,
+        "inliers": 40,
+        "ratio": 0.7843137254901961,
+        "rmse": 1.0706937246334072,
+        "valid_source": 51
+      },
+      {
+        "edge_id": "000197_000202",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 202,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 41,
+        "accepted": true,
+        "inliers": 34,
+        "ratio": 0.8292682926829268,
+        "rmse": 1.0211980968613337,
+        "valid_source": 41
+      },
+      {
+        "edge_id": "000198_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 39,
+        "accepted": true,
+        "inliers": 35,
+        "ratio": 0.8974358974358975,
+        "rmse": 1.0067602786775163,
+        "valid_source": 39
+      },
+      {
+        "edge_id": "000199_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 52,
+        "accepted": true,
+        "inliers": 41,
+        "ratio": 0.7884615384615384,
+        "rmse": 1.1132613453468456,
+        "valid_source": 52
+      },
+      {
+        "edge_id": "000200_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 49,
+        "accepted": true,
+        "inliers": 38,
+        "ratio": 0.7755102040816326,
+        "rmse": 1.027800935316822,
+        "valid_source": 49
+      },
+      {
+        "edge_id": "000201_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 34,
+        "accepted": true,
+        "inliers": 29,
+        "ratio": 0.8529411764705882,
+        "rmse": 0.8646836163739374,
+        "valid_source": 34
+      },
+      {
+        "edge_id": "000202_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 202,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 49,
+        "accepted": true,
+        "inliers": 36,
+        "ratio": 0.7346938775510204,
+        "rmse": 1.0357682453853518,
+        "valid_source": 49
+      },
+      {
+        "edge_id": "000203_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 203,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 51,
+        "accepted": true,
+        "inliers": 42,
+        "ratio": 0.8235294117647058,
+        "rmse": 0.9980025245279713,
+        "valid_source": 51
+      },
+      {
+        "edge_id": "000204_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 204,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 48,
+        "accepted": true,
+        "inliers": 43,
+        "ratio": 0.8958333333333334,
+        "rmse": 0.9897887039302308,
+        "valid_source": 48
+      },
+      {
+        "edge_id": "000195_000203",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 203,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 21,
+        "ratio": 0.875,
+        "rmse": 1.0705843252152685,
+        "valid_source": 24
+      },
+      {
+        "edge_id": "000196_000204",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 204,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 20,
+        "accepted": true,
+        "inliers": 18,
+        "ratio": 0.9,
+        "rmse": 1.0848625384817272,
+        "valid_source": 20
+      },
+      {
+        "edge_id": "000197_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 20,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.8,
+        "rmse": 1.0143722167697882,
+        "valid_source": 20
+      },
+      {
+        "edge_id": "000198_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 18,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.8888888888888888,
+        "rmse": 1.0148036623926109,
+        "valid_source": 18
+      },
+      {
+        "edge_id": "000199_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 22,
+        "ratio": 0.9166666666666666,
+        "rmse": 0.9377420883432127,
+        "valid_source": 24
+      },
+      {
+        "edge_id": "000200_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 200,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 19,
+        "accepted": true,
+        "inliers": 17,
+        "ratio": 0.8947368421052632,
+        "rmse": 0.9109436521190231,
+        "valid_source": 19
+      },
+      {
+        "edge_id": "000201_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 201,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 24,
+        "accepted": true,
+        "inliers": 18,
+        "ratio": 0.75,
+        "rmse": 0.975190799424332,
+        "valid_source": 24
+      },
+      {
+        "edge_id": "000195_000205",
+        "trajectory_id": "traj_013",
+        "frame_i": 195,
+        "frame_j": 205,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 15,
+        "accepted": false,
+        "inliers": 14,
+        "ratio": 0.9333333333333333,
+        "rmse": 1.2150780044490797,
+        "valid_source": 15
+      },
+      {
+        "edge_id": "000196_000206",
+        "trajectory_id": "traj_013",
+        "frame_i": 196,
+        "frame_j": 206,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 22,
+        "accepted": true,
+        "inliers": 16,
+        "ratio": 0.7272727272727273,
+        "rmse": 1.0225202429270757,
+        "valid_source": 22
+      },
+      {
+        "edge_id": "000197_000207",
+        "trajectory_id": "traj_013",
+        "frame_i": 197,
+        "frame_j": 207,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 11,
+        "accepted": false,
+        "inliers": 7,
+        "ratio": 0.6363636363636364,
+        "rmse": 1.2125416861821845,
+        "valid_source": 11
+      },
+      {
+        "edge_id": "000198_000208",
+        "trajectory_id": "traj_013",
+        "frame_i": 198,
+        "frame_j": 208,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 13,
+        "accepted": false,
+        "inliers": 12,
+        "ratio": 0.9230769230769231,
+        "rmse": 0.8165450004514279,
+        "valid_source": 13
+      },
+      {
+        "edge_id": "000199_000209",
+        "trajectory_id": "traj_013",
+        "frame_i": 199,
+        "frame_j": 209,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 14,
+        "accepted": false,
+        "inliers": 13,
+        "ratio": 0.9285714285714286,
+        "rmse": 1.0423408329992097,
+        "valid_source": 14
+      },
+      {
+        "edge_id": "000210_000215",
+        "trajectory_id": "traj_014",
+        "frame_i": 210,
+        "frame_j": 215,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000211_000216",
+        "trajectory_id": "traj_014",
+        "frame_i": 211,
+        "frame_j": 216,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000212_000217",
+        "trajectory_id": "traj_014",
+        "frame_i": 212,
+        "frame_j": 217,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000213_000218",
+        "trajectory_id": "traj_014",
+        "frame_i": 213,
+        "frame_j": 218,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000214_000219",
+        "trajectory_id": "traj_014",
+        "frame_i": 214,
+        "frame_j": 219,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000215_000220",
+        "trajectory_id": "traj_014",
+        "frame_i": 215,
+        "frame_j": 220,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000216_000221",
+        "trajectory_id": "traj_014",
+        "frame_i": 216,
+        "frame_j": 221,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000217_000222",
+        "trajectory_id": "traj_014",
+        "frame_i": 217,
+        "frame_j": 222,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000218_000223",
+        "trajectory_id": "traj_014",
+        "frame_i": 218,
+        "frame_j": 223,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000219_000224",
+        "trajectory_id": "traj_014",
+        "frame_i": 219,
+        "frame_j": 224,
+        "split": "val",
+        "temporal_offset": 5,
+        "descriptor_matches": 3,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 3
+      },
+      {
+        "edge_id": "000210_000218",
+        "trajectory_id": "traj_014",
+        "frame_i": 210,
+        "frame_j": 218,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000211_000219",
+        "trajectory_id": "traj_014",
+        "frame_i": 211,
+        "frame_j": 219,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000212_000220",
+        "trajectory_id": "traj_014",
+        "frame_i": 212,
+        "frame_j": 220,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000213_000221",
+        "trajectory_id": "traj_014",
+        "frame_i": 213,
+        "frame_j": 221,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000214_000222",
+        "trajectory_id": "traj_014",
+        "frame_i": 214,
+        "frame_j": 222,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000215_000223",
+        "trajectory_id": "traj_014",
+        "frame_i": 215,
+        "frame_j": 223,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000216_000224",
+        "trajectory_id": "traj_014",
+        "frame_i": 216,
+        "frame_j": 224,
+        "split": "val",
+        "temporal_offset": 8,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000210_000220",
+        "trajectory_id": "traj_014",
+        "frame_i": 210,
+        "frame_j": 220,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000211_000221",
+        "trajectory_id": "traj_014",
+        "frame_i": 211,
+        "frame_j": 221,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000212_000222",
+        "trajectory_id": "traj_014",
+        "frame_i": 212,
+        "frame_j": 222,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 0,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 0
+      },
+      {
+        "edge_id": "000213_000223",
+        "trajectory_id": "traj_014",
+        "frame_i": 213,
+        "frame_j": 223,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 1,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 1
+      },
+      {
+        "edge_id": "000214_000224",
+        "trajectory_id": "traj_014",
+        "frame_i": 214,
+        "frame_j": 224,
+        "split": "val",
+        "temporal_offset": 10,
+        "descriptor_matches": 2,
+        "accepted": false,
+        "inliers": 0,
+        "ratio": 0.0,
+        "rmse": null,
+        "valid_source": 2
+      }
+    ],
+    "base_graph_sha256": "d736ed50c6b6f56b09616f7de11aa011b2a9bf90ef5a3b1650d2059e9b389137"
+  }
+}

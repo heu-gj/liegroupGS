@@ -1,0 +1,154 @@
+scene,split,graph,trajectory,nodes,edges,components,largest_component,component_sizes,isolated_nodes,nodes_with_edges,offset1,offset2,offset3,offset5,offset8,offset10
+office_2,train,local,traj_000,15,17,7,9,9 1 1 1 1 1 1,6,9,8,5,4,0,0,0
+office_2,train,local,traj_001,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_2,train,local,traj_002,15,34,1,15,15,0,15,14,10,10,0,0,0
+office_2,train,local,traj_003,15,14,4,12,12 1 1 1,3,12,11,3,0,0,0,0
+office_2,train,local,traj_004,15,13,6,10,10 1 1 1 1 1,5,10,9,4,0,0,0,0
+office_2,train,local,traj_005,15,30,1,15,15,0,15,14,13,3,0,0,0
+office_2,train,local,traj_007,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_2,train,local,traj_009,15,19,6,10,10 1 1 1 1 1,5,10,9,6,4,0,0,0
+office_2,train,local,traj_010,15,3,12,4,4 1 1 1 1 1 1 1 1 1 1 1,11,4,3,0,0,0,0,0
+office_2,train,local,traj_011,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_2,train,local,traj_012,15,9,6,10,10 1 1 1 1 1,5,10,9,0,0,0,0,0
+office_2,train,local,traj_014,15,26,1,15,15,0,15,14,10,2,0,0,0
+office_2,train,local,traj_015,15,1,14,2,2 1 1 1 1 1 1 1 1 1 1 1 1 1,13,2,1,0,0,0,0,0
+office_2,train,local,traj_016,15,12,4,8,8 4 2 1,1,14,11,1,0,0,0,0
+office_2,train,long,traj_000,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_001,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_002,15,4,11,4,4 2 1 1 1 1 1 1 1 1 1,9,6,0,0,0,3,1,0
+office_2,train,long,traj_003,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_004,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_005,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_007,15,7,8,5,5 2 2 2 1 1 1 1,4,11,0,0,0,6,1,0
+office_2,train,long,traj_009,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_010,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_011,15,4,11,2,2 2 2 2 1 1 1 1 1 1 1,7,8,0,0,0,4,0,0
+office_2,train,long,traj_012,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_014,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_015,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,long,traj_016,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,train,consolidated,traj_000,15,17,7,9,9 1 1 1 1 1 1,6,9,8,5,4,0,0,0
+office_2,train,consolidated,traj_001,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_2,train,consolidated,traj_002,15,38,1,15,15,0,15,14,10,10,3,1,0
+office_2,train,consolidated,traj_003,15,14,4,12,12 1 1 1,3,12,11,3,0,0,0,0
+office_2,train,consolidated,traj_004,15,13,6,10,10 1 1 1 1 1,5,10,9,4,0,0,0,0
+office_2,train,consolidated,traj_005,15,30,1,15,15,0,15,14,13,3,0,0,0
+office_2,train,consolidated,traj_007,15,46,1,15,15,0,15,14,13,12,6,1,0
+office_2,train,consolidated,traj_009,15,19,6,10,10 1 1 1 1 1,5,10,9,6,4,0,0,0
+office_2,train,consolidated,traj_010,15,3,12,4,4 1 1 1 1 1 1 1 1 1 1 1,11,4,3,0,0,0,0,0
+office_2,train,consolidated,traj_011,15,43,1,15,15,0,15,14,13,12,4,0,0
+office_2,train,consolidated,traj_012,15,9,6,10,10 1 1 1 1 1,5,10,9,0,0,0,0,0
+office_2,train,consolidated,traj_014,15,26,1,15,15,0,15,14,10,2,0,0,0
+office_2,train,consolidated,traj_015,15,1,14,2,2 1 1 1 1 1 1 1 1 1 1 1 1 1,13,2,1,0,0,0,0,0
+office_2,train,consolidated,traj_016,15,12,4,8,8 4 2 1,1,14,11,1,0,0,0,0
+office_2,val,local,traj_006,15,4,12,4,4 1 1 1 1 1 1 1 1 1 1 1,11,4,3,1,0,0,0,0
+office_2,val,local,traj_008,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_2,val,local,traj_013,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_2,val,long,traj_006,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_2,val,long,traj_008,15,6,9,3,3 2 2 2 2 1 1 1 1,4,11,0,0,0,6,0,0
+office_2,val,long,traj_013,15,9,6,3,3 3 3 3 2 1,1,14,0,0,0,9,0,0
+office_2,val,consolidated,traj_006,15,4,12,4,4 1 1 1 1 1 1 1 1 1 1 1,11,4,3,1,0,0,0,0
+office_2,val,consolidated,traj_008,15,45,1,15,15,0,15,14,13,12,6,0,0
+office_2,val,consolidated,traj_013,15,48,1,15,15,0,15,14,13,12,9,0,0
+office_3,train,local,traj_000,15,7,9,6,6 2 1 1 1 1 1 1 1,7,8,6,1,0,0,0,0
+office_3,train,local,traj_001,15,22,1,15,15,0,15,14,8,0,0,0,0
+office_3,train,local,traj_002,15,13,8,8,8 1 1 1 1 1 1 1,7,8,7,4,2,0,0,0
+office_3,train,local,traj_003,15,15,6,9,9 2 1 1 1 1,4,11,9,4,2,0,0,0
+office_3,train,local,traj_005,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_3,train,local,traj_006,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_3,train,local,traj_007,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_3,train,local,traj_008,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_3,train,local,traj_009,15,24,1,15,15,0,15,14,9,1,0,0,0
+office_3,train,local,traj_010,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_3,train,local,traj_011,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,local,traj_012,15,27,3,13,13 1 1,2,13,11,9,7,0,0,0
+office_3,train,local,traj_014,15,6,9,7,7 1 1 1 1 1 1 1 1,8,7,6,0,0,0,0,0
+office_3,train,local,traj_015,15,10,8,8,8 1 1 1 1 1 1 1,7,8,7,3,0,0,0,0
+office_3,train,long,traj_000,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_001,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_002,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_003,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_005,15,3,12,2,2 2 2 1 1 1 1 1 1 1 1 1,9,6,0,0,0,3,0,0
+office_3,train,long,traj_006,15,10,5,3,3 3 3 3 3,0,15,0,0,0,10,0,0
+office_3,train,long,traj_007,15,20,1,15,15,0,15,0,0,0,10,7,3
+office_3,train,long,traj_008,15,19,1,15,15,0,15,0,0,0,10,6,3
+office_3,train,long,traj_009,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_010,15,9,6,3,3 3 3 3 2 1,1,14,0,0,0,9,0,0
+office_3,train,long,traj_011,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_012,15,3,12,2,2 2 2 1 1 1 1 1 1 1 1 1,9,6,0,0,0,3,0,0
+office_3,train,long,traj_014,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,long,traj_015,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,consolidated,traj_000,15,7,9,6,6 2 1 1 1 1 1 1 1,7,8,6,1,0,0,0,0
+office_3,train,consolidated,traj_001,15,22,1,15,15,0,15,14,8,0,0,0,0
+office_3,train,consolidated,traj_002,15,13,8,8,8 1 1 1 1 1 1 1,7,8,7,4,2,0,0,0
+office_3,train,consolidated,traj_003,15,15,6,9,9 2 1 1 1 1,4,11,9,4,2,0,0,0
+office_3,train,consolidated,traj_005,15,42,1,15,15,0,15,14,13,12,3,0,0
+office_3,train,consolidated,traj_006,15,49,1,15,15,0,15,14,13,12,10,0,0
+office_3,train,consolidated,traj_007,15,59,1,15,15,0,15,14,13,12,10,7,3
+office_3,train,consolidated,traj_008,15,58,1,15,15,0,15,14,13,12,10,6,3
+office_3,train,consolidated,traj_009,15,24,1,15,15,0,15,14,9,1,0,0,0
+office_3,train,consolidated,traj_010,15,48,1,15,15,0,15,14,13,12,9,0,0
+office_3,train,consolidated,traj_011,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,train,consolidated,traj_012,15,30,3,13,13 1 1,2,13,11,9,7,3,0,0
+office_3,train,consolidated,traj_014,15,6,9,7,7 1 1 1 1 1 1 1 1,8,7,6,0,0,0,0,0
+office_3,train,consolidated,traj_015,15,10,8,8,8 1 1 1 1 1 1 1,7,8,7,3,0,0,0,0
+office_3,val,local,traj_004,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_3,val,local,traj_013,15,15,6,9,9 2 1 1 1 1,4,11,9,5,1,0,0,0
+office_3,val,local,traj_016,15,36,1,15,15,0,15,14,13,9,0,0,0
+office_3,val,long,traj_004,15,13,3,9,9 3 3,0,15,0,0,0,10,3,0
+office_3,val,long,traj_013,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_3,val,long,traj_016,15,6,9,4,4 2 2 2 1 1 1 1 1,5,10,0,0,0,5,1,0
+office_3,val,consolidated,traj_004,15,52,1,15,15,0,15,14,13,12,10,3,0
+office_3,val,consolidated,traj_013,15,15,6,9,9 2 1 1 1 1,4,11,9,5,1,0,0,0
+office_3,val,consolidated,traj_016,15,42,1,15,15,0,15,14,13,9,5,1,0
+office_4,train,local,traj_000,15,23,1,15,15,0,15,14,8,1,0,0,0
+office_4,train,local,traj_001,15,8,7,8,8 2 1 1 1 1 1,5,10,8,0,0,0,0,0
+office_4,train,local,traj_002,15,14,4,12,12 1 1 1,3,12,11,3,0,0,0,0
+office_4,train,local,traj_004,15,22,5,11,11 1 1 1 1,4,11,10,7,5,0,0,0
+office_4,train,local,traj_005,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,local,traj_006,15,3,12,3,3 2 1 1 1 1 1 1 1 1 1 1,10,5,3,0,0,0,0,0
+office_4,train,local,traj_007,15,35,1,15,15,0,15,14,13,8,0,0,0
+office_4,train,local,traj_008,15,22,5,11,11 1 1 1 1,4,11,10,7,5,0,0,0
+office_4,train,local,traj_009,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,local,traj_010,15,26,1,15,15,0,15,14,11,1,0,0,0
+office_4,train,local,traj_011,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_4,train,local,traj_012,15,33,1,15,15,0,15,14,12,7,0,0,0
+office_4,train,local,traj_015,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_4,train,local,traj_016,15,5,10,3,3 2 2 2 1 1 1 1 1 1,6,9,5,0,0,0,0,0
+office_4,train,long,traj_000,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_001,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_002,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_004,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_005,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_006,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_007,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_008,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_009,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_010,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,long,traj_011,15,12,3,6,6 6 3,0,15,0,0,0,10,2,0
+office_4,train,long,traj_012,15,2,13,2,2 2 1 1 1 1 1 1 1 1 1 1 1,11,4,0,0,0,1,0,1
+office_4,train,long,traj_015,15,7,8,5,5 3 2 1 1 1 1 1,5,10,0,0,0,4,2,1
+office_4,train,long,traj_016,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,consolidated,traj_000,15,23,1,15,15,0,15,14,8,1,0,0,0
+office_4,train,consolidated,traj_001,15,8,7,8,8 2 1 1 1 1 1,5,10,8,0,0,0,0,0
+office_4,train,consolidated,traj_002,15,14,4,12,12 1 1 1,3,12,11,3,0,0,0,0
+office_4,train,consolidated,traj_004,15,22,5,11,11 1 1 1 1,4,11,10,7,5,0,0,0
+office_4,train,consolidated,traj_005,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,consolidated,traj_006,15,3,12,3,3 2 1 1 1 1 1 1 1 1 1 1,10,5,3,0,0,0,0,0
+office_4,train,consolidated,traj_007,15,35,1,15,15,0,15,14,13,8,0,0,0
+office_4,train,consolidated,traj_008,15,22,5,11,11 1 1 1 1,4,11,10,7,5,0,0,0
+office_4,train,consolidated,traj_009,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,train,consolidated,traj_010,15,26,1,15,15,0,15,14,11,1,0,0,0
+office_4,train,consolidated,traj_011,15,51,1,15,15,0,15,14,13,12,10,2,0
+office_4,train,consolidated,traj_012,15,35,1,15,15,0,15,14,12,7,1,0,1
+office_4,train,consolidated,traj_015,15,46,1,15,15,0,15,14,13,12,4,2,1
+office_4,train,consolidated,traj_016,15,5,10,3,3 2 2 2 1 1 1 1 1 1,6,9,5,0,0,0,0,0
+office_4,val,local,traj_003,15,22,1,15,15,0,15,14,6,2,0,0,0
+office_4,val,local,traj_013,15,39,1,15,15,0,15,14,13,12,0,0,0
+office_4,val,local,traj_014,15,5,10,4,4 3 1 1 1 1 1 1 1 1,8,7,5,0,0,0,0,0
+office_4,val,long,traj_003,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,val,long,traj_013,15,18,1,15,15,0,15,0,0,0,10,7,1
+office_4,val,long,traj_014,15,0,15,1,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,15,0,0,0,0,0,0,0
+office_4,val,consolidated,traj_003,15,22,1,15,15,0,15,14,6,2,0,0,0
+office_4,val,consolidated,traj_013,15,57,1,15,15,0,15,14,13,12,10,7,1
+office_4,val,consolidated,traj_014,15,5,10,4,4 3 1 1 1 1 1 1 1 1,8,7,5,0,0,0,0,0

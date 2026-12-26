@@ -1,0 +1,305 @@
+{
+  "base": "26196f826a2413ef7f8decac73dc0d80958ee14b",
+  "scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
+  "step9_lock_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213",
+  "horizons": [
+    5,
+    8,
+    10
+  ],
+  "methods": [
+    "P0",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "feasibility": "VAL at least 8 edges across at least 2 trajectories; nonempty TRAIN for calibration",
+  "measurement": {
+    "full_config": {
+      "name": "rgbd_se3_pose_graph_pilot_v1",
+      "git_base": "b4c7beb0a2243dfe026cfd6e25ff11d5b08ce09b",
+      "scene": "office_0",
+      "dataset_version": "replica_6dof_baseline_v1",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "test_access": "forbidden",
+      "execution": {
+        "device": "CPU",
+        "threads": 2,
+        "GPU": false
+      },
+      "coordinates": {
+        "pose": "T_c2w",
+        "camera_axes": "+X right,+Y down,+Z forward",
+        "world": "+Y up",
+        "column_vectors": true,
+        "twist": "[rho_x,rho_y,rho_z,phi_x,phi_y,phi_z] m/rad",
+        "update": "T @ Exp(xi)",
+        "observation": "Z_ij = inverse(T_i) @ T_j maps camera-j coordinates to camera-i coordinates"
+      },
+      "pairs": {
+        "within_trajectory_only": true,
+        "offsets": [
+          5,
+          8,
+          10
+        ]
+      },
+      "ORB": {
+        "nfeatures": 1500,
+        "scaleFactor": 1.2,
+        "nlevels": 8,
+        "edgeThreshold": 15,
+        "firstLevel": 0,
+        "WTA_K": 2,
+        "scoreType": "HARRIS_SCORE",
+        "patchSize": 31,
+        "fastThreshold": 10,
+        "matching": "mutual bidirectional Lowe ratio",
+        "ratio": 0.75,
+        "distance": "Hamming"
+      },
+      "depth": {
+        "range_m": [
+          0.15,
+          20.0
+        ],
+        "sample": "nearest rounded keypoint pixel",
+        "pixel_center": "u+0.5,v+0.5",
+        "type": "camera-forward Z"
+      },
+      "PnP": {
+        "method": "solvePnPRansac SOLVEPNP_EPNP then iterative inlier refinement",
+        "reprojection_threshold_px": 2.0,
+        "minimum_inliers": 15,
+        "minimum_inlier_ratio": 0.25,
+        "iterations": 2000,
+        "confidence": 0.999
+      },
+      "ICP": {
+        "enabled": false,
+        "reason": "Open3D unavailable; no installation permitted"
+      },
+      "edge_weight": {
+        "type": "uniform",
+        "value": 1.0,
+        "GT_used": false
+      },
+      "chain": {
+        "edges": "accepted offset=1 only",
+        "anchor": "X_0=I",
+        "GT_initialization": false
+      },
+      "pose_graph": {
+        "edges": "accepted offsets=1,2,3",
+        "initialization": "chain",
+        "optimizer": "scipy.optimize.least_squares",
+        "right_local": "X_initial @ Exp(delta)",
+        "translation_scale_m": 0.05,
+        "rotation_scale_deg": 5.0,
+        "loss": "Huber",
+        "f_scale": 1.0,
+        "jacobian": "2-point",
+        "max_nfev": 500,
+        "anchor": "first frame fixed"
+      },
+      "acceptance": {
+        "validation_offset1_edge_rate_min": 0.8,
+        "pose_graph_one_metric_gain_min_fraction": 0.05,
+        "other_metric_max_degradation_fraction": 0.02
+      },
+      "evaluation_alignment": "first GT frame only: T_pred_world = T_gt_0 @ X; no multipoint/scale alignment",
+      "GT_policy": "not loaded by estimator; evaluation starts only after observation manifest is frozen",
+      "no_training_no_3DGS_no_DeepLie": true
+    },
+    "step5a_protocol_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4",
+    "opencv": "4.9.0",
+    "rng_seed": 0,
+    "threads": 2,
+    "source": "Step9 measure_edges, independent RGB-D endpoint PnP, pose-stripped TRAIN/VAL separated"
+  },
+  "long_edge_sha256": {
+    "train": "951dd18dd77a0a54e33bb51767f288f1eb996cc978abf86359f9dee8f08b7250",
+    "val": "47ecd72a7d5ffba7a0e161f5c0b028718b7996ad8555ee3861d4d6b123608565"
+  },
+  "screen": {
+    "office_2": {
+      "train": {
+        "candidates": 308,
+        "accepted": 15,
+        "covered_tracks": 3,
+        "by_horizon": {
+          "5": {
+            "accepted": 13,
+            "candidates": 140
+          },
+          "8": {
+            "accepted": 2,
+            "candidates": 98
+          },
+          "10": {
+            "accepted": 0,
+            "candidates": 70
+          }
+        },
+        "covered_track_ids": [
+          "traj_002",
+          "traj_007",
+          "traj_011"
+        ]
+      },
+      "val": {
+        "candidates": 66,
+        "accepted": 15,
+        "covered_tracks": 2,
+        "by_horizon": {
+          "5": {
+            "accepted": 15,
+            "candidates": 30
+          },
+          "8": {
+            "accepted": 0,
+            "candidates": 21
+          },
+          "10": {
+            "accepted": 0,
+            "candidates": 15
+          }
+        },
+        "covered_track_ids": [
+          "traj_008",
+          "traj_013"
+        ]
+      },
+      "feasible": true
+    },
+    "office_3": {
+      "train": {
+        "candidates": 308,
+        "accepted": 64,
+        "covered_tracks": 6,
+        "by_horizon": {
+          "5": {
+            "accepted": 45,
+            "candidates": 140
+          },
+          "8": {
+            "accepted": 13,
+            "candidates": 98
+          },
+          "10": {
+            "accepted": 6,
+            "candidates": 70
+          }
+        },
+        "covered_track_ids": [
+          "traj_005",
+          "traj_006",
+          "traj_007",
+          "traj_008",
+          "traj_010",
+          "traj_012"
+        ]
+      },
+      "val": {
+        "candidates": 66,
+        "accepted": 19,
+        "covered_tracks": 2,
+        "by_horizon": {
+          "5": {
+            "accepted": 15,
+            "candidates": 30
+          },
+          "8": {
+            "accepted": 4,
+            "candidates": 21
+          },
+          "10": {
+            "accepted": 0,
+            "candidates": 15
+          }
+        },
+        "covered_track_ids": [
+          "traj_004",
+          "traj_016"
+        ]
+      },
+      "feasible": true
+    },
+    "office_4": {
+      "train": {
+        "candidates": 308,
+        "accepted": 21,
+        "covered_tracks": 3,
+        "by_horizon": {
+          "5": {
+            "accepted": 15,
+            "candidates": 140
+          },
+          "8": {
+            "accepted": 4,
+            "candidates": 98
+          },
+          "10": {
+            "accepted": 2,
+            "candidates": 70
+          }
+        },
+        "covered_track_ids": [
+          "traj_011",
+          "traj_012",
+          "traj_015"
+        ]
+      },
+      "val": {
+        "candidates": 66,
+        "accepted": 18,
+        "covered_tracks": 1,
+        "by_horizon": {
+          "5": {
+            "accepted": 10,
+            "candidates": 30
+          },
+          "8": {
+            "accepted": 7,
+            "candidates": 21
+          },
+          "10": {
+            "accepted": 1,
+            "candidates": 15
+          }
+        },
+        "covered_track_ids": [
+          "traj_013"
+        ]
+      },
+      "feasible": false
+    }
+  },
+  "GT_used_for_edge_selection_or_weights": false,
+  "optimization": {
+    "smoke_steps": 30,
+    "formal_steps": 300,
+    "local_weight": "Step9 locked lambda_geo",
+    "long_gradient_budget": 0.05,
+    "calibration": "For each cell, first 8 distinct TRAIN cameras incident to a long edge in locked photometric order. Compare per-camera 6-vector blocks of the corresponding full long-graph factor gradient and the individual camera photo gradient at historical noisy TRAIN poses with the frozen G1 map. Match medians. No observations retuned.",
+    "optimizer": "Step9 right-local Adam, same translational/rotational step sizes and correction caps",
+    "frozen_gaussians": "Step9 G1 final checkpoint for each cell",
+    "start": "Step9 noisy VAL cameras identical SHA-256"
+  },
+  "decision": {
+    "pairing": "P3 compared separately against P2, P1 and P0. Thresholds remain 5/9 and 2 scenes.",
+    "pose": "Both RMSE improve in at least 5 cells and their mean paired changes both improve in at least 2 scenes.",
+    "rendering": "At least two estimated-camera metrics improve in at least 5 cells.",
+    "rpe": "Flag systematic degradation if the mean relative increase exceeds 3% and a majority of completed cells worsen for either component at any k=5/8/10. Threshold fixed before VAL scoring.",
+    "incomplete": "The nine-cell criterion cannot establish success if the experiment is incomplete."
+  },
+  "test_access": false,
+  "no_gaussian_or_prior_updates": true
+}
