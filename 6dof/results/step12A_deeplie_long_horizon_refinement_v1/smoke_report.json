@@ -1,0 +1,231 @@
+{
+  "passed": true,
+  "groups": {
+    "D0": {
+      "asset": {
+        "scene": "office_2",
+        "seed": 401,
+        "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed401/C1_prior_step5000.pt",
+        "expected_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+        "actual_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+        "model_state_sha256": "e562e7dfaa9e2ed43cc2690608a37ee72da1dccd23b343c2ea13d8f4e65ff496",
+        "parameter_counts": {
+          "total": 11985,
+          "encoder": 6032,
+          "decoder": 5833,
+          "motion_gauge": 120
+        },
+        "normalizer": {
+          "center": [
+            -0.06351642310619354,
+            0.3946491479873657,
+            -1.786770224571228
+          ],
+          "scale": 1.769039511680603
+        },
+        "optimizer_state": "restored",
+        "historical_schedule_sha256": "1405ef5f11f366fb84fa1fcad6d2038a07b9168dff0aeeb2061dd7e476145f9c",
+        "history_rms": 0.8560128488479687
+      },
+      "checkpoint_meta": {
+        "scene": "office_2",
+        "seed": 401,
+        "method": "D0",
+        "source_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+        "schedule_sha256": "f94cf674e252936fcc2ef34a3c1460e1de087e01f73bbde2c09ec426a94e7a88",
+        "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+      },
+      "checkpoints": {
+        "5100": "10521a9e6f2a865a681fd8a76d147f9c9f1018f782519960f10e73edba2cd4bd"
+      },
+      "train_latent": {
+        "rms": 0.8544762348893754,
+        "raw_coordinate_rms": 0.32308682373685427,
+        "trace": 0.7336230792251284,
+        "effective_rank": 3.7344369248730915,
+        "covariance_eigenvalues": [
+          1.717326916788443e-06,
+          8.608793834596476e-06,
+          3.330269887785721e-05,
+          4.5600456236429696e-05,
+          9.871459609493595e-05,
+          0.00024274818638003734,
+          0.0003577819394286352,
+          0.0006207345146070277,
+          0.0014085264829854503,
+          0.002029816214189565,
+          0.007048582071114319,
+          0.014024134808229071,
+          0.050776468050468926,
+          0.09398815033704971,
+          0.20464658994472812,
+          0.358291602803987
+        ]
+      },
+      "val_latent": {
+        "rms": 0.5491486262152179,
+        "raw_coordinate_rms": 0.3277775076756021,
+        "trace": 0.30841794580301707,
+        "effective_rank": 2.937193384137699,
+        "covariance_eigenvalues": [
+          8.809967007056488e-11,
+          2.1670132987005633e-10,
+          1.3322101929336952e-09,
+          5.974109739638999e-09,
+          1.7092264069742853e-08,
+          1.0420845517174072e-07,
+          1.2355490753788337e-06,
+          6.079385468198374e-06,
+          1.6710788706073126e-05,
+          9.412681256620841e-05,
+          0.0004159281912797303,
+          0.0008855727697419855,
+          0.007739063131767241,
+          0.04008191960730519,
+          0.09098960485051821,
+          0.16818757580474863
+        ]
+      },
+      "smoke": {
+        "passed": true,
+        "gates": {
+          "all_gradients_positive": true,
+          "train_no_collapse": true,
+          "train_jacobian_rank_six": true,
+          "finite_difference": true,
+          "valid_left_action": true
+        },
+        "geometric": {
+          "8": {
+            "left_endpoint_pose_max_abs": 2.384185791015625e-07,
+            "recursive_direct_latent_max_abs": 2.086162567138672e-06,
+            "windows": 98
+          },
+          "10": {
+            "left_endpoint_pose_max_abs": 4.76837158203125e-07,
+            "recursive_direct_latent_max_abs": 2.562999725341797e-06,
+            "windows": 70
+          }
+        },
+        "train_min_jacobian_rank": 6,
+        "train_jacobian_fd_max": 4.5970277584572727e-10
+      },
+      "seconds": 7.8883263459429145,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "visible_gpu": "2"
+    },
+    "D1": {
+      "asset": {
+        "scene": "office_2",
+        "seed": 401,
+        "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed401/C1_prior_step5000.pt",
+        "expected_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+        "actual_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+        "model_state_sha256": "e562e7dfaa9e2ed43cc2690608a37ee72da1dccd23b343c2ea13d8f4e65ff496",
+        "parameter_counts": {
+          "total": 11985,
+          "encoder": 6032,
+          "decoder": 5833,
+          "motion_gauge": 120
+        },
+        "normalizer": {
+          "center": [
+            -0.06351642310619354,
+            0.3946491479873657,
+            -1.786770224571228
+          ],
+          "scale": 1.769039511680603
+        },
+        "optimizer_state": "restored",
+        "historical_schedule_sha256": "1405ef5f11f366fb84fa1fcad6d2038a07b9168dff0aeeb2061dd7e476145f9c",
+        "history_rms": 0.8560128488479687
+      },
+      "checkpoint_meta": {
+        "scene": "office_2",
+        "seed": 401,
+        "method": "D1",
+        "source_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+        "schedule_sha256": "f94cf674e252936fcc2ef34a3c1460e1de087e01f73bbde2c09ec426a94e7a88",
+        "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+      },
+      "checkpoints": {
+        "5100": "7a364376fc6efa90a7e945e20850f15da745e6b574315c51a7d9757821359e5f"
+      },
+      "train_latent": {
+        "rms": 0.8541091068170081,
+        "raw_coordinate_rms": 0.3223261967517146,
+        "trace": 0.7329928082919951,
+        "effective_rank": 3.732664455386067,
+        "covariance_eigenvalues": [
+          1.4762893467261667e-06,
+          9.055170582426589e-06,
+          3.179118744664729e-05,
+          4.7385609484804105e-05,
+          9.634144714530389e-05,
+          0.00025427773259225256,
+          0.00033870748106581294,
+          0.0006273543103162267,
+          0.001326112026304533,
+          0.0019753694717732743,
+          0.006779860911332473,
+          0.013962360047308197,
+          0.0513719868435317,
+          0.09354493480882813,
+          0.2059673920646072,
+          0.3566584028903294
+        ]
+      },
+      "val_latent": {
+        "rms": 0.5489904302683636,
+        "raw_coordinate_rms": 0.3253739855943025,
+        "trace": 0.3082402764472939,
+        "effective_rank": 2.9231246085120333,
+        "covariance_eigenvalues": [
+          1.036111474740326e-10,
+          2.846928714200153e-10,
+          1.3503589527378274e-09,
+          4.835321950695877e-09,
+          1.8105274107388823e-08,
+          1.0242361716961854e-07,
+          1.223844301329314e-06,
+          5.957286882824148e-06,
+          1.578623887003464e-05,
+          9.141143637072852e-05,
+          0.0004078596819690213,
+          0.0008458756695684827,
+          0.007566072471789925,
+          0.04010219544268444,
+          0.08975714973744364,
+          0.1694466175345373
+        ]
+      },
+      "smoke": {
+        "passed": true,
+        "gates": {
+          "all_gradients_positive": true,
+          "train_no_collapse": true,
+          "train_jacobian_rank_six": true,
+          "finite_difference": true,
+          "valid_left_action": true
+        },
+        "geometric": {
+          "8": {
+            "left_endpoint_pose_max_abs": 2.384185791015625e-07,
+            "recursive_direct_latent_max_abs": 2.086162567138672e-06,
+            "windows": 98
+          },
+          "10": {
+            "left_endpoint_pose_max_abs": 4.76837158203125e-07,
+            "recursive_direct_latent_max_abs": 2.562999725341797e-06,
+            "windows": 70
+          }
+        },
+        "train_min_jacobian_rank": 6,
+        "train_jacobian_fd_max": 3.602691478477027e-10
+      },
+      "seconds": 8.322529595345259,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "visible_gpu": "2"
+    }
+  }
+}

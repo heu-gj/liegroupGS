@@ -1,0 +1,610 @@
+{
+  "checkpoints": [
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed401/C1_prior_step5000.pt",
+      "expected_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+      "actual_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+      "model_state_sha256": "e562e7dfaa9e2ed43cc2690608a37ee72da1dccd23b343c2ea13d8f4e65ff496",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          -0.06351642310619354,
+          0.3946491479873657,
+          -1.786770224571228
+        ],
+        "scale": 1.769039511680603
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "1405ef5f11f366fb84fa1fcad6d2038a07b9168dff0aeeb2061dd7e476145f9c",
+      "history_rms": 0.8560128488479687
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed502/C1_prior_step5000.pt",
+      "expected_sha256": "d13fe93be66f47749dcb1bfad85a19e948947f3f43fe5f5a321d2be9f075641b",
+      "actual_sha256": "d13fe93be66f47749dcb1bfad85a19e948947f3f43fe5f5a321d2be9f075641b",
+      "model_state_sha256": "4b45d94d6cc8bd6df1754000c2443c1d4c8a4864f987bd76f3b02952374a2b11",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          -0.06351642310619354,
+          0.3946491479873657,
+          -1.786770224571228
+        ],
+        "scale": 1.769039511680603
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "93110794fb1bea83a5fa6e55f59c121f1f535d819631da85c5ed1a06ce77bd5b",
+      "history_rms": 1.0251453896734097
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed603/C1_prior_step5000.pt",
+      "expected_sha256": "f73e6356ac9f2174315af151581c5b4ab92ad581f685d1e6dde4c432e0048934",
+      "actual_sha256": "f73e6356ac9f2174315af151581c5b4ab92ad581f685d1e6dde4c432e0048934",
+      "model_state_sha256": "e2542e5478d2c70db36faa6162a0b64f9a36609b5258334ed9db6d796c587e7f",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          -0.06351642310619354,
+          0.3946491479873657,
+          -1.786770224571228
+        ],
+        "scale": 1.769039511680603
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "470d8a7114bea3d5cbe476dd4b641d904d6a15814e40467021ef7f41eecf9bd4",
+      "history_rms": 1.070697497937849
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed401/C1_prior_step5000.pt",
+      "expected_sha256": "d3586ac2e054b6c98746dfea63e088c7c2ff4c37be7025cbb21eac4c779e6e45",
+      "actual_sha256": "d3586ac2e054b6c98746dfea63e088c7c2ff4c37be7025cbb21eac4c779e6e45",
+      "model_state_sha256": "6513a89a9974a0492bcf83e7f3137fab5bcbcd401ff3c5c1b447e7d7bd97ddc8",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          -1.4010300636291504,
+          0.3846890330314636,
+          1.6771975755691528
+        ],
+        "scale": 2.734642505645752
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "a1e4fa20bef58b599d8e359e1ece72b918324fbd886896841b697d743e07f27b",
+      "history_rms": 0.9775004050447119
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed502/C1_prior_step5000.pt",
+      "expected_sha256": "bc63bcf63fd07f3849d51c36e2217d8048b3e22330728c3287efaf2fb0b7e831",
+      "actual_sha256": "bc63bcf63fd07f3849d51c36e2217d8048b3e22330728c3287efaf2fb0b7e831",
+      "model_state_sha256": "00c8ce1eb5067b8824cf3ace9abff2a8605fcf605531fb8bcdcc6ded430393a2",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          -1.4010300636291504,
+          0.3846890330314636,
+          1.6771975755691528
+        ],
+        "scale": 2.734642505645752
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "b801e29b21df6f9c30e1f12074dbf5c78407c80ace0b0c3d93e5c5a0ee7ff68c",
+      "history_rms": 1.1677193992478574
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed603/C1_prior_step5000.pt",
+      "expected_sha256": "79e6de711928db6475c0587136c47946ad3f611ab3e8c1c6c57e4ca2336f99b2",
+      "actual_sha256": "79e6de711928db6475c0587136c47946ad3f611ab3e8c1c6c57e4ca2336f99b2",
+      "model_state_sha256": "fa018b67f60fa37b2bf249accd57d3afecf5dbb1bd95853cd688d4f09a311c6c",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          -1.4010300636291504,
+          0.3846890330314636,
+          1.6771975755691528
+        ],
+        "scale": 2.734642505645752
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "c487a079ab122c446b2feea977a741192df94c739b175337f3359d2db7eab7cf",
+      "history_rms": 1.1223622639510884
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed401/C1_prior_step5000.pt",
+      "expected_sha256": "cb0adbcec0aa6279c34e7c3bdc68549eff94c7b79c48bc62abf9e1673477c50f",
+      "actual_sha256": "cb0adbcec0aa6279c34e7c3bdc68549eff94c7b79c48bc62abf9e1673477c50f",
+      "model_state_sha256": "55f4fe6c973a4d22415441599f53453fac1ee7e7290a9c3a6f8d370ec350e1c2",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          1.7545253038406372,
+          0.4050928056240082,
+          -1.9319676160812378
+        ],
+        "scale": 1.886020302772522
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "cae17be6febad1e1d8fa56d72c8cd83694cd329a8bff17d6321e35698dc585dc",
+      "history_rms": 0.8310690417869312
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed502/C1_prior_step5000.pt",
+      "expected_sha256": "7193e22b7138f8329568fd89421bf917909c4a38b50756a095bb340e99c0c410",
+      "actual_sha256": "7193e22b7138f8329568fd89421bf917909c4a38b50756a095bb340e99c0c410",
+      "model_state_sha256": "d0ba1e56067e4ef6a444a2851eeb659c6b1fc826f494c88e7149e9527e3bee9b",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          1.7545253038406372,
+          0.4050928056240082,
+          -1.9319676160812378
+        ],
+        "scale": 1.886020302772522
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "1dcb6f188405afdc963316d0ed735b025fe01932e63b8396f9cdd9758a0ad0df",
+      "history_rms": 1.026919509076924
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed603/C1_prior_step5000.pt",
+      "expected_sha256": "ba28871a1d5cd8528959061675ff7fc345c5fc78fe0102dfb7f9dd99672f7299",
+      "actual_sha256": "ba28871a1d5cd8528959061675ff7fc345c5fc78fe0102dfb7f9dd99672f7299",
+      "model_state_sha256": "6e27299c0bf0e8fd62e23eaff17f586cd4242dae9b47769007cac4c47c368fdc",
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "normalizer": {
+        "center": [
+          1.7545253038406372,
+          0.4050928056240082,
+          -1.9319676160812378
+        ],
+        "scale": 1.886020302772522
+      },
+      "optimizer_state": "restored",
+      "historical_schedule_sha256": "5186635bcfe6f42bda92a189f0f20345e1b7011f026fe22e8c6fc4c4683c1226",
+      "history_rms": 1.0924113953217156
+    }
+  ],
+  "test_access": false,
+  "verified_continuation_checkpoints": [
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "3b171e1d47f55e71f7de7298a8f75e0b02c4e7e0043116b5cdb9284a96ae1907"
+    },
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "45175d0d92f12b4dc887733a108b72288b71ef2716fee803abcffb4ffcdae7bb"
+    },
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "0b98b48025ad44cbf4da8f702ec4f405139ea9f7a7b021d3748243fa59271a77"
+    },
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "e29db6de60f324089d8bf2c2d8fe8e1bdd010642aa0913f1b0b8975b1b1a3b37"
+    },
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "f0757748e57e141fb60ef0c3270a2d2ee84396c68d1cedb51cf449bbdc56689b"
+    },
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "88820bfcc387a8aecbfecb4c151b0f70a8f7c425357101068687bfd1d1fc2f82"
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "987c8bc2ec2d2c2bf6eba3e2c0e4a3ce6373fa368ba17e3f9d61a172bc8e0928"
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "f464a3ea042d7ef87af31327eee3ebf91887324358b2201c69fb0222e3d03584"
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "234d755bada40cc38f1357c979713216c56087f56538df7c6db43e6ebd962580"
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "2fe2b2217944dc71d1aae62c2fc8ef732bcbb3dd71b92160754b3c32ef4f808f"
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "f02157781f8d6b63fd32c8a00f125fee87080273d7b71435f75e4b06695bb7da"
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "758fae76ba5f0c74489ec6931dbacf20cb79bda70ec9bf7a1c58d3a7805e6344"
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "d71101c68a635d7189509c84669441f59c11933096b4997300bc992af5ba0940"
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "d763642baeb3ac4f14f143ff75d13f9e06daca9a8935c149b29de6851cdac74f"
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "acb791c8f5b2e92d16e091edc3cdac4228df95311e324e513ea86553fc03a553"
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "baef10a503a1b8ad78aa090eddf9cf0f1af1044fd985b4191fccb4f0abb73cb2"
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "9a1fefe63f1a7da8aca0db50c1b88fe987ed440ccc8881c9fc79681888806d89"
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "06eda71b5f41e1fb30ff4e9c5389b67ac10e34f02b09230544b28984317c2344"
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "af9727c30da5f16991a7611857fa37e7614edb20fb75e7acdeef1eaa107a4f27"
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "01266bc24aee202a947b2da4e4fe3a2c33cc701f397d1a4eb83ebfe1a850b835"
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "26707910ad1378f28fdc99532c5e841be03fb2899d9c9d3721916e8f5b528f59"
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "7fce683ea7069cad6d9c99de92e058dc6418fb80fa95ababd3ba6e1b6086d7d6"
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "a183762a0b1b59388404ed9e735a9767c04c938719b8c92dc73cf23b9ec0e4c1"
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "9f834b5f34cd704872899ec5026ee21f92ad8ff5729467c7e6bae771f8cadc44"
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "28e6241cf671b29ce6c63c9ce617a75aa34885d276d217c7ba95d21f7fc7e08f"
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "ec3be498e9125eb9cb54cf98354b6bb73061eee7979cf37ad626b64d32f43dbf"
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "343ffbc4335d5794c152a89be7c13af7df80f3256ce6550f2590159d0bd12e6e"
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "163b082a09cf3865cb8ed84ecfc45ad1673c6e9564bf601f0b85e1279fff97ca"
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "d2e742af76e10e19f5dd511b7bb66c66f2919cf6cf0a3bab0610c370cb8f2f8c"
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "5f497aba43e7cebb2a78d49a3120ff5049572c729f9e45ad7e5061b944c150c8"
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "5f453cbf92df358d665a1052186e94e67cc62f964bcbb2aa1448500667d8531c"
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "783956be3b758ebd9ca3288244a3e5626be17228e8bdfe598ca9cec621366fb1"
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "c3beee6ea3e1a97d1bd3f9e218d40c84adbfe4ff41c99a9cced01e1bb850d04f"
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "c9cc8522351f0c1d510a022c5d41e50e5f09b665a0394a892ceb7eb3587a89d2"
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "e974f4ea6cd0e703bf4146c2cf2373abe9fde8707438879a7f40682b3bd6ed27"
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "c4910f1729a8fcdf8c3dbbeb005a417c8e693f6e870b1523631ff906452f67c7"
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "c3b853b9cb653981401974fa68c3406cec987be1188f54962fd186bc023b3d58"
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "2a80ab99591bb7179cfe53abe531e9a68e171f0e4c21ca58e470d09eed59638a"
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "74fd759ccba3c6e167b2cc64a32548093526c1c43b9852f5f5239e116583cf44"
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "d5662689cb4eab0c7c23c2312b7cfcb61560577b3e60a4a65a33e34210642357"
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "5293f41c490391e29b358a77dfd80d5eb9ab2a485b2f7cfde471c5f34022c96d"
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "c2d4cd729bd3d813817289b085f6e4d83c37dbe5db5f2b2bf377febe224bfa19"
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "641242990cb34302f60e90c8241c740dcd5ad1dee7be0c82cbfbc6eab647d387"
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "c1facf28bed261abcaef7783796608ae388e82ab8f9c67231383f41918374cf0"
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "361b9752d3e4e15a163227ce123d594856074832f6c3e6a3bb056f29117a7880"
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "17bf09c18156c80e29e2c5d62190777bd55622268bfc2ad396523d269058dc7c"
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "fe267627379734b7a7f8d43f19de9f83e9c2c7b473bebe1c60f7a53cb9a2287d"
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "1f7a470ef73330a62857514a92414d8311533e8d1de61ddf622334261017492b"
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D0",
+      "step": 6000,
+      "sha256": "25d82600cb147f19aca81f951320afda8594bb8d71cff8e33051b7d133f8f48b"
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D0",
+      "step": 7000,
+      "sha256": "a324cbeb6d60022f582f73f0b451fb62bfada0744f8b0f4271a8ca27485061b3"
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D0",
+      "step": 8000,
+      "sha256": "0fca6e5193597cc2c3c707814c6b364ed4d614671c01f0da67095307f5ad2030"
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D1",
+      "step": 6000,
+      "sha256": "5df0ff60139f1b32c3836330982cdeef49a4ab893e2332c3e76716e0d2ef05fd"
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D1",
+      "step": 7000,
+      "sha256": "ab18794516a36fbf8e71c3e97a0344caa9c71c23d18ba763b7834d9bf6b9d346"
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D1",
+      "step": 8000,
+      "sha256": "e0e24dbd6b65e3722e232ae31f6c35868a764912ace1707ed3df1165fc4eabdf"
+    }
+  ]
+}

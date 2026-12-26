@@ -1,0 +1,92 @@
+{
+  "asset": {
+    "scene": "office_3",
+    "seed": 502,
+    "checkpoint": "../LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed502/C1_prior_step5000.pt",
+    "expected_sha256": "bc63bcf63fd07f3849d51c36e2217d8048b3e22330728c3287efaf2fb0b7e831",
+    "actual_sha256": "bc63bcf63fd07f3849d51c36e2217d8048b3e22330728c3287efaf2fb0b7e831",
+    "model_state_sha256": "00c8ce1eb5067b8824cf3ace9abff2a8605fcf605531fb8bcdcc6ded430393a2",
+    "parameter_counts": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "normalizer": {
+      "center": [
+        -1.4010300636291504,
+        0.3846890330314636,
+        1.6771975755691528
+      ],
+      "scale": 2.734642505645752
+    },
+    "optimizer_state": "restored",
+    "historical_schedule_sha256": "b801e29b21df6f9c30e1f12074dbf5c78407c80ace0b0c3d93e5c5a0ee7ff68c",
+    "history_rms": 1.1677193992478574
+  },
+  "checkpoint_meta": {
+    "scene": "office_3",
+    "seed": 502,
+    "method": "D0",
+    "source_sha256": "bc63bcf63fd07f3849d51c36e2217d8048b3e22330728c3287efaf2fb0b7e831",
+    "schedule_sha256": "d1b761e548a6521406195a5ab0d627cc19c80e51e435da230a5e3179f773a90b",
+    "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+  },
+  "checkpoints": {
+    "6000": "28e6241cf671b29ce6c63c9ce617a75aa34885d276d217c7ba95d21f7fc7e08f",
+    "7000": "ec3be498e9125eb9cb54cf98354b6bb73061eee7979cf37ad626b64d32f43dbf",
+    "8000": "343ffbc4335d5794c152a89be7c13af7df80f3256ce6550f2590159d0bd12e6e"
+  },
+  "train_latent": {
+    "rms": 1.09398802641741,
+    "raw_coordinate_rms": 0.37017168829328184,
+    "trace": 1.2025361646333912,
+    "effective_rank": 3.3847798848271773,
+    "covariance_eigenvalues": [
+      7.979511654705814e-06,
+      9.191328910574467e-06,
+      3.172167540708659e-05,
+      7.016828092427341e-05,
+      0.00010454227504189261,
+      0.000182029360698484,
+      0.00021944151907425083,
+      0.0011196212289490489,
+      0.0011538612694387265,
+      0.0025618721640540115,
+      0.007668851869997662,
+      0.017618080913993375,
+      0.09115419755001221,
+      0.10787933555900499,
+      0.31730734780226966,
+      0.6554479223239602
+    ]
+  },
+  "val_latent": {
+    "rms": 1.0062839307129539,
+    "raw_coordinate_rms": 0.3527278690481729,
+    "trace": 1.0356211526022743,
+    "effective_rank": 1.729172143348677,
+    "covariance_eigenvalues": [
+      7.702135817081422e-10,
+      6.954650548755477e-09,
+      1.553898635705587e-08,
+      2.737170700208705e-08,
+      1.0579991965389054e-07,
+      3.858335562451283e-07,
+      6.600037144274372e-07,
+      7.317239396539477e-06,
+      4.336863626104693e-05,
+      6.685516666216387e-05,
+      0.0011103886317003786,
+      0.005648554203462254,
+      0.0075137180255051604,
+      0.017863924385978145,
+      0.13041620890102418,
+      0.8729496151395366
+    ]
+  },
+  "smoke": null,
+  "seconds": 270.02119512856007,
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "visible_gpu": "0"
+}

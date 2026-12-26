@@ -1,0 +1,688 @@
+{
+  "status": "COMPLETE",
+  "paired_cells": 9,
+  "formal_updates": 54000,
+  "smoke_passed": true,
+  "success": true,
+  "gates": {
+    "long_mean_gain_at_least_10_percent": true,
+    "short_mean_degradation_no_more_than_3_percent": true,
+    "joint_wins_at_least_7": true,
+    "raw_and_fixed_agree": true,
+    "full_rank_D1": true,
+    "no_collapse_D1": true
+  },
+  "joint_k8_k10_wins": 9,
+  "model_health": {
+    "C1-step5000": {
+      "min_jacobian_rank": 6,
+      "min_effective_rank": 1.543435046048767,
+      "min_covariance_trace": 0.31033494870769734,
+      "maximum_jacobian_fd_error": 7.415840164171073e-10
+    },
+    "D0": {
+      "min_jacobian_rank": 6,
+      "min_effective_rank": 1.5846518762797552,
+      "min_covariance_trace": 0.28231462352206704,
+      "maximum_jacobian_fd_error": 5.879806364017526e-10
+    },
+    "D1": {
+      "min_jacobian_rank": 6,
+      "min_effective_rank": 1.6043006808740181,
+      "min_covariance_trace": 0.26619932393232604,
+      "maximum_jacobian_fd_error": 6.63022983737882e-10
+    }
+  },
+  "horizon_summary": [
+    {
+      "scene": "ALL",
+      "k": 1,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 15.89673751390295,
+      "median_paired_gain_percent": 16.45497007963806,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 1,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 14.310691173115698,
+      "median_paired_gain_percent": 14.662219556428285,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 1,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 15.89673751390295,
+      "median_paired_gain_percent": 16.45497007963806,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 1,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.310691173115702,
+      "median_paired_gain_percent": 14.66221955642829,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 1,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 13.921685879802517,
+      "median_paired_gain_percent": 14.189804246960279,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 1,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 12.916310283545206,
+      "median_paired_gain_percent": 12.78624659647324,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 2,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 15.983786074368844,
+      "median_paired_gain_percent": 16.759469932276804,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 2,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 14.3771911892242,
+      "median_paired_gain_percent": 14.550430793996924,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 2,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 15.983786074368844,
+      "median_paired_gain_percent": 16.759469932276808,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 2,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.377191189224197,
+      "median_paired_gain_percent": 14.550430793996924,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 2,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.010710438174222,
+      "median_paired_gain_percent": 14.50256003849701,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 2,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 12.983212241284036,
+      "median_paired_gain_percent": 12.672000391459497,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 3,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.06242145229265,
+      "median_paired_gain_percent": 17.05269368605413,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 3,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 14.42001884836528,
+      "median_paired_gain_percent": 14.355776124355446,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 3,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.062421452292647,
+      "median_paired_gain_percent": 17.052693686054127,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 3,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.42001884836528,
+      "median_paired_gain_percent": 14.355776124355442,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 3,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.091224819835695,
+      "median_paired_gain_percent": 14.803734001030266,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 3,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 13.026050700531945,
+      "median_paired_gain_percent": 12.473066645248675,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 5,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.18621007498507,
+      "median_paired_gain_percent": 17.601831620296068,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 5,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 14.408786822200236,
+      "median_paired_gain_percent": 13.680000314500113,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 5,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.186210074985073,
+      "median_paired_gain_percent": 17.601831620296064,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 5,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.408786822200234,
+      "median_paired_gain_percent": 13.680000314500111,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 5,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.218321990636664,
+      "median_paired_gain_percent": 15.367760774108657,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 5,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 13.013226660187408,
+      "median_paired_gain_percent": 11.782435314899466,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 8,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.293694844258543,
+      "median_paired_gain_percent": 18.362919320565954,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 8,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 14.151995590984624,
+      "median_paired_gain_percent": 12.097731318654176,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 8,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.293694844258543,
+      "median_paired_gain_percent": 18.362919320565954,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 8,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.15199559098462,
+      "median_paired_gain_percent": 12.097731318654176,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 8,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.329386333051477,
+      "median_paired_gain_percent": 16.149483931161146,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 8,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 12.74950613824461,
+      "median_paired_gain_percent": 10.165383438175292,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 10,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.35641583864268,
+      "median_paired_gain_percent": 18.571150269923642,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 10,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 13.901994666107862,
+      "median_paired_gain_percent": 11.121811186027848,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 10,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.35641583864268,
+      "median_paired_gain_percent": 18.571150269923645,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 10,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 13.901994666107862,
+      "median_paired_gain_percent": 11.121811186027845,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "ALL",
+      "k": 10,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.394293395198373,
+      "median_paired_gain_percent": 16.553301448768003,
+      "wins": 9,
+      "n": 9
+    },
+    {
+      "scene": "office_2",
+      "k": 10,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 12.493356604873021,
+      "median_paired_gain_percent": 8.982946681557591,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 1,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.846910514979275,
+      "median_paired_gain_percent": 19.485393846246808,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 1,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.846910514979268,
+      "median_paired_gain_percent": 19.485393846246808,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 1,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.320429610526924,
+      "median_paired_gain_percent": 15.442164861191536,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 2,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.931767662284958,
+      "median_paired_gain_percent": 19.670338069092935,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 2,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.931767662284958,
+      "median_paired_gain_percent": 19.670338069092935,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 2,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.407967706761708,
+      "median_paired_gain_percent": 15.624037197854157,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 3,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 17.017771627786054,
+      "median_paired_gain_percent": 19.85755665404094,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 3,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 17.017771627786058,
+      "median_paired_gain_percent": 19.857556654040934,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 3,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.496849083512517,
+      "median_paired_gain_percent": 15.820686206199678,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 5,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 17.19369866333858,
+      "median_paired_gain_percent": 20.26600832724801,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 5,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 17.19369866333858,
+      "median_paired_gain_percent": 20.26600832724802,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 5,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.679052575024755,
+      "median_paired_gain_percent": 16.24971207729865,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 8,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 17.453547441418717,
+      "median_paired_gain_percent": 20.860767278131767,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 8,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 17.453547441418717,
+      "median_paired_gain_percent": 20.86076727813176,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 8,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.94854530895018,
+      "median_paired_gain_percent": 16.874429745837755,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 10,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 17.63795489928815,
+      "median_paired_gain_percent": 21.176587031231914,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 10,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 17.637954899288157,
+      "median_paired_gain_percent": 21.176587031231918,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_3",
+      "k": 10,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 15.139270416716508,
+      "median_paired_gain_percent": 17.206157716542794,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 1,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.532610853613882,
+      "median_paired_gain_percent": 16.45497007963806,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 1,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.53261085361388,
+      "median_paired_gain_percent": 16.45497007963806,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 1,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.52831774533542,
+      "median_paired_gain_percent": 14.189804246960279,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 2,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.642399371597378,
+      "median_paired_gain_percent": 16.759469932276804,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 2,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.64239937159738,
+      "median_paired_gain_percent": 16.759469932276808,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 2,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.640951366476918,
+      "median_paired_gain_percent": 14.50256003849701,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 3,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.749473880726622,
+      "median_paired_gain_percent": 17.05269368605413,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 3,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.749473880726615,
+      "median_paired_gain_percent": 17.052693686054127,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 3,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.75077467546262,
+      "median_paired_gain_percent": 14.803734001030266,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 5,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 16.956144739416402,
+      "median_paired_gain_percent": 17.601831620296068,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 5,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 16.956144739416402,
+      "median_paired_gain_percent": 17.601831620296064,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 5,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 14.962686736697828,
+      "median_paired_gain_percent": 15.367760774108657,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 8,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 17.275541500372285,
+      "median_paired_gain_percent": 18.362919320565954,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 8,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 17.27554150037228,
+      "median_paired_gain_percent": 18.362919320565954,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 8,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 15.290107551959641,
+      "median_paired_gain_percent": 16.149483931161146,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 10,
+      "metric": "raw_L2_rmse",
+      "mean_paired_gain_percent": 17.52929795053202,
+      "median_paired_gain_percent": 18.571150269923642,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 10,
+      "metric": "fixed_train_RMS_rmse",
+      "mean_paired_gain_percent": 17.529297950532023,
+      "median_paired_gain_percent": 18.571150269923645,
+      "wins": 3,
+      "n": 3
+    },
+    {
+      "scene": "office_4",
+      "k": 10,
+      "metric": "current_train_RMS_rmse",
+      "mean_paired_gain_percent": 15.550253164005595,
+      "median_paired_gain_percent": 16.553301448768003,
+      "wins": 3,
+      "n": 3
+    }
+  ],
+  "test_access": false,
+  "automatic_followup": false
+}

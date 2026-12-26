@@ -1,0 +1,79 @@
+{
+  "base": "51b5e9e530e34c38c925e34b4c70e472bf43ef60",
+  "history_lock_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213",
+  "settings": {
+    "steps": 5000,
+    "smoke_steps": 200,
+    "batch": 96,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "clip": 10,
+    "validate_every": 250,
+    "variance_floor": 0.01,
+    "loss_weights": {
+      "reconstruction": 1,
+      "metric": 0.1,
+      "variance_floor": 0.1,
+      "lie_equivariance_C_only": 1
+    },
+    "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+    "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+    "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+    "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+  },
+  "steps": 3000,
+  "smoke_steps": 100,
+  "checkpoint_steps": [
+    6000,
+    7000,
+    8000
+  ],
+  "cells": [
+    [
+      "office_2",
+      401
+    ],
+    [
+      "office_2",
+      502
+    ],
+    [
+      "office_2",
+      603
+    ],
+    [
+      "office_3",
+      401
+    ],
+    [
+      "office_3",
+      502
+    ],
+    [
+      "office_3",
+      603
+    ],
+    [
+      "office_4",
+      401
+    ],
+    [
+      "office_4",
+      502
+    ],
+    [
+      "office_4",
+      603
+    ]
+  ],
+  "D0": "Exact Step6A C1 losses. Legacy adjacent half and k2/k3/k5 half.",
+  "D1": "Keep representation loss over same 96 historical-style adjacent pairs. Replace 0.5 L1 + 0.5 mean(L2,L3,L5) by mean(L1,L2,L3,L5,L8,L10) with 16 pairs per horizon. Total motion coefficient remains 1. All Lk are latent per-coordinate MSE, equivalent to per-pair squared L2 divided by 16, preserving historical loss units. Uses direct world-left endpoint group action for all horizons; same group product as historical recursive transport.",
+  "sampler": "Validate the 5000 historical schedule against its archived arrays, then continue from its final PCG64 state. Same 96 adjacent pairs for representation in D0/D1; motion horizons shared k2/k3/k5 and first 16 of the 48 shared k1 for D1. Draw k8/k10 with separate deterministic SeedSequence([seed, office_index,12,8,10]); same motion count 96.",
+  "eval": "Direct and recursive prediction, raw L2 trajectory macro and both centered TRAIN L2 RMS normalizations. Fixed final step8000; no VAL tuning. Report all directions based on dominant signed body-frame axes. Success: mean paired relative gain >=10% separately at k8/k10, degradation <=3% at k3/k5, >=7/9 joint wins, consistent raw/fixed-scale, rank 6 and no near collapse.",
+  "optimizer": "Restore historical Adam states for each method, paired; absent state uses historical Adam init on both.",
+  "precision": "FP32, AMP and TF32 off; CPU FP64 diagnostics",
+  "no_pgo": true,
+  "no_3dgs": true,
+  "no_mlp": true,
+  "test_access": false
+}
