@@ -1,0 +1,66 @@
+{
+  "priors": {
+    "D0": {
+      "checkpoint_sha256": "0fca6e5193597cc2c3c707814c6b364ed4d614671c01f0da67095307f5ad2030",
+      "scene": "office_4",
+      "seed": 603,
+      "step": 8000,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "sigma": 1.886020302772522,
+      "center": [
+        1.7545253038406372,
+        0.4050928056240082,
+        -1.9319676160812378
+      ],
+      "train_latent_rms": 1.010465633943555,
+      "replayed_train_latent_rms": 1.010465633943555,
+      "model_sha256": "049b42fb38c576ed0717e16104d0eaeca09e5af2e2da6e2c5c8ab72e79d08aa2"
+    },
+    "D1": {
+      "checkpoint_sha256": "e0e24dbd6b65e3722e232ae31f6c35868a764912ace1707ed3df1165fc4eabdf",
+      "scene": "office_4",
+      "seed": 603,
+      "step": 8000,
+      "latent_dim": 16,
+      "parameter_counts": {
+        "total": 11985,
+        "encoder": 6032,
+        "decoder": 5833,
+        "motion_gauge": 120
+      },
+      "sigma": 1.886020302772522,
+      "center": [
+        1.7545253038406372,
+        0.4050928056240082,
+        -1.9319676160812378
+      ],
+      "train_latent_rms": 0.9837919651504382,
+      "replayed_train_latent_rms": 0.9837919651504383,
+      "model_sha256": "b6bc093cbe13a9becd97d0b194094b9c880f4eb99981adb231590c00e08e9998"
+    }
+  },
+  "initialization": {
+    "train_noisy_cameras": "fe85b1eb1705785ca16b72b8e65b8dd72d976a5c68dab3ad82925f88ecbe3893",
+    "val_noisy_cameras": "e5e4012d8b31874a3a3f3978052a77e088569db8ee39641c779ef4e7dd4376a9",
+    "initial_gaussians": "a2b5ce5b0a1757da1db21289d98495ae9310a6ef1e5d24e19dbfef3e0c8b6f66",
+    "train_schedule": "eb452388e11d5b8cd93ff3293d644b34dcac0e34e8428a7984c45b19d92c69f9",
+    "val_schedule": "ed6f3edb6274ae4dfb46c83d804a8a921d05e638668cb2f91754939909329abc",
+    "train_edge_sha256": "70502faa1d97a6bd1c9f0b3529f90fa00235904804a53b1c7b75c622b76b19b8",
+    "val_edge_sha256": "d736ed50c6b6f56b09616f7de11aa011b2a9bf90ef5a3b1650d2059e9b389137"
+  },
+  "gaussian_source": "Historical initial Gaussian snapshot",
+  "G1": {
+    "status": "REUSED",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed603/G1/checkpoint_003000.pt",
+    "estimate": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed603/G1/val_estimated_cameras.pt",
+    "checkpoint_sha256": "15647dc8d99e8b922e2d77ed9d6ef499318696e75189ec040f9ab705199cc0dc",
+    "estimate_sha256": "254e6011a7060bd57438c7bc6175b2d8ffb912db8da352e8628f46977ced1b1f",
+    "gaussian_sha256": "4c70a437d2d0180cd367c0648e67c054a7285d7ae7431b1f408aa607d49a957f"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "photo_pose_gradient": [
+    {
+      "train_index": 64,
+      "l2": 0.09248792380094528,
+      "translation_l2": 0.04908280447125435,
+      "rotation_l2": 0.07838937640190125
+    },
+    {
+      "train_index": 25,
+      "l2": 0.0805230662226677,
+      "translation_l2": 0.033337708562612534,
+      "rotation_l2": 0.07329775393009186
+    },
+    {
+      "train_index": 107,
+      "l2": 0.09971074014902115,
+      "translation_l2": 0.0651765987277031,
+      "rotation_l2": 0.07546021044254303
+    },
+    {
+      "train_index": 79,
+      "l2": 0.10828544199466705,
+      "translation_l2": 0.07980481535196304,
+      "rotation_l2": 0.07319104671478271
+    },
+    {
+      "train_index": 110,
+      "l2": 0.1913512945175171,
+      "translation_l2": 0.07457508891820908,
+      "rotation_l2": 0.17622110247612
+    },
+    {
+      "train_index": 112,
+      "l2": 0.19978149235248566,
+      "translation_l2": 0.0699506625533104,
+      "rotation_l2": 0.18713511526584625
+    },
+    {
+      "train_index": 85,
+      "l2": 0.08362841606140137,
+      "translation_l2": 0.07369504123926163,
+      "rotation_l2": 0.03953167051076889
+    },
+    {
+      "train_index": 140,
+      "l2": 0.0679502859711647,
+      "translation_l2": 0.023520242422819138,
+      "rotation_l2": 0.06374981999397278
+    }
+  ],
+  "photo_median_l2": 0.09609933197498322,
+  "geo": {
+    "l2": 0.5540388822555542,
+    "translation_l2": 0.45968547463417053,
+    "rotation_l2": 0.3092707097530365
+  },
+  "lambda_geo": 0.031090968835628594,
+  "latent": {
+    "D0": {
+      "l2": 0.020262960344552994,
+      "translation_l2": 0.006606522481888533,
+      "rotation_l2": 0.01915571466088295,
+      "lambda_latent": 0.47426106719305827,
+      "train_latent_rms": 0.9371564025384107,
+      "left_action_pose_max_abs": 5.364418029785156e-07,
+      "zero_physical_residual_max": 9.942548331309808e-07,
+      "latent_loss_at_zero_physical_residual": 0.0013860574690625072,
+      "weighted_fraction": 0.1
+    },
+    "D1": {
+      "l2": 0.019448040053248405,
+      "translation_l2": 0.006396531127393246,
+      "rotation_l2": 0.018366018310189247,
+      "lambda_latent": 0.4941337621264913,
+      "train_latent_rms": 0.9185415665885222,
+      "left_action_pose_max_abs": 5.364418029785156e-07,
+      "zero_physical_residual_max": 9.942548331309808e-07,
+      "latent_loss_at_zero_physical_residual": 0.0008448583539575338,
+      "weighted_fraction": 0.1
+    }
+  },
+  "paired_initialization": true,
+  "validation_used": false,
+  "lambda_geo_if_recalibrated": 0.026017848670769846,
+  "physical_weight_source": "Step9 historical locked G1 weight",
+  "actual_weighted_geo_fraction": 0.17924792262258538,
+  "historical_photo_camera_indices": [
+    209,
+    141,
+    52,
+    182,
+    106,
+    203,
+    69,
+    51
+  ],
+  "initialization": {
+    "train_noisy_cameras": "1247a6f011932e12eca9a6ed912e0bc575105fd6be740b50f9c87545f333d6a8",
+    "val_noisy_cameras": "39bacd226fb39916993977f7ccfd5a3a6ae2129aa726f9c324cff52902de6a5c",
+    "initial_gaussians": "aa167db5e6048361b72360464d37f96ab26adb3a7f74c119837a6a42708425c5",
+    "train_schedule": "566ccd6af5e04e4ef9c4bd383eb06e3a3f1be632b8473fecbc615bd2f52a6bc1",
+    "val_schedule": "886b408927807b3ef6b3ca3ba3c89e9fcd74d58355479db496b16960bb5032bc",
+    "train_edge_sha256": "70502faa1d97a6bd1c9f0b3529f90fa00235904804a53b1c7b75c622b76b19b8",
+    "val_edge_sha256": "d736ed50c6b6f56b09616f7de11aa011b2a9bf90ef5a3b1650d2059e9b389137"
+  },
+  "frozen_priors": {
+    "D0": "79f3ffc558d5039c539ee20a98052861e693c99d20e0c45df1ae03ae49bf0675",
+    "D1": "050f4bd9c3fdd4de5135be50a4e7e93a0f356ce0ddc6e76156ebe6a3e3cd1ef1"
+  }
+}

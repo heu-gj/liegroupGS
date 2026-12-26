@@ -1,6 +1,6 @@
 {
-  "status": "IN_PROGRESS",
-  "case": null,
+  "status": "COMPLETE",
+  "case": "C",
   "completed_cells": [
     {
       "scene": "office_2",
@@ -25,6 +25,18 @@
     {
       "scene": "office_3",
       "seed": 603
+    },
+    {
+      "scene": "office_4",
+      "seed": 401
+    },
+    {
+      "scene": "office_4",
+      "seed": 502
+    },
+    {
+      "scene": "office_4",
+      "seed": 603
     }
   ],
   "test_access": false,
@@ -32,90 +44,90 @@
     "D1_vs_D0": {
       "physical_only": {
         "mean_favorable_change": {
-          "translation_rmse_m": -6.984919309616089e-06,
-          "rotation_geodesic_rmse_deg": 0.002101739247639974,
-          "translation_mae_m": -6.389493743578593e-06,
-          "rotation_geodesic_mae_deg": 0.002481182416280111,
-          "estimated_camera_PSNR": 0.0026686209219466406,
-          "estimated_camera_SSIM": 7.05374611748762e-05,
-          "estimated_camera_LPIPS": -0.00018100915131745907
+          "translation_rmse_m": 7.025069660610623e-06,
+          "rotation_geodesic_rmse_deg": 0.0012445449829101562,
+          "translation_mae_m": 8.353342612584433e-06,
+          "rotation_geodesic_mae_deg": 0.001783556408352322,
+          "estimated_camera_PSNR": 0.0029044681125209118,
+          "estimated_camera_SSIM": 9.493327435152989e-05,
+          "estimated_camera_LPIPS": -0.00014296284428349452
         },
-        "n": 6,
+        "n": 9,
+        "pose_joint_wins": 0,
+        "rendering_majority_wins": 8,
+        "joint_wins": 0,
+        "stable": false,
+        "close": true,
+        "descriptive_spearman_vs_long_horizon_improvement": {
+          "translation_rmse_m": 0.6166666666666666,
+          "rotation_geodesic_rmse_deg": -0.31666666666666665,
+          "translation_mae_m": 0.26666666666666666,
+          "rotation_geodesic_mae_deg": -0.31666666666666665,
+          "estimated_camera_PSNR": 0.15,
+          "estimated_camera_SSIM": 0.18333333333333335,
+          "estimated_camera_LPIPS": 0.21666666666666667
+        }
+      },
+      "prior_active": {
+        "mean_favorable_change": {
+          "translation_rmse_m": -5.2488098541895546e-05,
+          "rotation_geodesic_rmse_deg": 0.001058340072631836,
+          "translation_mae_m": -3.9685103628370496e-05,
+          "rotation_geodesic_mae_deg": 0.0014396773444281684,
+          "estimated_camera_PSNR": 0.0019482035695767132,
+          "estimated_camera_SSIM": 0.00010080779040302603,
+          "estimated_camera_LPIPS": -0.00014673684850149046
+        },
+        "n": 9,
         "pose_joint_wins": 0,
         "rendering_majority_wins": 5,
         "joint_wins": 0,
         "stable": false,
         "close": true,
         "descriptive_spearman_vs_long_horizon_improvement": {
-          "translation_rmse_m": 0.6,
-          "rotation_geodesic_rmse_deg": -0.5428571428571429,
-          "translation_mae_m": 0.2,
-          "rotation_geodesic_mae_deg": -0.4285714285714286,
-          "estimated_camera_PSNR": 0.08571428571428573,
-          "estimated_camera_SSIM": 0.2,
-          "estimated_camera_LPIPS": 0.14285714285714288
-        }
-      },
-      "prior_active": {
-        "mean_favorable_change": {
-          "translation_rmse_m": -7.001621027787526e-05,
-          "rotation_geodesic_rmse_deg": 0.0012240012486775715,
-          "translation_mae_m": -5.9057027101516724e-05,
-          "rotation_geodesic_mae_deg": 0.0017596085866292317,
-          "estimated_camera_PSNR": 0.0015265500103982532,
-          "estimated_camera_SSIM": 8.991691801283712e-05,
-          "estimated_camera_LPIPS": -0.00018282941094149852
-        },
-        "n": 6,
-        "pose_joint_wins": 0,
-        "rendering_majority_wins": 3,
-        "joint_wins": 0,
-        "stable": false,
-        "close": true,
-        "descriptive_spearman_vs_long_horizon_improvement": {
-          "translation_rmse_m": 0.5428571428571429,
-          "rotation_geodesic_rmse_deg": -0.5428571428571429,
-          "translation_mae_m": 0.3142857142857143,
-          "rotation_geodesic_mae_deg": -0.4285714285714286,
-          "estimated_camera_PSNR": 0.08571428571428573,
-          "estimated_camera_SSIM": 0.2,
-          "estimated_camera_LPIPS": 0.08571428571428573
+          "translation_rmse_m": 0.5499999999999999,
+          "rotation_geodesic_rmse_deg": -0.6,
+          "translation_mae_m": 0.2333333333333333,
+          "rotation_geodesic_mae_deg": -0.38333333333333336,
+          "estimated_camera_PSNR": 0.016666666666666666,
+          "estimated_camera_SSIM": 0.31666666666666665,
+          "estimated_camera_LPIPS": 0.08333333333333334
         }
       }
     },
     "D1_vs_G1": {
       "physical_only": {
         "mean_favorable_change": {
-          "translation_rmse_m": -1.6999120513598125e-05,
-          "rotation_geodesic_rmse_deg": -0.005989511807759603,
-          "translation_mae_m": -1.2351820866266886e-05,
-          "rotation_geodesic_mae_deg": -0.0016597509384155273,
-          "estimated_camera_PSNR": -0.013538339402941801,
-          "estimated_camera_SSIM": -0.0012463681123874675,
-          "estimated_camera_LPIPS": 0.0023919499582714756
+          "translation_rmse_m": -3.216457035806444e-05,
+          "rotation_geodesic_rmse_deg": -0.00451509157816569,
+          "translation_mae_m": -6.842116514841716e-06,
+          "rotation_geodesic_mae_deg": 0.00018074777391221788,
+          "estimated_camera_PSNR": -0.013694621898511153,
+          "estimated_camera_SSIM": -0.0010572877195146324,
+          "estimated_camera_LPIPS": 0.0019171697857939202
         },
-        "n": 6,
+        "n": 9,
         "pose_joint_wins": 0,
-        "rendering_majority_wins": 1,
+        "rendering_majority_wins": 2,
         "joint_wins": 0,
         "stable": false,
-        "close": false,
+        "close": true,
         "descriptive_spearman_vs_long_horizon_improvement": {}
       },
       "prior_active": {
         "mean_favorable_change": {
-          "translation_rmse_m": -3.602976600329081e-05,
-          "rotation_geodesic_rmse_deg": 0.18123253186543783,
-          "translation_mae_m": -2.7379021048545837e-05,
-          "rotation_geodesic_mae_deg": 0.17629849910736084,
-          "estimated_camera_PSNR": 0.03608087610315339,
-          "estimated_camera_SSIM": 0.00014078175580058602,
-          "estimated_camera_LPIPS": 0.003937418262163835
+          "translation_rmse_m": -0.00012213819556766085,
+          "rotation_geodesic_rmse_deg": 0.16786109076605904,
+          "translation_mae_m": -9.718330370055305e-05,
+          "rotation_geodesic_mae_deg": 0.1623557143741184,
+          "estimated_camera_PSNR": 0.03101368656864799,
+          "estimated_camera_SSIM": 0.00014031919432274295,
+          "estimated_camera_LPIPS": 0.0031923571486532293
         },
-        "n": 6,
-        "pose_joint_wins": 2,
-        "rendering_majority_wins": 6,
-        "joint_wins": 2,
+        "n": 9,
+        "pose_joint_wins": 3,
+        "rendering_majority_wins": 8,
+        "joint_wins": 3,
         "stable": false,
         "close": false,
         "descriptive_spearman_vs_long_horizon_improvement": {}
@@ -124,15 +136,15 @@
     "D0_vs_G1": {
       "physical_only": {
         "mean_favorable_change": {
-          "translation_rmse_m": -1.0014201203982035e-05,
-          "rotation_geodesic_rmse_deg": -0.008091251055399576,
-          "translation_mae_m": -5.9623271226882935e-06,
-          "rotation_geodesic_mae_deg": -0.004140933354695638,
-          "estimated_camera_PSNR": -0.016206960324888442,
-          "estimated_camera_SSIM": -0.0013169055735623436,
-          "estimated_camera_LPIPS": 0.002572959109588935
+          "translation_rmse_m": -3.918964001867506e-05,
+          "rotation_geodesic_rmse_deg": -0.005759636561075847,
+          "translation_mae_m": -1.5195459127426147e-05,
+          "rotation_geodesic_mae_deg": -0.0016028086344401042,
+          "estimated_camera_PSNR": -0.016599090011032065,
+          "estimated_camera_SSIM": -0.0011522209938661624,
+          "estimated_camera_LPIPS": 0.002060132630077415
         },
-        "n": 6,
+        "n": 9,
         "pose_joint_wins": 1,
         "rendering_majority_wins": 1,
         "joint_wins": 0,
@@ -142,25 +154,25 @@
       },
       "prior_active": {
         "mean_favorable_change": {
-          "translation_rmse_m": 3.398644427458445e-05,
-          "rotation_geodesic_rmse_deg": 0.18000853061676025,
-          "translation_mae_m": 3.1678006052970886e-05,
-          "rotation_geodesic_mae_deg": 0.1745388905207316,
-          "estimated_camera_PSNR": 0.03455432609275514,
-          "estimated_camera_SSIM": 5.08648377877489e-05,
-          "estimated_camera_LPIPS": 0.004120247673105333
+          "translation_rmse_m": -6.965009702576531e-05,
+          "rotation_geodesic_rmse_deg": 0.1668027506934272,
+          "translation_mae_m": -5.7498200072182546e-05,
+          "rotation_geodesic_mae_deg": 0.1609160370296902,
+          "estimated_camera_PSNR": 0.029065482999071277,
+          "estimated_camera_SSIM": 3.951140391971691e-05,
+          "estimated_camera_LPIPS": 0.0033390939971547195
         },
-        "n": 6,
-        "pose_joint_wins": 3,
-        "rendering_majority_wins": 6,
-        "joint_wins": 3,
+        "n": 9,
+        "pose_joint_wins": 4,
+        "rendering_majority_wins": 8,
+        "joint_wins": 4,
         "stable": false,
         "close": false,
         "descriptive_spearman_vs_long_horizon_improvement": {}
       }
     }
   },
-  "G1_reused": 6,
+  "G1_reused": 9,
   "descriptive_only": true,
   "automatic_followup": false
 }

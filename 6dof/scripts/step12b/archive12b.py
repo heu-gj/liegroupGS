@@ -280,7 +280,7 @@ def figures(available,modes,effects,training,refs):
     axes[0].legend(frameon=False,fontsize=8)
     save(fig,"physical_only_vs_prior_active")
 
-    fig,axes=plt.subplots(2,3,figsize=(13,5.5),layout="constrained")
+    fig,axes=plt.subplots(2,3,figsize=(13,5.5),layout="constrained",sharey="col")
     for i,mode in enumerate(MODES):
         for j,(key,label) in enumerate(zip((POSE[0],POSE[1],RGB[0]),("Translation gain (mm)","Rotation gain (°)","PSNR gain (dB)"))):
             ax=axes[i,j]
@@ -291,6 +291,7 @@ def figures(available,modes,effects,training,refs):
             ax.axhline(0,c="#666",lw=.6)
             ax.set(title=mode.replace("_"," "),ylabel=label)
             ax.tick_params(axis="x",labelrotation=35)
+    fig.suptitle("D1 relative to D0 · positive favors D1")
     save(fig,"paired_gain_by_scene_and_seed")
 
     s,k=available[0]
@@ -354,7 +355,7 @@ def diagnosis(cells, assets, cal, assessment, case, refs, scene_stats):
             lines.append(f"| {mode} | {control} | {v[POSE[0]]*1000:+.4f} | {v[POSE[1]]:+.5f} | "
                          f"{v[RGB[0]]:+.5f} | {v[RGB[1]]:+.6f} | {v[RGB[2]]:+.6f} | {row['joint_wins']}/{n} |")
     lines.extend(["","联合胜出要求平移和旋转 RMSE 均降低，且三个估计相机渲染指标中至少两个改善。"
-                  "九组共享三个场景，使用描述性比较。分场景和分种子统计见 CSV。","",
+                  "接近门槛为配对均值差在 0.1 mm、0.01°、0.05 dB、0.002 SSIM 和 0.002 LPIPS 内。九组共享三个场景，使用描述性比较。分场景和分种子统计见 CSV。","",
                   "## 表示能力与下游结果",""])
     ph, act = (assessment["D1_vs_D0"][m] for m in MODES)
     diff = {k:act["mean_favorable_change"][k]-ph["mean_favorable_change"][k] for k in KEYS}
