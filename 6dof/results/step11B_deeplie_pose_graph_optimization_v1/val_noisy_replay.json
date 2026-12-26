@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "step9_protocol_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213",
+  "translation_noise_rms_m": 0.05,
+  "rotation_noise_rms_deg": 5.0,
+  "cells": [
+    {
+      "scene": "office_2",
+      "seed": 401,
+      "stream": 3703843600,
+      "generator_seed": 3703845301,
+      "historical_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "replay_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "archived_state_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "file_sha256": "76ff7544fa0bbb7d20ec4123fcfcab48adbdf3dc766e01a369af24dbe5cd052c",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_2/seed401/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_2",
+      "seed": 502,
+      "stream": 1052514268,
+      "generator_seed": 1052515969,
+      "historical_sha256": "4c49065eb6062f328033a7209ca4a20fa019762061ef513741339159f2c67d87",
+      "replay_sha256": "4c49065eb6062f328033a7209ca4a20fa019762061ef513741339159f2c67d87",
+      "archived_state_sha256": "4c49065eb6062f328033a7209ca4a20fa019762061ef513741339159f2c67d87",
+      "file_sha256": "d5a3d972874832c6c0ff468553b070e402f9320f9529e82d9ec825c0f27fe4f5",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_2/seed502/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_2",
+      "seed": 603,
+      "stream": 2335611110,
+      "generator_seed": 2335612811,
+      "historical_sha256": "2667b6b77a52c14daa7370d061207e5fb0583735894c507d1ae851149927cc4f",
+      "replay_sha256": "2667b6b77a52c14daa7370d061207e5fb0583735894c507d1ae851149927cc4f",
+      "archived_state_sha256": "2667b6b77a52c14daa7370d061207e5fb0583735894c507d1ae851149927cc4f",
+      "file_sha256": "c67c48bdf39a1f0415533d15ec78ca5ead60f8535c53bab14bc648d1ab40909c",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_2/seed603/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_3",
+      "seed": 401,
+      "stream": 87727491,
+      "generator_seed": 87729192,
+      "historical_sha256": "5d2a44dc917af6c6acf21025d1580311ba91f3a16da35994684598285c4f31ec",
+      "replay_sha256": "5d2a44dc917af6c6acf21025d1580311ba91f3a16da35994684598285c4f31ec",
+      "archived_state_sha256": "5d2a44dc917af6c6acf21025d1580311ba91f3a16da35994684598285c4f31ec",
+      "file_sha256": "c28ec5aca1bc8b0902569203ee1795e089d423f7da50ee1d0dc211bb09a3acc5",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_3/seed401/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_3",
+      "seed": 502,
+      "stream": 2386917221,
+      "generator_seed": 2386918922,
+      "historical_sha256": "36169f8caf98b059db582dfdabae279d9b9324563d28998b9cf1ca05fea658e4",
+      "replay_sha256": "36169f8caf98b059db582dfdabae279d9b9324563d28998b9cf1ca05fea658e4",
+      "archived_state_sha256": "36169f8caf98b059db582dfdabae279d9b9324563d28998b9cf1ca05fea658e4",
+      "file_sha256": "ef097554c3e8d7639f7ec9f0294b375b932f140e7ad2cab470cca769069d5aa3",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_3/seed502/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_3",
+      "seed": 603,
+      "stream": 1734966150,
+      "generator_seed": 1734967851,
+      "historical_sha256": "cc13f590afb4884e648d55accc8729f0f101bfc859bdf55094dd7223b2b50e5d",
+      "replay_sha256": "cc13f590afb4884e648d55accc8729f0f101bfc859bdf55094dd7223b2b50e5d",
+      "archived_state_sha256": "cc13f590afb4884e648d55accc8729f0f101bfc859bdf55094dd7223b2b50e5d",
+      "file_sha256": "6dea728659df0bbb38677662a137fe6c0a1560b1386dac9be9be622c6991218a",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_3/seed603/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_4",
+      "seed": 401,
+      "stream": 3835221954,
+      "generator_seed": 3835223655,
+      "historical_sha256": "d74870707e51dc45f48a1d367e2c0abd5acf3700d8a44126669fb39858248f56",
+      "replay_sha256": "d74870707e51dc45f48a1d367e2c0abd5acf3700d8a44126669fb39858248f56",
+      "archived_state_sha256": "d74870707e51dc45f48a1d367e2c0abd5acf3700d8a44126669fb39858248f56",
+      "file_sha256": "ec769e21f643fe76e10151dc515b1adb57267b534e8755938351e45c6e499188",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_4/seed401/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_4",
+      "seed": 502,
+      "stream": 4067960285,
+      "generator_seed": 4067961986,
+      "historical_sha256": "39bacd226fb39916993977f7ccfd5a3a6ae2129aa726f9c324cff52902de6a5c",
+      "replay_sha256": "39bacd226fb39916993977f7ccfd5a3a6ae2129aa726f9c324cff52902de6a5c",
+      "archived_state_sha256": "39bacd226fb39916993977f7ccfd5a3a6ae2129aa726f9c324cff52902de6a5c",
+      "file_sha256": "e36454a0dc7e1d991aa324126cced5f5cbd86c4b4cc1b4d61c83ff3db5eeb828",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_4/seed502/val_noisy_cameras.npy",
+      "passed": true
+    },
+    {
+      "scene": "office_4",
+      "seed": 603,
+      "stream": 113323494,
+      "generator_seed": 113325195,
+      "historical_sha256": "e5e4012d8b31874a3a3f3978052a77e088569db8ee39641c779ef4e7dd4376a9",
+      "replay_sha256": "e5e4012d8b31874a3a3f3978052a77e088569db8ee39641c779ef4e7dd4376a9",
+      "archived_state_sha256": "e5e4012d8b31874a3a3f3978052a77e088569db8ee39641c779ef4e7dd4376a9",
+      "file_sha256": "e7ee461169bca5b5511a0d263cbf71459cb7d00212a2f4a170801c37199117c6",
+      "path": "outputs/step11B_deeplie_pose_graph_optimization_v1/val_noisy_replay/office_4/seed603/val_noisy_cameras.npy",
+      "passed": true
+    }
+  ]
+}

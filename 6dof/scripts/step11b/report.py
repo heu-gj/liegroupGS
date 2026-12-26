@@ -190,16 +190,14 @@ def diagnosis(cells, stats, drop):
                   authorized_replay_cells=[dict(scene=c["scene"],seed=c["seed"]) for c in cells
                                           if c["asset"]["noisy_initialization"].startswith("Authorized replay")],
                   automatic_followup=False)
+    decision["verified_noisy_initializations"] = len(read(RESULTS/"val_noisy_replay.json")["cells"])
     write_json(RESULTS/"decision.json",decision)
     text=["# Step11B RGB-D 位姿图优化", "",
           f"已完成 {n}/9 个场景–种子单元，{8*n} 个图优化配置，独立求解 {len(fit)} 条轨迹图。"
           f"{counts['converged']} 次满足收敛条件，{counts['capped']} 次达到评估上限，{counts['no_edges']} 次无边直接保留初值。", ""]
-    if remaining:
-        text+=["其余八个单元的 Step9 完整带噪矩阵未在历史 checkpoint 中落盘。"
-               "需要提供原矩阵或授权按原种子重放，当前结果仅覆盖已有且通过历史哈希验收的单元。",""]
-    elif decision["authorized_replay_cells"]:
-        text+=["八个单元经授权用原 Step9 种子重放固定带噪矩阵并逐一核对历史哈希。"
-               "图优化只接收验证匹配的带噪矩阵，VAL GT 用于最终评分及独立的历史初值重放。",""]
+    text+=["九组 VAL 带噪矩阵按 Step9 原始种子及参数独立重放，全部通过历史 SHA-256 和归档回读核验。"
+           "首组沿用已核验的原始矩阵和已有正式结果，其他八组读取独立归档。"
+           "GT 仅用于受控初值重放及最终独立评分。因子标定使用 TRAIN 带噪位姿和 TRAIN 观测。",""]
     text+=["轨迹内联合优化使用相同的右局部 SE(3) 更新和径向 Huber 核。"
            "尺度由 TRAIN 历史带噪位姿各类因子的残差范数中位数锁定。"
            "同一场景下各方法和种子共享删除掩码。实际因子图每个分量的最早相机固定为带噪初值，孤立节点留在指标中。"
@@ -246,7 +244,7 @@ def diagnosis(cells, stats, drop):
     text+=["","直接 RGB-D 端点与参考运动递推是不同的预测任务。局部路径组合用于观测诊断，不作为新增图因子。","",
            "## 科研判断",""]
     if not full:
-        text.append("当前只有一个完整单元，跨场景、跨种子和稀疏鲁棒性结论仍待验证。")
+        text.append("当前为阶段结果，跨场景结论待九组全部完成。")
     else:
         for cond in CONDITIONS:
             for control in (METHODS[0], METHODS[2]):
@@ -254,6 +252,22 @@ def diagnosis(cells, stats, drop):
                 passed=all(r["mean"]>0 and r["wins"]>r["n"]/2 for r in (a,b))
                 text.append(f"- {cond} 相对 {LABELS[control]}，DeepLie "
                             f"{'在两项 ATE 上均有正均值和多数胜出' if passed else '未同时达到两项 ATE 正均值和多数胜出'}。")
+    if full:
+        for cond in CONDITIONS:
+            text.extend(["", f"### {cond} 各方法的九组平均表现", "",
+                         "| 方法 | ATE 平移 (mm) | ATE 旋转 (°) | k=5 RPE 平移 (mm) | k=5 RPE 旋转 (°) | PSNR (dB) |",
+                         "| --- | ---: | ---: | ---: | ---: | ---: |"])
+            for method in (NOISY, *METHODS):
+                source = "reference" if method == NOISY else cond
+                data = [r for r in rows(cells,"pose") if r["track"]=="ALL" and r["condition"]==source and r["method"]==method]
+                scores = []
+                for key,offset in (("ATE",0),("RPE",5)):
+                    subset = [r for r in data if r["metric"]==key and r["offset"]==offset]
+                    scores.extend([np.mean([r["translation_rmse_m"] for r in subset])*1000,
+                                   np.mean([r["rotation_rmse_deg"] for r in subset])])
+                psnr = [r["PSNR"] for r in rows(cells,"render") if r["method"]==method and r["condition"]==source]
+                text.append(f"| {LABELS.get(method,method)} | " + " | ".join(f"{x:.3f}" for x in scores) +
+                            f" | {np.mean(psnr):.3f} |" if psnr else "渲染缺失")
     text.extend(["", "原始模型、逐帧或逐轨迹预测位姿保存在服务器。未重训模型，未访问 TEST。", ""])
     (RESULTS/"diagnosis.md").write_text("\n".join(text))
 

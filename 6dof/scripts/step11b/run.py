@@ -72,28 +72,31 @@ def groups_and_mask(scene, val, graph):
     return frames, dict(tracks), dict(full=edges, sparse=keep), manifest
 
 
-def open_noisy(args, scene, seed, dataset, initialization, cfg):
-    expected = initialization["val_noisy_cameras"]
-    if (scene,seed) == ("office_2",401):
-        root = args.smoke_assets.resolve() / "6dof" / "outputs" / STEP9 / "step9_1"
-        path = root / scene / f"seed{seed}" / "initialization.npz"
-        provenance = f"Archived Step9-1 noisy matrix: {path}"
-        with np.load(path, allow_pickle=False) as archive:
-            noisy = torch.from_numpy(archive["noisy_val"].copy())
-    else:
-        archive = args.noisy_archive.resolve() / scene / f"seed{seed}" / "val_noisy_cameras.npy" if args.noisy_archive else None
-        if archive is not None and archive.is_file():
-            noisy = torch.from_numpy(np.load(archive, allow_pickle=False))
-            provenance = f"Supplied historical VAL noisy matrices: {archive}"
-        elif args.replay_val_initialization:
-            reference = pose_index(dataset)["T"]
-            noisy, _ = noisy_cameras(reference, dict(cfg, seed=initialization["rng_streams"]["val_noise"]))
-            provenance = "Authorized replay of Step9 historical GT-plus-noise initialization; verified exact digest"
-        else:
-            raise FileNotFoundError(f"Missing complete archived VAL noisy matrices for {scene}/seed{seed}")
-    if state_digest({"camera": noisy}) != expected:
-        raise ValueError(f"Frozen VAL noisy matrices differ from Step9 hash, {scene}/seed{seed}")
-    return noisy.double(), provenance
+ARCHIVE = OUTPUTS / "val_noisy_replay"
+RECEIPT = RESULTS / "val_noisy_replay.json"
+
+
+def camera_path(scene, seed):
+    return ARCHIVE / scene / f"seed{seed}" / "val_noisy_cameras.npy"
+
+
+def verified_archive():
+    receipt = read(RECEIPT)
+    expected = {(scene, seed) for scene in MASK_SEEDS for seed in SEEDS}
+    matrices = {}
+    for item in receipt["cells"]:
+        scene, seed = item["scene"], item["seed"]
+        path = camera_path(scene, seed)
+        source = ROOT / "results" / STEP9 / "step9_2" / scene / f"seed{seed}" / "initialization.json"
+        noisy = torch.from_numpy(np.load(path, allow_pickle=False))
+        digest = state_digest({"camera": noisy})
+        if (not item["passed"] or sha(path) != item["file_sha256"] or
+                digest != read(source)["val_noisy_cameras"] or digest != item["replay_sha256"]):
+            raise ValueError(f"Invalid reconstructed VAL initialization: {scene}/{seed}")
+        matrices[scene, seed] = noisy.double()
+    if not receipt["passed"] or set(matrices) != expected or len(receipt["cells"]) != len(expected):
+        raise ValueError("All nine historical hashes must match before solving")
+    return matrices
 
 
 def render_cell(args, path, reference, noisy, estimates, val, cfg, group_receipt, metric, phase):
@@ -160,7 +163,8 @@ def run_cell(args, scene, seed, entry, history, cfg, metric, phase):
     train_noise, _ = noisy_cameras(train_index["T"], dict(cfg,seed=initialization["rng_streams"]["train_noise"]))
     if state_digest({"camera": train_noise}) != initialization["train_noisy_cameras"]:
         raise ValueError("Historical TRAIN noisy cameras fail receipt")
-    noisy, provenance = open_noisy(args, scene, seed, val, initialization, cfg)
+    noisy = args.matrices[scene, seed]
+    provenance = "Authorized replay of Step9 historical initialization, verified and loaded from independent archive"
     scales = calibrate(train_index["id"].tolist(), train_graph["edges"], train_noise.double(), priors)
     freeze(out / "factor_scale_calibration.json", scales)
     frame_ids, tracks, by_condition, mask = groups_and_mask(scene, val, val_graph)
@@ -221,13 +225,11 @@ def run_cell(args, scene, seed, entry, history, cfg, metric, phase):
 
 def parser():
     p = argparse.ArgumentParser(description=__doc__)
-    for name in ("history", "smoke-assets", "source", "vgg"):
+    for name in ("history", "source", "vgg"):
         p.add_argument("--"+name, type=Path, required=True)
     p.add_argument("--phase", choices=("smoke","formal"), required=True)
     p.add_argument("--through-scene", choices=tuple(MASK_SEEDS), default="office_4")
     p.add_argument("--only-first-cell", action="store_true", help="Run only office_2/seed401")
-    p.add_argument("--noisy-archive", type=Path)
-    p.add_argument("--replay-val-initialization", action="store_true", help="Use only with explicit permission for GT-plus-noise replay")
     p.add_argument("--no-render", action="store_true")
     return p
 
@@ -240,6 +242,7 @@ def main():
     torch.backends.cudnn.benchmark = False
     if subprocess.run(["git","merge-base","--is-ancestor",BASE,"HEAD"],cwd=ROOT).returncode:
         raise ValueError("Wrong Step11B experiment base")
+    args.matrices = verified_archive()
     history, _ = load_step6a(args.source.resolve())
     step9_lock = ROOT / "results" / STEP9 / "step9_1" / "protocol_lock.json"
     step9 = read(step9_lock)
@@ -278,7 +281,10 @@ def main():
             for seed in seeds:
                 receipt = RESULTS / "cells" / scene / f"seed{seed}.json"
                 if phase == "formal" and receipt.exists():
-                    print(f"Already complete: {scene}/seed{seed}", flush=True)
+                    previous = read(receipt)
+                    if previous["asset"]["val_noisy_sha256"] != read(ROOT / "results" / STEP9 / "step9_2" / scene / f"seed{seed}" / "initialization.json")["val_noisy_cameras"]:
+                        raise ValueError("Existing cell has different initial cameras")
+                    print(f"Verified previously completed: {scene}/seed{seed}", flush=True)
                     continue
                 now = time.perf_counter()
                 result = run_cell(args,scene,seed,read_data[scene],history,cfg,metric,phase)

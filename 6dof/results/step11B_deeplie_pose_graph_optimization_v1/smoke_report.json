@@ -3,7 +3,7 @@
   "scene": "office_2",
   "seed": 401,
   "asset": {
-    "noisy_initialization": "Archived Step9-1 noisy matrix: /data1/users/zhangqun/projects/LiePoseGS-step9-1/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_1/office_2/seed401/initialization.npz",
+    "noisy_initialization": "Authorized replay of Step9 historical initialization, verified and loaded from independent archive",
     "val_noisy_sha256": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
     "train_noisy_sha256": "7b624de9ad83779d58cbecb00cabb565e004d435bd2c3c5522e2ebb0b0ad26cc",
     "prior_step5000_sha256": {
@@ -565,7 +565,7 @@
       "start_cost": 20.25279936745567,
       "final_cost": 3.441574628102596,
       "optimality": 0.0001363724976502223,
-      "seconds": 0.4631422720849514,
+      "seconds": 0.7762878946959972,
       "physical_edges": 39,
       "latent_edges": 0,
       "jacobian_rank": 84,
@@ -599,7 +599,7 @@
       "start_cost": 5.841861106055116,
       "final_cost": 2.239381361363094e-21,
       "optimality": 2.961620382484342e-11,
-      "seconds": 0.1721661314368248,
+      "seconds": 0.22073450591415167,
       "physical_edges": 14,
       "latent_edges": 0,
       "jacobian_rank": 84,
@@ -633,7 +633,7 @@
       "start_cost": 23.205807324471127,
       "final_cost": 3.496763310490041,
       "optimality": 7.137460020248398e-05,
-      "seconds": 0.6616615615785122,
+      "seconds": 0.884756674990058,
       "physical_edges": 14,
       "latent_edges": 25,
       "jacobian_rank": 84,
@@ -667,7 +667,7 @@
       "start_cost": 18.88881317769814,
       "final_cost": 2.223231160479051,
       "optimality": 2.4096969062319465e-05,
-      "seconds": 0.8469421062618494,
+      "seconds": 1.3710655448958278,
       "physical_edges": 14,
       "latent_edges": 25,
       "jacobian_rank": 84,
@@ -701,7 +701,7 @@
       "start_cost": 17.54633217327806,
       "final_cost": 2.881929046934921,
       "optimality": 0.00017915333229627517,
-      "seconds": 0.40202042181044817,
+      "seconds": 0.5978854838758707,
       "physical_edges": 32,
       "latent_edges": 0,
       "jacobian_rank": 84,
@@ -735,7 +735,7 @@
       "start_cost": 3.135393911877501,
       "final_cost": 1.2782847690987711e-26,
       "optimality": 5.712364168825986e-13,
-      "seconds": 0.10482325684279203,
+      "seconds": 0.10526687558740377,
       "physical_edges": 7,
       "latent_edges": 0,
       "jacobian_rank": 42,
@@ -769,7 +769,7 @@
       "start_cost": 20.49934013029351,
       "final_cost": 2.4862126832164058,
       "optimality": 6.286881448183679e-05,
-      "seconds": 0.6539027914404869,
+      "seconds": 0.753387562930584,
       "physical_edges": 7,
       "latent_edges": 25,
       "jacobian_rank": 84,
@@ -803,7 +803,7 @@
       "start_cost": 16.182345983520523,
       "final_cost": 1.8175651168898266,
       "optimality": 3.767852542810313e-05,
-      "seconds": 0.6197300096973777,
+      "seconds": 1.5102276112884283,
       "physical_edges": 7,
       "latent_edges": 25,
       "jacobian_rank": 84,
@@ -3983,5 +3983,5 @@
       }
     }
   },
-  "seconds": 5.805019803345203
+  "seconds": 8.98532079346478
 }
