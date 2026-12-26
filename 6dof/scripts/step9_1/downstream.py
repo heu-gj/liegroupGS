@@ -16,13 +16,17 @@ from step9_prepare import measure_edges
 from priors import MLPPrior
 
 
+def mlp_residual(ti, tj, z, model):
+    return model(tj) - model.predict(model(ti), z)
+
+
 class PairedObservations(Observations):
     def latent(self, poses, model, rms):
         return self.latent_at_observed_endpoints(poses[self.i], poses[self.j], model, rms)
 
     def latent_at_observed_endpoints(self, ti, tj, model, rms):
         if isinstance(model, MLPPrior):
-            residual = model(tj) - model.predict(model(ti), self.z)
+            residual = mlp_residual(ti, tj, self.z, model)
             return residual.square().sum(dim=-1).mean() / (rms ** 2 + 1e-8)
         return super().latent_at_observed_endpoints(ti, tj, model, rms)
 

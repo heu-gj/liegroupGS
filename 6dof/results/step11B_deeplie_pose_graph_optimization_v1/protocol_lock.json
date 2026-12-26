@@ -1,0 +1,66 @@
+{
+  "base": "e874771d9be0733e3f23ec6e27b379717fe02456",
+  "step9_model_base": "51b5e9e530e34c38c925e34b4c70e472bf43ef60",
+  "step9_lock_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213",
+  "methods": [
+    "PGO-SE3-Full",
+    "PGO-SE3-Local",
+    "PGO-MLP-Long",
+    "PGO-DeepLie-Long"
+  ],
+  "conditions": [
+    "full",
+    "sparse"
+  ],
+  "scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
+  "seeds": [
+    401,
+    502,
+    603
+  ],
+  "track_optimization": "Joint right-local T @ Exp(xi), fixed smallest frame ID per actual component",
+  "local_baseline_graph": "Uses retained offset1 only; anchors follow same rule on its actual graph",
+  "sparse": {
+    "fraction": 0.4,
+    "scope": "scene-wide offset1, PCG64 without replacement; nearest integer, half up",
+    "seeds": {
+      "office_2": 1102,
+      "office_3": 1103,
+      "office_4": 1104
+    },
+    "retain_offsets": [
+      2,
+      3
+    ]
+  },
+  "calibration": "TRAIN-only median per-edge block L2 at historical TRAIN noisy cameras. SE3 uses all offsets; C1 and MLP use offsets 2 and 3, with their Step9 TRAIN latent RMS first applied.",
+  "loss": "Identical radial Huber on scaled edge L2, threshold 1. One block per observed edge.",
+  "solver": {
+    "method": "trf",
+    "jac": "2-point",
+    "max_nfev": 100,
+    "ftol": 1e-09,
+    "xtol": 1e-09,
+    "gtol": 1e-09
+  },
+  "scipy": "1.11.4",
+  "optimizer_device": "CPU FP64",
+  "rendering": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "metrics": "One rigid translation-fit SE3 alignment per complete trajectory for ATE. RPE covers all within-track pairs. Render with the original noisy initial gauge, without GT fitted alignment.",
+  "primary": "Both ATE RMSE measures and RPE3/RPE5, report mean signed paired change and wins across 9 cells. Scene-level means reported separately. No model selection or hypothesis tests.",
+  "noisy_initialization": "Archived Step9 noisy poses or exact historical replay when explicitly authorized; GT never enters the solver",
+  "priors_retrained": false,
+  "gaussians_retrained": false,
+  "test_access": false
+}

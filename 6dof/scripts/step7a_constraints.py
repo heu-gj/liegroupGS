@@ -57,9 +57,13 @@ class Observations:
         return latent_loss(ti, tj, self.z, model, rms)
 
 
-def latent_loss(ti, tj, z, model, rms):
+def deeplie_residual(ti, tj, z, model):
     left = ti @ z @ inverse(ti)
-    residual = model(tj) - model.action(left, model(ti))
+    return model(tj) - model.action(left, model(ti))
+
+
+def latent_loss(ti, tj, z, model, rms):
+    residual = deeplie_residual(ti, tj, z, model)
     return residual.square().sum(dim=-1).mean() / (rms ** 2 + 1e-8)
 
 

@@ -1,0 +1,7 @@
+scene,condition,track,nodes,edges,components,component_sizes,largest_component,observed_nodes,observed_fraction,isolated_nodes,isolated_frame_ids,anchors,free_variables_nodes,offset1,offset2,offset3
+office_2,full,traj_006,15,4,12,1 1 1 1 1 1 1 1 1 1 1 4,4,4,0.2666666666666667,11,90 91 92 93 94 95 96 97 98 99 100,90 91 92 93 94 95 96 97 98 99 100 101,3,3,1,0
+office_2,full,traj_008,15,39,1,15,15,15,1.0,0,,120,14,14,13,12
+office_2,full,traj_013,15,39,1,15,15,15,1.0,0,,195,14,14,13,12
+office_2,sparse,traj_006,15,3,12,1 1 1 1 1 1 1 1 1 1 1 4,4,4,0.2666666666666667,11,90 91 92 93 94 95 96 97 98 99 100,90 91 92 93 94 95 96 97 98 99 100 101,3,2,1,0
+office_2,sparse,traj_008,15,32,1,15,15,15,1.0,0,,120,14,7,13,12
+office_2,sparse,traj_013,15,35,1,15,15,15,1.0,0,,195,14,10,13,12
