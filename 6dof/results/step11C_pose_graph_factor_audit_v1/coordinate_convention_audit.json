@@ -1,0 +1,93 @@
+{
+  "baseline": "11be3b86f9edef9aaebc5e7bf24824a7d63d55c3",
+  "agrees": "T_c2w and Z_ij = inverse(T_i) @ T_j, mapping coordinates from camera j into i",
+  "action": "C1 world-left via conjugation; MLP right relative input; right-local updates for all PGO methods",
+  "observation_error": "Audit Log(inv(Z_gt) @ Z_obs). PGO uses Log(inv(Z_obs) @ Z_pred). At GT these logs have opposite signs.",
+  "sources": {
+    "step5a_pnp": {
+      "file": "scripts/rgbd_se3_pose_graph_pilot_v1/estimate_edges.py",
+      "line": 77,
+      "sha256": "05f98d140e615783ba65a49692aa7782e1d09b8b5c053ded561dc7e8b7cf02d3",
+      "finding": "Lift camera j depth into X_j and project to pixels i; PnP returns i-from-j."
+    },
+    "step9_observed_edge": {
+      "file": "scripts/step9_prepare.py",
+      "line": 143,
+      "sha256": "2c27db00c2c6bb2a5d36e8dd2d2fa991ddb9c81464223683fa4fad708ee58dc0",
+      "finding": "Historical Step9 passes j-camera points and i-image pixels to the reused PnP."
+    },
+    "pnp_implementation": {
+      "file": "scripts/step6B_multiview_geometry_v1/matches.py",
+      "line": 26,
+      "sha256": "57b074fb5609be2760738ed898f2a7f4e5171bb216da94d8051b65613a60e01e",
+      "finding": "Refines X_i = R X_j + t and stores [R,t] directly."
+    },
+    "step7_physical": {
+      "file": "scripts/step7a_constraints.py",
+      "line": 48,
+      "sha256": "8dbc81f5f4a60f1f3a3c004bca518673014d9bdb5a09f73c6fa09ae72b19dfe2",
+      "finding": "Uses Log(Z_obs^-1 T_i^-1 T_j) with 0.05 m and 5 degree coordinate scales."
+    },
+    "step9_deeplie": {
+      "file": "scripts/step7a_constraints.py",
+      "line": 60,
+      "sha256": "8dbc81f5f4a60f1f3a3c004bca518673014d9bdb5a09f73c6fa09ae72b19dfe2",
+      "finding": "Conjugates the right relative transform to world-left T_i Z_obs T_i^-1."
+    },
+    "step9_mlp": {
+      "file": "scripts/step9_1/downstream.py",
+      "line": 19,
+      "sha256": "f77046821ea04fbe34f02690b869036b96c63f12b0b67b44e1552d8f6527fff4",
+      "finding": "Predicts from f(T_i) and right relative transform, passed to predict."
+    },
+    "step9_mlp_log": {
+      "file": "scripts/step9_1/priors.py",
+      "line": 55,
+      "sha256": "0aa4099b1bd1925008277b7636548d5fb659f4e0d05b9fdad8ea882af187772d",
+      "finding": "Applies the SE(3) log to the right relative matrix inside predict."
+    },
+    "pgo_physical": {
+      "file": "scripts/step11b/graph.py",
+      "line": 30,
+      "sha256": "6075ec849735c2737d7d8ae14edaf77026b9668c1eb4070064d30928d852aa16",
+      "finding": "Uses the same signed scaled physical residual and directly reuses both Step9 latent vector definitions."
+    },
+    "pgo_pose_update": {
+      "file": "scripts/step11b/graph.py",
+      "line": 130,
+      "sha256": "6075ec849735c2737d7d8ae14edaf77026b9668c1eb4070064d30928d852aa16",
+      "finding": "Parameterizes all free poses relative to their noisy initial T with right multiplication; smallest ID per actual graph component is fixed."
+    },
+    "pose_api": {
+      "file": "src/cameras/se3.py",
+      "line": 1,
+      "sha256": "72df5ce80ab3e1551930c0c0f26639bdfa91d73556d6b83f0e277bd8783bc6ed",
+      "finding": "OpenCV camera-to-world, column vectors, xi=[rho(m),phi(rad)], right-local T @ Exp(xi)."
+    },
+    "pgo_evaluation": {
+      "file": "scripts/step11b/evaluation.py",
+      "line": 13,
+      "sha256": "a5143b839789d4805c0265e3f719683d9fefb44b44d046f70b4ccb055d5b1c0f",
+      "finding": "Translation Kabsch alignment with det +1, all poses of each trajectory together; RPE from relative transforms."
+    }
+  },
+  "capture_checks": {
+    "office_2": {
+      "camera_inverse_max_abs": 8.881784197001252e-16,
+      "stored_opengl_to_cv_max_abs": 0.0,
+      "declared": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)"
+    },
+    "office_3": {
+      "camera_inverse_max_abs": 8.881784197001252e-16,
+      "stored_opengl_to_cv_max_abs": 0.0,
+      "declared": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)"
+    },
+    "office_4": {
+      "camera_inverse_max_abs": 1.3322676295501878e-15,
+      "stored_opengl_to_cv_max_abs": 0.0,
+      "declared": "Canonical native navmesh world +Y up; Habitat rendered world = Rx(+90deg) @ canonical; OpenCV camera +X right +Y down +Z forward; T_c2w_cv=T_c2w_gl@diag(1,-1,-1,1); pixel centres (u+0.5,v+0.5)"
+    }
+  },
+  "step5a_protocol_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4",
+  "test_access": false
+}

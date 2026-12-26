@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "frames": 4,
+  "direction_max_error": 4.440892098500626e-16,
+  "log_exp_max_error": 1.3877787807814457e-17,
+  "kabsch_max_error": 3.814442231428161e-14,
+  "solver": {
+    "forward": {
+      "zero_residual_max_abs": 2.220446049250313e-15,
+      "translation_max_m": 6.045815532321105e-14,
+      "rotation_max_deg": 5.57556418365028e-12,
+      "anchor_exact": true,
+      "fit": {
+        "nodes": 4,
+        "edges": 6,
+        "components": 1,
+        "component_sizes": "4",
+        "largest_component": 4,
+        "observed_nodes": 4,
+        "observed_fraction": 1.0,
+        "isolated_nodes": 0,
+        "isolated_frame_ids": "",
+        "anchors": "0",
+        "free_variables_nodes": 3,
+        "offset1": 3,
+        "offset2": 2,
+        "offset3": 1,
+        "status": "1",
+        "converged": true,
+        "nfev": 5,
+        "njev": 5,
+        "start_cost": 6.58055812967499,
+        "final_cost": 9.455058662185943e-24,
+        "optimality": 5.569938253505773e-11,
+        "seconds": 0.19462751876562834,
+        "physical_edges": 6,
+        "latent_edges": 0,
+        "jacobian_rank": 18,
+        "variables": 18,
+        "pose_changed_nodes": 3
+      }
+    },
+    "reverse": {
+      "zero_residual_max_abs": 4.440892098500626e-15,
+      "translation_max_m": 7.505561329662603e-17,
+      "rotation_max_deg": 2.8051934541276373e-15,
+      "anchor_exact": true,
+      "fit": {
+        "nodes": 4,
+        "edges": 6,
+        "components": 1,
+        "component_sizes": "4",
+        "largest_component": 4,
+        "observed_nodes": 4,
+        "observed_fraction": 1.0,
+        "isolated_nodes": 0,
+        "isolated_frame_ids": "",
+        "anchors": "0",
+        "free_variables_nodes": 3,
+        "offset1": 3,
+        "offset2": 2,
+        "offset3": 1,
+        "status": "1",
+        "converged": true,
+        "nfev": 5,
+        "njev": 5,
+        "start_cost": 5.551409847449811,
+        "final_cost": 2.2419572237911507e-29,
+        "optimality": 1.5517648737728217e-13,
+        "seconds": 0.1522698514163494,
+        "physical_edges": 6,
+        "latent_edges": 0,
+        "jacobian_rank": 18,
+        "variables": 18,
+        "pose_changed_nodes": 3
+      }
+    }
+  },
+  "pnp": {
+    "forward": {
+      "accepted": true,
+      "inliers": 80,
+      "ratio": 1.0,
+      "rmse": 8.769814958341218e-11,
+      "valid_source": 80,
+      "translation_error_m": 9.363776674550538e-12,
+      "rotation_error_deg": 1.8997703881817304e-10
+    },
+    "reverse": {
+      "accepted": true,
+      "inliers": 80,
+      "ratio": 1.0,
+      "rmse": 5.900732350664868e-11,
+      "valid_source": 80,
+      "translation_error_m": 6.261915655964576e-12,
+      "rotation_error_deg": 1.2369046844167606e-10
+    }
+  },
+  "note": "Only these synthetic graphs are solved in Step11C. The reverse measurement is inverse(Z_ij)."
+}

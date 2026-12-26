@@ -1,0 +1,8 @@
+{
+  "baseline": "11be3b86f9edef9aaebc5e7bf24824a7d63d55c3",
+  "historical_optimization_rerun": false,
+  "synthetic_only_solve": true,
+  "test_access": false,
+  "training": false,
+  "val_gt_used_only_for_posthoc_diagnostics": true
+}
