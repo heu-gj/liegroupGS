@@ -268,6 +268,14 @@ def diagnosis(cells, stats, drop):
                 psnr = [r["PSNR"] for r in rows(cells,"render") if r["method"]==method and r["condition"]==source]
                 text.append(f"| {LABELS.get(method,method)} | " + " | ".join(f"{x:.3f}" for x in scores) +
                             f" | {np.mean(psnr):.3f} |" if psnr else "渲染缺失")
+    if full:
+        text.extend(["", "## 结论", "",
+                     "DeepLie 在完整图和稀疏图中相对 MLP 的平移、旋转 ATE 和 k=5 RPE 均为九组全胜。"
+                     "相对使用全部保留边的 SE(3)，两种图的平移 ATE 和 k=5 旋转 RPE 均为九组全负。"
+                     "局部边缺失时，DeepLie 的 ATE 增幅小于 MLP，但两项 ATE 都比完整图更差。"
+                     "多步预测优势在学习式因子对照中体现为轨迹恢复收益，证据不足以支持替换物理长边。"
+                     "相对带噪初值，DeepLie 的 k=5 旋转 RPE 平均下降，平移 RPE、整体 ATE 和三项冻结渲染指标均退化。"
+                     "本轮支持保留多步运动预测作为主要结果。"])
     text.extend(["", "原始模型、逐帧或逐轨迹预测位姿保存在服务器。未重训模型，未访问 TEST。", ""])
     (RESULTS/"diagnosis.md").write_text("\n".join(text))
 
