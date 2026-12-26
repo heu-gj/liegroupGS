@@ -1,0 +1,18 @@
+{
+  "P2/train": {
+    "path": "outputs/step10B_deeplie_pullback_metric_v1/formal/P2/train_metrics.npz",
+    "sha256": "433abb8f0621bf789937d23423e7253bfb29e7ba1cde61232699140c8baa3dce"
+  },
+  "P2/method_active": {
+    "path": "outputs/step10B_deeplie_pullback_metric_v1/formal/P2/method_active_metrics.npz",
+    "sha256": "9e3ab1dd730cff9ad92fecc58e20bc50eefc8ab547ac537d275d492fe4e0b6cc"
+  },
+  "P3/train": {
+    "path": "outputs/step10B_deeplie_pullback_metric_v1/formal/P3/train_metrics.npz",
+    "sha256": "73def25a8e0bee300a01c612a204314ead78b5ab43d9d25597d36aba43e04263"
+  },
+  "P3/method_active": {
+    "path": "outputs/step10B_deeplie_pullback_metric_v1/formal/P3/method_active_metrics.npz",
+    "sha256": "29ec4ce19f5be002f14511eadec763ee6a3fe5a2468933cb769aedba96f1c937"
+  }
+}

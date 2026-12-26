@@ -44,13 +44,14 @@ def freeze(path, record):
         temporary.replace(path)
 
 
-def load_data(protocol):
+def load_data(protocol, scenes=tuple(EDGE_COUNTS)):
     if sha(BASE_REPORT) != protocol["source_split"]["sha256"]:
         raise ValueError("Frozen split manifest differs")
     split = read(BASE_REPORT)["scenes"]
     observed = read(STEP9_1 / "rgbd_edge_manifest.json")
     data = {}
-    for scene, count in EDGE_COUNTS.items():
+    for scene in scenes:
+        count = EDGE_COUNTS[scene]
         record = split[scene]
         root = Path(record["root"])
         receipt = read(root.parents[1] / "capture" / scene / "data_audit.json")

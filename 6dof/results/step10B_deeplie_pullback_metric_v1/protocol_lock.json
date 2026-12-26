@@ -1,0 +1,112 @@
+{
+  "base": "51b5e9e530e34c38c925e34b4c70e472bf43ef60",
+  "scope": "office_2 / seed401",
+  "historical_initialization": {
+    "train_noisy_cameras": "7b624de9ad83779d58cbecb00cabb565e004d435bd2c3c5522e2ebb0b0ad26cc",
+    "val_noisy_cameras": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+    "initial_gaussians": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+    "train_schedule": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+    "val_schedule": "2f8c13786b095d7c1ce8241836e5f5efce2e89b349867b90e3c88e86a357b758",
+    "train_edge_sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c",
+    "val_edge_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24"
+  },
+  "group_definitions": {
+    "P0": "Step9 G1 Adam",
+    "P1": "Identity momentum",
+    "P2": "C1 right-local pullback momentum",
+    "P3": "MLP right-local pullback momentum",
+    "P4": "Step9 C1 latent loss + Adam"
+  },
+  "eta": {
+    "P1": 6.917220261060654,
+    "P2": 5.7007925027933615,
+    "P3": 3.670622435240148
+  },
+  "mu": 0.1,
+  "beta": 0.9,
+  "scaled_coordinates": [
+    0.05,
+    0.05,
+    0.05,
+    0.08726646259971647,
+    0.08726646259971647,
+    0.08726646259971647
+  ],
+  "trace_epsilon": 1e-08,
+  "momentum": "EMA of preconditioned gradient with (1-beta) first-step scaling; restart per camera with current scaled preconditioned gradient when accumulated momentum is non-descending",
+  "calibration": "Use the first 8 distinct TRAIN photometric cameras and their own blocks of the full photo + geo pose gradient. Set P1 reference to first Step9 Adam update median. Match both learned methods to P1 median.",
+  "refresh_every": 25,
+  "refresh_rule": "At step 1, 26, 51, etc. on the iteration clock, including warmup.",
+  "gaussian_and_pose_config": {
+    "version": "replica_6dof_baseline_v1",
+    "seed": 0,
+    "width": 160,
+    "height": 120,
+    "hfov_deg": 80.0,
+    "trajectory_count": 20,
+    "frames_per_trajectory": 15,
+    "split_trajectory_counts": [
+      14,
+      3,
+      3
+    ],
+    "camera_height_range_m": [
+      1.1,
+      1.7
+    ],
+    "roll_limit_deg": 15.0,
+    "pitch_limit_deg": 20.0,
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "validation_every": 300,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_translation_correction_m": 0.2,
+    "pose_max_rotation_correction_deg": 20.0,
+    "translation_noise_rms_m": 0.05,
+    "rotation_noise_rms_deg": 5.0,
+    "loss_dssim_weight": 0.2,
+    "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+    "lpips_net": "vgg",
+    "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+    "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+    "scene_dataset_config": "configs/replica_yup.scene_dataset_config.json",
+    "stage_config": "configs/office0_yup.stage_config.json",
+    "fixed_final": true,
+    "precision": "FP32",
+    "tf32": false
+  },
+  "smoke": {
+    "iterations": 30,
+    "warmup": 15
+  },
+  "lambda_geo": 0.02706276655141384,
+  "lambda_C1_P4": 0.31463103327494024,
+  "val": {
+    "iterations": 300,
+    "mode": [
+      "physical_only",
+      "method_active"
+    ],
+    "same_initialization": true,
+    "ground_truth_in_loss": false,
+    "GT_render_separate": true
+  },
+  "precision": "FP32 optimization and encoder; FP64 Cholesky and numerical FD audit",
+  "decision_rule": {
+    "primary": "Method-active VAL translation and rotation RMSE",
+    "better": "A method improves at least one primary metric beyond its margin and does not worsen either beyond its margin.",
+    "close": "Both primary differences are within their margins.",
+    "margin_translation_m": 0.0001,
+    "margin_rotation_deg": 0.01,
+    "cases": "A: P2 better than P1 and P3. B: P2 better than P1 only. C: P2 better than P4 and close to P1. D: P2 does not beat a comparator. Other mixes are inconclusive. Single-scene descriptive."
+  },
+  "test_access": false
+}

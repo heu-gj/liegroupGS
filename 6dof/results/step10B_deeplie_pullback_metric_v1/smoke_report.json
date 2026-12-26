@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "groups": {
+    "P0": {
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gradients": true,
+        "finite_losses": true,
+        "pose_nonzero": true,
+        "no_pose_jumps": true,
+        "limits": true,
+        "pullback_pass": true,
+        "loss_definition": true
+      },
+      "passed": true,
+      "train": {
+        "seconds": 1.400401059538126,
+        "peak_allocated_mib": 140.7314453125,
+        "gaussian_sha256": "2a81a3e294737797245d88593dba4acf61258733658a9f68483d5224cf9c811e",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 0.1590571366250515
+      },
+      "checkpoint_sha256": {
+        "train_resume.pt": "8a45095ad2bc9ea96ae558be0bcb627b7267032c01f255e930ef952cdc13af0c"
+      }
+    },
+    "P1": {
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gradients": true,
+        "finite_losses": true,
+        "pose_nonzero": true,
+        "no_pose_jumps": true,
+        "limits": true,
+        "pullback_pass": true,
+        "loss_definition": true
+      },
+      "passed": true,
+      "train": {
+        "seconds": 2.714823222719133,
+        "peak_allocated_mib": 140.7216796875,
+        "gaussian_sha256": "8fd16c37c859ec9658553f5e565202be6ea6116aa4352bcb02580442a128e371",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 0.8404236938804388
+      },
+      "checkpoint_sha256": {
+        "train_resume.pt": "1a606045db6ade597f2af34d152e6c174355189a0247281b21e0ad2935ee024e"
+      }
+    },
+    "P2": {
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gradients": true,
+        "finite_losses": true,
+        "pose_nonzero": true,
+        "no_pose_jumps": true,
+        "limits": true,
+        "pullback_pass": true,
+        "loss_definition": true
+      },
+      "passed": true,
+      "train": {
+        "seconds": 1.4605669882148504,
+        "peak_allocated_mib": 140.7802734375,
+        "gaussian_sha256": "700ec40386bae07687dcd187f4b6a0e1a45bc7d01ef3883a9f8bacebaa9d31cc",
+        "refreshes": 2,
+        "refresh_seconds": 0.22703502047806978,
+        "pose_update_seconds": 0.16847883630543947
+      },
+      "checkpoint_sha256": {
+        "train_resume.pt": "e3a29c47a0967e7c8ae219459601bac18dd4424f8c7a60606a62152f94eeb0e3"
+      }
+    },
+    "P3": {
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gradients": true,
+        "finite_losses": true,
+        "pose_nonzero": true,
+        "no_pose_jumps": true,
+        "limits": true,
+        "pullback_pass": true,
+        "loss_definition": true
+      },
+      "passed": true,
+      "train": {
+        "seconds": 1.5751396026462317,
+        "peak_allocated_mib": 140.7802734375,
+        "gaussian_sha256": "3a327eff15d47e94f5e50c26d47e5fbccc65fc5e083bd6d390c3ee04c2ad01ce",
+        "refreshes": 2,
+        "refresh_seconds": 0.14764429535716772,
+        "pose_update_seconds": 0.1785488137975335
+      },
+      "checkpoint_sha256": {
+        "train_resume.pt": "677081d60dbce99fe0406950526b1aca2dc90dac503f199cddc52f9e79587085"
+      }
+    },
+    "P4": {
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gradients": true,
+        "finite_losses": true,
+        "pose_nonzero": true,
+        "no_pose_jumps": true,
+        "limits": true,
+        "pullback_pass": true,
+        "loss_definition": true
+      },
+      "passed": true,
+      "train": {
+        "seconds": 2.866864053532481,
+        "peak_allocated_mib": 141.41259765625,
+        "gaussian_sha256": "085c38d509a1a106ac3edda9eae2a7b627501ae369bd45146c11716382582e1c",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 0.6057370854541659
+      },
+      "checkpoint_sha256": {
+        "train_resume.pt": "9c12c50fc626910980d3f159b86749d375c60787978791bdc7afa4343c71afe7"
+      }
+    }
+  }
+}

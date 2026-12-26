@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "case": "MIXED",
+  "paired_method_active": {
+    "P0": {
+      "gain_translation_m": 0.0007851943373680115,
+      "gain_rotation_deg": 0.565495491027832,
+      "better": true,
+      "close": false
+    },
+    "P1": {
+      "gain_translation_m": -0.00027246400713920593,
+      "gain_rotation_deg": -1.023820400238037,
+      "better": false,
+      "close": false
+    },
+    "P3": {
+      "gain_translation_m": -0.00019128993153572083,
+      "gain_rotation_deg": 0.17708778381347656,
+      "better": false,
+      "close": false
+    },
+    "P4": {
+      "gain_translation_m": 0.0005413927137851715,
+      "gain_rotation_deg": 0.3965897560119629,
+      "better": true,
+      "close": false
+    }
+  },
+  "sample_size": 1,
+  "test_access": false,
+  "automatic_followup": false
+}

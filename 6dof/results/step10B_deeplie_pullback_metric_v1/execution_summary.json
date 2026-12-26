@@ -1,0 +1,217 @@
+{
+  "P0": {
+    "train": {
+      "seconds": 61.68535146396607,
+      "peak_allocated_mib": 140.76123046875,
+      "gaussian_sha256": "d69a1eaf3ebe77e6535bbfd26d374299c9b9011e00acc088d7419ac6e521a397",
+      "refreshes": 0,
+      "refresh_seconds": 0,
+      "pose_update_seconds": 19.664001653902233
+    },
+    "val": {
+      "physical_only": {
+        "seconds": 6.650663114152849,
+        "peak_allocated_mib": 139.1884765625,
+        "gaussian_sha256": "d69a1eaf3ebe77e6535bbfd26d374299c9b9011e00acc088d7419ac6e521a397",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 2.4279969688504934,
+        "evaluation_sha256": "ebeda573c0801241a6f089c4c9c4b81e6233c3e5e41049a28c80115afa1c4572"
+      },
+      "method_active": {
+        "seconds": 6.815360409207642,
+        "peak_allocated_mib": 139.19140625,
+        "gaussian_sha256": "d69a1eaf3ebe77e6535bbfd26d374299c9b9011e00acc088d7419ac6e521a397",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 2.491652828641236,
+        "evaluation_sha256": "09a7189e254ac1e6f47f9bb0587c8c27771f19c821120020a842cdfd2819e377"
+      }
+    },
+    "train_pose": {
+      "translation_rmse_m": 0.05698765069246292,
+      "translation_mae_m": 0.04809578135609627,
+      "rotation_geodesic_rmse_deg": 2.887244462966919,
+      "rotation_geodesic_mae_deg": 2.4371538162231445
+    },
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "visible_gpu": "1",
+    "checkpoint_sha256": {
+      "train_resume.pt": "f29c4623999fc93d168f0c7110f4dd02393b86439efbc56a58bbaa6fd3975cf5",
+      "physical_only_resume.pt": "0b23402fc660767984a201bbbc5d89d8916651ce3fbc8b7ec711ab6ed62962b1",
+      "method_active_resume.pt": "545cb30110e4771be219ad00d18fb30afd127bbd9b8d22839109b75d398cffac"
+    }
+  },
+  "P1": {
+    "train": {
+      "seconds": 179.20516394171864,
+      "peak_allocated_mib": 140.75146484375,
+      "gaussian_sha256": "cea47ab2ae316651c0165efd2323724da2804eb7ef485ef5cdd8bc7b6c273d76",
+      "refreshes": 0,
+      "refresh_seconds": 0,
+      "pose_update_seconds": 112.36315586417913
+    },
+    "val": {
+      "physical_only": {
+        "seconds": 8.251494980417192,
+        "peak_allocated_mib": 139.18896484375,
+        "gaussian_sha256": "cea47ab2ae316651c0165efd2323724da2804eb7ef485ef5cdd8bc7b6c273d76",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 3.6777664478868246,
+        "evaluation_sha256": "5fdb632a752e66abd9a5c74d1304ba4eac7125bab636aff9f7cd43ab799f5009"
+      },
+      "method_active": {
+        "seconds": 21.108841529116035,
+        "peak_allocated_mib": 139.1884765625,
+        "gaussian_sha256": "cea47ab2ae316651c0165efd2323724da2804eb7ef485ef5cdd8bc7b6c273d76",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 14.893797796219587,
+        "evaluation_sha256": "5a5728a585cc441d7076d2378eb36982855a4459febc3791f8143d95afb78176"
+      }
+    },
+    "train_pose": {
+      "translation_rmse_m": 0.039485421031713486,
+      "translation_mae_m": 0.0347067192196846,
+      "rotation_geodesic_rmse_deg": 2.1964077949523926,
+      "rotation_geodesic_mae_deg": 1.7165037393569946
+    },
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "visible_gpu": "0",
+    "checkpoint_sha256": {
+      "train_resume.pt": "50bcb8b02a5eb0e703fa79c23ecaaa7768f235074b0482a1ea9f662c62de5d2b",
+      "physical_only_resume.pt": "3d97c8ad8ea82a66162b81e306d876d5aceb0a7c7007df8bba8e341f63f73d8e",
+      "method_active_resume.pt": "05a1e04367e26bae8aebf8e65a232bf70170008d5959d9f7b2ce5b4e7b3cfc27"
+    }
+  },
+  "P2": {
+    "train": {
+      "seconds": 65.51961984951049,
+      "peak_allocated_mib": 140.80908203125,
+      "gaussian_sha256": "2afeeece5cb3cbad3ad268f928834849144dc2cbc7f72be3e2ff5fb4aeef9162",
+      "refreshes": 120,
+      "refresh_seconds": 1.3899213476106524,
+      "pose_update_seconds": 20.755353005602956
+    },
+    "val": {
+      "physical_only": {
+        "seconds": 6.890257637947798,
+        "peak_allocated_mib": 139.1884765625,
+        "gaussian_sha256": "2afeeece5cb3cbad3ad268f928834849144dc2cbc7f72be3e2ff5fb4aeef9162",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 2.4583679381757975,
+        "evaluation_sha256": "e4671a259353c337b3ef99ba1dbb5a562cde06b04d99b675c0482863f0690565"
+      },
+      "method_active": {
+        "seconds": 6.664757523685694,
+        "peak_allocated_mib": 139.20068359375,
+        "gaussian_sha256": "2afeeece5cb3cbad3ad268f928834849144dc2cbc7f72be3e2ff5fb4aeef9162",
+        "refreshes": 12,
+        "refresh_seconds": 0.1100242780521512,
+        "pose_update_seconds": 2.4932611221447587,
+        "evaluation_sha256": "d2eb480d578c5325c793f288eaa16d7588801c3dee754dfd308901a4322f7ac1"
+      }
+    },
+    "train_pose": {
+      "translation_rmse_m": 0.049979083240032196,
+      "translation_mae_m": 0.043074388056993484,
+      "rotation_geodesic_rmse_deg": 3.244422435760498,
+      "rotation_geodesic_mae_deg": 2.7305357456207275
+    },
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "visible_gpu": "2",
+    "checkpoint_sha256": {
+      "train_resume.pt": "4dc34e6f0e7ea1998b0a7f9ae217dcce7391f9175e17b173b96f278b5b282318",
+      "physical_only_resume.pt": "e9ec8826bbf490a719dd23902db931cc06c94f764da5963f355f8ff2ca88e31c",
+      "method_active_resume.pt": "099b55c8b6d08f0663195468219b372eaaca574cf4b386e582c522641a872550"
+    }
+  },
+  "P3": {
+    "train": {
+      "seconds": 68.29272387456149,
+      "peak_allocated_mib": 140.80908203125,
+      "gaussian_sha256": "58408a9f919dbc9b6ba23a977ff62412ced13d3e25dcf8f2381688255ea2993f",
+      "refreshes": 120,
+      "refresh_seconds": 1.2207422815263271,
+      "pose_update_seconds": 21.319584092125297
+    },
+    "val": {
+      "physical_only": {
+        "seconds": 6.950990907847881,
+        "peak_allocated_mib": 139.18798828125,
+        "gaussian_sha256": "58408a9f919dbc9b6ba23a977ff62412ced13d3e25dcf8f2381688255ea2993f",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 2.5016275057569146,
+        "evaluation_sha256": "8c8837193dda7ccd0c4c06c5a3445222f1802453dcd1af7889ea56fc443b3b15"
+      },
+      "method_active": {
+        "seconds": 7.351535938680172,
+        "peak_allocated_mib": 139.20068359375,
+        "gaussian_sha256": "58408a9f919dbc9b6ba23a977ff62412ced13d3e25dcf8f2381688255ea2993f",
+        "refreshes": 12,
+        "refresh_seconds": 0.11491967458277941,
+        "pose_update_seconds": 2.6567488964647055,
+        "evaluation_sha256": "c506b57d1b97d693cd46018a4603ed8a4446fd5b6d5679a26f399cdda9bd79b2"
+      }
+    },
+    "train_pose": {
+      "translation_rmse_m": 0.046297941356897354,
+      "translation_mae_m": 0.04059306159615517,
+      "rotation_geodesic_rmse_deg": 3.6166512966156006,
+      "rotation_geodesic_mae_deg": 3.1224424839019775
+    },
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "visible_gpu": "1",
+    "checkpoint_sha256": {
+      "train_resume.pt": "28e2b751b6b168e8498e7d60f5c0d34323160ab3035d37cc3666699c0eea863e",
+      "physical_only_resume.pt": "a94514b420255f98110e558f3d284e6b0e1b063a820928ad623e17f754740dfc",
+      "method_active_resume.pt": "64fd71eb6d56318964dcb71c5aeaef26dce2b320d8d296ea655229500824ddef"
+    }
+  },
+  "P4": {
+    "train": {
+      "seconds": 231.76160830445588,
+      "peak_allocated_mib": 141.44189453125,
+      "gaussian_sha256": "922980420f4be394c04a2b9f38507d74b26742d251ec7432972a1063e9cc4b27",
+      "refreshes": 0,
+      "refresh_seconds": 0,
+      "pose_update_seconds": 97.19603450037539
+    },
+    "val": {
+      "physical_only": {
+        "seconds": 11.193890172988176,
+        "peak_allocated_mib": 139.18798828125,
+        "gaussian_sha256": "922980420f4be394c04a2b9f38507d74b26742d251ec7432972a1063e9cc4b27",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 6.0028202617540956,
+        "evaluation_sha256": "c15847d45005936c6b9e0689fc1157bb54270d301cbeaa1601f98b6bb91ca1ff"
+      },
+      "method_active": {
+        "seconds": 27.3802951220423,
+        "peak_allocated_mib": 139.32080078125,
+        "gaussian_sha256": "922980420f4be394c04a2b9f38507d74b26742d251ec7432972a1063e9cc4b27",
+        "refreshes": 0,
+        "refresh_seconds": 0,
+        "pose_update_seconds": 12.699199207127094,
+        "evaluation_sha256": "689a7cc8348c1405818383bb7be733ef70b9ef19c26cf6ccd986c76ac48b8eb1"
+      }
+    },
+    "train_pose": {
+      "translation_rmse_m": 0.058120522648096085,
+      "translation_mae_m": 0.04883676394820213,
+      "rotation_geodesic_rmse_deg": 2.7633864879608154,
+      "rotation_geodesic_mae_deg": 2.3369877338409424
+    },
+    "gpu": "NVIDIA A100 80GB PCIe",
+    "visible_gpu": "0",
+    "checkpoint_sha256": {
+      "train_resume.pt": "c343440800866ccb2da7eacbc0b477f2434cb6710ffc30c8ac0115eff16d86b0",
+      "physical_only_resume.pt": "1984a631c9d48842979c8a468f3912233b3daaed79ed4052cecb7cc823d3b329",
+      "method_active_resume.pt": "1f7e425b4197db94d6ca413025838d03cf4e34f90874432d08b9e7508be0e786"
+    }
+  }
+}

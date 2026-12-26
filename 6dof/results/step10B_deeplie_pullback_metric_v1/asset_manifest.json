@@ -1,0 +1,103 @@
+{
+  "scene": "office_2",
+  "seed": 401,
+  "gaussian_source": "Exact replay of Step9 RGB-D seed because seed401 has no separate initial_gaussians.pt",
+  "verified_initialization": {
+    "train_noisy_cameras": "7b624de9ad83779d58cbecb00cabb565e004d435bd2c3c5522e2ebb0b0ad26cc",
+    "val_noisy_cameras": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+    "initial_gaussians": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+    "train_schedule": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+    "val_schedule": "2f8c13786b095d7c1ce8241836e5f5efce2e89b349867b90e3c88e86a357b758",
+    "train_edge_sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c",
+    "val_edge_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24"
+  },
+  "step9_prior_receipt_sha256": "7cb8f71f63a32e215cbebc1c8489274b6f01cb3c3714e66db6039a1299ca1f7a",
+  "step9_calibration_sha256": "7153aee59add62bd6670b082d5133b96a2d87ed4667706a29b17a82c6d270a72",
+  "prior_checkpoint_sha256": {
+    "C1": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+    "MLP": "58daf1238cda07ad42b12a314f9b0b9f07521d3e630809b512486d01c49d5e5c"
+  },
+  "historical_step9": {
+    "G1": {
+      "checkpoint_sha256": "f72a9849718a35946fd5196b788488bca5832066db656a1252b27177f1fdbf74",
+      "rendering": {
+        "gt_camera": {
+          "PSNR": 26.74106525844998,
+          "SSIM": 0.8056750973065694,
+          "render_loss": 0.04485170857773887,
+          "LPIPS": 0.46538375947210525
+        },
+        "estimated_camera": {
+          "PSNR": 25.1806029425727,
+          "SSIM": 0.7471257779333327,
+          "render_loss": 0.056635361827082106,
+          "LPIPS": 0.504660036166509
+        }
+      },
+      "pose": {
+        "translation_rmse_m": 0.04174536466598511,
+        "translation_mae_m": 0.03741315379738808,
+        "rotation_geodesic_rmse_deg": 4.257268905639648,
+        "rotation_geodesic_mae_deg": 3.981302261352539
+      }
+    },
+    "C1": {
+      "checkpoint_sha256": "354767ee4bad7a6cdae82023aeb9db605e640ea31ad212a43ed57fb538a664f1",
+      "rendering": {
+        "gt_camera": {
+          "PSNR": 26.72668851216634,
+          "SSIM": 0.8058582438362969,
+          "render_loss": 0.04479716867208481,
+          "LPIPS": 0.46411655611462066
+        },
+        "estimated_camera": {
+          "PSNR": 25.154357443915472,
+          "SSIM": 0.7461402482456632,
+          "render_loss": 0.05674073025584221,
+          "LPIPS": 0.5045753836631774
+        }
+      },
+      "pose": {
+        "translation_rmse_m": 0.041661690920591354,
+        "translation_mae_m": 0.03738848865032196,
+        "rotation_geodesic_rmse_deg": 4.246183395385742,
+        "rotation_geodesic_mae_deg": 3.9678521156311035
+      }
+    },
+    "MLP": {
+      "checkpoint_sha256": "b6cb5e19ea6496503f2b7e33ad56f61627ba0b90358cde8cb936e541b0b25d39",
+      "rendering": {
+        "gt_camera": {
+          "PSNR": 26.776665454440646,
+          "SSIM": 0.8070700565973917,
+          "render_loss": 0.04460823130276468,
+          "LPIPS": 0.4650719920794169
+        },
+        "estimated_camera": {
+          "PSNR": 25.18630311754015,
+          "SSIM": 0.7468621240721809,
+          "render_loss": 0.05661313815249337,
+          "LPIPS": 0.5057202233208551
+        }
+      },
+      "pose": {
+        "translation_rmse_m": 0.04142481088638306,
+        "translation_mae_m": 0.03723818063735962,
+        "rotation_geodesic_rmse_deg": 4.261335849761963,
+        "rotation_geodesic_mae_deg": 3.9868290424346924
+      }
+    }
+  },
+  "TRAIN_only_weight_source": true,
+  "test_access": false,
+  "frozen_source": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof",
+  "camera_intrinsics_sha256": "f341cdfcc0bfc6579f02253e3565bd10bc8cc2512fb389eccf4abcf5d06a6503",
+  "lpips": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  }
+}
