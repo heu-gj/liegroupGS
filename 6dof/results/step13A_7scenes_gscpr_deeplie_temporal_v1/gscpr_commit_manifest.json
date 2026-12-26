@@ -1,0 +1,28 @@
+{
+  "lieposegs_base": "bc1765e1e3b57502c255b4656cde10af6705f435",
+  "external_repository": "https://github.com/XRIM-Lab/GS-CPR",
+  "external_path": "/data1/users/zhangqun/projects/GS-CPR-step13a",
+  "external_commit": "d1beeba2a4d7162408bfaf08b23dfe96abaf312c",
+  "pgt_pose_source": {
+    "repository": "https://github.com/tsattler/visloc_pseudo_gt_limitations",
+    "commit": "22b7c48a0e55b49d0214a8dbb022426f518e2795",
+    "subset": "pgt/sfm/7scenes"
+  },
+  "mast3r_weights": {
+    "repository": "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "commit": "06e7259f34c3060f322df5cb0c7b9094f57e41fc",
+    "model_safetensors_sha256": "0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb"
+  },
+  "cuda_extensions": {
+    "diff_gaussian_rasterization_depth_repository": "https://github.com/leo-frank/diff-gaussian-rasterization-depth",
+    "diff_gaussian_rasterization_depth_commit": "03f0b7d00383d6e96c22b37325ac9e5450947bf5",
+    "tiny_cuda_nn_repository": "https://github.com/NVlabs/tiny-cuda-nn",
+    "tiny_cuda_nn_commit": "3c7931caab7b691c6f30dffe20952ed727d935b9",
+    "tiny_cuda_nn_tag": "v2.0"
+  },
+  "integration": {
+    "patch": "6dof/scripts/step13a/gscpr_export.patch",
+    "usage": "Apply only to temporary copies of the two pinned scripts. Upstream tracked sources remain unmodified.",
+    "scaffold_colmap": "The official scene zip provides the COLMAP camera database under train; the renderer reads this directory when loading the frozen model. DFNet/PnP still define query camera poses."
+  }
+}

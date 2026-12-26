@@ -1,0 +1,538 @@
+{
+  "upstream_commit": "d1beeba2a4d7162408bfaf08b23dfe96abaf312c",
+  "pgt_reference_repo_commit": "22b7c48a0e55b49d0214a8dbb022426f518e2795",
+  "test_pose_coordinates_read_by_audit": 0,
+  "mast3r_checkpoint": {
+    "config.json": {
+      "present": true,
+      "bytes": 546,
+      "sha256": "718eb93dc4f9e4332b60cc0041af962d712cbd346d7770ce35c5b22cff68eae4"
+    },
+    "model.safetensors": {
+      "present": true,
+      "bytes": 2754661648,
+      "sha256": "0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb"
+    }
+  },
+  "current_scene_input_snapshot": {
+    "chess": {
+      "dfnet": {
+        "present": true,
+        "bytes": 334718,
+        "sha256": "16c10ba5e7431d41a96a48d9eabb87898146ed7af28dc7a8ce292df888a01aad",
+        "rows": 2000,
+        "frames_by_sequence": {
+          "seq-03": 1000,
+          "seq-05": 1000
+        },
+        "same_sequence_windows": {
+          "1": 1998,
+          "2": 1996,
+          "3": 1994,
+          "5": 1990,
+          "8": 1984,
+          "10": 1980
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": true,
+        "rgb": 4000,
+        "pose_files": 4000,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [
+          "seq-01",
+          "seq-02",
+          "seq-04",
+          "seq-06"
+        ],
+        "official_sequences": [
+          "seq-01",
+          "seq-02",
+          "seq-04",
+          "seq-06"
+        ]
+      },
+      "pgt_test": {
+        "complete": true,
+        "rgb": 2000,
+        "pose_files": 2000,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [
+          "seq-03",
+          "seq-05"
+        ],
+        "official_sequences": [
+          "seq-03",
+          "seq-05"
+        ]
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 526.22,
+        "fy": 526.22,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_chess",
+        "iteration": 30000,
+        "cfg_args": true,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": true,
+            "images": true,
+            "points3D": true
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    },
+    "fire": {
+      "dfnet": {
+        "present": true,
+        "bytes": 337149,
+        "sha256": "95723fb2898cb9159ca5e9449d9404a705a754ee0ec1ff680a5b61d44e0684f1",
+        "rows": 2000,
+        "frames_by_sequence": {
+          "seq-03": 1000,
+          "seq-04": 1000
+        },
+        "same_sequence_windows": {
+          "1": 1998,
+          "2": 1996,
+          "3": 1994,
+          "5": 1990,
+          "8": 1984,
+          "10": 1980
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "pgt_test": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 526.903,
+        "fy": 526.903,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_fire",
+        "iteration": null,
+        "cfg_args": false,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": false,
+          "opacity_mlp.pt": false,
+          "cov_mlp.pt": false,
+          "color_mlp.pt": false
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    },
+    "heads": {
+      "dfnet": {
+        "present": true,
+        "bytes": 171360,
+        "sha256": "e2b71c547ffe46ef6024d33eb858f52864ddfbfd28208dda725be8850d512522",
+        "rows": 1000,
+        "frames_by_sequence": {
+          "seq-01": 1000
+        },
+        "same_sequence_windows": {
+          "1": 999,
+          "2": 998,
+          "3": 997,
+          "5": 995,
+          "8": 992,
+          "10": 990
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "pgt_test": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 527.745,
+        "fy": 527.745,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_heads",
+        "iteration": null,
+        "cfg_args": false,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": false,
+          "opacity_mlp.pt": false,
+          "cov_mlp.pt": false,
+          "color_mlp.pt": false
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    },
+    "office": {
+      "dfnet": {
+        "present": true,
+        "bytes": 673025,
+        "sha256": "b61918b5f3f2ed3ef4cf5a0d9a6902d83a536a73dc28819db90a949d6648df39",
+        "rows": 4000,
+        "frames_by_sequence": {
+          "seq-02": 1000,
+          "seq-06": 1000,
+          "seq-07": 1000,
+          "seq-09": 1000
+        },
+        "same_sequence_windows": {
+          "1": 3996,
+          "2": 3992,
+          "3": 3988,
+          "5": 3980,
+          "8": 3968,
+          "10": 3960
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "pgt_test": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 525.143,
+        "fy": 525.143,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_office",
+        "iteration": null,
+        "cfg_args": false,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": false,
+          "opacity_mlp.pt": false,
+          "cov_mlp.pt": false,
+          "color_mlp.pt": false
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    },
+    "pumpkin": {
+      "dfnet": {
+        "present": true,
+        "bytes": 337656,
+        "sha256": "6906c1cb21cd48e39250eba05bcc8c05093ba9d54a2ca40c1ae8b2445245cc65",
+        "rows": 2000,
+        "frames_by_sequence": {
+          "seq-01": 1000,
+          "seq-07": 1000
+        },
+        "same_sequence_windows": {
+          "1": 1998,
+          "2": 1996,
+          "3": 1994,
+          "5": 1990,
+          "8": 1984,
+          "10": 1980
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "pgt_test": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 525.647,
+        "fy": 525.647,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_pumpkin",
+        "iteration": null,
+        "cfg_args": false,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": false,
+          "opacity_mlp.pt": false,
+          "cov_mlp.pt": false,
+          "color_mlp.pt": false
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    },
+    "redkitchen": {
+      "dfnet": {
+        "present": true,
+        "bytes": 846748,
+        "sha256": "b6061e5380eb863eecb7bf702bc48488457d5a74c9d4094b336d054aa3e9e3a8",
+        "rows": 5000,
+        "frames_by_sequence": {
+          "seq-03": 1000,
+          "seq-04": 1000,
+          "seq-06": 1000,
+          "seq-12": 1000,
+          "seq-14": 1000
+        },
+        "same_sequence_windows": {
+          "1": 4995,
+          "2": 4990,
+          "3": 4985,
+          "5": 4975,
+          "8": 4960,
+          "10": 4950
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "pgt_test": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 525.505,
+        "fy": 525.505,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_redkitchen",
+        "iteration": null,
+        "cfg_args": false,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": false,
+          "opacity_mlp.pt": false,
+          "cov_mlp.pt": false,
+          "color_mlp.pt": false
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    },
+    "stairs": {
+      "dfnet": {
+        "present": true,
+        "bytes": 169042,
+        "sha256": "6bb169dcdbdc0c7a4fbe4ad66671572ea3d362953a1e7c51539562e7529d51bf",
+        "rows": 1000,
+        "frames_by_sequence": {
+          "seq-01": 500,
+          "seq-04": 500
+        },
+        "same_sequence_windows": {
+          "1": 998,
+          "2": 996,
+          "3": 994,
+          "5": 990,
+          "8": 984,
+          "10": 980
+        },
+        "format": "w2c w x y z tx ty tz"
+      },
+      "pgt_train": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "pgt_test": {
+        "complete": false,
+        "rgb": 0,
+        "pose_files": 0,
+        "rgb_without_pose": 0,
+        "pose_without_rgb": 0,
+        "sequences": [],
+        "official_sequences": null
+      },
+      "gscpr_fixed_render_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 525.505,
+        "fy": 525.505,
+        "cx": 320.0,
+        "cy": 240.0
+      },
+      "scaffold_gs": {
+        "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_stairs",
+        "iteration": null,
+        "cfg_args": false,
+        "minimum_checkpoint_files": {
+          "point_cloud.ply": false,
+          "opacity_mlp.pt": false,
+          "cov_mlp.pt": false,
+          "color_mlp.pt": false
+        },
+        "colmap_file_presence": {
+          "train": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          },
+          "test": {
+            "cameras": false,
+            "images": false,
+            "points3D": false
+          }
+        }
+      }
+    }
+  },
+  "coordinate_and_physical_gradient_checks": {
+    "official_w2c_parser_max_abs_difference": 0.0,
+    "c2w_conversion": "matrix inverse",
+    "left_motion": "T_j @ inverse(T_i)",
+    "left_action_max_abs_error": 1.1102230246251565e-16,
+    "physical_temporal_zero_residual_max_abs": 1.3877787807814457e-17,
+    "physical_autograd_directional_derivative": -0.023074324130356344,
+    "physical_finite_difference_directional_derivative": -0.023074324131521634
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "experiment": "step13A_7scenes_gscpr_deeplie_temporal_v1",
+  "lieposegs_base": "bc1765e1e3b57502c255b4656cde10af6705f435",
+  "gscpr_repository": "https://github.com/XRIM-Lab/GS-CPR",
+  "gscpr_commit": "d1beeba2a4d7162408bfaf08b23dfe96abaf312c",
+  "scenes": ["chess", "fire", "heads", "office", "pumpkin", "redkitchen", "stairs"],
+  "dataset": {
+    "pose_reference": "GS-CPR 7-Scenes SfM PGT",
+    "partitions": "Microsoft original TrainSplit.txt and TestSplit.txt",
+    "setup_arguments": ["--poses", "pgt"],
+    "depth_for_pnp": "frozen official Scaffold-GS render depth",
+    "test_reference_usage": "post-optimization independent pose scoring and PGT camera render reference",
+    "license": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/7-scenes-msr-la-dataset-7-scenes.rtf"
+  },
+  "methods": {
+    "B0": "official DFNet coarse poses",
+    "B1": "official GS-CPR single-frame refinement from B0",
+    "B2": "B1 unary observations and SE(3) temporal factor",
+    "B3": "B1 unary observations and frozen D0 temporal factor",
+    "B4": "B1 unary observations and frozen D1 temporal factor"
+  },
+  "baseline": {
+    "entrypoint": "gs_cpr_7s.py",
+    "pose_estimator": "dfnet",
+    "model_revision": "06e7259f34c3060f322df5cb0c7b9094f57e41fc",
+    "checkpoint_source": "https://huggingface.co/naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+    "instrumentation": "patch only in temporary script overlay; prune TEST reference reads from refinement; retain original MASt3R matching, PnP and pose output; time and export observations",
+    "smoke": "first 32 chess TEST query names in stable order, without reading TEST PGT in refinement"
+  },
+  "prior": {
+    "seed": 401,
+    "shared": "same random C1 architecture initialization and same TRAIN sample sequence per scene",
+    "width": 64,
+    "latent_dimension": 16,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 96,
+    "steps": 5000,
+    "D0_horizons": [1, 2, 3, 5],
+    "D1_horizons": [1, 2, 3, 5, 8, 10],
+    "objectives": "exact Step6A C1 for D0 and Step12A D1 loss for D1; same total motion coefficient",
+    "normalization": "TRAIN-only scene pose normalizer; TRAIN centered latent L2 RMS for temporal losses"
+  },
+  "temporal": {
+    "left_reference": "fixed T_j_DFNet @ inverse(T_i_DFNet) in c2w",
+    "horizons": [1, 2, 3, 5, 8, 10],
+    "edge_policy": "same sequence; original frame ID offset; equal means over available horizons",
+    "unary": "sum over query frames of unit Huber on scaled project SE3 log error from fixed B1",
+    "pose_scale_translation_m": 0.05,
+    "pose_scale_rotation_deg": 5.0,
+    "optimizer": "Adam on a scaled right-local se3_exp update from fixed B1",
+    "learning_rate": 0.02,
+    "smoke_steps": 100,
+    "formal_steps": 300,
+    "stop": "fixed step budget; fail on non-finite loss or invalid gradient",
+    "calibration": {
+      "inputs": "TRAIN PGT only, fixed Gaussian right-local controls for coarse, unary and linearization poses",
+      "seed": "13401 + scene index",
+      "noise_multipliers": [1.0, 0.5, 0.25],
+      "target": "median weighted temporal gradient norm across TRAIN sequences is 0.10 times the median unary gradient norm"
+    }
+  },
+  "evaluation": {
+    "metric_units": {"translation": "cm for localization, m for trajectory", "rotation": "deg"},
+    "strict_localization_thresholds_cm_deg": [[5, 5], [2, 2]],
+    "rpe_horizons": [1, 3, 5, 8, 10],
+    "alignment": "none",
+    "aggregation": "estimates over all frames within scene, macro mean across seven scenes",
+    "rendering": "same fixed five views per TEST sequence at index floor((N-1) * j / 4) for j=0..4 across methods; frozen Scaffold-GS; estimated camera and PGT-reference render reported independently",
+    "lpips": "VGG v0.1",
+    "qualitative_scenes": ["chess", "office", "stairs"],
+    "qualitative_frame_selection": "first, middle and last query frame of the first official TEST sequence"
+  }
+}

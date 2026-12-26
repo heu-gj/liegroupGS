@@ -1,0 +1,45 @@
+{
+  "scene": "chess",
+  "query_frames": 32,
+  "sequence_ids": [
+    "seq-03"
+  ],
+  "pnp_successful_frames": 32,
+  "test_reference_poses_read_for_refinement": 0,
+  "frame_export_sha256": "db2e3e7cea3eef2a83b320d0583cfb1da66037d49f8eb0e7b0a1b33f052a05ce",
+  "official_pose_text_sha256": "a6f1ce6c77e89f37544138d34d3389f806024a61bf68ddfd44bc1009275e2147",
+  "median": {
+    "pnp_match_count": 2968.5,
+    "pnp_inlier_count": 2270.0,
+    "pnp_inlier_reprojection_rmse_px": 0.5737913628576151,
+    "render_seconds": 0.017082194332033396,
+    "refinement_seconds": 0.2631129380315542
+  },
+  "independent_smoke_scoring": {
+    "B0": {
+      "frames": 32,
+      "median_translation_cm": 1.8081715937981455,
+      "median_rotation_deg": 0.523819674891103,
+      "mean_translation_cm": 1.702340061977677,
+      "mean_rotation_deg": 0.5029576219237201,
+      "ATE_translation_rmse_m": 0.017629665579438385,
+      "ATE_rotation_rmse_deg": 0.543427391596906,
+      "accuracy_5cm_5deg_pct": 100.0,
+      "accuracy_2cm_2deg_pct": 71.875,
+      "max_angle_disagreement_with_official_deg": 6.724909629163278e-09
+    },
+    "B1": {
+      "frames": 32,
+      "median_translation_cm": 0.48401012347210404,
+      "median_rotation_deg": 0.1249044736381159,
+      "mean_translation_cm": 0.5048759324682182,
+      "mean_rotation_deg": 0.12777184379573592,
+      "ATE_translation_rmse_m": 0.005835679672205209,
+      "ATE_rotation_rmse_deg": 0.14166812486190383,
+      "accuracy_5cm_5deg_pct": 100.0,
+      "accuracy_2cm_2deg_pct": 100.0,
+      "max_angle_disagreement_with_official_deg": 1.3569260992607468e-09
+    }
+  },
+  "scoring_scope": "First 32 frames of chess seq-03 after pass-through and temporal outputs froze"
+}

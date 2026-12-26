@@ -1,0 +1,318 @@
+--- a/gs_cpr_7s.py
++++ b/gs_cpr_7s.py
+@@ -13,6 +13,10 @@
+ 
+ from utils.functions import *
+ 
++import json
++from pathlib import Path
++import time
++
+ import logging
+ _logger = logging.getLogger(__name__)
+ 
+@@ -25,7 +29,13 @@
+     parser.add_argument("--pose_estimator", default="ace",choices=["ace","marepo","glace","dfnet"], type=str)
+     parser.add_argument("--scene", default="chess", type=str)
+     parser.add_argument("--test_all", action='store_true', default=False)
++    parser.add_argument("--artifact_dir", type=Path, required=True)
++    parser.add_argument("--mast3r_checkpoint", type=Path)
++    parser.add_argument("--renders", type=Path, required=True)
++    parser.add_argument("--max_frames", type=int)
+     args = parser.parse_args()
++    if args.max_frames is not None and args.max_frames <= 0:
++        parser.error("--max_frames must be positive")
+     original_size = (480, 640)
+     pe = args.pose_estimator
+     if args.test_all:
+@@ -36,64 +46,45 @@
+     focal_length_dict = {'chess':526.22, 'fire':526.903, 'heads':527.745, 'office':525.143, 'pumpkin':525.647, 'redkitchen':525.505, 'stairs':525.505}
+     model_name = "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric"
+     
+-    # you can put the path to a local checkpoint in model_name if needed
++    if args.mast3r_checkpoint:
++        if not args.mast3r_checkpoint.exists():
++            parser.error("--mast3r_checkpoint must exist")
++        model_name = str(args.mast3r_checkpoint)
+     model = AsymmetricMASt3R.from_pretrained(model_name).to(device).eval()
+-    log_path = f"./outputs/7scenes/GS_CPR_{pe}_results/" 
+-    if not os.path.exists(log_path):
+-        os.makedirs(log_path)
+-        print(f"Directory {log_path} created.")
+-    else:
+-        print(f"Directory {log_path} already exists.")
++    artifact_dir = args.artifact_dir.resolve()
+     for SCENE in tqdm(SCENES):
+-        logging.basicConfig(
+-        level=logging.INFO,  # 设置日志级别
+-        format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',  # 日志格式
+-        filename= log_path + f'logs_{SCENE}.log',  # 日志文件名
+-        filemode='w'  # 写入模式，'w' 表示覆盖，'a' 表示追加
+-        )
+-        _logger = logging.getLogger(__name__)
+-
++        scene_dir = artifact_dir / SCENE
++        scene_dir.mkdir(parents=True, exist_ok=False)
+         fl = focal_length_dict[SCENE]
+         # load_images can take a list of images or a directory
+         query_path = f'./datasets/pgt_7scenes_{SCENE}/test/rgb/'
+-        rendered_path = f'./ACT_Scaffold_GS/data/7scenes/scene_{SCENE}/test/evaluate_{pe}/train_output/render_single_view/'
++        rendered_path = str(args.renders.resolve() / SCENE) + os.sep
+ 
+         predict_pose_w2c_path = f'./coarse_poses/{pe}/7Scenes_pgt/poses_pgt_7scenes_{SCENE}_.txt'
+-        gt_pose_c2w_path = f'./datasets/pgt_7scenes_{SCENE}/test/poses/'
+         gs_depth_path = rendered_path
+ 
+-        gt_pose_c2w_dict = {}
++        images_list = sorted(name for name in os.listdir(query_path) if name.endswith('.png'))
++        if args.max_frames is not None:
++            images_list = images_list[:args.max_frames]
++        if not images_list:
++            raise ValueError(f"No query frames for {SCENE}")
+         predict_pose_w2c_dict = {}
+-        images_list = []
+-        for filename in os.listdir(query_path):
+-            if filename.endswith('.png'):
+-                images_list.append(filename)
+-
+-        images_list.sort()
+         for img_name in images_list:
+-            pose_file_name = gt_pose_c2w_path + img_name.replace('.color.png','.pose.txt')
+-            c2w_pose = np.loadtxt(pose_file_name)
+-            gt_pose_c2w_dict[img_name] = c2w_pose
+-            if pe == 'dfnet':
+-                predict_w2c_ini= getPredictPos(img_name.replace('-frame','/frame'),predict_pose_w2c_path)
+-            else:
+-                predict_w2c_ini= getPredictPos(img_name,predict_pose_w2c_path)
+-            predict_pose_w2c_dict[img_name] = predict_w2c_ini
+-            
+-        
+-        results_ini = []
+-        results_final = []
+-        
++            key = img_name.replace('-frame', '/frame') if pe == 'dfnet' else img_name
++            predict_pose_w2c_dict[img_name] = getPredictPos(key, predict_pose_w2c_path)
+ 
+-        refine_results_path = log_path +  "refine_predictions/" 
+-        if not os.path.exists(refine_results_path):
+-            os.makedirs(refine_results_path)
+-            print(f"Directory {refine_results_path} created.")
+-        else:
+-            print(f"Directory {refine_results_path} already exists.")
+-        ransac_time = 0
+-        with open(refine_results_path + f'{pe}_refinew2c_mast3r_{SCENE}.txt', 'w') as f:
+-            for image in tqdm(images_list):   
++        render_times = {}
++        timing_path = Path(rendered_path) / "render_times.jsonl"
++        if timing_path.is_file():
++            with timing_path.open() as timings:
++                for line in timings:
++                    row = json.loads(line)
++                    render_times[row["image_name"].replace("/frame-", "-frame-")] = row["render_seconds"]
++
++        output_path = scene_dir / f'{pe}_refinew2c_mast3r_{SCENE}.txt'
++        with output_path.open('x') as f, (scene_dir / 'frames.jsonl').open('x') as frame_report:
++            for image in tqdm(images_list):
++                start = time.perf_counter()
+                 try: 
+                     image1 = rendered_path + image
+                     image2 = query_path + image
+@@ -149,7 +140,6 @@
+                 predict_w2c_ini = predict_pose_w2c_dict[image]
+                 initial_rvec, _ = cv2.Rodrigues(predict_c2w_ini[:3,:3].astype(np.float32))
+                 initial_tvec = predict_c2w_ini[:3,3].astype(np.float32)
+-                gt_c2w_pose = gt_pose_c2w_dict[image]
+                 K_inv = np.linalg.inv(K)
+                 height, width = depth_map.shape
+                 x_coords, y_coords = np.meshgrid(np.arange(width), np.arange(height))
+@@ -172,6 +162,7 @@
+                 for i, (x, y) in enumerate(matches_im0):
+                     points_3D_at_pixels[i] = scene_coordinates_gs[:, y, x]
+ 
++                success, inliers, reprojection_rmse_px = False, None, None
+                 if matches_im1.shape[0] >= 4:
+                     success, rvec, tvec, inliers = cv2.solvePnPRansac(points_3D_at_pixels.astype(np.float32), matches_im1.astype(np.float32), K, dist_eff,rvec=initial_rvec,tvec=initial_tvec, useExtrinsicGuess=True, reprojectionError=1.0,iterationsCount=2000,flags=cv2.SOLVEPNP_EPNP)
+                     R = perform_rodrigues_transformation(rvec)
+@@ -179,88 +170,32 @@
+                     predict_c2w_refine = np.eye(4)
+                     predict_c2w_refine[:3,:3] = R.T
+                     predict_c2w_refine[:3,3] = trans.reshape(3)
+-                    ini_rot_error,ini_translation_error=cal_campose_error(predict_c2w_ini, gt_c2w_pose)
+-                    results_ini.append([ini_rot_error,ini_translation_error])
+-                    refine_rot_error,refine_translation_error=cal_campose_error(predict_c2w_refine, gt_c2w_pose)
+-                    results_final.append([refine_rot_error,refine_translation_error])
+-                    combined_list = [image] + rotmat2qvec(np.linalg.inv(predict_c2w_refine)[:3,:3]).tolist() + np.linalg.inv(predict_c2w_refine)[:3,3].tolist()
+-                    output_line = ' '.join(map(str, combined_list))
+-                    f.write(output_line + '\n')
++                    if success and inliers is not None and len(inliers):
++                        ids = inliers.ravel()
++                        reprojected, _ = cv2.projectPoints(
++                            points_3D_at_pixels[ids].astype(np.float32),
++                            rvec, tvec, K, dist_eff,
++                        )
++                        errors = reprojected.reshape(-1, 2) - matches_im1[ids]
++                        reprojection_rmse_px = float(np.sqrt(np.mean(np.sum(errors ** 2, axis=1))))
+                 else:
+-                    ini_rot_error,ini_translation_error=cal_campose_error(predict_c2w_ini, gt_c2w_pose)
+-                    results_ini.append([ini_rot_error,ini_translation_error])
+-                    refine_rot_error,refine_translation_error=cal_campose_error(predict_c2w_ini, gt_c2w_pose)
+-                    results_final.append([refine_rot_error,refine_translation_error])
+-                    combined_list = [image] + rotmat2qvec(np.linalg.inv(predict_c2w_ini)[:3,:3]).tolist() + np.linalg.inv(predict_c2w_ini)[:3,3].tolist()
+-                    output_line = ' '.join(map(str, combined_list))
+-                    f.write(output_line + '\n')
+-                    
+-        median_result_ini = np.median(results_ini,axis=0)
+-        mean_result_ini = np.mean(results_ini,axis=0)
+-
+-        median_result = np.median(results_final,axis=0)
+-        mean_result = np.mean(results_final,axis=0)
+-        pct10_5 = 0
+-        pct5 = 0
+-        pct2 = 0
+-        pct1 = 0
+-        for err in results_ini:
+-            r_err = err[0]
+-            t_err = err[1]
+-            if r_err < 5 and t_err < 0.1:  # 10cm/5deg
+-                pct10_5 += 1
+-            if r_err < 5 and t_err < 0.05:  # 5cm/5deg
+-                pct5 += 1
+-            if r_err < 2 and t_err < 0.02:  # 2cm/2deg
+-                pct2 += 1
+-            if r_err < 1 and t_err < 0.01:  # 1cm/1deg
+-                pct1 += 1
+-        total_frames = len(results_ini)
+-        pct10_5 = pct10_5 / total_frames * 100
+-        pct5 = pct5 / total_frames * 100
+-        pct2 = pct2 / total_frames * 100
+-        pct1 = pct1 / total_frames * 100
+-        _logger.info('Ini Accuracy:')
+-        _logger.info(f'\t10cm/5deg: {pct10_5:.1f}%')
+-        _logger.info(f'\t5cm/5deg: {pct5:.1f}%')
+-        _logger.info(f'\t2cm/2deg: {pct2:.1f}%')
+-        _logger.info(f'\t1cm/1deg: {pct1:.1f}%')
+-
+-        pct10_5 = 0
+-        pct5 = 0
+-        pct2 = 0
+-        pct1 = 0
+-        for err in results_final:
+-            r_err = err[0]
+-            t_err = err[1]
+-            if r_err < 5 and t_err < 0.1:  # 10cm/5deg
+-                pct10_5 += 1
+-            if r_err < 5 and t_err < 0.05:  # 5cm/5deg
+-                pct5 += 1
+-            if r_err < 2 and t_err < 0.02:  # 2cm/2deg
+-                pct2 += 1
+-            if r_err < 1 and t_err < 0.01:  # 1cm/1deg
+-                pct1 += 1
+-        total_frames = len(results_final)
+-        pct10_5 = pct10_5 / total_frames * 100
+-        pct5 = pct5 / total_frames * 100
+-        pct2 = pct2 / total_frames * 100
+-        pct1 = pct1 / total_frames * 100
+-        _logger.info('After refine Accuracy:')
+-        _logger.info(f'\t10cm/5deg: {pct10_5:.1f}%')
+-        _logger.info(f'\t5cm/5deg: {pct5:.1f}%')
+-        _logger.info(f'\t2cm/2deg: {pct2:.1f}%')
+-        _logger.info(f'\t1cm/1deg: {pct1:.1f}%')
+-
+-        # standard log
+-        _logger.info(f"--------------GS-CPR for {pe}:{SCENE}--------------")
+-        _logger.info("Initial Precision:")
+-        _logger.info('Median error {}m and {} degrees.'.format(median_result_ini[1], median_result_ini[0]))
+-        _logger.info('Mean error {}m and {} degrees.'.format(mean_result_ini[1], mean_result_ini[0]))
+-
+-        _logger.info("After refine Precision:")
+-        _logger.info('Median error {}m and {} degrees.'.format(median_result[1], median_result[0]))
+-        _logger.info('Mean error {}m and {} degrees.'.format(mean_result[1], mean_result[0]))
+-
+-
++                    predict_c2w_refine = predict_c2w_ini
+ 
++                refined_w2c = np.linalg.inv(predict_c2w_refine)
++                combined_list = [image] + rotmat2qvec(refined_w2c[:3, :3]).tolist() + refined_w2c[:3, 3].tolist()
++                f.write(' '.join(map(str, combined_list)) + '\n')
++                sequence_id, frame = image.split('-frame-')
++                row = {
++                    "image_name": image,
++                    "sequence_id": sequence_id,
++                    "frame_id": int(frame.split('.')[0]),
++                    "dfnet_c2w": predict_c2w_ini.tolist(),
++                    "gscpr_c2w": predict_c2w_refine.tolist(),
++                    "pnp_match_count": int(len(matches_im1)),
++                    "pnp_inlier_count": 0 if inliers is None else int(len(inliers)),
++                    "pnp_inlier_reprojection_rmse_px": reprojection_rmse_px,
++                    "pnp_success": bool(success),
++                    "render_seconds": render_times.get(image),
++                    "refinement_seconds": time.perf_counter() - start,
++                }
++                frame_report.write(json.dumps(row, allow_nan=False) + '\n')
+--- a/ACT_Scaffold_GS/render_pred_7s.py
++++ b/ACT_Scaffold_GS/render_pred_7s.py
+@@ -1,3 +1,4 @@
++import json
+ import torch
+ from scene import SceneAnchor
+ import os
+@@ -59,20 +60,29 @@
+     session_dir = fio.createPath(fio.sep, [source_path, name, '_'.join([model_name, model_setting])])
+ 
+     log_path = fio.createPath(fio.sep, [session_dir, 'render_log_' + str(current_timestamp()) + '.txt'])
+-    render_path = fio.createPath(fio.sep, [session_dir, 'render_single_view'])
+-    makedirs(render_path, exist_ok=True)
++    render_path = args.render_output
++    makedirs(render_path, exist_ok=False)
+ 
+     device = torch.device('cuda')
+ 
+     for idx, view in enumerate(tqdm(views, desc="Rendering progress")):
++        torch.cuda.synchronize()
++        start = time.perf_counter()
+         gt_image_name = view.image_name
+         rendering = render_dof(view, gaussians_na, pipeline, background)["render"]
+-        depth = render_dof(view, gaussians_na, pipeline, background)["depth"]
++        if not args.rgb_only:
++            depth = render_dof(view, gaussians_na, pipeline, background)["depth"]
++        torch.cuda.synchronize()
++        elapsed = time.perf_counter() - start
++        with open(os.path.join(render_path, "render_times.jsonl"), "a") as timings:
++            timings.write(json.dumps({"image_name": gt_image_name, "render_seconds": elapsed}) + "\n")
+         gt_original_image_path = os.path.join(source_path, 'images', gt_image_name)
+         save_path = fio.createPath(fio.sep, [render_path], gt_image_name)
+         (savedir, savename, saveext) = fio.get_filename_components(save_path)
+         fio.ensure_dir(savedir)
+         torchvision.utils.save_image(rendering, os.path.join(render_path, gt_image_name))
++        if args.rgb_only:
++            continue
+         depth_array = depth.cpu().numpy()
+         '''
+         depth_min = depth_array.min()
+@@ -114,8 +124,10 @@
+         render_scene = args.render_scene
+         
+         render_pose_path = f"../coarse_poses/{args.pose_estimator}/7Scenes_pgt/poses_pgt_7scenes_{render_scene}_.txt"
+-        with open(render_pose_path, 'r') as file:
+-            lines = file.readlines()
++        with open(args.pose_file or render_pose_path, 'r') as file:
++            lines = sorted(file.readlines(), key=lambda line: line.split()[0])
++            if args.max_frames:
++                lines = lines[:args.max_frames]
+ 
+         views = []
+         for line in lines:
+@@ -142,7 +154,13 @@
+     parser.add_argument("--quiet", action="store_true")
+     parser.add_argument("--render_scene", type=str)
+     parser.add_argument("--pose_estimator", type=str)
++    parser.add_argument("--max_frames", type=int, default=0)
++    parser.add_argument("--render_output", required=True)
++    parser.add_argument("--pose_file", default="")
++    parser.add_argument("--rgb_only", action="store_true")
+     args = get_combined_args(parser)
++    if args.max_frames < 0:
++        parser.error("--max_frames must be nonnegative")
+     print("args: ",args)
+     print("Rendering " + args.model_path + ' for testing set ' + args.source_path)
+     print(f"----------render images for {args.pose_estimator}----------")
