@@ -23,6 +23,47 @@
   "integration": {
     "patch": "6dof/scripts/step13a/gscpr_export.patch",
     "usage": "Apply only to temporary copies of the two pinned scripts. Upstream tracked sources remain unmodified.",
-    "scaffold_colmap": "The official scene zip provides the COLMAP camera database under train; the renderer reads this directory when loading the frozen model. DFNet/PnP still define query camera poses."
+    "scaffold_colmap": "The official scene zip provides the COLMAP camera database under train; the renderer reads this directory when loading the frozen model. DFNet/PnP still define query camera poses.",
+    "scaffold_iteration": 30000
+  },
+  "query_partitions": {
+    "fire": {
+      "scene": "fire",
+      "frames": 2000,
+      "query_ranges_zero_based_half_open": [
+        [
+          0,
+          1000
+        ],
+        [
+          1000,
+          2000
+        ]
+      ]
+    },
+    "pumpkin": {
+      "scene": "pumpkin",
+      "frames": 2000,
+      "query_ranges_zero_based_half_open": [
+        [
+          0,
+          1000
+        ],
+        [
+          1000,
+          2000
+        ]
+      ]
+    }
+  },
+  "independent_partition_parity": {
+    "frames": 2,
+    "source_scene": "chess",
+    "queries": [
+      "seq-03-frame-000012.color.png",
+      "seq-03-frame-000013.color.png"
+    ],
+    "matched_pnp_inliers": true,
+    "max_abs_c2w_entry_difference": 0.0
   }
 }

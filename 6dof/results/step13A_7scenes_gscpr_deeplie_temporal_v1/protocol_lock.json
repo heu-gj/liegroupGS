@@ -67,6 +67,7 @@
     "alignment": "none",
     "aggregation": "estimates over all frames within scene, macro mean across seven scenes",
     "rendering": "same fixed five views per TEST sequence at index floor((N-1) * j / 4) for j=0..4 across methods; frozen Scaffold-GS; estimated camera and PGT-reference render reported independently",
+    "ssim_numerics": "existing 11x11 Gaussian SSIM in FP64 for every method and scene; FP32 produced out-of-range scores from local variance cancellation; chess was rescored from the same stored images",
     "lpips": "VGG v0.1",
     "qualitative_scenes": ["chess", "office", "stairs"],
     "qualitative_frame_selection": "first, middle and last query frame of the first official TEST sequence"

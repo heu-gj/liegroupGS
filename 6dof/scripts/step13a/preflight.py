@@ -171,6 +171,7 @@ def main():
         "gscpr_upstream_functions", upstream / "utils" / "functions.py"
     )
     upstream_functions = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
     spec.loader.exec_module(upstream_functions)
     data = upstream / "datasets"
     findings = {}

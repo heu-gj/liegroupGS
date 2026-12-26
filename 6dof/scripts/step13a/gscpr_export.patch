@@ -11,7 +11,7 @@
  import logging
  _logger = logging.getLogger(__name__)
  
-@@ -25,7 +29,13 @@
+@@ -25,7 +29,16 @@
      parser.add_argument("--pose_estimator", default="ace",choices=["ace","marepo","glace","dfnet"], type=str)
      parser.add_argument("--scene", default="chess", type=str)
      parser.add_argument("--test_all", action='store_true', default=False)
@@ -19,13 +19,16 @@
 +    parser.add_argument("--mast3r_checkpoint", type=Path)
 +    parser.add_argument("--renders", type=Path, required=True)
 +    parser.add_argument("--max_frames", type=int)
++    parser.add_argument("--skip_frames", type=int, default=0)
      args = parser.parse_args()
++    if args.skip_frames < 0:
++        parser.error("--skip_frames must be nonnegative")
 +    if args.max_frames is not None and args.max_frames <= 0:
 +        parser.error("--max_frames must be positive")
      original_size = (480, 640)
      pe = args.pose_estimator
      if args.test_all:
-@@ -36,64 +46,45 @@
+@@ -36,64 +49,46 @@
      focal_length_dict = {'chess':526.22, 'fire':526.903, 'heads':527.745, 'office':525.143, 'pumpkin':525.647, 'redkitchen':525.505, 'stairs':525.505}
      model_name = "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric"
      
@@ -65,6 +68,7 @@
  
 -        gt_pose_c2w_dict = {}
 +        images_list = sorted(name for name in os.listdir(query_path) if name.endswith('.png'))
++        images_list = images_list[args.skip_frames:]
 +        if args.max_frames is not None:
 +            images_list = images_list[:args.max_frames]
 +        if not images_list:
@@ -117,7 +121,7 @@
                  try: 
                      image1 = rendered_path + image
                      image2 = query_path + image
-@@ -149,7 +140,6 @@
+@@ -149,7 +144,6 @@
                  predict_w2c_ini = predict_pose_w2c_dict[image]
                  initial_rvec, _ = cv2.Rodrigues(predict_c2w_ini[:3,:3].astype(np.float32))
                  initial_tvec = predict_c2w_ini[:3,3].astype(np.float32)
@@ -125,7 +129,7 @@
                  K_inv = np.linalg.inv(K)
                  height, width = depth_map.shape
                  x_coords, y_coords = np.meshgrid(np.arange(width), np.arange(height))
-@@ -172,6 +162,7 @@
+@@ -172,6 +166,7 @@
                  for i, (x, y) in enumerate(matches_im0):
                      points_3D_at_pixels[i] = scene_coordinates_gs[:, y, x]
  
@@ -133,7 +137,7 @@
                  if matches_im1.shape[0] >= 4:
                      success, rvec, tvec, inliers = cv2.solvePnPRansac(points_3D_at_pixels.astype(np.float32), matches_im1.astype(np.float32), K, dist_eff,rvec=initial_rvec,tvec=initial_tvec, useExtrinsicGuess=True, reprojectionError=1.0,iterationsCount=2000,flags=cv2.SOLVEPNP_EPNP)
                      R = perform_rodrigues_transformation(rvec)
-@@ -179,88 +170,32 @@
+@@ -179,88 +174,32 @@
                      predict_c2w_refine = np.eye(4)
                      predict_c2w_refine[:3,:3] = R.T
                      predict_c2w_refine[:3,3] = trans.reshape(3)

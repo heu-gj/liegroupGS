@@ -122,22 +122,34 @@
         "format": "w2c w x y z tx ty tz"
       },
       "pgt_train": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 2000,
+        "pose_files": 2000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-01",
+          "seq-02"
+        ],
+        "official_sequences": [
+          "seq-01",
+          "seq-02"
+        ]
       },
       "pgt_test": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 2000,
+        "pose_files": 2000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-03",
+          "seq-04"
+        ],
+        "official_sequences": [
+          "seq-03",
+          "seq-04"
+        ]
       },
       "gscpr_fixed_render_intrinsics": {
         "width": 640,
@@ -149,19 +161,19 @@
       },
       "scaffold_gs": {
         "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_fire",
-        "iteration": null,
-        "cfg_args": false,
+        "iteration": 30000,
+        "cfg_args": true,
         "minimum_checkpoint_files": {
-          "point_cloud.ply": false,
-          "opacity_mlp.pt": false,
-          "cov_mlp.pt": false,
-          "color_mlp.pt": false
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
         },
         "colmap_file_presence": {
           "train": {
-            "cameras": false,
-            "images": false,
-            "points3D": false
+            "cameras": true,
+            "images": true,
+            "points3D": true
           },
           "test": {
             "cameras": false,
@@ -191,22 +203,30 @@
         "format": "w2c w x y z tx ty tz"
       },
       "pgt_train": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 1000,
+        "pose_files": 1000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-02"
+        ],
+        "official_sequences": [
+          "seq-02"
+        ]
       },
       "pgt_test": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 1000,
+        "pose_files": 1000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-01"
+        ],
+        "official_sequences": [
+          "seq-01"
+        ]
       },
       "gscpr_fixed_render_intrinsics": {
         "width": 640,
@@ -218,19 +238,19 @@
       },
       "scaffold_gs": {
         "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_heads",
-        "iteration": null,
-        "cfg_args": false,
+        "iteration": 30000,
+        "cfg_args": true,
         "minimum_checkpoint_files": {
-          "point_cloud.ply": false,
-          "opacity_mlp.pt": false,
-          "cov_mlp.pt": false,
-          "color_mlp.pt": false
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
         },
         "colmap_file_presence": {
           "train": {
-            "cameras": false,
-            "images": false,
-            "points3D": false
+            "cameras": true,
+            "images": true,
+            "points3D": true
           },
           "test": {
             "cameras": false,
@@ -263,22 +283,46 @@
         "format": "w2c w x y z tx ty tz"
       },
       "pgt_train": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 6000,
+        "pose_files": 6000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-01",
+          "seq-03",
+          "seq-04",
+          "seq-05",
+          "seq-08",
+          "seq-10"
+        ],
+        "official_sequences": [
+          "seq-01",
+          "seq-03",
+          "seq-04",
+          "seq-05",
+          "seq-08",
+          "seq-10"
+        ]
       },
       "pgt_test": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 4000,
+        "pose_files": 4000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-02",
+          "seq-06",
+          "seq-07",
+          "seq-09"
+        ],
+        "official_sequences": [
+          "seq-02",
+          "seq-06",
+          "seq-07",
+          "seq-09"
+        ]
       },
       "gscpr_fixed_render_intrinsics": {
         "width": 640,
@@ -290,19 +334,19 @@
       },
       "scaffold_gs": {
         "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_office",
-        "iteration": null,
-        "cfg_args": false,
+        "iteration": 30000,
+        "cfg_args": true,
         "minimum_checkpoint_files": {
-          "point_cloud.ply": false,
-          "opacity_mlp.pt": false,
-          "cov_mlp.pt": false,
-          "color_mlp.pt": false
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
         },
         "colmap_file_presence": {
           "train": {
-            "cameras": false,
-            "images": false,
-            "points3D": false
+            "cameras": true,
+            "images": true,
+            "points3D": true
           },
           "test": {
             "cameras": false,
@@ -333,22 +377,38 @@
         "format": "w2c w x y z tx ty tz"
       },
       "pgt_train": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 4000,
+        "pose_files": 4000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-02",
+          "seq-03",
+          "seq-06",
+          "seq-08"
+        ],
+        "official_sequences": [
+          "seq-02",
+          "seq-03",
+          "seq-06",
+          "seq-08"
+        ]
       },
       "pgt_test": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 2000,
+        "pose_files": 2000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-01",
+          "seq-07"
+        ],
+        "official_sequences": [
+          "seq-01",
+          "seq-07"
+        ]
       },
       "gscpr_fixed_render_intrinsics": {
         "width": 640,
@@ -360,19 +420,19 @@
       },
       "scaffold_gs": {
         "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_pumpkin",
-        "iteration": null,
-        "cfg_args": false,
+        "iteration": 30000,
+        "cfg_args": true,
         "minimum_checkpoint_files": {
-          "point_cloud.ply": false,
-          "opacity_mlp.pt": false,
-          "cov_mlp.pt": false,
-          "color_mlp.pt": false
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
         },
         "colmap_file_presence": {
           "train": {
-            "cameras": false,
-            "images": false,
-            "points3D": false
+            "cameras": true,
+            "images": true,
+            "points3D": true
           },
           "test": {
             "cameras": false,
@@ -406,22 +466,50 @@
         "format": "w2c w x y z tx ty tz"
       },
       "pgt_train": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 7000,
+        "pose_files": 7000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-01",
+          "seq-02",
+          "seq-05",
+          "seq-07",
+          "seq-08",
+          "seq-11",
+          "seq-13"
+        ],
+        "official_sequences": [
+          "seq-01",
+          "seq-02",
+          "seq-05",
+          "seq-07",
+          "seq-08",
+          "seq-11",
+          "seq-13"
+        ]
       },
       "pgt_test": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 5000,
+        "pose_files": 5000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-03",
+          "seq-04",
+          "seq-06",
+          "seq-12",
+          "seq-14"
+        ],
+        "official_sequences": [
+          "seq-03",
+          "seq-04",
+          "seq-06",
+          "seq-12",
+          "seq-14"
+        ]
       },
       "gscpr_fixed_render_intrinsics": {
         "width": 640,
@@ -433,19 +521,19 @@
       },
       "scaffold_gs": {
         "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_redkitchen",
-        "iteration": null,
-        "cfg_args": false,
+        "iteration": 30000,
+        "cfg_args": true,
         "minimum_checkpoint_files": {
-          "point_cloud.ply": false,
-          "opacity_mlp.pt": false,
-          "cov_mlp.pt": false,
-          "color_mlp.pt": false
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
         },
         "colmap_file_presence": {
           "train": {
-            "cameras": false,
-            "images": false,
-            "points3D": false
+            "cameras": true,
+            "images": true,
+            "points3D": true
           },
           "test": {
             "cameras": false,
@@ -476,22 +564,38 @@
         "format": "w2c w x y z tx ty tz"
       },
       "pgt_train": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 2000,
+        "pose_files": 2000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-02",
+          "seq-03",
+          "seq-05",
+          "seq-06"
+        ],
+        "official_sequences": [
+          "seq-02",
+          "seq-03",
+          "seq-05",
+          "seq-06"
+        ]
       },
       "pgt_test": {
-        "complete": false,
-        "rgb": 0,
-        "pose_files": 0,
+        "complete": true,
+        "rgb": 1000,
+        "pose_files": 1000,
         "rgb_without_pose": 0,
         "pose_without_rgb": 0,
-        "sequences": [],
-        "official_sequences": null
+        "sequences": [
+          "seq-01",
+          "seq-04"
+        ],
+        "official_sequences": [
+          "seq-01",
+          "seq-04"
+        ]
       },
       "gscpr_fixed_render_intrinsics": {
         "width": 640,
@@ -503,19 +607,19 @@
       },
       "scaffold_gs": {
         "scene_directory": "/data1/users/zhangqun/projects/GS-CPR-step13a/ACT_Scaffold_GS/data/7scenes/scene_stairs",
-        "iteration": null,
-        "cfg_args": false,
+        "iteration": 30000,
+        "cfg_args": true,
         "minimum_checkpoint_files": {
-          "point_cloud.ply": false,
-          "opacity_mlp.pt": false,
-          "cov_mlp.pt": false,
-          "color_mlp.pt": false
+          "point_cloud.ply": true,
+          "opacity_mlp.pt": true,
+          "cov_mlp.pt": true,
+          "color_mlp.pt": true
         },
         "colmap_file_presence": {
           "train": {
-            "cameras": false,
-            "images": false,
-            "points3D": false
+            "cameras": true,
+            "images": true,
+            "points3D": true
           },
           "test": {
             "cameras": false,
@@ -534,5 +638,87 @@
     "physical_temporal_zero_residual_max_abs": 1.3877787807814457e-17,
     "physical_autograd_directional_derivative": -0.023074324130356344,
     "physical_finite_difference_directional_derivative": -0.023074324131521634
-  }
+  },
+  "official_runtime": {
+    "python": "3.11.18",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "cuda_build": "12.1",
+    "cuDNN": 90100,
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "tinycudann": "2.0",
+    "GPU": "NVIDIA A100 80GB PCIe",
+    "cuda_fp32_probe": 285.0,
+    "rope2d": "MASt3R upstream PyTorch fallback"
+  },
+  "deeplie_runtime": {
+    "python_prefix": "/data1/users/zhangqun/conda-envs/py310",
+    "pytorch_cuda": "2.2.2+cu121",
+    "fp32": true,
+    "tf32": false,
+    "seed": 401
+  },
+  "official_scaffold_source": "https://github.com/XRIM-Lab/GS-CPR/blob/d1beeba2a4d7162408bfaf08b23dfe96abaf312c/README.md",
+  "official_scaffold_archives": {
+    "scene_chess.zip": {
+      "bytes": 1822084940,
+      "sha256": "cfc3361a57b89169a1e9757e7114ccf96a8e0270da2f654f64cd79397749b890",
+      "zip_integrity_checked": true
+    },
+    "scene_fire.zip": {
+      "bytes": 1021273754,
+      "sha256": "937726a8b275fd9703cbf47d0773050e594cbe8cdc0fdefc994a5938b5b94b4d",
+      "zip_integrity_checked": true
+    },
+    "scene_heads.zip": {
+      "bytes": 433729230,
+      "sha256": "1c3eb3579dbb2bc5b02ac8042f042d4b2e6578500aeb041733c3cc42f3d6ef90",
+      "zip_integrity_checked": true
+    },
+    "scene_office.zip": {
+      "bytes": 2420758073,
+      "sha256": "b1f0d2cfd9fc0be1d6867e28eac3a2a5c597d06bf36f49aef16f9426b468dea6",
+      "zip_integrity_checked": true
+    },
+    "scene_pumpkin.zip": {
+      "bytes": 1707279074,
+      "sha256": "f05930227cfc4c4f205eb7bf1e02b859f487aabc9b0da159d16b90dbfe0e5ce2",
+      "zip_integrity_checked": true
+    },
+    "scene_redkitchen.zip": {
+      "bytes": 3154490567,
+      "sha256": "8ec7754d0b1264e6a982f41393d91f1aad8810e36c316a43dd0442948baecd90",
+      "zip_integrity_checked": true
+    },
+    "scene_stairs.zip": {
+      "bytes": 853004297,
+      "sha256": "b0f95e828a606f84f9262d14bf794a407f232f6013a9c0a943b100d3f6f63fc4",
+      "zip_integrity_checked": true
+    }
+  },
+  "microsoft_archives": {
+    "chess.zip": {
+      "bytes": 3079608937
+    },
+    "fire.zip": {
+      "bytes": 2301204154
+    },
+    "heads.zip": {
+      "bytes": 956332240
+    },
+    "office.zip": {
+      "bytes": 4707873861
+    },
+    "pumpkin.zip": {
+      "bytes": 2890874911
+    },
+    "redkitchen.zip": {
+      "bytes": 6141181406
+    },
+    "stairs.zip": {
+      "bytes": 1496412431
+    }
+  },
+  "official_directory_source_check": ""
 }

@@ -36,7 +36,8 @@ def render(upstream, overlay, scene, output, budget=(), prediction_file=None):
     command = [
         sys.executable, str(overlay / FILES[1]), "-s", str(source),
         "-m", str(source / "output"), "--render_scene", scene,
-        "--pose_estimator", "dfnet", "--render_output", str(output), *budget,
+        "--pose_estimator", "dfnet", "--iteration", "30000",
+        "--render_output", str(output), *budget,
     ]
     if prediction_file is not None:
         command.extend(["--pose_file", str(prediction_file), "--rgb_only"])
@@ -49,10 +50,15 @@ def run(args):
     upstream = args.upstream.resolve()
     scene_root = Path("data") / "7scenes" / f"scene_{args.scene}"
     artifacts = args.artifact_dir.resolve()
-    renders = artifacts / "renders"
+    renders = (args.existing_renders.resolve() if args.existing_renders is not None
+               else artifacts / "renders")
     poses = artifacts / "poses"
-    if (poses / args.scene).exists() or (renders / args.scene).exists():
+    if (poses / args.scene).exists():
         raise FileExistsError("Use an unused artifact directory for this scene")
+    if args.existing_renders is None and (renders / args.scene).exists():
+        raise FileExistsError("Render directory already exists for this scene")
+    if args.skip_frames and args.existing_renders is None:
+        raise ValueError("A refinement partition must reuse existing frozen renders")
     if not (upstream / "ACT_Scaffold_GS" / scene_root / "train" / "output" / "cfg_args").is_file():
         raise FileNotFoundError("Official Scaffold-GS model and config are required")
     rgb = upstream / "datasets" / f"pgt_7scenes_{args.scene}" / "test" / "rgb"
@@ -65,10 +71,14 @@ def run(args):
     else:
         checkpoint = []
     with patched_upstream(upstream) as overlay:
-        render(upstream, overlay, args.scene, renders / args.scene, budget)
+        if args.existing_renders is None:
+            render(upstream, overlay, args.scene, renders / args.scene, budget)
+        elif not (renders / args.scene / "render_times.jsonl").is_file():
+            raise FileNotFoundError("Missing official render timing manifest")
         subprocess.run([
             sys.executable, str(overlay / FILES[0]), "--pose_estimator", "dfnet", "--scene", args.scene,
-            "--artifact_dir", str(poses), "--renders", str(renders), *checkpoint, *budget,
+            "--artifact_dir", str(poses), "--renders", str(renders),
+            "--skip_frames", str(args.skip_frames), *checkpoint, *budget,
         ], cwd=upstream, env=child_env | {"PYTHONPATH": str(upstream)}, check=True)
 
 
@@ -79,4 +89,6 @@ if __name__ == "__main__":
     parser.add_argument("--artifact-dir", type=Path, required=True)
     parser.add_argument("--mast3r-checkpoint", type=Path)
     parser.add_argument("--max-frames", type=int)
+    parser.add_argument("--existing-renders", type=Path)
+    parser.add_argument("--skip-frames", type=int, default=0)
     run(parser.parse_args())

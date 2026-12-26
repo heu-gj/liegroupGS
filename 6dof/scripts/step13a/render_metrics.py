@@ -62,8 +62,13 @@ def load_rgb(path, device):
 def view_metrics(reference, image, lpips_model):
     if reference.shape != image.shape:
         raise ValueError(f"RGB resolution differs: {reference.shape} vs {image.shape}")
+    # Local variance subtracts nearly equal terms in flat areas. Score in FP64
+    # so reduced-precision CUDA convolutions cannot amplify that cancellation.
+    structural = float(ssim(image.double(), reference.double()))
+    if not -1.000001 <= structural <= 1.000001:
+        raise ValueError(f"Invalid SSIM: {structural}")
     return {
-        "PSNR": float(psnr(image, reference)), "SSIM": float(ssim(image, reference)),
+        "PSNR": float(psnr(image, reference)), "SSIM": structural,
         "LPIPS": float(lpips_model(image.permute(0, 3, 1, 2) * 2 - 1,
                                   reference.permute(0, 3, 1, 2) * 2 - 1).mean()),
     }

@@ -254,14 +254,23 @@ def main():
     device = torch.device("cuda")
     torch.backends.cuda.matmul.allow_tf32 = False
     priors = frozen_priors(args.prior_out, device)
-    calibration = calibrate(args.upstream, args.scene, priors, device)
-    encoded = json.dumps(calibration, indent=2, allow_nan=False) + "\n"
+    receipt = json.loads((args.prior_out / "prior_summary.json").read_text())
+    if receipt["scene"] != args.scene:
+        raise ValueError("The frozen priors must match the experiment scene")
+    hashes = {kind: receipt["models"][kind]["checkpoint"]["sha256"] for kind in priors}
     if args.calibration.exists():
-        if args.calibration.read_text() != encoded:
-            raise ValueError("TRAIN calibration differs from locked record")
+        calibration = json.loads(args.calibration.read_text())
+        if (calibration["scene"] != args.scene or calibration["split"] != "TRAIN"
+                or calibration["prior_sha256"] != hashes
+                or set(calibration["weights"]) != set(KINDS.values())
+                or not all(math.isfinite(row["lambda"]) and row["lambda"] > 0
+                           for row in calibration["weights"].values())):
+            raise ValueError("Locked TRAIN calibration does not match the frozen inputs")
     else:
+        calibration = calibrate(args.upstream, args.scene, priors, device)
+        calibration["prior_sha256"] = hashes
         args.calibration.parent.mkdir(parents=True, exist_ok=True)
-        args.calibration.write_text(encoded)
+        args.calibration.write_text(json.dumps(calibration, indent=2, allow_nan=False) + "\n")
     refine(args.frame_report, priors, calibration, device,
            SMOKE_STEPS if args.smoke else FORMAL_STEPS, args.output)
 

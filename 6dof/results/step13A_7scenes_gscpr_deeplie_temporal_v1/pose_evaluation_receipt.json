@@ -1,0 +1,23 @@
+{
+  "reference": "official GS-CPR 7-Scenes SfM PGT",
+  "alignment": "none",
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "scenes": [
+    "chess",
+    "fire",
+    "heads",
+    "office",
+    "pumpkin",
+    "redkitchen",
+    "stairs"
+  ],
+  "checkpoint_selection": "fixed output",
+  "summary_weighting": "scene macro average",
+  "strict_thresholds": true
+}

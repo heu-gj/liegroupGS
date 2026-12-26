@@ -1,0 +1,191 @@
+{
+  "status": "COMPLETE",
+  "baseline": {
+    "official_pipeline_completed": true,
+    "scenes": 7,
+    "frames": 17000,
+    "pnp_successful_frames": 17000,
+    "published_5cm_5deg_pct": 94.2,
+    "published_2cm_2deg_pct": 76.5,
+    "measured_5cm_5deg_pct": 94.16214285714284,
+    "measured_2cm_2deg_pct": 76.44857142857143
+  },
+  "comparisons_B4_minus_control": {
+    "B1": {
+      "candidate": "B4",
+      "control": "B1",
+      "both_localization_medians_improve": [
+        "chess",
+        "fire",
+        "pumpkin"
+      ],
+      "both_localization_medians_worsen": [
+        "heads"
+      ],
+      "mixed_or_tied": [
+        "office",
+        "redkitchen",
+        "stairs"
+      ],
+      "macro_deltas": {
+        "median_translation_cm": -0.00017579111939736158,
+        "median_rotation_deg": -0.000578349562361096,
+        "accuracy_5cm_5deg_pct": 0.037857142857142936,
+        "accuracy_2cm_2deg_pct": -0.01571428571428259,
+        "ATE_translation_rmse_m": -4.0168843983617517e-05,
+        "ATE_rotation_rmse_deg": -0.014327763244335783,
+        "RPE_k1_translation_rmse_m": -0.00010924815682739139,
+        "RPE_k1_rotation_rmse_deg": -0.027123598702922858,
+        "RPE_k3_translation_rmse_m": -0.00011127055863097915,
+        "RPE_k3_rotation_rmse_deg": -0.02708756949009569,
+        "RPE_k5_translation_rmse_m": -0.00010320289326607411,
+        "RPE_k5_rotation_rmse_deg": -0.026028129480241777,
+        "RPE_k8_translation_rmse_m": -9.904335456126259e-05,
+        "RPE_k8_rotation_rmse_deg": -0.02496881665015251,
+        "RPE_k10_translation_rmse_m": -9.61744122026901e-05,
+        "RPE_k10_rotation_rmse_deg": -0.02490806650509866,
+        "PSNR": 0.010880666460309893,
+        "SSIM": 0.00041280664880800303,
+        "LPIPS": -0.00017803954226627443
+      }
+    },
+    "B2": {
+      "candidate": "B4",
+      "control": "B2",
+      "both_localization_medians_improve": [
+        "fire"
+      ],
+      "both_localization_medians_worsen": [
+        "pumpkin"
+      ],
+      "mixed_or_tied": [
+        "chess",
+        "heads",
+        "office",
+        "redkitchen",
+        "stairs"
+      ],
+      "macro_deltas": {
+        "median_translation_cm": 0.0011948810721365316,
+        "median_rotation_deg": 2.6532803445543968e-05,
+        "accuracy_5cm_5deg_pct": 0.025000000000001625,
+        "accuracy_2cm_2deg_pct": 0.01214285714286031,
+        "ATE_translation_rmse_m": 2.3708026502917432e-05,
+        "ATE_rotation_rmse_deg": 0.009314371923409013,
+        "RPE_k1_translation_rmse_m": 5.8606641791638423e-05,
+        "RPE_k1_rotation_rmse_deg": 0.009104235983526745,
+        "RPE_k3_translation_rmse_m": 5.465866986471909e-05,
+        "RPE_k3_rotation_rmse_deg": 0.010746587422473237,
+        "RPE_k5_translation_rmse_m": 4.7621779410591796e-05,
+        "RPE_k5_rotation_rmse_deg": 0.01050789302592817,
+        "RPE_k8_translation_rmse_m": 3.961709238524576e-05,
+        "RPE_k8_rotation_rmse_deg": 0.01084475564039791,
+        "RPE_k10_translation_rmse_m": 4.044214294244673e-05,
+        "RPE_k10_rotation_rmse_deg": 0.01088668230091602,
+        "PSNR": 0.018737321581159705,
+        "SSIM": 0.0005342238988400424,
+        "LPIPS": -0.00022097992045536481
+      }
+    },
+    "B3": {
+      "candidate": "B4",
+      "control": "B3",
+      "both_localization_medians_improve": [],
+      "both_localization_medians_worsen": [
+        "chess",
+        "fire",
+        "heads",
+        "pumpkin",
+        "redkitchen"
+      ],
+      "mixed_or_tied": [
+        "office",
+        "stairs"
+      ],
+      "macro_deltas": {
+        "median_translation_cm": 0.001285442092592039,
+        "median_rotation_deg": -0.0003499528361337561,
+        "accuracy_5cm_5deg_pct": -0.007142857142858767,
+        "accuracy_2cm_2deg_pct": -0.0349999999999976,
+        "ATE_translation_rmse_m": 2.9984210973207172e-05,
+        "ATE_rotation_rmse_deg": 0.0009860358747859224,
+        "RPE_k1_translation_rmse_m": 6.765925311541571e-05,
+        "RPE_k1_rotation_rmse_deg": 0.0015721204569834374,
+        "RPE_k3_translation_rmse_m": 7.232132469124358e-05,
+        "RPE_k3_rotation_rmse_deg": 0.0019024831599015388,
+        "RPE_k5_translation_rmse_m": 7.04415473338409e-05,
+        "RPE_k5_rotation_rmse_deg": 0.001818463768879857,
+        "RPE_k8_translation_rmse_m": 6.962937774183074e-05,
+        "RPE_k8_rotation_rmse_deg": 0.0017825978420999977,
+        "RPE_k10_translation_rmse_m": 6.887683302276853e-05,
+        "RPE_k10_rotation_rmse_deg": 0.0016177873895117695,
+        "PSNR": 0.0019527244567869267,
+        "SSIM": -1.6243172296521407e-05,
+        "LPIPS": -8.285918406054321e-06
+      }
+    }
+  },
+  "frozen_prior_test_endpoint_macro": {
+    "1": {
+      "raw_L2_rmse": {
+        "D0": 0.014620605777864162,
+        "D1": 0.008491400142070251
+      },
+      "normalized_by_train_latent_rms": {
+        "D0": 0.014830541204273193,
+        "D1": 0.010437998092411666
+      }
+    },
+    "2": {
+      "raw_L2_rmse": {
+        "D0": 0.02630072981028181,
+        "D1": 0.015177846182388374
+      },
+      "normalized_by_train_latent_rms": {
+        "D0": 0.026701802481281234,
+        "D1": 0.01866350354272939
+      }
+    },
+    "3": {
+      "raw_L2_rmse": {
+        "D0": 0.03762815188855127,
+        "D1": 0.021636238619731567
+      },
+      "normalized_by_train_latent_rms": {
+        "D0": 0.038226025119037846,
+        "D1": 0.026623559513258423
+      }
+    },
+    "5": {
+      "raw_L2_rmse": {
+        "D0": 0.05999081091104324,
+        "D1": 0.03439156588662188
+      },
+      "normalized_by_train_latent_rms": {
+        "D0": 0.06097401231718915,
+        "D1": 0.04233653847614293
+      }
+    },
+    "8": {
+      "raw_L2_rmse": {
+        "D0": 0.0927945141568858,
+        "D1": 0.053097632825146644
+      },
+      "normalized_by_train_latent_rms": {
+        "D0": 0.0943359581472462,
+        "D1": 0.0653587148589609
+      }
+    },
+    "10": {
+      "raw_L2_rmse": {
+        "D0": 0.11405857504040669,
+        "D1": 0.06520094629884031
+      },
+      "normalized_by_train_latent_rms": {
+        "D0": 0.11596868787103408,
+        "D1": 0.0802552424902937
+      }
+    }
+  },
+  "paper_application_support_under_this_protocol": false
+}

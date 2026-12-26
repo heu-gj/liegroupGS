@@ -1,0 +1,898 @@
+{
+  "chess": {
+    "seed": 401,
+    "scene": "chess",
+    "initialization": "f65e21c54c9c10f3265827d46f8308fb326046e86a9abe8d2ddf9f07ff177c42",
+    "train_pose_matrices": "65bd492c1acae889aeef474a861eaf08c9f24f49e99d173445da511d55d985d3",
+    "train_windows": {
+      "present": true,
+      "bytes": 2047999,
+      "sha256": "7fec4e138735c1155bedbb79233c016762c4fb346f5a5a376018314048a739fc"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 4000,
+    "sequence_count": 4,
+    "window_counts": {
+      "1": 3996,
+      "2": 3992,
+      "3": 3988,
+      "5": 3980,
+      "8": 3968,
+      "10": 3960
+    },
+    "normalizer": {
+      "center": [
+        0.4154373109340668,
+        -0.7403302788734436,
+        0.2918834090232849
+      ],
+      "scale": 0.8683593273162842
+    },
+    "models": {
+      "D0": {
+        "rms": 1.0221917400636649,
+        "raw_coordinate_rms": 0.43249641218541834,
+        "trace": 1.0451372377638242,
+        "effective_rank": 3.5580059687655843,
+        "covariance_eigenvalues": [
+          4.058490672477799e-06,
+          7.415841594450709e-06,
+          2.623733323616653e-05,
+          3.69283862551426e-05,
+          6.341431058939802e-05,
+          8.154762100440939e-05,
+          0.0001783189461584492,
+          0.00022694138422690993,
+          0.0005250271858341447,
+          0.0150912623179639,
+          0.021921739516283262,
+          0.03329879305418927,
+          0.05410039326600571,
+          0.09132584571147129,
+          0.21858231181540416,
+          0.6096670025829349
+        ],
+        "k1_train_raw_L2_rmse": 0.014122088439762592,
+        "k2_train_raw_L2_rmse": 0.025406891480088234,
+        "k3_train_raw_L2_rmse": 0.03671132028102875,
+        "k5_train_raw_L2_rmse": 0.059158436954021454,
+        "k8_train_raw_L2_rmse": 0.09160971641540527,
+        "k10_train_raw_L2_rmse": 0.11234534531831741,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 125.79433480836451,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "d20a99e4070fc60cd985a823a1dad2db1da31a7bc4bf8f389675bce104b8c2d5"
+        }
+      },
+      "D1": {
+        "rms": 0.8488568219245582,
+        "raw_coordinate_rms": 0.3768480576638165,
+        "trace": 0.720738088650024,
+        "effective_rank": 3.2016747301578916,
+        "covariance_eigenvalues": [
+          6.191799091013178e-06,
+          8.961412457529317e-06,
+          1.6594623002491708e-05,
+          2.813312479877367e-05,
+          4.835698386424504e-05,
+          7.09558746590664e-05,
+          0.00012881638807753608,
+          0.00024424004893657794,
+          0.0003691309692741637,
+          0.007245323961050584,
+          0.008958213919632765,
+          0.021308976426661526,
+          0.034066546398718645,
+          0.06194211050418095,
+          0.12700687284119427,
+          0.45928866337442387
+        ],
+        "k1_train_raw_L2_rmse": 0.007864953018724918,
+        "k2_train_raw_L2_rmse": 0.013968599028885365,
+        "k3_train_raw_L2_rmse": 0.020058371126651764,
+        "k5_train_raw_L2_rmse": 0.032153721898794174,
+        "k8_train_raw_L2_rmse": 0.04956968128681183,
+        "k10_train_raw_L2_rmse": 0.06064748018980026,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 163.2820862652734,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "840880897a89cb54142f22f5e27b8242273bb04d6d23098955cf7e4beff0ccef"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  },
+  "fire": {
+    "seed": 401,
+    "scene": "fire",
+    "initialization": "4152c951820e603b610404e95b0f7e317f3305554777e657918e35a58b1b7d97",
+    "train_pose_matrices": "36efb98e0e1070a5b9c57f13021b118ff56bde9239cd51990a99d2a8a8222b63",
+    "train_windows": {
+      "present": true,
+      "bytes": 1872660,
+      "sha256": "cf4ceb19ff0ef4f83394d4d38d2de0f30cbeb8da15af62a3cdd16952a7997043"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 2000,
+    "sequence_count": 2,
+    "window_counts": {
+      "1": 1998,
+      "2": 1996,
+      "3": 1994,
+      "5": 1990,
+      "8": 1984,
+      "10": 1980
+    },
+    "normalizer": {
+      "center": [
+        0.05088501796126366,
+        -0.4114718735218048,
+        0.6984629034996033
+      ],
+      "scale": 0.8055684566497803
+    },
+    "models": {
+      "D0": {
+        "rms": 1.0276457460661286,
+        "raw_coordinate_rms": 0.3757240910925887,
+        "trace": 1.0565840714435313,
+        "effective_rank": 2.394489458222473,
+        "covariance_eigenvalues": [
+          8.402228112093694e-07,
+          1.8197166591150916e-06,
+          2.7935851366173978e-06,
+          5.8206128879433445e-06,
+          1.810536996004608e-05,
+          2.0676488134184413e-05,
+          7.262830633453751e-05,
+          0.00018779565250980193,
+          0.0008981078822342579,
+          0.0036493380681974566,
+          0.013791097793533678,
+          0.015748753863386197,
+          0.049039287456877016,
+          0.06633199493805472,
+          0.09022910837004527,
+          0.8165859031167693
+        ],
+        "k1_train_raw_L2_rmse": 0.012358020059764385,
+        "k2_train_raw_L2_rmse": 0.02262463979423046,
+        "k3_train_raw_L2_rmse": 0.0324094332754612,
+        "k5_train_raw_L2_rmse": 0.051935020834207535,
+        "k8_train_raw_L2_rmse": 0.0807965099811554,
+        "k10_train_raw_L2_rmse": 0.09952330589294434,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 768.7062680721283,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "c3f1e65c2064db1439053ea14496d7621e09b92f4aa03bd49dff0520fbc2390b"
+        }
+      },
+      "D1": {
+        "rms": 0.8747374726917735,
+        "raw_coordinate_rms": 0.3450830747490464,
+        "trace": 0.7655484203413621,
+        "effective_rank": 2.172466910349518,
+        "covariance_eigenvalues": [
+          6.299579302287424e-07,
+          1.6317117718247941e-06,
+          4.022497267915594e-06,
+          7.55083954032771e-06,
+          8.644218422824189e-06,
+          1.5990658398480996e-05,
+          4.1933080339605546e-05,
+          0.0001237542412145403,
+          0.0005258488094646366,
+          0.002091209844111366,
+          0.006577694523169443,
+          0.008288842070662552,
+          0.026397146689412548,
+          0.0366855604154566,
+          0.07205080093151406,
+          0.6127271598526852
+        ],
+        "k1_train_raw_L2_rmse": 0.006924618501216173,
+        "k2_train_raw_L2_rmse": 0.012579821981489658,
+        "k3_train_raw_L2_rmse": 0.017922552302479744,
+        "k5_train_raw_L2_rmse": 0.028555935248732567,
+        "k8_train_raw_L2_rmse": 0.04424845427274704,
+        "k10_train_raw_L2_rmse": 0.05441031605005264,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 1062.56972847227,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "cd98213190c26d5c25e495db7aae22fd184cf5061a8868661145ce5da77d0229"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  },
+  "heads": {
+    "seed": 401,
+    "scene": "heads",
+    "initialization": "6d26cd5fd8ef17d3b58abedfdc066cbb13e3d6a992814b89ddec1d4627d4c4af",
+    "train_pose_matrices": "e3edc7b79b4aa9ef003b97678037bd5dd9454e12469496d83990664907c52573",
+    "train_windows": {
+      "present": true,
+      "bytes": 1731189,
+      "sha256": "83e2ac2c883eadb97d273b8759e99f95cf4a9ef0c54e585c0a7c9fedf4b0646c"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 1000,
+    "sequence_count": 1,
+    "window_counts": {
+      "1": 999,
+      "2": 998,
+      "3": 997,
+      "5": 995,
+      "8": 992,
+      "10": 990
+    },
+    "normalizer": {
+      "center": [
+        -0.017523029819130898,
+        -0.1391405314207077,
+        0.09609906375408173
+      ],
+      "scale": 0.4837588965892792
+    },
+    "models": {
+      "D0": {
+        "rms": 0.7708691740836461,
+        "raw_coordinate_rms": 0.3666738512765003,
+        "trace": 0.5948341176700725,
+        "effective_rank": 3.717670967182716,
+        "covariance_eigenvalues": [
+          1.8545836859585306e-07,
+          5.562831613071554e-07,
+          2.289567825191684e-06,
+          5.132501282809372e-06,
+          9.743097982539767e-06,
+          2.404037122940276e-05,
+          3.4313351511051e-05,
+          0.00010816320781927461,
+          0.0005886225271652076,
+          0.001962964169742813,
+          0.004331801638472228,
+          0.014493610480448345,
+          0.03910441704500562,
+          0.06711934977637408,
+          0.22107892405013993,
+          0.24597000414354417
+        ],
+        "k1_train_raw_L2_rmse": 0.01331472396850586,
+        "k2_train_raw_L2_rmse": 0.02371274121105671,
+        "k3_train_raw_L2_rmse": 0.03355056047439575,
+        "k5_train_raw_L2_rmse": 0.052468713372945786,
+        "k8_train_raw_L2_rmse": 0.07995770871639252,
+        "k10_train_raw_L2_rmse": 0.09791800379753113,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 561.2017952799797,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "70aeea950c7f0cd9b55efefd20b1980561b82a0ed0420904ec6ce699282dbfd4"
+        }
+      },
+      "D1": {
+        "rms": 0.6949141842598755,
+        "raw_coordinate_rms": 0.3673705795101449,
+        "trace": 0.4833891125981663,
+        "effective_rank": 3.5680028169339075,
+        "covariance_eigenvalues": [
+          2.3418984176464024e-07,
+          5.260865249646191e-07,
+          7.59764559177231e-07,
+          5.078523855594527e-06,
+          6.764916458947537e-06,
+          1.8801315787779523e-05,
+          2.9536640052689736e-05,
+          0.00010245834638306028,
+          0.00042731924920621025,
+          0.0012416978927371983,
+          0.004935654840989454,
+          0.011691743453586314,
+          0.02124106073934377,
+          0.05283379638720424,
+          0.18572658935682781,
+          0.20512709089480732
+        ],
+        "k1_train_raw_L2_rmse": 0.006282716523855925,
+        "k2_train_raw_L2_rmse": 0.011187207885086536,
+        "k3_train_raw_L2_rmse": 0.015829792246222496,
+        "k5_train_raw_L2_rmse": 0.024698995053768158,
+        "k8_train_raw_L2_rmse": 0.03735687956213951,
+        "k10_train_raw_L2_rmse": 0.04554365202784538,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 764.086014257744,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "b949b46792d80898bf6953aa3e5d8d13c6a01d934bdf4fc925587f25a7c2fc85"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  },
+  "office": {
+    "seed": 401,
+    "scene": "office",
+    "initialization": "2c5bffc0c72b72a45e0fc8a39c22f413824539f12c58b1936df5b5342a14399c",
+    "train_pose_matrices": "f6bcaff2ed168ec67bf050e2ae3fe30f85916e4006c4065bb12b7c5fbdae0cca",
+    "train_windows": {
+      "present": true,
+      "bytes": 2161026,
+      "sha256": "0710262d7c4c5796efc62d4bb2b8076e655e4a51d7b7f77d6815f371633d31db"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 6000,
+    "sequence_count": 6,
+    "window_counts": {
+      "1": 5994,
+      "2": 5988,
+      "3": 5982,
+      "5": 5970,
+      "8": 5952,
+      "10": 5940
+    },
+    "normalizer": {
+      "center": [
+        -0.015605505555868149,
+        -0.8945407867431641,
+        1.0577279329299927
+      ],
+      "scale": 0.8893662095069885
+    },
+    "models": {
+      "D0": {
+        "rms": 1.0437927791968862,
+        "raw_coordinate_rms": 0.33316246188978205,
+        "trace": 1.0896849800669042,
+        "effective_rank": 4.189618947002436,
+        "covariance_eigenvalues": [
+          6.421099874363788e-06,
+          1.732553011465118e-05,
+          2.493361684718571e-05,
+          5.041921427206337e-05,
+          6.069376528043436e-05,
+          0.00010332645686744266,
+          0.00019750660425161903,
+          0.00025155922670817057,
+          0.0015059209635713941,
+          0.010696217028049817,
+          0.0206584285361899,
+          0.06742418185346488,
+          0.10121145630501678,
+          0.1451232168581563,
+          0.17700664614037218,
+          0.5653467268678669
+        ],
+        "k1_train_raw_L2_rmse": 0.015128993429243565,
+        "k2_train_raw_L2_rmse": 0.027258237823843956,
+        "k3_train_raw_L2_rmse": 0.03870422765612602,
+        "k5_train_raw_L2_rmse": 0.06138823926448822,
+        "k8_train_raw_L2_rmse": 0.09466397017240524,
+        "k10_train_raw_L2_rmse": 0.11613050848245621,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 336.16974912956357,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "c43d156b7f469068933ac7e8c15e21742ad185c5bf5c09206cd8532625088ef3"
+        }
+      },
+      "D1": {
+        "rms": 0.7914720733696223,
+        "raw_coordinate_rms": 0.25393124536296746,
+        "trace": 0.6265324650015089,
+        "effective_rank": 3.5151702366974478,
+        "covariance_eigenvalues": [
+          4.260169935168197e-06,
+          1.0281682925713535e-05,
+          2.036943077542382e-05,
+          2.2677919672917753e-05,
+          3.4376549692669066e-05,
+          5.4502029099118346e-05,
+          0.00011321790685759841,
+          0.0001695101781495016,
+          0.0013947227002926602,
+          0.004324465703635033,
+          0.009497966838989284,
+          0.030806367396698377,
+          0.037910468868414,
+          0.06454347691402065,
+          0.09516557088369297,
+          0.3824602298286579
+        ],
+        "k1_train_raw_L2_rmse": 0.008981605991721153,
+        "k2_train_raw_L2_rmse": 0.016026780009269714,
+        "k3_train_raw_L2_rmse": 0.022601336240768433,
+        "k5_train_raw_L2_rmse": 0.03557834401726723,
+        "k8_train_raw_L2_rmse": 0.05452670529484749,
+        "k10_train_raw_L2_rmse": 0.06669288873672485,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 411.3622477911413,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "24c0501d2695d86e685a2c7c067c210416e22d8840fa16f55985d9fb14e74ef1"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  },
+  "pumpkin": {
+    "seed": 401,
+    "scene": "pumpkin",
+    "initialization": "e6ca091864b924a916dbb7a56ccf17c71acde2b1ed25c6d36eac91693b940a95",
+    "train_pose_matrices": "3c0ec23771f64a7e1b01faf759ef18ec6678a933111c9421cc088070cb17459b",
+    "train_windows": {
+      "present": true,
+      "bytes": 2048671,
+      "sha256": "9e5777698a3f50140e10b35cf35cfe0ae7e735e39b106995079ddf26eec4c53f"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 4000,
+    "sequence_count": 4,
+    "window_counts": {
+      "1": 3996,
+      "2": 3992,
+      "3": 3988,
+      "5": 3980,
+      "8": 3968,
+      "10": 3960
+    },
+    "normalizer": {
+      "center": [
+        -0.09229454398155212,
+        -0.7540778517723083,
+        0.43392544984817505
+      ],
+      "scale": 0.8058978915214539
+    },
+    "models": {
+      "D0": {
+        "rms": 0.8483996863516248,
+        "raw_coordinate_rms": 0.364167012756511,
+        "trace": 0.7199620183061117,
+        "effective_rank": 4.420608941435706,
+        "covariance_eigenvalues": [
+          9.979131824321308e-07,
+          4.263239683901593e-06,
+          6.082287224164384e-06,
+          2.1976892712290877e-05,
+          4.51901113389807e-05,
+          7.619875719103661e-05,
+          9.199292982870589e-05,
+          0.00015534245484562345,
+          0.00025245866758003173,
+          0.007557522164207579,
+          0.02667481193166608,
+          0.03777058649699677,
+          0.05434725987237902,
+          0.10958808366139557,
+          0.1406001549520725,
+          0.342769095973807
+        ],
+        "k1_train_raw_L2_rmse": 0.01569984294474125,
+        "k2_train_raw_L2_rmse": 0.027284974232316017,
+        "k3_train_raw_L2_rmse": 0.03863534331321716,
+        "k5_train_raw_L2_rmse": 0.06118975952267647,
+        "k8_train_raw_L2_rmse": 0.09459388256072998,
+        "k10_train_raw_L2_rmse": 0.11625000834465027,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 444.264551281929,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "2703f4168ef222afb95f80d0eb4267d55fb50ca2ae9f51e5290f5dfc19eafd70"
+        }
+      },
+      "D1": {
+        "rms": 0.6756823867942736,
+        "raw_coordinate_rms": 0.32466170195282734,
+        "trace": 0.45666085303726583,
+        "effective_rank": 4.241112124481255,
+        "covariance_eigenvalues": [
+          2.405719966177083e-06,
+          4.578809290690152e-06,
+          1.579492695715943e-05,
+          2.286151568692269e-05,
+          2.9594595630903423e-05,
+          6.571817737720053e-05,
+          0.00012804722676695157,
+          0.00018996385680027328,
+          0.00027013319354252986,
+          0.007061693247043285,
+          0.013117791812918132,
+          0.02213894763471931,
+          0.03240953426812069,
+          0.059339193200394665,
+          0.09079850943608211,
+          0.2310660854159688
+        ],
+        "k1_train_raw_L2_rmse": 0.00848171766847372,
+        "k2_train_raw_L2_rmse": 0.014525025151669979,
+        "k3_train_raw_L2_rmse": 0.02043633908033371,
+        "k5_train_raw_L2_rmse": 0.03222138434648514,
+        "k8_train_raw_L2_rmse": 0.04966236278414726,
+        "k10_train_raw_L2_rmse": 0.060949984937906265,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 420.6628899406642,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "c7c21635db16b4e3707dfb393dd9457f82b23bf9d9bb61eb3f689299bb6af8c1"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  },
+  "redkitchen": {
+    "seed": 401,
+    "scene": "redkitchen",
+    "initialization": "42cd35903d83110a7541101f24a294719a1350e66a3b61e5e9c456fb21f3125b",
+    "train_pose_matrices": "01c37770ab45acf995ba28d92934c426274b0cdf798ca6377d89b0306df1cfd3",
+    "train_windows": {
+      "present": true,
+      "bytes": 2204902,
+      "sha256": "04b32e3ed9c29bf6dd14fcc312a22064b43edff8e5b795a8521f3366f86e6c8d"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 7000,
+    "sequence_count": 7,
+    "window_counts": {
+      "1": 6993,
+      "2": 6986,
+      "3": 6979,
+      "5": 6965,
+      "8": 6944,
+      "10": 6930
+    },
+    "normalizer": {
+      "center": [
+        -0.10377737879753113,
+        -0.5679641962051392,
+        1.1695117950439453
+      ],
+      "scale": 1.2262005805969238
+    },
+    "models": {
+      "D0": {
+        "rms": 1.2081181819549354,
+        "raw_coordinate_rms": 0.4260263196909857,
+        "trace": 1.4597580784384467,
+        "effective_rank": 3.8631939540365763,
+        "covariance_eigenvalues": [
+          6.971179936528068e-06,
+          1.889080212415288e-05,
+          3.99676601836651e-05,
+          6.200542624530347e-05,
+          9.510467315483498e-05,
+          0.00010909488789748101,
+          0.00018855250759915824,
+          0.00043589317571227624,
+          0.001232472124240582,
+          0.015217554016048433,
+          0.02276091478735863,
+          0.053632132702714476,
+          0.08242817789735905,
+          0.15443240971535926,
+          0.41119942075990473,
+          0.7178985161226082
+        ],
+        "k1_train_raw_L2_rmse": 0.01443181000649929,
+        "k2_train_raw_L2_rmse": 0.0249139666557312,
+        "k3_train_raw_L2_rmse": 0.03466625511646271,
+        "k5_train_raw_L2_rmse": 0.054449182003736496,
+        "k8_train_raw_L2_rmse": 0.08377012610435486,
+        "k10_train_raw_L2_rmse": 0.10285709798336029,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 384.94112890120596,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "a993d658392a719a41208f6441c97f7eb4f383eb791e12224dbf876d4811614d"
+        }
+      },
+      "D1": {
+        "rms": 1.0521537639292564,
+        "raw_coordinate_rms": 0.37458947310913754,
+        "trace": 1.107185712337978,
+        "effective_rank": 3.3796964898170065,
+        "covariance_eigenvalues": [
+          1.1293291936129083e-05,
+          1.5129154594785445e-05,
+          3.16664124734992e-05,
+          3.9723532352660203e-05,
+          4.863901560622994e-05,
+          0.00014613971221019364,
+          0.00021130816701465097,
+          0.00042344938809872016,
+          0.0006965736441049333,
+          0.006553020317483815,
+          0.00984609897733613,
+          0.03119170155451322,
+          0.0514969435504791,
+          0.08954885758842734,
+          0.31160120917180295,
+          0.6053239588595437
+        ],
+        "k1_train_raw_L2_rmse": 0.008364873938262463,
+        "k2_train_raw_L2_rmse": 0.013960503041744232,
+        "k3_train_raw_L2_rmse": 0.019061297178268433,
+        "k5_train_raw_L2_rmse": 0.029536569491028786,
+        "k8_train_raw_L2_rmse": 0.045107401907444,
+        "k10_train_raw_L2_rmse": 0.055249545723199844,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 397.17985966429114,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "a92440b1d3659fe12d4472e7708833f8dfaa024a796c69ee303b3e42a102c9bd"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  },
+  "stairs": {
+    "seed": 401,
+    "scene": "stairs",
+    "initialization": "c7ce7757f1aad30b1e84b05066263ee1f9e66eccfe6158c4f23225b610a76ce3",
+    "train_pose_matrices": "3944e77e2f07bae2a5b01ecd908a462ac7fcad79f7b0a8b0f3c6615ef971d589",
+    "train_windows": {
+      "present": true,
+      "bytes": 1871568,
+      "sha256": "d6a7da78a68af4f65017f893711268e60250062827f27d3dd5f21e2fc540b573"
+    },
+    "settings": {
+      "steps": 5000,
+      "smoke_steps": 200,
+      "batch": 96,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "clip": 10,
+      "validate_every": 250,
+      "variance_floor": 0.01,
+      "loss_weights": {
+        "reconstruction": 1,
+        "metric": 0.1,
+        "variance_floor": 0.1,
+        "lie_equivariance_C_only": 1
+      },
+      "equal_halves": "C0/C1 share 48 base adjacent windows; extras 48 adjacent or 16 each of k=2,3,5. C0/C1 extras share stride-one start IDs, chosen from eligible longer windows. Base rec/metric/variance use all 96 adjacent pairs common to A/B/C0/C1. Each half uses original per-coordinate equivariance MSE, equal weight, no intermediate reencoding.",
+      "sampling": "Per scene from real forward contiguous trajectories only, uniform unique window IDs, with replacement. Independent numpy PCG64 per scene+seed. Architecture and kind-matched full state initialized from same random B; A shares decoder.",
+      "checkpoint_rule": "final 5000 only for primary comparisons; init and each 250 steps retained, smoke independent",
+      "device": "physical GPU 2 when idle, 2 CPU threads, no process eviction"
+    },
+    "train_frames": 2000,
+    "sequence_count": 4,
+    "window_counts": {
+      "1": 1996,
+      "2": 1992,
+      "3": 1988,
+      "5": 1980,
+      "8": 1968,
+      "10": 1960
+    },
+    "normalizer": {
+      "center": [
+        0.05888050049543381,
+        -0.9199634194374084,
+        0.3702408969402313
+      ],
+      "scale": 0.8202028274536133
+    },
+    "models": {
+      "D0": {
+        "rms": 1.0762094348984457,
+        "raw_coordinate_rms": 0.3972689002774543,
+        "trace": 1.158806150839851,
+        "effective_rank": 3.3127431818458817,
+        "covariance_eigenvalues": [
+          7.491226790055467e-07,
+          1.2107785988683415e-06,
+          2.847608202455841e-06,
+          4.867175597436631e-06,
+          1.1370048193952306e-05,
+          2.1744437333323053e-05,
+          6.471860837037982e-05,
+          7.142717651046535e-05,
+          0.0005627000396290328,
+          0.00446457936782281,
+          0.005340030775243841,
+          0.023228052683002178,
+          0.025635223566051735,
+          0.149999820196224,
+          0.3928992551014122,
+          0.5564975541549793
+        ],
+        "k1_train_raw_L2_rmse": 0.014331505633890629,
+        "k2_train_raw_L2_rmse": 0.02371141128242016,
+        "k3_train_raw_L2_rmse": 0.03304191678762436,
+        "k5_train_raw_L2_rmse": 0.05105213075876236,
+        "k8_train_raw_L2_rmse": 0.0763428807258606,
+        "k10_train_raw_L2_rmse": 0.0921858698129654,
+        "method": "D0",
+        "step": 5000,
+        "seconds": 201.4613665342331,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "f15c5f44ee18cefeab0f1228492a6caca648fc9b8b31d108133ae76d76f53147"
+        }
+      },
+      "D1": {
+        "rms": 0.8377039360288802,
+        "raw_coordinate_rms": 0.341705994661355,
+        "trace": 0.702098933905231,
+        "effective_rank": 3.206616748761327,
+        "covariance_eigenvalues": [
+          2.59224783143046e-07,
+          1.723080980880542e-06,
+          2.1288340146625096e-06,
+          2.8057814913763886e-06,
+          7.220512125689788e-06,
+          1.3512354158456529e-05,
+          4.2217732789013984e-05,
+          8.937796995242295e-05,
+          0.0007135331480447955,
+          0.0024741493808532805,
+          0.0033300245657202033,
+          0.012003812205209127,
+          0.014645273686168254,
+          0.0953644970743062,
+          0.19538043198435068,
+          0.3780279663702829
+        ],
+        "k1_train_raw_L2_rmse": 0.008530054241418839,
+        "k2_train_raw_L2_rmse": 0.013754856772720814,
+        "k3_train_raw_L2_rmse": 0.018975047394633293,
+        "k5_train_raw_L2_rmse": 0.02902792952954769,
+        "k8_train_raw_L2_rmse": 0.04309947416186333,
+        "k10_train_raw_L2_rmse": 0.05189531296491623,
+        "method": "D1",
+        "step": 5000,
+        "seconds": 339.7964754505083,
+        "checkpoint": {
+          "present": true,
+          "bytes": 57848,
+          "sha256": "1a8f9181b837def9a9248b06696a2acdd14195b478d2a5b13ed499859e543087"
+        }
+      }
+    },
+    "latent_rms_definition": "L2 norm after subtracting TRAIN latent centroid, RMS over TRAIN frames"
+  }
+}
