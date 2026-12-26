@@ -13,6 +13,18 @@
     {
       "scene": "office_2",
       "seed": 603
+    },
+    {
+      "scene": "office_3",
+      "seed": 401
+    },
+    {
+      "scene": "office_3",
+      "seed": 502
+    },
+    {
+      "scene": "office_3",
+      "seed": 603
     }
   ],
   "test_access": false,
@@ -20,71 +32,71 @@
     "D1_vs_D0": {
       "physical_only": {
         "mean_favorable_change": {
-          "translation_rmse_m": -1.2588997681935629e-05,
-          "rotation_geodesic_rmse_deg": 0.003868579864501953,
-          "translation_mae_m": -1.465777556101481e-05,
-          "rotation_geodesic_mae_deg": 0.0018654664357503254,
-          "estimated_camera_PSNR": 0.0019625628436041134,
-          "estimated_camera_SSIM": 8.937297043976056e-05,
-          "estimated_camera_LPIPS": 0.00020230898150691567
+          "translation_rmse_m": -6.984919309616089e-06,
+          "rotation_geodesic_rmse_deg": 0.002101739247639974,
+          "translation_mae_m": -6.389493743578593e-06,
+          "rotation_geodesic_mae_deg": 0.002481182416280111,
+          "estimated_camera_PSNR": 0.0026686209219466406,
+          "estimated_camera_SSIM": 7.05374611748762e-05,
+          "estimated_camera_LPIPS": -0.00018100915131745907
         },
-        "n": 3,
+        "n": 6,
+        "pose_joint_wins": 0,
+        "rendering_majority_wins": 5,
+        "joint_wins": 0,
+        "stable": false,
+        "close": true,
+        "descriptive_spearman_vs_long_horizon_improvement": {
+          "translation_rmse_m": 0.6,
+          "rotation_geodesic_rmse_deg": -0.5428571428571429,
+          "translation_mae_m": 0.2,
+          "rotation_geodesic_mae_deg": -0.4285714285714286,
+          "estimated_camera_PSNR": 0.08571428571428573,
+          "estimated_camera_SSIM": 0.2,
+          "estimated_camera_LPIPS": 0.14285714285714288
+        }
+      },
+      "prior_active": {
+        "mean_favorable_change": {
+          "translation_rmse_m": -7.001621027787526e-05,
+          "rotation_geodesic_rmse_deg": 0.0012240012486775715,
+          "translation_mae_m": -5.9057027101516724e-05,
+          "rotation_geodesic_mae_deg": 0.0017596085866292317,
+          "estimated_camera_PSNR": 0.0015265500103982532,
+          "estimated_camera_SSIM": 8.991691801283712e-05,
+          "estimated_camera_LPIPS": -0.00018282941094149852
+        },
+        "n": 6,
         "pose_joint_wins": 0,
         "rendering_majority_wins": 3,
         "joint_wins": 0,
         "stable": false,
         "close": true,
         "descriptive_spearman_vs_long_horizon_improvement": {
-          "translation_rmse_m": 1.0,
-          "rotation_geodesic_rmse_deg": -0.5,
-          "translation_mae_m": 1.0,
-          "rotation_geodesic_mae_deg": -0.5,
-          "estimated_camera_PSNR": 1.0,
-          "estimated_camera_SSIM": 0.5,
-          "estimated_camera_LPIPS": 1.0
-        }
-      },
-      "prior_active": {
-        "mean_favorable_change": {
-          "translation_rmse_m": -3.3964713414510093e-05,
-          "rotation_geodesic_rmse_deg": 0.002068201700846354,
-          "translation_mae_m": -3.476316730181376e-05,
-          "rotation_geodesic_mae_deg": -0.000474850336710612,
-          "estimated_camera_PSNR": 0.00032265274613034006,
-          "estimated_camera_SSIM": 7.125404145983764e-05,
-          "estimated_camera_LPIPS": 0.00014875177983886267
-        },
-        "n": 3,
-        "pose_joint_wins": 0,
-        "rendering_majority_wins": 1,
-        "joint_wins": 0,
-        "stable": false,
-        "close": true,
-        "descriptive_spearman_vs_long_horizon_improvement": {
-          "translation_rmse_m": 1.0,
-          "rotation_geodesic_rmse_deg": -0.5,
-          "translation_mae_m": 0.5,
-          "rotation_geodesic_mae_deg": -0.5,
-          "estimated_camera_PSNR": 1.0,
-          "estimated_camera_SSIM": 0.5,
-          "estimated_camera_LPIPS": 0.5
+          "translation_rmse_m": 0.5428571428571429,
+          "rotation_geodesic_rmse_deg": -0.5428571428571429,
+          "translation_mae_m": 0.3142857142857143,
+          "rotation_geodesic_mae_deg": -0.4285714285714286,
+          "estimated_camera_PSNR": 0.08571428571428573,
+          "estimated_camera_SSIM": 0.2,
+          "estimated_camera_LPIPS": 0.08571428571428573
         }
       }
     },
     "D1_vs_G1": {
       "physical_only": {
         "mean_favorable_change": {
-          "translation_rmse_m": -2.1246572335561115e-05,
-          "rotation_geodesic_rmse_deg": -0.0007282892862955729,
-          "translation_mae_m": -3.263105948766073e-05,
-          "rotation_geodesic_mae_deg": 0.0025726954142252603,
-          "estimated_camera_PSNR": -0.032450033117225274,
-          "estimated_camera_SSIM": -0.0014241902916520093,
-          "estimated_camera_LPIPS": 0.0028180188602871525
+          "translation_rmse_m": -1.6999120513598125e-05,
+          "rotation_geodesic_rmse_deg": -0.005989511807759603,
+          "translation_mae_m": -1.2351820866266886e-05,
+          "rotation_geodesic_mae_deg": -0.0016597509384155273,
+          "estimated_camera_PSNR": -0.013538339402941801,
+          "estimated_camera_SSIM": -0.0012463681123874675,
+          "estimated_camera_LPIPS": 0.0023919499582714756
         },
-        "n": 3,
+        "n": 6,
         "pose_joint_wins": 0,
-        "rendering_majority_wins": 0,
+        "rendering_majority_wins": 1,
         "joint_wins": 0,
         "stable": false,
         "close": false,
@@ -92,17 +104,17 @@
       },
       "prior_active": {
         "mean_favorable_change": {
-          "translation_rmse_m": 3.7066638469696045e-05,
-          "rotation_geodesic_rmse_deg": 0.1701345443725586,
-          "translation_mae_m": 1.8144647280375164e-05,
-          "rotation_geodesic_mae_deg": 0.16605734825134277,
-          "estimated_camera_PSNR": 0.04153760274251184,
-          "estimated_camera_SSIM": 0.00031907470137981786,
-          "estimated_camera_LPIPS": 0.004892506422819946
+          "translation_rmse_m": -3.602976600329081e-05,
+          "rotation_geodesic_rmse_deg": 0.18123253186543783,
+          "translation_mae_m": -2.7379021048545837e-05,
+          "rotation_geodesic_mae_deg": 0.17629849910736084,
+          "estimated_camera_PSNR": 0.03608087610315339,
+          "estimated_camera_SSIM": 0.00014078175580058602,
+          "estimated_camera_LPIPS": 0.003937418262163835
         },
-        "n": 3,
+        "n": 6,
         "pose_joint_wins": 2,
-        "rendering_majority_wins": 3,
+        "rendering_majority_wins": 6,
         "joint_wins": 2,
         "stable": false,
         "close": false,
@@ -112,17 +124,17 @@
     "D0_vs_G1": {
       "physical_only": {
         "mean_favorable_change": {
-          "translation_rmse_m": -8.657574653625488e-06,
-          "rotation_geodesic_rmse_deg": -0.004596869150797526,
-          "translation_mae_m": -1.7973283926645916e-05,
-          "rotation_geodesic_mae_deg": 0.0007072289784749349,
-          "estimated_camera_PSNR": -0.034412595960829385,
-          "estimated_camera_SSIM": -0.0015135632620917698,
-          "estimated_camera_LPIPS": 0.002615709878780237
+          "translation_rmse_m": -1.0014201203982035e-05,
+          "rotation_geodesic_rmse_deg": -0.008091251055399576,
+          "translation_mae_m": -5.9623271226882935e-06,
+          "rotation_geodesic_mae_deg": -0.004140933354695638,
+          "estimated_camera_PSNR": -0.016206960324888442,
+          "estimated_camera_SSIM": -0.0013169055735623436,
+          "estimated_camera_LPIPS": 0.002572959109588935
         },
-        "n": 3,
+        "n": 6,
         "pose_joint_wins": 1,
-        "rendering_majority_wins": 0,
+        "rendering_majority_wins": 1,
         "joint_wins": 0,
         "stable": false,
         "close": false,
@@ -130,25 +142,25 @@
       },
       "prior_active": {
         "mean_favorable_change": {
-          "translation_rmse_m": 7.103135188420613e-05,
-          "rotation_geodesic_rmse_deg": 0.16806634267171225,
-          "translation_mae_m": 5.2907814582188926e-05,
-          "rotation_geodesic_mae_deg": 0.16653219858805338,
-          "estimated_camera_PSNR": 0.0412149499963815,
-          "estimated_camera_SSIM": 0.0002478206599199802,
-          "estimated_camera_LPIPS": 0.0047437546429810835
+          "translation_rmse_m": 3.398644427458445e-05,
+          "rotation_geodesic_rmse_deg": 0.18000853061676025,
+          "translation_mae_m": 3.1678006052970886e-05,
+          "rotation_geodesic_mae_deg": 0.1745388905207316,
+          "estimated_camera_PSNR": 0.03455432609275514,
+          "estimated_camera_SSIM": 5.08648377877489e-05,
+          "estimated_camera_LPIPS": 0.004120247673105333
         },
-        "n": 3,
-        "pose_joint_wins": 2,
-        "rendering_majority_wins": 3,
-        "joint_wins": 2,
+        "n": 6,
+        "pose_joint_wins": 3,
+        "rendering_majority_wins": 6,
+        "joint_wins": 3,
         "stable": false,
         "close": false,
         "descriptive_spearman_vs_long_horizon_improvement": {}
       }
     }
   },
-  "G1_reused": 3,
+  "G1_reused": 6,
   "descriptive_only": true,
   "automatic_followup": false
 }

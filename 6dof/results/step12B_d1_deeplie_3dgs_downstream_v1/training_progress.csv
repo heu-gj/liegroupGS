@@ -2,9 +2,9 @@ scene,seed,status,methods
 office_2,401,COMPLETE,"G1,D0,D1"
 office_2,502,COMPLETE,"G1,D0,D1"
 office_2,603,COMPLETE,"G1,D0,D1"
-office_3,401,RUNNING,G1
+office_3,401,COMPLETE,"G1,D0,D1"
 office_3,502,COMPLETE,"G1,D0,D1"
-office_3,603,RUNNING,G1
-office_4,401,PENDING,
+office_3,603,COMPLETE,"G1,D0,D1"
+office_4,401,RUNNING,"G1,D0"
 office_4,502,PENDING,
 office_4,603,PENDING,
