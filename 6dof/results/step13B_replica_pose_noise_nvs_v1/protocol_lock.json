@@ -1,0 +1,113 @@
+{
+  "experiment": "step13B_replica_pose_noise_nvs_v1",
+  "base": "7696d0ea4707cccc553f6169ae9f43bb29a1a888",
+  "historical": {
+    "step9": "51b5e9e530e34c38c925e34b4c70e472bf43ef60",
+    "step12a": "6aeae08118240e8fbd5d00ee3f2cad1d837e9e53",
+    "step12b": "26196f826a2413ef7f8decac73dc0d80958ee14b",
+    "step9_1_protocol_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213"
+  },
+  "scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
+  "seeds": [
+    401,
+    502,
+    603
+  ],
+  "split": {
+    "train_frames": 210,
+    "train_trajectories": 14,
+    "val_frames": 45,
+    "val_trajectories": 3,
+    "test_access": false
+  },
+  "noise": {
+    "multipliers": {
+      "N05": 0.5,
+      "N10": 1.0,
+      "N20": 2.0
+    },
+    "base_translation_m": 0.05,
+    "base_rotation_deg": 5.0,
+    "algorithm": "Call exact Step9 noisy_cameras with each level target and the same per-cell train_noise stream. Shared CPU Gaussian draw and directions for all levels; original V(phi) compensation corrects physical translation RMS. Right local T @ Exp([rho, phi]).",
+    "acceptance": "Exact N10 historical camera state SHA-256. Stop the affected cell on mismatch."
+  },
+  "methods": {
+    "N0": "fixed noisy TRAIN cameras, photo-only Gaussian fit",
+    "N1": "Step9 G1",
+    "N2": "G1 and Step12B D0 constraint",
+    "N3": "G1 and Step12B D1 constraint"
+  },
+  "gaussian": {
+    "version": "replica_6dof_baseline_v1",
+    "seed": 0,
+    "width": 160,
+    "height": 120,
+    "hfov_deg": 80.0,
+    "trajectory_count": 20,
+    "frames_per_trajectory": 15,
+    "split_trajectory_counts": [
+      14,
+      3,
+      3
+    ],
+    "camera_height_range_m": [
+      1.1,
+      1.7
+    ],
+    "roll_limit_deg": 15.0,
+    "pitch_limit_deg": 20.0,
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "validation_every": 300,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_translation_correction_m": 0.2,
+    "pose_max_rotation_correction_deg": 20.0,
+    "translation_noise_rms_m": 0.05,
+    "rotation_noise_rms_deg": 5.0,
+    "loss_dssim_weight": 0.2,
+    "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+    "lpips_net": "vgg",
+    "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+    "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+    "scene_dataset_config": "configs/replica_yup.scene_dataset_config.json",
+    "stage_config": "configs/office0_yup.stage_config.json",
+    "fixed_final": true,
+    "precision": "FP32",
+    "tf32": false,
+    "amp": false,
+    "densification": false
+  },
+  "calibration": {
+    "physical": "Step9 eight unique TRAIN indices from the original seed+91 calibration stream, 15% of median photo pose gradient. Reuse the exact historical N10 weight if reproduced.",
+    "latent": "Step12B first eight unique TRAIN indices of the fixed photometric training schedule, 10% of median photo pose gradient. Per-model TRAIN-centered latent L2 RMS. Reuse exact historical N10 weights if reproduced.",
+    "val_used": false
+  },
+  "evaluation": {
+    "nvs": "Frozen fixed-step Gaussian, all 45 VAL GT camera poses and VAL images used only for evaluation. Reuse verified N10 GT-camera-only scores.",
+    "train_pose": "Unaligned TRAIN ATE and same-trajectory RPE k=1/3/5, GT for independent scoring.",
+    "pair_aggregation": "Matched seed differences within each noise level, equal seeds per scene and equal scenes. Metric deltas are oriented so positive is better.",
+    "noise_sensitivity": "N20 minus N05 loss of quality, and matched difference in losses relative to each control.",
+    "qualitative": "seed401, middle archived VAL frame, every method, all three noise levels.",
+    "smoke": "office_2 / seed401, 30 steps with 15 warmup at each level; formal rerun from initialization.",
+    "clean_reference": "Optional; defer to prioritize complete paired matrix."
+  },
+  "decision_rule": {
+    "nvs_joint_scene_win": "At least two of PSNR, SSIM and LPIPS improve in the scene-average matched difference.",
+    "high_noise_support": "N20 joint wins in at least two scenes and positive macro gains in PSNR, SSIM, LPIPS vs N1.",
+    "normal_noise_tolerance": "For directional interpretation, 1\u00d7 macro losses no larger than 0.05 dB PSNR, 0.002 SSIM, and 0.002 LPIPS (inherited descriptive margins from Step12B).",
+    "robustness": "Compare matched 2\u00d7 minus 0.5\u00d7 loss and report metrics individually, without treating tiny gains as statistical support."
+  },
+  "replica_research_terms": "https://github.com/facebookresearch/Replica-Dataset/blob/main/LICENSE"
+}
