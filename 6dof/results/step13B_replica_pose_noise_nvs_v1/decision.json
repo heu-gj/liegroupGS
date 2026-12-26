@@ -1,0 +1,420 @@
+{
+  "status": "COMPLETE",
+  "paired_scene_seed_cells": 9,
+  "paired_noise_cells": 27,
+  "completed_method_runs": 108,
+  "historical_1x_runs_reused": 27,
+  "gain_convention": "positive favors D1; for losses positive means quality declined with noise",
+  "comparisons": {
+    "N05": {
+      "N0": {
+        "mean_gain": {
+          "PSNR": 0.37675907464674985,
+          "SSIM": 0.028113366203543582,
+          "LPIPS": 0.0597416790915124,
+          "translation_rmse_m": -0.043625478322307266,
+          "rotation_geodesic_rmse_deg": 0.7403018077214559
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.3689710122567635,
+            "SSIM": 0.02755777173572116,
+            "LPIPS": 0.06794788925736038,
+            "translation_rmse_m": -0.031872796515623726,
+            "rotation_geodesic_rmse_deg": 0.8880554040273031
+          },
+          "office_3": {
+            "PSNR": 0.37557459230776286,
+            "SSIM": 0.03221582792423391,
+            "LPIPS": 0.05797778213465652,
+            "translation_rmse_m": -0.05006457554797331,
+            "rotation_geodesic_rmse_deg": 0.5125924348831177
+          },
+          "office_4": {
+            "PSNR": 0.38573161937572326,
+            "SSIM": 0.02456649895067568,
+            "LPIPS": 0.05329936588252032,
+            "translation_rmse_m": -0.04893906290332476,
+            "rotation_geodesic_rmse_deg": 0.8202575842539469
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3",
+          "office_4"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 9,
+          "SSIM": 9,
+          "LPIPS": 9
+        }
+      },
+      "N1": {
+        "mean_gain": {
+          "PSNR": 0.01529467547381379,
+          "SSIM": 0.0011807313671818493,
+          "LPIPS": 0.001803591884212721,
+          "translation_rmse_m": -0.0030889101326465607,
+          "rotation_geodesic_rmse_deg": -0.0706137948566013
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.040675325746890444,
+            "SSIM": 0.001102565394507482,
+            "LPIPS": 0.0005423700367962655,
+            "translation_rmse_m": -0.003006784866253535,
+            "rotation_geodesic_rmse_deg": -0.07182141145070393
+          },
+          "office_3": {
+            "PSNR": 0.005821793167678872,
+            "SSIM": 0.002564874843314876,
+            "LPIPS": 0.0036853472391764432,
+            "translation_rmse_m": -0.002275139093399048,
+            "rotation_geodesic_rmse_deg": -0.10372571150461833
+          },
+          "office_4": {
+            "PSNR": -0.0006130924931279461,
+            "SSIM": -0.00012524613627680944,
+            "LPIPS": 0.001183058376665454,
+            "translation_rmse_m": -0.003984806438287099,
+            "rotation_geodesic_rmse_deg": -0.036294261614481606
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 6,
+          "SSIM": 7,
+          "LPIPS": 8
+        }
+      },
+      "N2": {
+        "mean_gain": {
+          "PSNR": -0.001168225135332632,
+          "SSIM": 1.3840051344971016e-06,
+          "LPIPS": -7.949729024628007e-05,
+          "translation_rmse_m": -0.00029705423447820876,
+          "rotation_geodesic_rmse_deg": -0.003538409868876139
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": -0.0016754291675707595,
+            "SSIM": -1.5531204364926943e-05,
+            "LPIPS": -0.0003570854663848914,
+            "translation_rmse_m": -7.90916383266449e-05,
+            "rotation_geodesic_rmse_deg": 0.0012807051340738933
+          },
+          "office_3": {
+            "PSNR": -0.0035540686713334915,
+            "SSIM": 0.00013190905253094667,
+            "LPIPS": 0.00012624992264642643,
+            "translation_rmse_m": -0.0002506449818611145,
+            "rotation_geodesic_rmse_deg": -0.008955955505371094
+          },
+          "office_4": {
+            "PSNR": 0.001724822432906355,
+            "SSIM": -0.00011222583276252844,
+            "LPIPS": -7.656327000375255e-06,
+            "translation_rmse_m": -0.0005614260832468668,
+            "rotation_geodesic_rmse_deg": -0.0029399792353312173
+          }
+        },
+        "scene_joint_wins": [
+          "office_3"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 4,
+          "SSIM": 5,
+          "LPIPS": 5
+        }
+      }
+    },
+    "N10": {
+      "N0": {
+        "mean_gain": {
+          "PSNR": 0.4840706530912414,
+          "SSIM": 0.02690720484580522,
+          "LPIPS": 0.05202703424441962,
+          "translation_rmse_m": -0.021021462149090238,
+          "rotation_geodesic_rmse_deg": 1.9802035755581326
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.605804612901475,
+            "SSIM": 0.03208606419739901,
+            "LPIPS": 0.06178756643224648,
+            "translation_rmse_m": -0.010004370162884394,
+            "rotation_geodesic_rmse_deg": 2.086157242457072
+          },
+          "office_3": {
+            "PSNR": 0.38158844841850953,
+            "SSIM": 0.024069321155548124,
+            "LPIPS": 0.049753109614054325,
+            "translation_rmse_m": -0.024573329836130142,
+            "rotation_geodesic_rmse_deg": 2.007681051890055
+          },
+          "office_4": {
+            "PSNR": 0.4648188979537397,
+            "SSIM": 0.02456622918446853,
+            "LPIPS": 0.04454042668695807,
+            "translation_rmse_m": -0.028486686448256176,
+            "rotation_geodesic_rmse_deg": 1.8467724323272705
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3",
+          "office_4"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 9,
+          "SSIM": 9,
+          "LPIPS": 9
+        }
+      },
+      "N1": {
+        "mean_gain": {
+          "PSNR": 0.007544694123444471,
+          "SSIM": 0.0006953753071066777,
+          "LPIPS": 0.003172980929598384,
+          "translation_rmse_m": -0.0021665203902456495,
+          "rotation_geodesic_rmse_deg": 0.05577736430697971
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": -0.0002834178783276779,
+            "SSIM": 0.0005819700382373819,
+            "LPIPS": 0.004308611154556274,
+            "translation_rmse_m": -0.001847095787525177,
+            "rotation_geodesic_rmse_deg": 0.08878223101298015
+          },
+          "office_3": {
+            "PSNR": 0.0402119106716583,
+            "SSIM": 0.0020916033674169463,
+            "LPIPS": 0.0035984992980956734,
+            "translation_rmse_m": -0.0011347457766532898,
+            "rotation_geodesic_rmse_deg": 0.028038740158081055
+          },
+          "office_4": {
+            "PSNR": -0.017294410422997213,
+            "SSIM": -0.0005874474843342951,
+            "LPIPS": 0.001611832336143204,
+            "translation_rmse_m": -0.0035177196065584817,
+            "rotation_geodesic_rmse_deg": 0.05051112174987793
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 6,
+          "SSIM": 4,
+          "LPIPS": 9
+        }
+      },
+      "N2": {
+        "mean_gain": {
+          "PSNR": 0.004993721290869896,
+          "SSIM": 0.00018465283476276628,
+          "LPIPS": -9.373853236069627e-05,
+          "translation_rmse_m": -0.0002528230349222819,
+          "rotation_geodesic_rmse_deg": -0.0017613040076361762
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.0014943299470111526,
+            "SSIM": 4.147247031882628e-05,
+            "LPIPS": 0.00018334543263468875,
+            "translation_rmse_m": -0.00010014822085698445,
+            "rotation_geodesic_rmse_deg": 0.0027025540669759116
+          },
+          "office_3": {
+            "PSNR": 0.008798655757196627,
+            "SSIM": 0.0004065725538466107,
+            "LPIPS": -0.000533582766850782,
+            "translation_rmse_m": -0.0001909757653872172,
+            "rotation_geodesic_rmse_deg": -0.0062160491943359375
+          },
+          "office_4": {
+            "PSNR": 0.004688178168401909,
+            "SSIM": 0.0001059134801228619,
+            "LPIPS": 6.902173713400443e-05,
+            "translation_rmse_m": -0.00046734511852264404,
+            "rotation_geodesic_rmse_deg": -0.0017704168955485027
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3",
+          "office_4"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 6,
+          "SSIM": 6,
+          "LPIPS": 4
+        }
+      }
+    },
+    "N20": {
+      "N0": {
+        "mean_gain": {
+          "PSNR": 0.5324849258234478,
+          "SSIM": 0.011171542126455448,
+          "LPIPS": 0.024233531731146347,
+          "translation_rmse_m": 0.011848384307490455,
+          "rotation_geodesic_rmse_deg": 3.5539537535773382
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.8449762415002908,
+            "SSIM": 0.015127382896564642,
+            "LPIPS": 0.030189965610150898,
+            "translation_rmse_m": 0.020356930792331696,
+            "rotation_geodesic_rmse_deg": 3.5443310737609863
+          },
+          "office_3": {
+            "PSNR": 0.167553287082247,
+            "SSIM": 0.002636637069560891,
+            "LPIPS": 0.016960871219635004,
+            "translation_rmse_m": 0.010397675136725107,
+            "rotation_geodesic_rmse_deg": 3.8535168965657554
+          },
+          "office_4": {
+            "PSNR": 0.5849252488878053,
+            "SSIM": 0.015750606413240813,
+            "LPIPS": 0.02554975836365314,
+            "translation_rmse_m": 0.004790546993414561,
+            "rotation_geodesic_rmse_deg": 3.2640132904052734
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3",
+          "office_4"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 9,
+          "SSIM": 9,
+          "LPIPS": 9
+        }
+      },
+      "N1": {
+        "mean_gain": {
+          "PSNR": 0.023293163158275912,
+          "SSIM": 0.0001441645033565623,
+          "LPIPS": 0.0023508109428264337,
+          "translation_rmse_m": -0.000637379785378774,
+          "rotation_geodesic_rmse_deg": 0.26916927761501735
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.029867016827619608,
+            "SSIM": 0.00042424599329626833,
+            "LPIPS": 0.0031211356321970327,
+            "translation_rmse_m": -0.0002342859903971354,
+            "rotation_geodesic_rmse_deg": 0.3029669125874837
+          },
+          "office_3": {
+            "PSNR": 0.012649592646845065,
+            "SSIM": -1.1493541576220364e-05,
+            "LPIPS": 0.0020139058430989434,
+            "translation_rmse_m": -7.96814759572347e-05,
+            "rotation_geodesic_rmse_deg": 0.28626028696695965
+          },
+          "office_4": {
+            "PSNR": 0.02736288000036306,
+            "SSIM": 1.974105834963898e-05,
+            "LPIPS": 0.0019173913531833249,
+            "translation_rmse_m": -0.001598171889781952,
+            "rotation_geodesic_rmse_deg": 0.21828063329060873
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_3",
+          "office_4"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 6,
+          "SSIM": 5,
+          "LPIPS": 9
+        }
+      },
+      "N2": {
+        "mean_gain": {
+          "PSNR": 0.0011417671486183185,
+          "SSIM": -1.3025748876873936e-05,
+          "LPIPS": -9.748214556845911e-05,
+          "translation_rmse_m": -0.0001043909125857883,
+          "rotation_geodesic_rmse_deg": -0.003487057156032986
+        },
+        "scenes": {
+          "office_2": {
+            "PSNR": 0.006272181758175084,
+            "SSIM": 0.00011047433923790558,
+            "LPIPS": 0.0002441755047550842,
+            "translation_rmse_m": -3.7575761477152505e-06,
+            "rotation_geodesic_rmse_deg": -0.0019920667012532554
+          },
+          "office_3": {
+            "PSNR": -0.0033343279803261794,
+            "SSIM": -0.0002415113978915621,
+            "LPIPS": -0.00032465855280557526,
+            "translation_rmse_m": -8.892764647801717e-05,
+            "rotation_geodesic_rmse_deg": -0.005119800567626953
+          },
+          "office_4": {
+            "PSNR": 0.0004874476680060506,
+            "SSIM": 9.195981202303471e-05,
+            "LPIPS": -0.00021196338865488626,
+            "translation_rmse_m": -0.00022048751513163248,
+            "rotation_geodesic_rmse_deg": -0.00334930419921875
+          }
+        },
+        "scene_joint_wins": [
+          "office_2",
+          "office_4"
+        ],
+        "cell_metric_wins": {
+          "PSNR": 4,
+          "SSIM": 4,
+          "LPIPS": 4
+        }
+      }
+    }
+  },
+  "low_to_high_loss_by_method": {
+    "N0": {
+      "PSNR_N05_to_N20_loss": 1.8323860827787424,
+      "SSIM_N05_to_N20_loss": 0.04848286413852081,
+      "LPIPS_N05_to_N20_loss": 0.080036469300588,
+      "translation_rmse_m_N05_to_N20_loss": 0.07499999946190251,
+      "rotation_geodesic_rmse_deg_N05_to_N20_loss": 7.499999920527141
+    },
+    "N1": {
+      "PSNR_N05_to_N20_loss": 1.6846587192865066,
+      "SSIM_N05_to_N20_loss": 0.06438812135178366,
+      "LPIPS_N05_to_N20_loss": 0.11609183571956777,
+      "translation_rmse_m_N05_to_N20_loss": 0.021977667179372575,
+      "rotation_geodesic_rmse_deg_N05_to_N20_loss": 5.026131047142877
+    },
+    "N2": {
+      "PSNR_N05_to_N20_loss": 1.6789702238859954,
+      "SSIM_N05_to_N20_loss": 0.06541027846159758,
+      "LPIPS_N05_to_N20_loss": 0.11552663180563189,
+      "translation_rmse_m_N05_to_N20_loss": 0.01971880015399721,
+      "rotation_geodesic_rmse_deg_N05_to_N20_loss": 4.686399327384101
+    },
+    "N3": {
+      "PSNR_N05_to_N20_loss": 1.6766602316020445,
+      "SSIM_N05_to_N20_loss": 0.06542468821560894,
+      "LPIPS_N05_to_N20_loss": 0.11554461666095404,
+      "translation_rmse_m_N05_to_N20_loss": 0.019526136832104787,
+      "rotation_geodesic_rmse_deg_N05_to_N20_loss": 4.686347974671258
+    }
+  },
+  "supports_deeplie_nvs_under_high_noise_vs_se3": true
+}

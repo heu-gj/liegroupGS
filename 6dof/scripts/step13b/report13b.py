@@ -324,6 +324,9 @@ def write_decision(results, whole, paired, sensitive, reuse):
         lines.append("- 本轮结果达到预注册高噪声判断条件，支持在该受控噪声协议下将 D1 作为新视角合成辅助方法。")
     else:
         lines.append("- 本轮结果未达到预注册的高噪声判断条件，暂缺把 DeepLie 描述为优于传统 SE(3) 的 NVS 辅助方法的证据。")
+    lines.extend(["", "Replica 场景用于非商业科研。"
+                  "[Replica 数据集与引用](https://github.com/facebookresearch/Replica-Dataset) · "
+                  "[研究条款](https://github.com/facebookresearch/Replica-Dataset/blob/main/LICENSE)"])
     (results / "diagnosis.md").write_text("\n".join(lines) + "\n")
 
 
@@ -337,6 +340,8 @@ def main():
     noise, cal, training, poses, nvs, views, audit, manifest, reuse, smoke = collect()
     require(len(noise) == 27 and len(poses) == 108 and len(views) == 4860, "Incomplete formal campaign")
     require(Counter(row["source"] for row in poses)["REUSED"] <= 27, "Invalid reuse count")
+    require(all(abs(r["weighted_gradient_ratio"] - (.15 if r["factor"] == "SE3" else .10)) < 1e-6
+                for r in cal), "Gradient weight ratio differs from the locked objective")
     for name, rows in (("noise_statistics", noise), ("gradient_calibration", cal),
                        ("training_metrics", training), ("train_pose_metrics", poses),
                        ("nvs_render_metrics", nvs), ("per_view_nvs_metrics", views)):

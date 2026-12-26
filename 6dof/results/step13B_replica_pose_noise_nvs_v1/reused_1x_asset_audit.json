@@ -1,0 +1,335 @@
+{
+  "office_2/seed401": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "7730f88c9259c2554e0528082d05563c7aff26181656c23e3917940015c5f449",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_2/seed401/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed401/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "f72a9849718a35946fd5196b788488bca5832066db656a1252b27177f1fdbf74",
+      "val_score_sha256": "4923c2b0ac00977265b0a977d0abe6f0007b71f9f24a8295dab40209f33d7e25",
+      "gaussian_sha256": "de4d9888a68318bb4df0163daf9aae34901978bfa256c63e61ec496266588364"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_2/seed401/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "e299b6938612a8d66f1d99e0ab2995b02838b10bd59d040b95e780ee130fd588",
+      "val_score_sha256": "ec77f0d60520c13b50786db69c86870c5693c98379b180c377f0a3e31cde6f37",
+      "gaussian_sha256": "6b497cd86df623d7ddf99fa872261a00c085a4501bcd9e6e6a3bc31fdb8b131a"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_2/seed401/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "248618eeb6b853b2078c056af1c6f4d296e4244c36ae0988567a5563262ed0b1",
+      "val_score_sha256": "5b49071a1ec114b18db813864eae20d8dd7f2fc130d4285822f36f8e41a066aa",
+      "gaussian_sha256": "8726b863b63a34676b72fc8e985bce4c31cafca413518c038f0bb832ef1b7aaa"
+    }
+  },
+  "office_2/seed502": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "3c436f8d19ff061a1970a830ddd2d7020275d3473fd5129f08e1a1c40817102a",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_2/seed502/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed502/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "f4f5f0d865a8b45ea578925ae613fe35a5781cfcfc27abbad8cfb75c9fe7d141",
+      "val_score_sha256": "7db81a33a83f2241ba5724f52c0f119ebab9dd6b0d88e714ac520cda9ccdc8ff",
+      "gaussian_sha256": "80faddba41c3d83179d733d22b12742a56b4e1e3f59e46fbc38bbb1fee25e8fd"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_2/seed502/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "199924e4a81ca4baf4ec5fc6ef5030e282d17e2a082dfbbfc00599cbdd204c79",
+      "val_score_sha256": "ff29c3e177dcfa99c31093857d1ea11dcb2760fb4362568056fba75d9d993e82",
+      "gaussian_sha256": "00572a1ddc89f5425737bb6eada852c86ffa55092c97e76aa432871c167c3374"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_2/seed502/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "fc2c0ab79688cb479357f6ed16f5b4f2633abb0967803e8c43a97fbb7ea0a390",
+      "val_score_sha256": "7de30b34a2af64fdecf7d566bc17ad588d73f2a1a4080f187fbaa61646eab6e9",
+      "gaussian_sha256": "cc8e2f27b43f0495641bdb2faf8e015602d41c672b46ead2b1c16c1db12e62dd"
+    }
+  },
+  "office_2/seed603": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "be7611d64da3c6adc8892e7eda94d8ae7141a75ac817ec19ad948f4540591a1d",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_2/seed603/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_2/seed603/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "da1c7ea17f7daf59396efc2cf28a34ea32c80d129b69aa8abe5666728e449d5f",
+      "val_score_sha256": "89307364ec2d663068acea310600944ebfbaf3a150f7b0abdcdc46c6f24f3efb",
+      "gaussian_sha256": "0a5296ec1ae9cbf839c73fe1dc8a8610b44cb06af55715b20b0194f25229e030"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_2/seed603/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "f3031131daf69beb05189e5fd608c64e6fbc3203e9e20e3aebd5ff6671d24e09",
+      "val_score_sha256": "a664c8fb4cd7fee3ab2b7c0c50f7c161d13aca2c0ac86a0bd1c3359be27b1960",
+      "gaussian_sha256": "a569444fc95752e7572126c0db15f15fc60f4ecabc969a1b06d17b5e07c94a78"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_2/seed603/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "8768c299ddd4718b41b14566a08c2e61d99baa21d70b3d1a537676e750064654",
+      "val_score_sha256": "afef23eee46fed585e11ec97f71d6e533fa48d31634c82f5f9d05a660c71abe6",
+      "gaussian_sha256": "f88016cc28bfc67dd36fd42e294077ad32e19a6e7be4e2d11152058a06694c6a"
+    }
+  },
+  "office_3/seed401": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "07f01dab53bb8869309c492f5fbcbee5f2cbbdd53455b1bfa018ac12d6378753",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_3/seed401/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed401/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "b6066ea588e7ab521c100269945a8c461a151c76a2d94ed501a9904a1364e920",
+      "val_score_sha256": "aa79c0faacc3cedd473019b13d9dfd46e20ac279addba1c72adc49b800a43466",
+      "gaussian_sha256": "2db607c0b32d7537c19d95ce2cfcae874b1d36e1f4bbe5d048378f3a09bad81d"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_3/seed401/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "75b8efa3587e7511bf8c28a69042488f91c0e6a53d65447080d812c435af387a",
+      "val_score_sha256": "1ac8f9bb48662cb832af88ea56da9f362e23f3e8bf3fd62650d8a5c7b814af20",
+      "gaussian_sha256": "7de09ba60576590792be7ac7bc957fc230e8f2864848feae427dd0d69cb0b872"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_3/seed401/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "f6472670d8a7db7e6098257831df2d1ec65e66a406f11c8351797327f02cf399",
+      "val_score_sha256": "60c97262a500519d0166089b0dddba6e8a2fbd04aa23ca0d6ee84f368690b456",
+      "gaussian_sha256": "a8b45f1390e44ade65c7af83998b2362ec0177074835be08396cb370a9485d4a"
+    }
+  },
+  "office_3/seed502": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "9e0c39e62469784b8a0774c51dd689ec33de3105421c3070a5bd4f932ae4e4cb",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_3/seed502/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed502/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "db8223430e050c0f89322e27663e306f684fabae26cde511ef2836556924f1f9",
+      "val_score_sha256": "d5eb0a3df1fb626880b0091e58f307ded32da001065b86da2b78267b51d05d3d",
+      "gaussian_sha256": "f099db49bb79d8c0f26c932016c2a431146e8aa99f962e7048d5255aad1adb18"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_3/seed502/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "f762daa40c2ce8f22fdef6805ef0a5b2b2bf0f4843c4d3efea9d97c0bce689e0",
+      "val_score_sha256": "ce04ed01a39b26037615afa31171c1ccab7b2a7d35c99e8f4b7c4d685582ef7b",
+      "gaussian_sha256": "cc738b3718d87e4a2afafb68e919a79a6e386264cd178ab056366d86af7727e9"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_3/seed502/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "7faa8ee185a779179b3450caa11bf7aa7700c12e8289f97ae1fe54db76ab3845",
+      "val_score_sha256": "a70170ec9dbed4d6f94a31fc587ee61e24be5e0ef68b564109687d7c77b582c2",
+      "gaussian_sha256": "37f977b0bd95f92dc33492181be3c981239c64f29b9d5070e92ac57d260fb741"
+    }
+  },
+  "office_3/seed603": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "5e8b96b2cbf5fd7342916f7bf3f290d146a8cb3eb03cfd5306a0fb83317e8755",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_3/seed603/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_3/seed603/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "1d0d8c466ffcd9da710dd0ee0943f78fd661b6257397f9ee0e70009f547f96e3",
+      "val_score_sha256": "4d912fd537b213ebdd908f8b6278ba8992083201774b4cfed5e94e5d1ec2b330",
+      "gaussian_sha256": "74d6b239a0d991c8ce354ad483ba975eb900e5c3bb96e310a20c712a10b60368"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_3/seed603/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "079efed01f83925117d8cb9e450c2ab1d3343a0b43f0d23b3726ff9c83cc4c97",
+      "val_score_sha256": "49192d383a33f858f017bcc2675971baf8217b6461b836f3e2e86c369234d145",
+      "gaussian_sha256": "74433816bb9b0c2137ca140b7a2d3add9d51e0b32e4e6e4fc680589c9126a6a3"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_3/seed603/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "47ade545cb037940fc3a5cade9e2a5ba25bb9c1b60b2c5126ddf5880d6df6dbc",
+      "val_score_sha256": "ba33c2bc1a535ac63304f89e965c71d0813182487ccd9ce2721e7a49a07e9d5d",
+      "gaussian_sha256": "aa83603d02796e90db443887de50297bde2f3ec3b13fbefba9fd5fdf9fa33b19"
+    }
+  },
+  "office_4/seed401": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "ad143ab697cca0053e374e03c6bf92e5cce39ed6371d484bed8147e17f45acf3",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_4/seed401/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed401/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "3e40c4662526b4a1dd3e46ea6284f80bc5fcb36b5981d2df89b0e6ce326b19b7",
+      "val_score_sha256": "1c249a2b2565e59dee7b8d6c88e68059fa2bc15169821b391a100c0322737c4a",
+      "gaussian_sha256": "7ba92fdbd18857a4cfd0db1b23bdfb43503957964354add7511cd53964c3cb0e"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_4/seed401/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "056bc5de1de278106dc4663cc95c878b34709193cb7d238abc0982e82bd6341e",
+      "val_score_sha256": "69b916fb59e52753f4e60eba8e2d1bc764525023603177e599fa19ccf8dd1f09",
+      "gaussian_sha256": "249ecb0dc0d1cb64d75957e5e40de59bc0f57af99e1aae7678f5cfb42cd8f379"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_4/seed401/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "063a9a4c480ad821830a6d037ea3abf81034c4261d18063f2f3757c37d92af02",
+      "val_score_sha256": "60a37dabc0cf3b4c59669c0903d6f7187e5febda9c44aa8bcecfcc91aaf90cdd",
+      "gaussian_sha256": "65fb369f644a47fbc78ec9931cb9a9bd99eb98a777674808d6b6b9f10648a0cc"
+    }
+  },
+  "office_4/seed502": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "9669e84b567d1d44426dd5da265fcaaefe4fb98fa4e5d143f5bd89e22a5a2f5f",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_4/seed502/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed502/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "a47870f40a7f168f56bec45101303b1f91b89cde6d488b4f8c1c76cd38575a2d",
+      "val_score_sha256": "66d80456ac30285aaa17e27b6e2c3b37c9eea9cc377060cb05b3d33e98dcb279",
+      "gaussian_sha256": "01bf15ffaf606b1d9f6a1d51afe27a6f923c7f0f672dc80a1ed83d5c9ec799c4"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_4/seed502/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "cad507593136d331540a4a2fcc60d4a465ff289e65360c52536d505444b49e29",
+      "val_score_sha256": "f221a103eca2099e887d5c3473e231a2b742247b4c8e8ddbe066d36129cc6c15",
+      "gaussian_sha256": "21501c4c2de24b30747c1da580576b85b9d247c93c87f873b9be6b4d1cc95590"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_4/seed502/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "5abb7a74d5a133a191932a88635aaa8d3f93447b43f75f402722bdf79c36cb0c",
+      "val_score_sha256": "e34b1c18f0d3869e9062b2f921421891f27182244b0c224ff2afbfe28de7195a",
+      "gaussian_sha256": "d4e66ad9ca9798c3eeb59735f8cec6fa84848b87a677c3f7434cd189832c25d2"
+    }
+  },
+  "office_4/seed603": {
+    "N0": {
+      "status": "TRAINED",
+      "checkpoint_sha256": "eae3579e781f1e195c06f816fb1dabf1c6da39c3262d28ae0cce3cfea8806d5e",
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      },
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step13b/6dof/outputs/step13B_replica_pose_noise_nvs_v1/formal/office_4/seed603/N10/N0/checkpoint_003000.pt"
+    },
+    "N1": {
+      "status": "REUSED",
+      "from": "Step9 G1 via Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step9-2/6dof/outputs/step9_deeplie_vs_mlp_structural_validation_v1/step9_2/office_4/seed603/G1/checkpoint_003000.pt",
+      "checkpoint_sha256": "15647dc8d99e8b922e2d77ed9d6ef499318696e75189ec040f9ab705199cc0dc",
+      "val_score_sha256": "acf7d48bd5588764afd419d1a586202730f24df5e53331e8a3dcd900168bca0b",
+      "gaussian_sha256": "4c70a437d2d0180cd367c0648e67c054a7285d7ae7431b1f408aa607d49a957f"
+    },
+    "N2": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_4/seed603/D0/checkpoint_003000.pt",
+      "checkpoint_sha256": "c047361b8ca5ce378f5b99a1a472f1ac9f3dfcd70a7a63db1d3b6638e8b7dad1",
+      "val_score_sha256": "c8dde87af5024af1cefe0be971dbc00b6ccebe86d50c9e3f2a7c0e546b3f7338",
+      "gaussian_sha256": "7ff281fef9e3624c498a7ffa1365383e6cea40d908805d9161439b1095e3282c"
+    },
+    "N3": {
+      "status": "REUSED",
+      "from": "Step12B",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step12b/6dof/outputs/step12B_d1_deeplie_3dgs_downstream_v1/formal/office_4/seed603/D1/checkpoint_003000.pt",
+      "checkpoint_sha256": "66bd8a44708632532335febf2a2adbc0fc30613302a39994a9026aa63e5e42ea",
+      "val_score_sha256": "efd45208cde948bd7309558051fd055a2e168b02360ef564b5e87cd77e1f04d6",
+      "gaussian_sha256": "db15fdb89730baad3dad837b992f7bdcd909fcdb08dc5dfe0a0f2019743ae17b"
+    }
+  }
+}

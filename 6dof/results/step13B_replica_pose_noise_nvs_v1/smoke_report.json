@@ -1,0 +1,116 @@
+{
+  "N05": {
+    "N0": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N1": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N2": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N3": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    }
+  },
+  "N10": {
+    "N0": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N1": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N2": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N3": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    }
+  },
+  "N20": {
+    "N0": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N1": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N2": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    },
+    "N3": {
+      "steps": 30,
+      "checks": {
+        "gaussian_updated": true,
+        "gaussians_finite": true,
+        "no_val_in_trainer": true,
+        "pose": true
+      }
+    }
+  }
+}
