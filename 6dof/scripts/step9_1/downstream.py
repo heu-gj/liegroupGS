@@ -68,7 +68,7 @@ def prepare_val_graph(dataset, reference, path):
     return graph
 
 
-def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k, cfg, schedule, *, resume_path=None):
+def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k, cfg, schedule, *, resume_path=None, pose_constraints=None):
     """Estimate poses from images, noisy cameras, and relative measurements, with a frozen map."""
     pose = initial.detach().clone()
     delta = torch.nn.Parameter(torch.zeros(len(images), 6, device=images.device))
@@ -79,6 +79,9 @@ def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k
     identity = dict(map=map_before, initial=state_digest({"camera": initial}), geo_weight=geo_weight,
                     edge_sha=observations.provenance["manifest_sha256"],
                     schedule=hashlib.sha256(schedule.tobytes()).hexdigest())
+    if pose_constraints is not None:
+        identity["objective"] = pose_constraints.description()
+        identity["prior_sha256"] = state_digest(pose_constraints.model.state_dict())
     log = []
     start, elapsed = 0, 0.
     clock = time.monotonic()
@@ -97,13 +100,18 @@ def fit_validation_poses(gaussians, initial, images, observations, geo_weight, k
         photo, _ = render_loss(pred, images[i:i+1], cfg["loss_dssim_weight"])
         geo = observations.geo(updated)
         loss = photo + geo_weight * geo
+        prior_log = {}
+        if pose_constraints is not None:
+            latent = observations.latent(updated, pose_constraints.model, pose_constraints.latent_rms)
+            loss = loss + pose_constraints.latent_weight * latent
+            prior_log["latent"] = float(latent)
         if not torch.isfinite(loss):
             raise ValueError(f"Nonfinite VAL pose loss at step {step}")
         loss.backward()
         if delta.grad is None or not torch.isfinite(delta.grad).all():
             raise ValueError(f"Invalid VAL pose gradient at step {step}")
         log.append(dict(step=step, val_index=int(i), photo=float(photo), geo=float(geo), total=float(loss),
-                        pose_grad_l2=float(delta.grad.norm())))
+                        pose_grad_l2=float(delta.grad.norm()), **prior_log))
         optimizer.step()
         retract_pose(pose, initial, delta, cfg)
         if resume_path is not None and (step % 50 == 0 or step == len(schedule)):

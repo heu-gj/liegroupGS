@@ -1,0 +1,124 @@
+{
+  "base": "6aeae08118240e8fbd5d00ee3f2cad1d837e9e53",
+  "step9_lock_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213",
+  "step9_val_sha256": "b76568d44516faefadc78882c0d346a2841b6d3e316fd382a158fb7563d43410",
+  "methods": [
+    "G1",
+    "D0",
+    "D1"
+  ],
+  "cells": [
+    [
+      "office_2",
+      401
+    ],
+    [
+      "office_2",
+      502
+    ],
+    [
+      "office_2",
+      603
+    ],
+    [
+      "office_3",
+      401
+    ],
+    [
+      "office_3",
+      502
+    ],
+    [
+      "office_3",
+      603
+    ],
+    [
+      "office_4",
+      401
+    ],
+    [
+      "office_4",
+      502
+    ],
+    [
+      "office_4",
+      603
+    ]
+  ],
+  "modes": [
+    "physical_only",
+    "prior_active"
+  ],
+  "fp32": true,
+  "tf32": false,
+  "amp": false,
+  "validation_steps": 300,
+  "checkpoint_step": 3000,
+  "smoke_steps": 30,
+  "warmup_smoke": 15,
+  "config": {
+    "version": "replica_6dof_baseline_v1",
+    "seed": 0,
+    "width": 160,
+    "height": 120,
+    "hfov_deg": 80.0,
+    "trajectory_count": 20,
+    "frames_per_trajectory": 15,
+    "split_trajectory_counts": [
+      14,
+      3,
+      3
+    ],
+    "camera_height_range_m": [
+      1.1,
+      1.7
+    ],
+    "roll_limit_deg": 15.0,
+    "pitch_limit_deg": 20.0,
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "validation_every": 300,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_translation_correction_m": 0.2,
+    "pose_max_rotation_correction_deg": 20.0,
+    "translation_noise_rms_m": 0.05,
+    "rotation_noise_rms_deg": 5.0,
+    "loss_dssim_weight": 0.2,
+    "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+    "lpips_net": "vgg",
+    "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+    "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+    "scene_dataset_config": "configs/replica_yup.scene_dataset_config.json",
+    "stage_config": "configs/office0_yup.stage_config.json",
+    "fixed_final": true,
+    "precision": "FP32",
+    "tf32": false
+  },
+  "calibration": "Keep historical G1 physical lambda. Record realized ratio on first 8 distinct fixed actual TRAIN sampled cameras. Set each frozen-prior lambda on those cameras to 10% median photo pose gradient, retaining historical centered TRAIN latent normalization. No VAL selects any weight.",
+  "certification": "G1 replay only when historical hashes/protocol differ; reuse physical camera fit when verified. Prior-active G1 runs the same physical loss independently for 300 steps.",
+  "gradient_logging": "Per-term unweighted pose L2, translation and rotation gradient norms logged every 50 training steps after warmup. Historical reused G1 only has the original combined gradient log and original calibration terms.",
+  "score": "VAL pose RMSE/MAE and within-trajectory RPE in original world frame. Log GT camera and estimated camera rendering separately.",
+  "decision_rule": {
+    "pose_joint_win": "Both RMSEs lower",
+    "render_joint_win": "At least two of PSNR/SSIM/LPIPS improve",
+    "stable": "Five or more cells jointly win pose and rendering, with positive paired mean of both pose RMSEs, at least two positive rendering means. Evaluate physical-only and prior-active separately.",
+    "close_pose": "Absolute paired means within 0.1 mm and 0.01 degrees",
+    "close_render": "Absolute paired means within 0.05 dB, 0.002 SSIM and 0.002 LPIPS",
+    "cases": "A: Physical-only stable. B: Prior-active stable with no Physical-only stable. C: neither stable and both modes within descriptive closeness margins. D: remaining."
+  },
+  "software": {
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "gsplat": "1.4.0"
+  },
+  "no_model_pretraining": true,
+  "test_access": false
+}

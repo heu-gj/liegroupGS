@@ -1,0 +1,101 @@
+{
+  "scene": "office_2",
+  "seed": 401,
+  "passed": true,
+  "groups": {
+    "D0": {
+      "training": {
+        "method": "D0",
+        "selected_step": 30,
+        "iterations": 30,
+        "best_validation_render_loss": null,
+        "initial_pose_errors": {
+          "translation_rmse_m": 0.05000000074505806,
+          "translation_mae_m": 0.04613235592842102,
+          "rotation_geodesic_rmse_deg": 5.0,
+          "rotation_geodesic_mae_deg": 4.540679931640625
+        },
+        "selected_pose_errors": {
+          "translation_rmse_m": 0.04865233227610588,
+          "translation_mae_m": 0.0447426438331604,
+          "rotation_geodesic_rmse_deg": 4.896545886993408,
+          "rotation_geodesic_mae_deg": 4.43472957611084
+        },
+        "final_pose_errors": {
+          "translation_rmse_m": 0.04865233227610588,
+          "translation_mae_m": 0.0447426438331604,
+          "rotation_geodesic_rmse_deg": 4.896545886993408,
+          "rotation_geodesic_mae_deg": 4.43472957611084
+        },
+        "seconds": 0.8066465798765421,
+        "pose_gradient_nonzero": true,
+        "nan_or_inf": false,
+        "checkpoint": "outputs/step12B_d1_deeplie_3dgs_downstream_v1/smoke/office_2/seed401/D0/checkpoint_000030.pt",
+        "checkpoint_sha256": "245390c96f7e1d2341ff5144b6ce4104e22940af27ef5719b867169285fad2a9",
+        "initial_gaussian_digest": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+        "test_used_for_selection": false,
+        "smoke": true
+      },
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gaussians": true,
+        "finite_losses": true,
+        "finite_factors": true,
+        "pose_gradient": true,
+        "component_gradient": true,
+        "frozen_prior": true,
+        "unchanged_definitions": true
+      },
+      "evaluations": {}
+    },
+    "D1": {
+      "training": {
+        "method": "D1",
+        "selected_step": 30,
+        "iterations": 30,
+        "best_validation_render_loss": null,
+        "initial_pose_errors": {
+          "translation_rmse_m": 0.05000000074505806,
+          "translation_mae_m": 0.04613235592842102,
+          "rotation_geodesic_rmse_deg": 5.0,
+          "rotation_geodesic_mae_deg": 4.540679931640625
+        },
+        "selected_pose_errors": {
+          "translation_rmse_m": 0.04864762723445892,
+          "translation_mae_m": 0.04473240301012993,
+          "rotation_geodesic_rmse_deg": 4.896787643432617,
+          "rotation_geodesic_mae_deg": 4.435342788696289
+        },
+        "final_pose_errors": {
+          "translation_rmse_m": 0.04864762723445892,
+          "translation_mae_m": 0.04473240301012993,
+          "rotation_geodesic_rmse_deg": 4.896787643432617,
+          "rotation_geodesic_mae_deg": 4.435342788696289
+        },
+        "seconds": 0.6941961292177439,
+        "pose_gradient_nonzero": true,
+        "nan_or_inf": false,
+        "checkpoint": "outputs/step12B_d1_deeplie_3dgs_downstream_v1/smoke/office_2/seed401/D1/checkpoint_000030.pt",
+        "checkpoint_sha256": "15bf02fe28c0426e97a250e95821316b51b908d71a0de2836136265aa574e0bc",
+        "initial_gaussian_digest": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+        "test_used_for_selection": false,
+        "smoke": true
+      },
+      "checks": {
+        "gaussians_updated": true,
+        "finite_gaussians": true,
+        "finite_losses": true,
+        "finite_factors": true,
+        "pose_gradient": true,
+        "component_gradient": true,
+        "frozen_prior": true,
+        "unchanged_definitions": true
+      },
+      "evaluations": {}
+    }
+  },
+  "phase": "smoke",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "gpu_visible_index": "2",
+  "test_access": false
+}

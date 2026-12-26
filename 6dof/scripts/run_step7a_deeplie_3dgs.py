@@ -51,9 +51,10 @@ def norm_grad(loss, delta):
             "rotation_l2": float(grad[:, 3:].norm())}
 
 
-def calibration(initializer, noisy, images, intrinsic, cfg, edges, priors, protocol):
+def calibration(initializer, noisy, images, intrinsic, cfg, edges, priors, protocol, *, schedule=None):
     rule = protocol["pose_grad_calibration"]
-    schedule = np.random.default_rng(cfg["seed"] + 91).integers(0, len(images), size=cfg["iterations"])
+    if schedule is None:
+        schedule = np.random.default_rng(cfg["seed"] + 91).integers(0, len(images), size=cfg["iterations"])
     indices = list(dict.fromkeys(schedule.tolist()))[:rule["photo_camera_count"]]
     tangent = torch.zeros((len(noisy), 6), device=noisy.device, requires_grad=True)
     photo = []

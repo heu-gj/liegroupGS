@@ -109,10 +109,19 @@ def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out
    if po:po.zero_grad(set_to_none=True)
    cam=update_pose(pose[idx],delta[idx]) if po and step>warmup else pose[idx]
    pred=render_gaussians(model.values(),cam,k,cfg['width'],cfg['height'])[0];loss,parts=render_loss(pred,images[idx:idx+1],cfg['loss_dssim_weight'])
+   photo=loss
    if pose_constraints is not None and step>warmup:
     loss,aux=pose_constraints.loss(loss,pose,delta)
    else:aux={}
    if not torch.isfinite(loss):raise RuntimeError(f'Nonfinite loss {method} {step}')
+   component_grads={}
+   log_step=step==1 or step%cfg.get('log_every',50)==0 or step==steps
+   if log_step and po and step>warmup and cfg.get('record_component_pose_gradients'):
+    for key,component in {'photo':photo,**aux}.items():
+     (g,)=torch.autograd.grad(component,delta,retain_graph=True)
+     if not torch.isfinite(g).all():raise ValueError(f'Nonfinite {key} pose gradient')
+     component_grads.update({f'{key}_pose_grad_l2':float(g.norm()),f'{key}_pose_grad_t_l2':float(g[:,:3].norm()),
+                             f'{key}_pose_grad_r_l2':float(g[:,3:].norm())})
    loss.backward();torch.nn.utils.clip_grad_norm_(model.parameters(),10.,error_if_nonfinite=cfg.get('check_finite_gradients',False))
    pose_grad_norm=None
    if po and step>warmup:
@@ -123,9 +132,10 @@ def run_method(method,initial_state,noisy,gt,images,valimages,valposes,k,cfg,out
     po.step()
     retract_pose(pose,initial,delta,cfg)
    opt.step()
-   if step==1 or step%cfg.get('log_every',50)==0 or step==steps:
+   if log_step:
     row={'step':step,'loss':float(loss),'L1':float(parts['l1']),'DSSIM':float(parts['dssim']),'seconds':prior_seconds+time.monotonic()-start,'pose_enabled':bool(po and step>warmup)}
     if cfg.get('record_pose_grad_norm'):row['pose_grad_l2']=pose_grad_norm
+    row.update(component_grads)
     if pose_constraints is not None:
      row.update({'photometric_loss':float((1-cfg['loss_dssim_weight'])*parts['l1']+cfg['loss_dssim_weight']*parts['dssim']),
                  **{key:float(value) for key,value in aux.items()},
