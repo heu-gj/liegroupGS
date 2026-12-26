@@ -1,0 +1,15 @@
+{
+  "status": "BLOCKED",
+  "train_gate_pass": false,
+  "formal_runs_completed": 0,
+  "required_train_edges": 20,
+  "required_train_trajectories": 8,
+  "train_edges": 13,
+  "train_trajectories": 3,
+  "test_access": false,
+  "stop_reason": "TRAIN direct offset5 edge count and/or trajectory coverage below locked minima",
+  "smoke_runs_completed": 0,
+  "threshold_relaxed": false,
+  "prior_retraining_started": false,
+  "research_outcome": null
+}

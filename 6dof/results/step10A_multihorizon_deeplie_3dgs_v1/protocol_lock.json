@@ -1,0 +1,247 @@
+{
+  "base": "51b5e9e530e34c38c925e34b4c70e472bf43ef60",
+  "scene": "office_2",
+  "seed": 401,
+  "measured": {
+    "offset": 5,
+    "reference_sha256": "45d560846b2fcd50fa44b90025a19ce9ae3df7bceca21c43ac76a951ed5d20a4",
+    "opencv_rng": 0,
+    "pnp": {
+      "method": "solvePnPRansac SOLVEPNP_EPNP then iterative inlier refinement",
+      "reprojection_threshold_px": 2.0,
+      "minimum_inliers": 15,
+      "minimum_inlier_ratio": 0.25,
+      "iterations": 2000,
+      "confidence": 0.999
+    },
+    "orb": {
+      "nfeatures": 1500,
+      "scaleFactor": 1.2,
+      "nlevels": 8,
+      "edgeThreshold": 15,
+      "firstLevel": 0,
+      "WTA_K": 2,
+      "scoreType": "HARRIS_SCORE",
+      "patchSize": 31,
+      "fastThreshold": 10,
+      "matching": "mutual bidirectional Lowe ratio",
+      "ratio": 0.75,
+      "distance": "Hamming"
+    },
+    "depth": {
+      "range_m": [
+        0.15,
+        20.0
+      ],
+      "sample": "nearest rounded keypoint pixel",
+      "pixel_center": "u+0.5,v+0.5",
+      "type": "camera-forward Z"
+    }
+  },
+  "pre_training_gate": {
+    "minimum_direct_train_edges": 20,
+    "minimum_train_trajectories": 8
+  },
+  "full_offsets": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sparse": {
+    "local_drop_fraction": 0.4,
+    "prng": "NumPy PCG64",
+    "rounding": "round half up to whole edge count",
+    "no_replacement": true,
+    "seed": {
+      "train": 10401,
+      "val": 10402
+    },
+    "keep_all_offset5": true
+  },
+  "planned_groups": [
+    "G1-full",
+    "C1-full",
+    "MLP-full",
+    "G1-sparse",
+    "C1-sparse",
+    "MLP-sparse"
+  ],
+  "prior_retraining": false,
+  "frozen_historical": {
+    "prior_step5000_sha256": {
+      "C1": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+      "MLP": "58daf1238cda07ad42b12a314f9b0b9f07521d3e630809b512486d01c49d5e5c"
+    },
+    "prior_receipt_sha256": "7cb8f71f63a32e215cbebc1c8489274b6f01cb3c3714e66db6039a1299ca1f7a",
+    "initialization": {
+      "scene": "office_2",
+      "seed": 401,
+      "rng_streams": {
+        "train_noise": 3333075769,
+        "val_noise": 3703843600,
+        "gaussian_init": 2125424453,
+        "train_images": 3054721922,
+        "val_images": 3186084692
+      },
+      "train_noisy_cameras": "7b624de9ad83779d58cbecb00cabb565e004d435bd2c3c5522e2ebb0b0ad26cc",
+      "val_noisy_cameras": "3f568bf08d55eddf3ef93d434a92c2b152d13d39a5619de7a7de22f03adf41fd",
+      "initial_gaussians": "235817a6628505b117d5f109f4a1df635f2614b87c28fb17e954461398bda06a",
+      "train_schedule": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+      "val_schedule": "2f8c13786b095d7c1ce8241836e5f5efce2e89b349867b90e3c88e86a357b758",
+      "train_edge_sha256": "554ebc9faa32737973a5ab9522ee4be0aac0928a109ab7c63a12d51e1727382c",
+      "val_edge_sha256": "d6e41395e79c9a16f1a25fc7fb1f1435fe1933e1b90d964daedbb0be0a3d1b24"
+    },
+    "original_results": {
+      "G1": "b4253fbe94a8f7421aba909d7822ab5f21d4801ae850139d479bbb2cecd5de82",
+      "C1": "ea9bfb4128059fde266c20fb147ec708c48bb5aa762fb329c405acfe0691a3c0",
+      "MLP": "775bfa89a27a31a6dd3f8d079f407c23cb5696c935f8cf811a74dd49e0cf44ad"
+    },
+    "training_and_validation": {
+      "step9_1_commit": "486e4a9c17bb53e749679937ed374c8f99d13631",
+      "formal_cells": [
+        {
+          "scene": "office_2",
+          "seed": 401
+        },
+        {
+          "scene": "office_2",
+          "seed": 502
+        },
+        {
+          "scene": "office_2",
+          "seed": 603
+        },
+        {
+          "scene": "office_3",
+          "seed": 401
+        },
+        {
+          "scene": "office_3",
+          "seed": 502
+        },
+        {
+          "scene": "office_3",
+          "seed": 603
+        },
+        {
+          "scene": "office_4",
+          "seed": 401
+        },
+        {
+          "scene": "office_4",
+          "seed": 502
+        },
+        {
+          "scene": "office_4",
+          "seed": 603
+        }
+      ],
+      "step9_1_protocol_sha256": "265873ab366fbf3e49a66ac5a59f81914a856a8deabf4d3ad3247866f5537213",
+      "step9_1_val_protocol_sha256": "b76568d44516faefadc78882c0d346a2841b6d3e316fd382a158fb7563d43410",
+      "frozen_split_sha256": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755",
+      "formal_steps": 5000,
+      "downstream": {
+        "version": "replica_6dof_baseline_v1",
+        "seed": 0,
+        "width": 160,
+        "height": 120,
+        "hfov_deg": 80.0,
+        "trajectory_count": 20,
+        "frames_per_trajectory": 15,
+        "split_trajectory_counts": [
+          14,
+          3,
+          3
+        ],
+        "camera_height_range_m": [
+          1.1,
+          1.7
+        ],
+        "roll_limit_deg": 15.0,
+        "pitch_limit_deg": 20.0,
+        "gaussian_count": 24000,
+        "iterations": 3000,
+        "warmup": 600,
+        "validation_every": 300,
+        "batch_size": 1,
+        "xyz_lr": 0.0005,
+        "color_lr": 0.0025,
+        "scale_lr": 0.002,
+        "rotation_lr": 0.001,
+        "opacity_lr": 0.01,
+        "pose_translation_lr": 0.00015,
+        "pose_rotation_lr": 0.00015,
+        "pose_max_translation_correction_m": 0.2,
+        "pose_max_rotation_correction_deg": 20.0,
+        "translation_noise_rms_m": 0.05,
+        "rotation_noise_rms_deg": 5.0,
+        "loss_dssim_weight": 0.2,
+        "initialization": "RGB-D train points transformed by common noisy E1 cameras; no heldout pose/depth in initialization",
+        "lpips_net": "vgg",
+        "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+        "pose_update": "T_current @ Exp([rho,phi]); right-local camera-frame increments",
+        "scene_dataset_config": "configs/replica_yup.scene_dataset_config.json",
+        "stage_config": "configs/office0_yup.stage_config.json",
+        "fixed_final": true,
+        "precision": "FP32",
+        "tf32": false
+      },
+      "val_steps": 300,
+      "test_access": false,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "torch": "2.2.2+cu121",
+      "cuda": "12.1",
+      "cudnn": 8902,
+      "gsplat": "1.4.0",
+      "python": "3.10.20",
+      "amp": false,
+      "tf32": false,
+      "lpips": {
+        "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+        "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+        "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+        "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+        "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+        "downloads": false
+      }
+    }
+  },
+  "optimization": {
+    "initial_gaussians": 24000,
+    "width": 160,
+    "height": 120,
+    "precision": "FP32",
+    "device": "A100",
+    "use_step9_optimizer_and_losses": true,
+    "smoke_steps": 30,
+    "smoke_warmup": 15,
+    "formal_steps": 3000,
+    "formal_warmup": 600,
+    "checkpoint_choice": "fixed final",
+    "cal_train_grad_ratio": {
+      "physical": 0.15,
+      "C1": 0.1,
+      "MLP": 0.1
+    }
+  },
+  "validation": {
+    "modes": [
+      "physical_only",
+      "prior_active"
+    ],
+    "steps": 300,
+    "val_recalibration": false,
+    "frozen_gaussians": true,
+    "separate_gt_and_estimated_render_metrics": true,
+    "gt_use": "Controlled noise initialization and final scoring",
+    "matched_val_graph_per_condition": true
+  },
+  "specified_research_outcomes": {
+    "A": "C1 repeatedly helps on full and sparse graphs and improves over MLP",
+    "B": "C1 helps only under sparse observations or long-motion metrics",
+    "C": "G1 shows the same gains after adding offset5; C1 adds no improvement",
+    "D": "No stable downstream C1 improvement"
+  },
+  "test_access": false
+}
