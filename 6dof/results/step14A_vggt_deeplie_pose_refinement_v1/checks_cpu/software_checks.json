@@ -1,0 +1,72 @@
+{
+  "synthetic_only": true,
+  "unittest_passed": 20,
+  "passed_tests": [
+    "test_degenerate_motion_and_variable_scale",
+    "test_malformed_inputs",
+    "test_pilot_plots_temp_only",
+    "test_pooling_rpe_and_deltas",
+    "test_proper_rotation_and_geodesic",
+    "test_sim3_scale_diagnostic_cannot_fix_baseline",
+    "test_train_only_and_pose_gauge",
+    "test_balanced_motion_and_left_action_reference",
+    "test_equivariance_independent_gauges_and_no_cross_track_context",
+    "test_identity_residual_backward_fp32",
+    "test_paired_initialization_and_budget",
+    "test_trainable_gradients_and_detached_labels",
+    "test_pilot_frozen_before_val_scores",
+    "test_shifted_train_normalizer_rejected",
+    "test_train_scale_failure_stops_before_any_optimization",
+    "test_no_self_calibration",
+    "test_cache_identity_preserves_order_and_validates_hash",
+    "test_pose_roundtrip_and_camera_center",
+    "test_preflight_reports_wrong_source_and_weight",
+    "test_tensor_shapes_and_rgb_only"
+  ],
+  "full_length_regression": {
+    "scope": "synthetic software test only, no Replica, VGGT or D1 weights",
+    "device": "cpu",
+    "torch": "2.16.0+cpu",
+    "fixture_seed": 6501,
+    "smoke_iterations_per_arm": 100,
+    "pilot_iterations_per_arm": 1000,
+    "arms": [
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "strict_reload": true,
+    "scoring": true,
+    "train_checks": {
+      "B1": {
+        "finite": true,
+        "gradient": true,
+        "head_changed": true,
+        "equivariance": true,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "jacobian_passed": true
+      },
+      "B2": {
+        "finite": true,
+        "gradient": true,
+        "head_changed": true,
+        "equivariance": true,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "jacobian_passed": true,
+        "group_passed": true
+      },
+      "B3": {
+        "finite": true,
+        "gradient": true,
+        "head_changed": true,
+        "equivariance": true,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "jacobian_passed": true,
+        "group_passed": true
+      }
+    }
+  }
+}

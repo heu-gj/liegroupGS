@@ -16,7 +16,12 @@ from .assets import CELL, D1_NAME, NAME, SCENE, read, require, sha, write
 
 def protocol(out):
     from .train import BATCH, CLIP, LR, PILOT, SMOKE
+    scripts = Path(__file__).resolve().parent
+    six = scripts.parents[1]
+    verified = sorted(scripts.glob("*.py")) + [six / "src" / path for path in (
+        "cameras/se3.py", "se3_deeplie_v1/representation.py", "se3_deeplie_v1/losses.py")]
     write(out / "training_protocol.json", dict(
+        code_sha256={str(f.relative_to(six)): sha(f) for f in verified},
         name=NAME, cell=CELL, branch="exp/step14a-vggt-deeplie-pose-refinement",
         capture="Step9 OpenCV c2w, SHA-locked transforms and per-frame RGB",
         splits=dict(train=14, val=3), frames_per_path=15, test=False, replica_in_vggt_training=True,
@@ -146,6 +151,8 @@ def execute(args, root, out, figs, work):
     write(out / "vggt_train_pose_manifest.json", records["train"])
     gate = metrics.scale_audit(gt, raw["train"], out)
     if not gate["allow_training"]:
+        from .scale_review import diagnose_scale
+        review = diagnose_scale(gt, raw["train"], out)
         # B0 is the only frozen model at this stop. No fit is fed back to any method.
         vgt = a.labels(capture, entry, "val")
         a.export_labels(work / "gt" / "val", records["val"], vgt)
@@ -159,7 +166,7 @@ def execute(args, root, out, figs, work):
              f"首帧归一化后的平移 RMSE 为 {t:.3f} mm，旋转 RMSE 为 {r:.4f}°。"
              "尺度不明时前者只表示数值偏差。逐轨迹刚体和 Sim(3) 拟合仅作诊断。\n\n"
              + "\n".join("- " + reason for reason in gate["reasons"]) +
-             "\n\n建议在 TRAIN 内按轨迹交叉验证单个共享尺度。若轨迹间变化明显，"
+             "\n\n" + review + "若轨迹间变化明显，"
              "单独评估 RGB 尺度预测或仅旋转修正。禁止逐条用 VAL GT 校准。",
              real_inference=True, training_started=False, train_scale_statistics=gate["train_scale_statistics"],
              val_b0_one_unit_as_meter_rmse_mm=t, val_b0_rmse_deg=r)
@@ -221,7 +228,8 @@ def main():
     except Exception as exc:
         stop(out, "failed", f"程序中止。{type(exc).__name__}，请查阅服务器运行日志。")
         raise
-    finally:
+    # Keep local errors isolated. A failed retry must not mix new and stale results.
+    if status in (0, 3):
         target.mkdir(parents=True, exist_ok=True)
         # Copy only small published products, never caches, checkpoints or raw observations.
         files = []
@@ -234,7 +242,7 @@ def main():
         write(work / "published.json", files)
         if os.getenv("STEP14A_PATHS"):
             Path(os.environ["STEP14A_PATHS"]).write_text("\n".join(files) + "\n")
-    print(read(target / "decision.json"), flush=True)
+    print(read(out / "decision.json"), flush=True)
     return status
 
 

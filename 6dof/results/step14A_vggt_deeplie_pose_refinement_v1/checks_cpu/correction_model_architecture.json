@@ -1,0 +1,33 @@
+{
+  "D1": "Step12A kind C, step8000, 16D, original TRAIN normalizer, decoder retained",
+  "chart": "Trans(TRAIN centroid) @ inv(T0) @ Ti",
+  "gauge": "S=exp(K-K^T)",
+  "structured_action": "S (I4 kron A g A^-1) S^T",
+  "action_input": "Qj @ inv(Qi)",
+  "local_update": "T_hat = T @ exp([rho,phi]^), first delta exactly zero",
+  "equivariance": "Q(H T)=Q(T), invariant body twist, Correct(H T)=H Correct(T)",
+  "features": "12 normalizer, 16 latent, 12 x (6 body, 16 predicted minus actual latent, valid mask)",
+  "head": [
+    304,
+    64,
+    64,
+    6
+  ],
+  "activation": "SiLU",
+  "output": "4 * units * tanh(logits / 4)",
+  "context": "both signs of k=1,2,3,5,8,10, only within-trajectory",
+  "B0": "raw VGGT, no learned update",
+  "B1": "D1 encoder with initial S folded in, decoded as in D1, residual motion MLP 22-16-16, no group action",
+  "B2": "structured group action, only adjacent supervision for motion and latent",
+  "B3": "structured group action, balanced six-horizon supervision",
+  "train_parameters": {
+    "B1": 36575,
+    "B2": 36055,
+    "B3": 36055
+  },
+  "inference_parameters": {
+    "B1": 30742,
+    "B2": 30222,
+    "B3": 30222
+  }
+}

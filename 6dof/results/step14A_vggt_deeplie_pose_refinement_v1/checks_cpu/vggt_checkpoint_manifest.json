@@ -1,0 +1,11 @@
+{
+  "model": "facebook/VGGT-1B",
+  "expected_sha256": {
+    "model.pt": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+    "model.safetensors": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e"
+  },
+  "sha256": null,
+  "matched_file": null,
+  "loaded_strict": false,
+  "frozen": false
+}

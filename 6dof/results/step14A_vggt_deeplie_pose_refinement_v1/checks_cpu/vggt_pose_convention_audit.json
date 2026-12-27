@@ -1,0 +1,39 @@
+{
+  "source": "https://github.com/facebookresearch/vggt/tree/a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "reviewed_blobs": {
+    "vggt/models/vggt.py": "686e6f9d3f9e37769c195258f429a66d927375c0",
+    "vggt/utils/load_fn.py": "4d223aabdc43ac644c1b8ca376e8fec59decd084",
+    "vggt/utils/pose_enc.py": "9d3b964330af0e62f4d36d332317ae00cb99b3a9",
+    "vggt/utils/rotation.py": "f972afd8414c82fa1e9ed231725fd3f9f6ebde77",
+    "vggt/utils/geometry.py": "f555516dbc8a7dd8c7b15e6fbc928a5bfe8f740b",
+    "training/train_utils/normalization.py": "849404706787c7bdb8b06ec49e3fa36e64420eaf",
+    "training/trainer.py": "21ffa53e8210e108e6ee6a20a816aee8c9516971"
+  },
+  "paper": "https://arxiv.org/html/2503.11651v1#S3.SS4",
+  "replica_in_training": true,
+  "exact_frame_overlap": "unknown",
+  "decoded": "OpenCV W2C [R|t], x right, y down, z forward, quaternion xyzw",
+  "c2w": "[R^T|-R^T t], same axes",
+  "K": "processed pixels, principal point (W/2,H/2)",
+  "scale": "training target normalized by mean valid point distance from camera zero, no metric guarantee",
+  "reference": "learned first camera frame, re-anchor each estimated and GT trajectory independently",
+  "numpy_synthetic": {
+    "c2w_max_abs": 1.1102230246251565e-16,
+    "relative_max_abs": 1.1102230246251565e-16
+  },
+  "official_codec_synthetic": {
+    "source": "GitHub contents, in memory, verified blob IDs",
+    "verified_blobs": {
+      "vggt/utils/pose_enc.py": "9d3b964330af0e62f4d36d332317ae00cb99b3a9",
+      "vggt/utils/rotation.py": "f972afd8414c82fa1e9ed231725fd3f9f6ebde77"
+    },
+    "torch": "2.16.0+cpu",
+    "numpy": "2.3.5",
+    "device": "cpu",
+    "scope": "three synthetic camera poses, no RGB inference",
+    "K_max_abs_px": 0.0,
+    "c2w_max_abs": 8.845650700806118e-08,
+    "relative_max_abs": 8.845650700806118e-08
+  },
+  "scope_note": "The verified official codec was run separately on CPU. The complete VGGT checkout and model weights were not loaded."
+}

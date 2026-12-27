@@ -1,0 +1,9 @@
+{
+  "status": "blocked_preflight",
+  "cell": "office_2/seed401",
+  "automatic_expansion": false,
+  "start_3dgs": false,
+  "detail": "预检未通过，真实 VGGT 推理和修正训练尚未启动。\n\n- Step9 capture: missing frozen office_2 transforms or RGB\n- Step12A: D1_step8000.pt unavailable\n- VGGT preflight blocked: Official VGGT git checkout not found | Missing official VGGT-1B checkpoint or SHA-256 mismatch | Requested CUDA device unavailable",
+  "real_inference": false,
+  "training_started": false
+}
