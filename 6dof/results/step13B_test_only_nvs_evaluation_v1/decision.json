@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED",
+  "reason": "The verified Step9 split manifest freezes TRAIN/VAL only. Original capture configs specify 14 TRAIN, 3 VAL and 0 TEST trajectories. No independent frozen TEST asset identified for these three scenes.",
+  "passed_gaussian_checkpoints": 108,
+  "passed_prior_hashes": 18,
+  "historical_1x_gaussian_checkpoints": 27,
+  "expected_test_frames_per_scene": 45,
+  "actual_test_frames_per_scene": {
+    "office_2": 0,
+    "office_3": 0,
+    "office_4": 0
+  },
+  "test_frames_read_or_rendered": 0,
+  "test_evaluations_completed": 0,
+  "optimization_steps": 0,
+  "paper_independent_test_supported": false,
+  "pending": "Locate and supply the pre-existing frozen TEST trajectory/frame manifest, RGB assets, intrinsics and GT camera poses for the three scenes."
+}

@@ -1,0 +1,45 @@
+{
+  "experiment": "step13B_test_only_nvs_evaluation_v1",
+  "base": "c96854607f2ef3b5ef32ff527977282034f5a1d7",
+  "status": "BLOCKED_MISSING_FROZEN_TEST_SPLIT",
+  "scenes": [
+    "office_2",
+    "office_3",
+    "office_4"
+  ],
+  "seeds": [
+    401,
+    502,
+    603
+  ],
+  "noise_levels": {
+    "N05": 0.5,
+    "N10": 1.0,
+    "N20": 2.0
+  },
+  "methods": {
+    "N0": "fixed noisy TRAIN cameras, photo-only Gaussian fit",
+    "N1": "Step9 G1",
+    "N2": "G1 and Step12B D0 constraint",
+    "N3": "G1 and Step12B D1 constraint"
+  },
+  "split_manifest_sha256": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755",
+  "test_requirement": "Three pre-existing frozen TEST trajectories, 45 matching RGB images and C2W poses, original intrinsics and no overlap with TRAIN or VAL, per scene.",
+  "model": {
+    "step": 3000,
+    "gaussians": 24000,
+    "expected_evaluations": 108,
+    "optimization_steps": 0
+  },
+  "metrics": "Reuse Step13B evaluate, gsplat at 160x120, RGB in [0,1], FP32, archived LPIPS v0.1 VGG weights.",
+  "aggregation": "Mean of 45 image scores per cell. For each noise and method, report mean and sample standard deviation across nine scene-seed means and separate scene means.",
+  "paired_contrasts": [
+    "N1-N0",
+    "N2-N0",
+    "N3-N0",
+    "N3-N1",
+    "N3-N2"
+  ],
+  "paired_sign": "Candidate minus control for PSNR and SSIM, control minus candidate for LPIPS.",
+  "qualitative_selection": "Seed 401, first trajectory by original frozen ID, frame index 7, fixed across methods and levels."
+}
