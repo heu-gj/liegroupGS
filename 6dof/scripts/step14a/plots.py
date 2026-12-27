@@ -32,7 +32,7 @@ def _trajectories(keys, gt, p, folder, suffix, corrected):
     fig = plt.figure(figsize=(3.4 * len(keys), 3.4), constrained_layout=True)
     for i, key in enumerate(keys):
         ax = fig.add_subplot(1, len(keys), i + 1, projection="3d")
-        tracks = {m: t[i, :, :3, 3] for m, t in {"GT": gt, "B0": p["B0"], "B3": p["B3"]}.items()}
+        tracks = {m: t[i, :, :3, 3] for m, t in {"GT": gt, **{m: p[m] for m in ("B0","B3") if m in p}}.items()}
         all_points = np.concatenate(list(tracks.values()))
         mid = (all_points.min(0) + all_points.max(0)) * .5
         width = max(.001, np.ptp(all_points, axis=0).max()) * .56
@@ -116,3 +116,36 @@ def make_figures(val_gt, val_preds, figs, *, scene="office_2", seed=401):
         axes[0].legend(fontsize=8, frameon=False, ncol=2, loc="lower center", bbox_to_anchor=(.5, 1))
         _save(fig, folder, "correction_distribution", f"Correction magnitude   /   {suffix}")
         scene_effects({scene: scores}, folder, f"VAL · seed {seed}")
+
+
+def baseline_report(train_gt, val_gt, raw, out, figs):
+    """Publish B0-only measurements when the TRAIN scale check blocks training."""
+    from .metrics import relative, _score, _write
+
+    figs.mkdir(exist_ok=True, parents=True)
+    motion = []
+    for split, labels in [("train", train_gt), ("val", val_gt)]:
+        keys = sorted(labels)
+        g, x = [np.stack([relative(source[k]) for k in keys]) for source in (labels, raw[split])]
+        rows = []
+        for i, name in enumerate(keys + ["ALL"]):
+            idx = slice(None) if name == "ALL" else slice(i, i+1)
+            meta = dict(scene="office_2", split=split.upper(), trajectory=name, method="B0",
+                        assumption="one native unit treated as one metre")
+            stats, horizons = _score(g[idx], x[idx], x[idx])
+            rows.append({**meta, **stats})
+            motion.extend({**meta, **row} for row in horizons)
+        _write(out / f"{split}_pose_metrics.csv", rows)
+    _write(out / "multihorizon_rpe.csv", motion)
+    _trajectories(keys, g, {"B0": x}, figs, "office_2 VAL, 1 unit assumed = 1 m", False)
+    fig, axes = plt.subplots(1, 2, figsize=(8, 3.2), constrained_layout=True)
+    for ax, unit, label in zip(axes, ("translation_rpe_mm", "rotation_rpe_deg"),
+                               ("Translation (mm)", "Rotation (degrees)")):
+        for name in keys + ["ALL"]:
+            points = [r[unit] for r in motion if r["split"] == "VAL" and r["trajectory"] == name]
+            ax.plot(HORIZONS, points, ".-", label=name,
+                    **({"color": "#172940", "lw": 2.4} if name == "ALL" else {"lw": 1}))
+        ax.set(xticks=HORIZONS, xlabel="Frame gap", ylabel=label)
+        ax.grid(alpha=.2)
+    axes[1].legend(fontsize=7)
+    _save(fig, figs, "vggt_rpe", "B0 VGGT relative errors   /   office_2 VAL, 1 unit assumed = 1 m")

@@ -158,6 +158,8 @@ def execute(args, root, out, figs, work):
         a.export_labels(work / "gt" / "val", records["val"], vgt)
         write(out / "vggt_val_pose_manifest.json", records["val"])
         audit = metrics.scale_audit(gt, raw["train"], out, val_gt=vgt, val_raw=raw["val"])
+        from .plots import baseline_report
+        baseline_report(gt, vgt, raw, out, figs)
         val = list(audit["VAL"].values())
         t, r = [float(np.sqrt(np.mean([row["raw"][k]**2 for row in val])))
                 for k in ("translation_rmse_mm", "rotation_rmse_deg")]

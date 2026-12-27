@@ -1,4 +1,5 @@
 """Disposable integration tests with synthetic inputs. Never publish these outputs."""
+import csv
 import contextlib
 import io
 import tempfile
@@ -157,7 +158,16 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual((status, decision["status"]), (3, "pause_for_scale_review"))
         self.assertFalse(decision["training_started"])
         self.assertFalse((self.work / "checkpoints").exists())
-        self.assertFalse((self.out / "val_pose_metrics.csv").exists())
+        for filename, count in (("val_pose_metrics.csv", 4), ("train_pose_metrics.csv", 15),
+                                ("multihorizon_rpe.csv", 19 * 6)):
+            with (self.out / filename).open() as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual(len(rows), count)
+            self.assertEqual({row["method"] for row in rows}, {"B0"})
+        self.assertFalse((self.out / "pilot_metrics.csv").exists())
+        for stem in ("vggt_trajectories", "vggt_rpe"):
+            for ext in ("png", "pdf"):
+                self.assertTrue((self.figs / f"{stem}.{ext}").is_file())
         audit = assets.read(self.out / "vggt_scale_audit.json")
         self.assertEqual(len(audit["VAL"]), 3)
         self.assertTrue(any("traj_000" in r for r in audit["reasons"]))

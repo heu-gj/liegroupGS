@@ -1,0 +1,290 @@
+[
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed401/D1_step8000.pt",
+    "sha256": "88820bfcc387a8aecbfecb4c151b0f70a8f7c425357101068687bfd1d1fc2f82",
+    "identity": {
+      "scene": "office_2",
+      "seed": 401,
+      "method": "D1",
+      "source_sha256": "847d21eec0ac9b492155df96ad2ea8e28dae1fca786bd5f5b25668d8d158f69c",
+      "schedule_sha256": "f94cf674e252936fcc2ef34a3c1460e1de087e01f73bbde2c09ec426a94e7a88",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      -0.06351642310619354,
+      0.3946491479873657,
+      -1.786770224571228
+    ],
+    "scale": 1.769039511680603,
+    "train_rms": 0.8119295929119628,
+    "orthogonal_max": 4.172325134277344e-07,
+    "composition_max": 4.470348358154297e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed502/D1_step8000.pt",
+    "sha256": "758fae76ba5f0c74489ec6931dbacf20cb79bda70ec9bf7a1c58d3a7805e6344",
+    "identity": {
+      "scene": "office_2",
+      "seed": 502,
+      "method": "D1",
+      "source_sha256": "d13fe93be66f47749dcb1bfad85a19e948947f3f43fe5f5a321d2be9f075641b",
+      "schedule_sha256": "ffd13dd3cd004be3c07b329a4595702c79298efe30876920f7342290a410a20c",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      -0.06351642310619354,
+      0.3946491479873657,
+      -1.786770224571228
+    ],
+    "scale": 1.769039511680603,
+    "train_rms": 0.9511064932181531,
+    "orthogonal_max": 5.364418029785156e-07,
+    "composition_max": 4.5821070671081543e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed603/D1_step8000.pt",
+    "sha256": "06eda71b5f41e1fb30ff4e9c5389b67ac10e34f02b09230544b28984317c2344",
+    "identity": {
+      "scene": "office_2",
+      "seed": 603,
+      "method": "D1",
+      "source_sha256": "f73e6356ac9f2174315af151581c5b4ab92ad581f685d1e6dde4c432e0048934",
+      "schedule_sha256": "9603f1c45b5f52a6812ae84d68904098d80233a1031e59102a6fa3132fa7280d",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      -0.06351642310619354,
+      0.3946491479873657,
+      -1.786770224571228
+    ],
+    "scale": 1.769039511680603,
+    "train_rms": 1.0342882020403525,
+    "orthogonal_max": 3.5762786865234375e-07,
+    "composition_max": 2.384185791015625e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_3/seed401/D1_step8000.pt",
+    "sha256": "9f834b5f34cd704872899ec5026ee21f92ad8ff5729467c7e6bae771f8cadc44",
+    "identity": {
+      "scene": "office_3",
+      "seed": 401,
+      "method": "D1",
+      "source_sha256": "d3586ac2e054b6c98746dfea63e088c7c2ff4c37be7025cbb21eac4c779e6e45",
+      "schedule_sha256": "8d624fc94795c60a53ec026c714d37f489145778be438cc022e7bce25b5b7ba7",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      -1.4010300636291504,
+      0.3846890330314636,
+      1.6771975755691528
+    ],
+    "scale": 2.734642505645752,
+    "train_rms": 0.8236478488188802,
+    "orthogonal_max": 3.5762786865234375e-07,
+    "composition_max": 4.76837158203125e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_3/seed502/D1_step8000.pt",
+    "sha256": "5f497aba43e7cebb2a78d49a3120ff5049572c729f9e45ad7e5061b944c150c8",
+    "identity": {
+      "scene": "office_3",
+      "seed": 502,
+      "method": "D1",
+      "source_sha256": "bc63bcf63fd07f3849d51c36e2217d8048b3e22330728c3287efaf2fb0b7e831",
+      "schedule_sha256": "d1b761e548a6521406195a5ab0d627cc19c80e51e435da230a5e3179f773a90b",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      -1.4010300636291504,
+      0.3846890330314636,
+      1.6771975755691528
+    ],
+    "scale": 2.734642505645752,
+    "train_rms": 1.0778694957924158,
+    "orthogonal_max": 2.980232238769531e-07,
+    "composition_max": 4.76837158203125e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_3/seed603/D1_step8000.pt",
+    "sha256": "c4910f1729a8fcdf8c3dbbeb005a417c8e693f6e870b1523631ff906452f67c7",
+    "identity": {
+      "scene": "office_3",
+      "seed": 603,
+      "method": "D1",
+      "source_sha256": "79e6de711928db6475c0587136c47946ad3f611ab3e8c1c6c57e4ca2336f99b2",
+      "schedule_sha256": "39ca0fbfef60f181f065f0a186a1168085121d7d676d66c8337cb1652b755109",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      -1.4010300636291504,
+      0.3846890330314636,
+      1.6771975755691528
+    ],
+    "scale": 2.734642505645752,
+    "train_rms": 1.019726238312958,
+    "orthogonal_max": 3.5762786865234375e-07,
+    "composition_max": 8.344650268554688e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_4/seed401/D1_step8000.pt",
+    "sha256": "c2d4cd729bd3d813817289b085f6e4d83c37dbe5db5f2b2bf377febe224bfa19",
+    "identity": {
+      "scene": "office_4",
+      "seed": 401,
+      "method": "D1",
+      "source_sha256": "cb0adbcec0aa6279c34e7c3bdc68549eff94c7b79c48bc62abf9e1673477c50f",
+      "schedule_sha256": "f3e122bc77e94cb68753f6bd494dc14334da3057b4b706fe4c02fe06fb89bf82",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      1.7545253038406372,
+      0.4050928056240082,
+      -1.9319676160812378
+    ],
+    "scale": 1.886020302772522,
+    "train_rms": 0.7167968771577755,
+    "orthogonal_max": 4.76837158203125e-07,
+    "composition_max": 7.152557373046875e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_4/seed502/D1_step8000.pt",
+    "sha256": "1f7a470ef73330a62857514a92414d8311533e8d1de61ddf622334261017492b",
+    "identity": {
+      "scene": "office_4",
+      "seed": 502,
+      "method": "D1",
+      "source_sha256": "7193e22b7138f8329568fd89421bf917909c4a38b50756a095bb340e99c0c410",
+      "schedule_sha256": "64093be093ec0712711daea9831e5815e6babe0d654b56fc4fc0ce83f98d327a",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      1.7545253038406372,
+      0.4050928056240082,
+      -1.9319676160812378
+    ],
+    "scale": 1.886020302772522,
+    "train_rms": 0.9185415717832043,
+    "orthogonal_max": 3.5762786865234375e-07,
+    "composition_max": 7.152557373046875e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  },
+  {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_4/seed603/D1_step8000.pt",
+    "sha256": "e0e24dbd6b65e3722e232ae31f6c35868a764912ace1707ed3df1165fc4eabdf",
+    "identity": {
+      "scene": "office_4",
+      "seed": 603,
+      "method": "D1",
+      "source_sha256": "ba28871a1d5cd8528959061675ff7fc345c5fc78fe0102dfb7f9dd99672f7299",
+      "schedule_sha256": "a66f35c34ee28491a5fea8ec775b79007d4dac729933c5b887caeb2dbc1a4b49",
+      "protocol_sha256": "1ff75f3fa5c840f3850a5b5fe6c0c01bb827d3f9e214e1917cb4d50134723532"
+    },
+    "strict": true,
+    "latent_dim": 16,
+    "params": {
+      "total": 11985,
+      "encoder": 6032,
+      "decoder": 5833,
+      "motion_gauge": 120
+    },
+    "center": [
+      1.7545253038406372,
+      0.4050928056240082,
+      -1.9319676160812378
+    ],
+    "scale": 1.886020302772522,
+    "train_rms": 0.9837919726600566,
+    "orthogonal_max": 2.384185791015625e-07,
+    "composition_max": 4.76837158203125e-07,
+    "optimizer_states": 13,
+    "optimizer_reused": false,
+    "correction_head": false
+  }
+]
