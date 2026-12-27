@@ -1,7 +1,7 @@
 {
-  "render_asset": "/shares/zhangqun/Camera_pose_representation/replica_dataset/office_0/mesh.ply",
-  "collision_asset": "/shares/zhangqun/Camera_pose_representation/replica_dataset/office_0/mesh.ply",
-  "nav_asset": "/shares/zhangqun/Camera_pose_representation/replica_dataset/office_0/habitat/mesh_semantic.navmesh",
+  "render_asset": "/data1/users/zhangqun/datasets/replica_dataset/office_0/mesh.ply",
+  "collision_asset": "/data1/users/zhangqun/datasets/replica_dataset/office_0/mesh.ply",
+  "nav_asset": "/data1/users/zhangqun/datasets/replica_dataset/office_0/habitat/mesh_semantic.navmesh",
   "up": [
     0,
     1,

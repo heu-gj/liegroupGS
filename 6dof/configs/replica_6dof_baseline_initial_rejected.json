@@ -1,6 +1,6 @@
 {
   "version": "replica_6dof_baseline_v1", "seed": 0,
-  "replica_root": "/shares/zhangqun/Camera_pose_representation/replica_dataset",
+  "replica_root": "/data1/users/zhangqun/datasets/replica_dataset",
   "scene": "office_0", "physical_gpu": 2,
   "width": 160, "height": 120, "hfov_deg": 80.0,
   "trajectory_count": 20, "frames_per_trajectory": 15,
