@@ -1,0 +1,14 @@
+{
+  "paths": [
+    [
+      "train",
+      "traj_000"
+    ],
+    [
+      "val",
+      "traj_006"
+    ]
+  ],
+  "passed": true,
+  "gt_used": false
+}

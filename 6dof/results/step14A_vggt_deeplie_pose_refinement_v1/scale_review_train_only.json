@@ -1,0 +1,111 @@
+{
+  "scope": "TRAIN-only leave-one-trajectory-out diagnostic. No correction training or VAL calibration.",
+  "estimate": "Median across 13 other TRAIN paths of sum(dot(gt_i,raw_i))/sum(dot(raw_i,raw_i)) after independent first-camera normalization. No SE3 alignment.",
+  "applied_to_predictions": false,
+  "allow_training": false,
+  "complete_folds": 14,
+  "paths": {
+    "traj_000": {
+      "own_projection_scale": 2.553305928494988,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 786.2149212385583,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 292.7241864808381
+    },
+    "traj_001": {
+      "own_projection_scale": 2.6345694202917365,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 563.4467465630952,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 69.48913070329527
+    },
+    "traj_002": {
+      "own_projection_scale": 1.8522783877311644,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 276.1073727430208,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 254.20299901167198
+    },
+    "traj_003": {
+      "own_projection_scale": 1.955411345417241,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 781.8383121859023,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 558.5604985648118
+    },
+    "traj_004": {
+      "own_projection_scale": 1.8969582816016912,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 472.02489723453596,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 416.6275401277987
+    },
+    "traj_005": {
+      "own_projection_scale": 2.872715542141533,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 658.8311729735859,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 161.1727059006878
+    },
+    "traj_007": {
+      "own_projection_scale": 1.5340682634466447,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 435.9186768644243,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 874.4459543767084
+    },
+    "traj_009": {
+      "own_projection_scale": 3.3896722012769325,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 1156.3912146902928,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 506.56804365857255
+    },
+    "traj_010": {
+      "own_projection_scale": 1.5811760954831502,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 420.491735612925,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 729.7818769585866
+    },
+    "traj_011": {
+      "own_projection_scale": 5.031386047899069,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 460.6090065532427,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 296.9593752307887
+    },
+    "traj_012": {
+      "own_projection_scale": 3.350760333613217,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 1050.7374781052042,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 452.92703233166225
+    },
+    "traj_014": {
+      "own_projection_scale": 3.236373774143446,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 1030.9777725610936,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 369.4630356224277
+    },
+    "traj_015": {
+      "own_projection_scale": 2.5167066117741212,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 708.0458702690981,
+      "held_out_train_scale": 2.6345694202917365,
+      "held_out_train_rmse_mm": 245.88939454605378
+    },
+    "traj_016": {
+      "own_projection_scale": 4.087811550814683,
+      "other_paths": 13,
+      "raw_one_unit_as_m_rmse_mm": 748.8835369364491,
+      "held_out_train_scale": 2.553305928494988,
+      "held_out_train_rmse_mm": 397.9988526003952
+    }
+  },
+  "pooled_raw_mm": 728.2728196103442,
+  "pooled_held_out_train_mm": 452.708058955583,
+  "paths_improved": 12,
+  "candidate_train_median": 2.593937674393362
+}

@@ -1,0 +1,17 @@
+{
+  "status": "pause_for_scale_review",
+  "cell": "office_2/seed401",
+  "automatic_expansion": false,
+  "start_3dgs": false,
+  "detail": "TRAIN 尺度超出预设范围，已暂停六自由度训练。B0 在 VAL 上按每单位 1 米比较，首帧归一化后的平移 RMSE 为 445.597 mm，旋转 RMSE 为 4.5551°。尺度不明时前者只表示数值偏差。逐轨迹刚体和 Sim(3) 拟合仅作诊断。\n\n- traj_000: scale or radius ratio outside [0.8, 1.25]\n- traj_001: scale or radius ratio outside [0.8, 1.25]\n- traj_002: scale or radius ratio outside [0.8, 1.25]\n- traj_003: scale or radius ratio outside [0.8, 1.25]\n- traj_004: scale or radius ratio outside [0.8, 1.25]\n- traj_005: scale or radius ratio outside [0.8, 1.25]\n- traj_007: scale or radius ratio outside [0.8, 1.25]\n- traj_009: scale or radius ratio outside [0.8, 1.25]\n- traj_010: scale or radius ratio outside [0.8, 1.25]\n- traj_011: scale or radius ratio outside [0.8, 1.25]\n- traj_012: scale or radius ratio outside [0.8, 1.25]\n- traj_014: scale or radius ratio outside [0.8, 1.25]\n- traj_015: scale or radius ratio outside [0.8, 1.25]\n- traj_016: scale or radius ratio outside [0.8, 1.25]\n- TRAIN median scale outside [1/1.1, 1.1]\n- TRAIN scale Q3/Q1 exceeds 1.1\n\nTRAIN 逐轨迹留一诊断中，每次只用另外 13 条轨迹估计一个共享倍率，汇总平移 RMSE 从 728.27 mm 变为 452.71 mm，14 条中有 12 条改善。这些诊断未用于 VAL 或训练。若轨迹间变化明显，单独评估 RGB 尺度预测或仅旋转修正。禁止逐条用 VAL GT 校准。",
+  "real_inference": true,
+  "training_started": false,
+  "train_scale_statistics": {
+    "q1": 1.9324966395026393,
+    "median": 2.7153096320393786,
+    "q3": 3.322662123365775,
+    "q3_over_q1": 1.719362432744472
+  },
+  "val_b0_one_unit_as_meter_rmse_mm": 445.5973249283459,
+  "val_b0_rmse_deg": 4.555149636760272
+}

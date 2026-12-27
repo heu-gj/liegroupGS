@@ -1,0 +1,67 @@
+{
+  "code_sha256": {
+    "scripts/step14a/__init__.py": "19ec4cd6de172f1ceb15684f3960d0c79be6374a050f5a7c57aa9288372a9484",
+    "scripts/step14a/assets.py": "651a7eeee5bb9a21b520aea68d3b4e84e9204ec7fe54bdb32b41de8ae4620559",
+    "scripts/step14a/check_pipeline.py": "e06d73eed655ccf41a77b68ec03f9dad5322fbf26eb4ded196c36e5232a17ec3",
+    "scripts/step14a/inventory.py": "37ae0b8bc9cb3b7392b868b9248a69b33ce95a42ee6f53c1af696a1aa7fa67ae",
+    "scripts/step14a/metrics.py": "2ced31bf7484fde48e4897a030b17cdc483a56e56bc14beda96401368761afef",
+    "scripts/step14a/model.py": "947c931a2f0d67f82d34b7b0a9015a1de2ba831240f57e555c938e74168dda00",
+    "scripts/step14a/plots.py": "d47b46e3dd04ff263ff5a0ba9f1afac4078c77d51b0cafcd8e10fc1ecdc40a28",
+    "scripts/step14a/report.py": "ca7f2d7a47f4f366692bdf27f989190e2033bcdf427a601d1c22e3d167f4b086",
+    "scripts/step14a/run.py": "f81b6c74606a4c1c86281935cf9f146515ced4c8cd4233ae3908b65eada33d50",
+    "scripts/step14a/scale_review.py": "b989497edf9e2c55fabcd1d90249bcd47fc86730d120bf7e0405701658b7c970",
+    "scripts/step14a/test_metrics.py": "c7b1d4555a5d5c821c403221e942cb3fcd2811106f755e74a71dbaaf6111d7a1",
+    "scripts/step14a/test_model.py": "33aaec5c63c6ef9aec6d95ed63125538c62d848127e466ca8650fe0540da2cfa",
+    "scripts/step14a/test_run.py": "fafb89baec08cd3259008bb0fc358f3babd2d8195af45d12390afac0c3ce290a",
+    "scripts/step14a/test_scale_review.py": "883cf660544976ec6874ccb0cfc9ec842d998c2d2f197d4d29d09e29eae6de89",
+    "scripts/step14a/test_vggt.py": "f6c96bd213d0905263cce150bfbf3b5b593fffb3c5955ceaeee4480f32543e78",
+    "scripts/step14a/train.py": "d09264e61f1530e3822aa6bfe33435a64af1e6d4cf24751f9251800111d32fa0",
+    "scripts/step14a/vggt.py": "40731ff22a87fe6bc4ff96c8d5643ba8e9b9ed997fc6e1bec01cdc1f426248cc",
+    "src/cameras/se3.py": "72df5ce80ab3e1551930c0c0f26639bdfa91d73556d6b83f0e277bd8783bc6ed",
+    "src/se3_deeplie_v1/representation.py": "e8a166eb0332f78b207041301d6aa39170016e85da30807435300a9783ff1d67",
+    "src/se3_deeplie_v1/losses.py": "ea160c3517501fd3c0d8dbf0d26110c9b300e2abef4c7dd92ca31f89db3d57ba"
+  },
+  "name": "step14A_vggt_deeplie_pose_refinement_v1",
+  "cell": "office_2/seed401",
+  "branch": "exp/step14a-vggt-deeplie-pose-refinement",
+  "capture": "Step9 OpenCV c2w, SHA-locked transforms and per-frame RGB",
+  "splits": {
+    "train": 14,
+    "val": 3
+  },
+  "frames_per_path": 15,
+  "test": false,
+  "replica_in_vggt_training": true,
+  "image_input": "one full path of ordered RGB only, frozen official VGGT, no GT inputs",
+  "smoke_inference": [
+    "train/traj_000",
+    "val/traj_006"
+  ],
+  "independent_reference": "inv(T0) @ Ti",
+  "scale_rule": "TRAIN-only gate before any optimization. SE3 and Sim3 fits diagnostic only",
+  "scale_limits": {
+    "per_path": [
+      0.8,
+      1.25
+    ],
+    "median": [
+      0.9090909090909091,
+      1.1
+    ],
+    "max_q3_over_q1": 1.1
+  },
+  "smoke": 100,
+  "pilot": 1000,
+  "selection": "fixed final step, pilot restarts from D1 after all smoke gates",
+  "optimizer": "fresh Adam",
+  "lr": 0.0003,
+  "clip_l2": 1.0,
+  "dtype": "float32",
+  "tf32": false,
+  "batch_paths": 4,
+  "schedule": "PCG64 seed 401, choose 4 distinct TRAIN IDs per step in sorted index space, paired",
+  "gt_policy": "TRAIN for D1 checks, scale audit and supervision. VAL labels only after frozen inference",
+  "stop_after_pilot": true,
+  "automatic_expansion": false,
+  "renderer": false
+}

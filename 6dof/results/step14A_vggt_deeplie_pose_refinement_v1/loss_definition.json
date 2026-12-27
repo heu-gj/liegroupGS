@@ -1,0 +1,22 @@
+{
+  "units": {
+    "translation_m": 0.05,
+    "rotation_deg": 5
+  },
+  "horizons": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    10
+  ],
+  "pose": "mean normalized squared translation and SO(3) geodesic errors, omit fixed frame",
+  "motion": "normalized squared Log(inv(h_gt) @ h_hat), h=inv(Ti) @ Tj, mean within then over k",
+  "latent": "mean over k of mean squared latent prediction residual using GT motion only in TRAIN loss",
+  "corr": "mean normalized squared body twist excluding the locked first frame",
+  "reconstruction": "original D1 translation and two-column rotation reconstruction on clean TRAIN chart",
+  "metric": "smooth L1 between squared latent and physical embedding distances on adjacent clean pairs",
+  "variance_floor": "relu(0.01 - mean coordinate variance)",
+  "weights": "TRAIN-only initial full-batch gradient L2 ratio ||grad(pose)||/||grad(term)||, inactive hinge shares metric coefficient. Exact norms and coefficients saved for each arm"
+}
