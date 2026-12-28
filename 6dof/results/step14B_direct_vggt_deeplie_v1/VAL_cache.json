@@ -1,0 +1,139 @@
+{
+  "split": "val",
+  "scene": "office_2",
+  "source_commit": "7d05c15ec653344feb3302d4fdb0b6a8677e1f91",
+  "numpy": "1.26.4",
+  "historical_manifest_sha256": "2197be6a0066168726648d4207fdd14f316182669b2ba56b628b2f00b31d2004",
+  "transforms_sha256": "568519afbd0c8c658e74ade6010a61b19bfcf82fbaff385bbdf208ec8a9ab9c6",
+  "source": "frozen RGB-only VGGT, native OpenCV c2w, no scaling or alignment",
+  "vggt_revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "vggt_weights_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+  "feature_definition": {
+    "order": [
+      "log_fx_w_median",
+      "log_fy_h_median",
+      "log_depth_q25",
+      "log_depth_q50",
+      "log_depth_q75",
+      "log_step_q25",
+      "log_step_q50",
+      "log_step_q75"
+    ],
+    "log": "natural",
+    "floor_native": 1e-08,
+    "focal": "median over 15 frames of log(fx/W), log(fy/H), using processed depth dimensions",
+    "quantiles": "log(max(Qp(x), floor_native)), p=0.25, 0.50, 0.75, linear interpolation",
+    "depth": "pool finite positive predicted depth pixels across all 15 frames",
+    "step": "14 Euclidean distances between consecutive raw c2w camera centres",
+    "inputs": [
+      "predicted K",
+      "predicted depth",
+      "adjacent camera centre differences"
+    ],
+    "excluded": [
+      "GT",
+      "trajectory ID",
+      "frame ID",
+      "absolute camera locations",
+      "split"
+    ]
+  },
+  "paths": {
+    "traj_006": {
+      "frame_ids": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "predictions_sha256": "e87fde3bf1dcd3607df9a0a75395b40c97d5c88e756d809f91cae562f5812090",
+      "cache_manifest_sha256": "71a87bd626d6b149862f705a2bd6ec4f4101d610dc0ebad065aa7eedb79d8362",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_008": {
+      "frame_ids": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "predictions_sha256": "7f8ae6889422177bcd4d87cb619eebf451569695077566d50705063555cfaa53",
+      "cache_manifest_sha256": "5fbfb55770c482a991371c6067d82d4644564ea24d745a35cc83db4c31184f1b",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_013": {
+      "frame_ids": [
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "predictions_sha256": "2df57faf6c7b420b05c894f1c979b24a0162f3399785f73a68ae858ddd15b80f",
+      "cache_manifest_sha256": "750f458abbce560844fe6ebe079b313a1949b6c23220402f8b8582a24ba5b176",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    }
+  }
+}

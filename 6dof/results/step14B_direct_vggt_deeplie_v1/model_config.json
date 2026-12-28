@@ -1,0 +1,397 @@
+{
+  "U-G1": {
+    "features": 96,
+    "width": 130,
+    "parameters": 30426,
+    "inference_parameters": 30426,
+    "initial": "7fba3016962775cf162e770f4acdbac2e8f81e9dc0c4c15930e8b2055e3f3038",
+    "head": "66206cc7df043719697da0f7c87685cb82ea37ae4b1661b6d88036ebe673a055",
+    "D1": "fixed global chart only",
+    "group": false,
+    "horizons": [
+      1
+    ],
+    "latent": 0,
+    "losses": [
+      "pose",
+      "motion",
+      "corr"
+    ]
+  },
+  "U-G6": {
+    "features": 96,
+    "width": 130,
+    "parameters": 30426,
+    "inference_parameters": 30426,
+    "initial": "7fba3016962775cf162e770f4acdbac2e8f81e9dc0c4c15930e8b2055e3f3038",
+    "head": "66206cc7df043719697da0f7c87685cb82ea37ae4b1661b6d88036ebe673a055",
+    "D1": "fixed global chart only",
+    "group": false,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 0,
+    "losses": [
+      "pose",
+      "motion",
+      "corr"
+    ]
+  },
+  "U-M1": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "U-M6": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "U-D1": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "U-D6": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "R-M1": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "R-M6": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "R-D1": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "R-D6": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "L-M1": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "L-M6": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "L-D1": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "L-D6": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "U-M1-H0": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36575,
+    "inference_parameters": 30742,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "folded encoder and decoder",
+    "group": false,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  },
+  "U-D1-H0": {
+    "features": 304,
+    "width": 64,
+    "parameters": 36055,
+    "inference_parameters": 30222,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "head": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+    "D1": "encoder, decoder, gauge",
+    "group": true,
+    "horizons": [
+      1
+    ],
+    "latent": 16,
+    "losses": [
+      "pose",
+      "motion",
+      "corr",
+      "latent",
+      "reconstruction",
+      "metric",
+      "variance_floor"
+    ]
+  }
+}

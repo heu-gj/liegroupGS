@@ -1,0 +1,58 @@
+{
+  "base": "61693a5d9c2b05841867395ec38ec636681cbeb8",
+  "cell": "office_2/seed401",
+  "arms": [
+    "U-G1",
+    "U-G6",
+    "U-M1",
+    "U-M6",
+    "U-D1",
+    "U-D6",
+    "R-M1",
+    "R-M6",
+    "R-D1",
+    "R-D6",
+    "L-M1",
+    "L-M6",
+    "L-D1",
+    "L-D6",
+    "U-M1-H0",
+    "U-D1-H0"
+  ],
+  "seed": 401,
+  "smoke": 100,
+  "pilot": 1000,
+  "restart": true,
+  "optimizer": "Adam lr=3e-4, batch=4, clip=1",
+  "weights": "initial full TRAIN pose/term gradient ratio per arm; inactive hinge uses metric weight",
+  "context": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    10
+  ],
+  "inputs": "U frozen B0 unchanged, R historical radius, L historical ridge. TRAIN OOF. First-frame c2w. No VAL fitting.",
+  "head": "H1 rho=.05 raw; H0 rho=.2 tanh(raw/4); both phi=20 deg tanh(raw/4)",
+  "stress": [
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "work": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1",
+  "files": {
+    "TRAIN_U.npz": "cb6a346ed0dc4fc960d779d8a1dbcea1e2587e165dd19b35f9e8fb9b11c7bfe8",
+    "TRAIN_R.npz": "fdf46a26c5912954f95b8ee62224bfc3d97f8409e09a9e347691532ea8fa6bea",
+    "TRAIN_L.npz": "845b5f957fc34c479394b61225227a25115e63272ddf3d429f53dd7ab2015e8a",
+    "VAL_U.npz": "0af4d4fa11315d286ba88647f45cd2c58bc2f160e051420fdbceadf02ce5b6c4",
+    "VAL_R.npz": "9c405e93d997090d7754a6582cc4e1948216cb11084e55b1f9a27c8df3c49c0b",
+    "VAL_L.npz": "372837aa004b7327446695c686a75278002cab49ce97a50c4241274543cc7756",
+    "schedule.npy": "def430ab0ab04b9ae39a12d75bb5adf867994809643e0b13b9fe10a53dbfd02f"
+  },
+  "scope": "exploratory previously observed Replica VAL; no TEST",
+  "timing": "training loop including gradient logging under concurrent GPU workloads; inference per sequence, synchronized solo batch of three, excludes VGGT"
+}

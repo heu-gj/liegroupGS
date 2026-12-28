@@ -1,0 +1,491 @@
+{
+  "split": "train",
+  "scene": "office_2",
+  "source_commit": "7d05c15ec653344feb3302d4fdb0b6a8677e1f91",
+  "numpy": "1.26.4",
+  "historical_manifest_sha256": "ccf734197cac4d8d94ab3032cbaaf5e3a1f1f0d20876897b69945f68988a6a01",
+  "transforms_sha256": "568519afbd0c8c658e74ade6010a61b19bfcf82fbaff385bbdf208ec8a9ab9c6",
+  "source": "frozen RGB-only VGGT, native OpenCV c2w, no scaling or alignment",
+  "vggt_revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "vggt_weights_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+  "feature_definition": {
+    "order": [
+      "log_fx_w_median",
+      "log_fy_h_median",
+      "log_depth_q25",
+      "log_depth_q50",
+      "log_depth_q75",
+      "log_step_q25",
+      "log_step_q50",
+      "log_step_q75"
+    ],
+    "log": "natural",
+    "floor_native": 1e-08,
+    "focal": "median over 15 frames of log(fx/W), log(fy/H), using processed depth dimensions",
+    "quantiles": "log(max(Qp(x), floor_native)), p=0.25, 0.50, 0.75, linear interpolation",
+    "depth": "pool finite positive predicted depth pixels across all 15 frames",
+    "step": "14 Euclidean distances between consecutive raw c2w camera centres",
+    "inputs": [
+      "predicted K",
+      "predicted depth",
+      "adjacent camera centre differences"
+    ],
+    "excluded": [
+      "GT",
+      "trajectory ID",
+      "frame ID",
+      "absolute camera locations",
+      "split"
+    ]
+  },
+  "paths": {
+    "traj_000": {
+      "frame_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "predictions_sha256": "6bd9cbddd4df718553c43f41607781a8ccae8e4ecee3fa8d8fc40a0b50dedd85",
+      "cache_manifest_sha256": "9d5750aa2f1f37d6f51e50402d56bc581f5841ec3bbafdba93be47a785d0ada9",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_001": {
+      "frame_ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "predictions_sha256": "db636f6be8fca49201bdf46021238fe99ba7aae450f76b073119d2c67089f93b",
+      "cache_manifest_sha256": "83e7ff0147b71ceefe9ce09e486b59658728642a768a05a5328f83993d360fe6",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_002": {
+      "frame_ids": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "predictions_sha256": "15f2046a8af985bb144b15da27494507b52b3c5fae9c5a9ede5e25aa6294b22e",
+      "cache_manifest_sha256": "c6fec851cfcfa6bcb1accc07fcaf2dc003a93d9a20b629fec4382617af0aa84b",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_003": {
+      "frame_ids": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "predictions_sha256": "778d87d31270aef59efcbea93b62044a892fd4b57deab2ac882a071ed0a10d31",
+      "cache_manifest_sha256": "bddf7b3fc1b86d8fcd437a4a4bc489c57ae0b3883afd7f99da41cbc1db517a17",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_004": {
+      "frame_ids": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "predictions_sha256": "9261c3d52b0d680ec7ce248ea9f9426e1d0155ae2313e8e487302f5eb5fa7a03",
+      "cache_manifest_sha256": "db68157441f59c7e78af87f0467d3ace57026f2ae9049923ff086cb2e23283e4",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_005": {
+      "frame_ids": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "predictions_sha256": "c649add7d90460f8cd3e40a855aaff1bd61a5e07115d4f6eed4615103f430272",
+      "cache_manifest_sha256": "5c9347aeae3a16f389890a51def59e677af0df8f3a426895dc9346fab2e49e8e",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_007": {
+      "frame_ids": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "predictions_sha256": "09bca0a5ae64d54607f60330016dcb2ef6fbd25054f5e870d01fd37c2e9d9204",
+      "cache_manifest_sha256": "8ac0f5ded56ce43b3ad2c21c8b5fe954bf1b6ce75fb9024603fe044afd857895",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_009": {
+      "frame_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "predictions_sha256": "8f3cfe0424e28df1855c6d68d347940680ee0567bbe5dcc29182768340c86740",
+      "cache_manifest_sha256": "33794ce97da6e29b0f97947930234201dfa11807fab9b71a4906e860d6ad3103",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_010": {
+      "frame_ids": [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "predictions_sha256": "e7344ec1cbd09ba1e66897f40f6e06d89e7325b0ff5d49d16d8ee86d9ba401d8",
+      "cache_manifest_sha256": "c16ccbf9c386093e885214759ce2a744822f199941c38f1e4de922981359ec00",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_011": {
+      "frame_ids": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "predictions_sha256": "335458d10d241ef52d7fba9774b283235bacd64c332fedf93b9a3ceedfd84aea",
+      "cache_manifest_sha256": "a03425a953ffe7ba0c7e6e6948f93a631a2d4999a10c897584fd6226eb532b9f",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_012": {
+      "frame_ids": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "predictions_sha256": "8dd7eaaf854a7c7e49e87762a76bd6a30ec1b4ba8517806daddf243c3fc9e552",
+      "cache_manifest_sha256": "cdaff40058cd0ff87669798b783a68ffa51a82d27a13fa76939f47be3fdc106b",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_014": {
+      "frame_ids": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ],
+      "predictions_sha256": "aa71acea82248dfdf6c54f98cb8a9ecf280cf511ccd58081dbc7c7bc7bc664e3",
+      "cache_manifest_sha256": "ae2ed57f797ab8591ba6127da4a40600c8a7cea948377f78f7097a10255f21c0",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_015": {
+      "frame_ids": [
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239
+      ],
+      "predictions_sha256": "bbd0bce784e7827d916696989ab959ae5908d384afae3361bae5f11d41ee4d80",
+      "cache_manifest_sha256": "e7848462f6746c02885f2d74fec1200da1768819434d1dc31f56676d1b32af98",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    },
+    "traj_016": {
+      "frame_ids": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254
+      ],
+      "predictions_sha256": "45f7243104c3f3049f0c81d36ba16bd5d9d6cf9d0b19640a093713411e290a11",
+      "cache_manifest_sha256": "2ad1d43a704bd20cdca190a731cd664e5c62fbe980c0829b0bdf1a27f0246a05",
+      "c2w_max_abs_errors": {
+        "inverse_w2c": 0.0,
+        "relative_c2w": 0.0,
+        "manifest_first_c2w": 0.0
+      },
+      "depth_shape": [
+        15,
+        392,
+        518,
+        1
+      ]
+    }
+  }
+}
