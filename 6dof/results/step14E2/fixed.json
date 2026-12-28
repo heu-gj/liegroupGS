@@ -1,0 +1,653 @@
+{
+  "replay-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/100.pt",
+        "sha256": "7d84a7b0755f5fbcb0a8e4779b8ce55c421f0f76e2fc9c80fe72df3b79b512f5",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 2.9680418400093913,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9580037593841553,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/300.pt",
+        "sha256": "38b3acbba1985eda497fdeaf2528f1175357dcda12241020da14567e1d901a80",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 4.523618342354894,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8399938941001892,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/600.pt",
+        "sha256": "2cc2b6f54f773abf635521ecc8821473e5f6dd18ea01dec103088858de6254ab",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 6.920208700932562,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7642582058906555,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/1000.pt",
+        "sha256": "ed05dda706a519cc509f34fee6f5e6925654c00dc8fddad4b8eb8dffb4e3770c",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 10.06100152246654,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6795243620872498,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/1500.pt",
+        "sha256": "910cee79c766c3937f5505f480eb339c4ba9188e77f5aa9c2d1627d5a4105184",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 13.507650300860405,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6366950273513794,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/2000.pt",
+        "sha256": "a010275bca776e87791c6402ea0e5462e51e08e22958d49e58aa6b9163f19bd8",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 17.6155092343688,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6399276256561279,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/2500.pt",
+        "sha256": "d724143200fd44cd10f620abfff2ee236e36635ef45c809713dfe85ea648e3cf",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 21.89059156179428,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6389809250831604,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/3000.pt",
+        "sha256": "7d7fd4e788accb7e551eddbf8fe57d89674fa33911b07d852d0b843c978588a7",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 25.84788439422846,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6225702166557312,
+        "gaussians": 24000
+      }
+    },
+    "curve": "b9df31accb6a1a76484b3ddf580a93a79dbb9cd082160ba0bb6a98bb7da49244"
+  },
+  "S0-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/100.pt",
+        "sha256": "ab3ea7ebb5920c962aa49ac158f778732179fa96b63c4b1ecb6aa492e4e5abcc",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 1.2001030119135976,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9580036997795105,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/300.pt",
+        "sha256": "cd5ea010c6d66036d3ade1cc8ec92d435a23af242419337caa795a6b7b0ea1ab",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 2.102399092167616,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8399936556816101,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/600.pt",
+        "sha256": "a93c05c8458140442673eb647ad322b011691003435582d6d1faa3c9ba7458bd",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 10.266245254315436,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.764398455619812,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/1000.pt",
+        "sha256": "46b0adbf5f76a085b6dac30fcc0efc31d51cca11fcca360f0e9411d58e3077ed",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 12.03627891652286,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.679640531539917,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/1500.pt",
+        "sha256": "4d7f375824b61f092dff7a0acbea16819279409b5ee0167a087f47edf832f244",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 14.348048918880522,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6365928053855896,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/2000.pt",
+        "sha256": "dfd4a45ca869d5e3736b988e93d3fdb9eb32b0df6c871ac76d6565b278acc625",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 19.5479838186875,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6403408646583557,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/2500.pt",
+        "sha256": "98bd4fdbb3104e57bdd6ef8d4aac13944868726c522a496bd17de034c6e2044a",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 21.886849797330797,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6377809643745422,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S0-F/3000.pt",
+        "sha256": "0c90e404d59cd5ee67c0e1c6ae0bab7aca07e66fcc61edb5155f00f678896d70",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 24.108304453082383,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6220125555992126,
+        "gaussians": 24000
+      }
+    },
+    "curve": "13ab3472b3604d82f8d82bd488ef6bc198c56a9ed91b0acf62a2e52bc1f936b7"
+  },
+  "S1-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/100.pt",
+        "sha256": "e9124654a9fc0ff5a844afb2b753dbce8a98923e063e8dd971835bdf8b21d33c",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 1.304573000408709,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9689308404922485,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/300.pt",
+        "sha256": "ed9bb55b61640fb75cab8cf4e20c3b9fc4aa1a48dfbe4bdb9beb0dd0f088ea2f",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 6.266950692050159,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8774244785308838,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/600.pt",
+        "sha256": "e05a4860fcfe73d9aba5fdefea0f559d4196f5f54847f6c68a02bf5b5c4eac07",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 8.558783964253962,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7911452651023865,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/1000.pt",
+        "sha256": "584c20ec00ef8cd1592af52accf593b7da83753283350ba66e2626db7e25d34b",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 10.339353506453335,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7143217325210571,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/1500.pt",
+        "sha256": "52919f1e167197cecabb6eff02dda7a03da3d1272d593dd77c6503814b937b9a",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 12.536735720932484,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6572367548942566,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/2000.pt",
+        "sha256": "eae2259b9aa3d3da9f4a06e3016911fd95e79c57d58cd387c2a7102fce2a5ca8",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 25.602286565117538,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6221579313278198,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/2500.pt",
+        "sha256": "9f4316bee3bc04b958a45919f390287f43d53480813148c7b0c19bc69254f645",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 27.893672368489206,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6207853555679321,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1-F/3000.pt",
+        "sha256": "853340417b574226a7f1955026961cc861b0f3e8e35941d31741d3ae308d2aaa",
+        "bytes": 1364932,
+        "camera_sha": "df7b4666032f731b73af63ba2885fa6e6a014ec32cf65dda944c5c505ca6f5db",
+        "duration_s": 37.97067739255726,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6202329993247986,
+        "gaussians": 24000
+      }
+    },
+    "curve": "b4d98452b14bdd682bde2b5d4ed5022da92e0dc3fa49769fa6101392c6298ec1"
+  },
+  "S2-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/100.pt",
+        "sha256": "b47be85308cb48bbbb99042d06595e5b00095794255b91aa38981e735d3cd3e1",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 0.45703236758708954,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9753594994544983,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/300.pt",
+        "sha256": "388a569a0a851eb2d7d32bf0e2567daae21d4018947ec9b64f7302e09e336a16",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 1.3701507495716214,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8971264958381653,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/600.pt",
+        "sha256": "b313f3af731bf852db61a32885203c6f7c15942428c44ec9b8bca2a4ab2c0468",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 2.721150491386652,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7810659408569336,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/1000.pt",
+        "sha256": "bf63911f93872e6901a984a9432ad6b0571f35d7633d2620f23825a7ea3a9bba",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 4.503429428674281,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7403233051300049,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/1500.pt",
+        "sha256": "70d86aaffea8596aa62bfa88f5da1c8f3f2b3672a56c000fa18d41e230c17667",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 13.626974446699023,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6804453134536743,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/2000.pt",
+        "sha256": "ee0a2ddb908baa8de5e4ab503e230b3bd4ea95b6638e4bb79095e1998a74767a",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 15.897790694609284,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6082313656806946,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/2500.pt",
+        "sha256": "9ead3840191946943a18faf3a0f8e96914ec6468d5179cea2cbbf2160cc96d3d",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 18.46618039254099,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.5869623422622681,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S2-F/3000.pt",
+        "sha256": "4d16a51b078a9fbd26c5516f47538918eeccd2f9c709ac75ce563c95f5130447",
+        "bytes": 1364932,
+        "camera_sha": "ac32cd33205d3ce0767f7fd53e23dd530306ef242968b0af4b76fa684fae5324",
+        "duration_s": 20.81238668691367,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.5982639193534851,
+        "gaussians": 24000
+      }
+    },
+    "curve": "af16e1d07df6556c4fdc1a164634a02d7caeac47b9266bb2e022149404c8cf34"
+  },
+  "S3-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/100.pt",
+        "sha256": "5244df43ae1004cc1d980fe6285831185bdcd568f33cf26588a70068e1639d82",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 0.4945040140300989,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9701653718948364,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/300.pt",
+        "sha256": "5756d88c24b2c399b296ccfd9925c83fa1a41c647a3cea48162a126633406a11",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 1.415897867642343,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8911523818969727,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/600.pt",
+        "sha256": "6f3032d91fb18f0f160c672056c0657b5def2906f35dcabfcf2857e572656643",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 2.7434928491711617,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7814792990684509,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/1000.pt",
+        "sha256": "b9d88a8193f6817b63fef4c2c2b331c59e9782b001f32b81e6e64b7b28632441",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 7.747963924892247,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7217084765434265,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/1500.pt",
+        "sha256": "b0edd46d2f727bb0f721dc5e7e39fcf8dba1954a7408c4e31e7e4b7f6d3564d6",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 11.072149305604398,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6722444295883179,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/2000.pt",
+        "sha256": "cd7aaedbc68440dc9475e8ef70951849d73571d3ca64f9dbacef20717bea4dae",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 13.434184349142015,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6366003155708313,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/2500.pt",
+        "sha256": "af8eb48e79debf55af3b65ea8171f32cc8ccaf51f06c1d83ea3f812a4850ff07",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 23.918576778844,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6325164437294006,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S3-F/3000.pt",
+        "sha256": "b292b83c79bbdfc09c475fdb1b931b3185d931d945ccc308bd79505f3bc51eb9",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 30.000481658615172,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6353669762611389,
+        "gaussians": 24000
+      }
+    },
+    "curve": "c7eda45801355ffeeaa0aad579404b399b42593c90ec7e3c6bf84013cf82a48b"
+  },
+  "S4-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/100.pt",
+        "sha256": "d830f1695e4e9f99c974a03e83ab1f609a7a1b89c59975d7256089dcd560f4fa",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 0.5076651377603412,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9748766422271729,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/300.pt",
+        "sha256": "dd32e266e27ff8bed5aa156209a38b38aee26ea8b54e12420da40436258e63a1",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 1.456204785965383,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8922107219696045,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/600.pt",
+        "sha256": "a8ae13ffa8955579b35b1dbc3a4215c0fdb09d994aea4f62bf30d1c94ce754f1",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 2.9111669566482306,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8019276261329651,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/1000.pt",
+        "sha256": "3d0ba4cf66ea48e66870942ecdada60b4d82e33594ed2a03c92291d61be23d08",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 4.813787915743887,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7252504825592041,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/1500.pt",
+        "sha256": "bd53db15515c7efc491c37f4314a35ac7d30118e6020fcf2e6be018463d2c8ff",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 7.134952448308468,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6955382227897644,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/2000.pt",
+        "sha256": "547af2549581b8d9d12766762f36f6c2bb5f698c5afc8f87ba1316ff969e6745",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 16.696113989688456,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6553107500076294,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/2500.pt",
+        "sha256": "69973ac0d479c7fd0276c7d3cb90d83c4c8fba292fe50ff0ab04d7d537a8a72e",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 22.782518142834306,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6287898421287537,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S4-F/3000.pt",
+        "sha256": "ce3dbece94d136c031b22bbb0cbd94a5b4775ae521f5e7084e2ded0af4b8dcd2",
+        "bytes": 1364932,
+        "camera_sha": "2690817019abc245e7282118bfd37d85b0ba713b24f4d1808b7818d083710990",
+        "duration_s": 25.668651503510773,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6312679648399353,
+        "gaussians": 24000
+      }
+    },
+    "curve": "0b9ec655411508e5c563d625f2782b2076ae477ec46bf6f7a1b80879eb0bdbdf"
+  },
+  "S5-F": {
+    "steps": {
+      "100": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/100.pt",
+        "sha256": "5fc5b8dcf8fbe4122559740bcdf59bce36b7dbcde1f45f9867203d9d744c5c10",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 1.6555196642875671,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9599509239196777,
+        "gaussians": 24000
+      },
+      "300": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/300.pt",
+        "sha256": "45a74341a0705e42ffaca789085471bffc3f269d833916a0463d4d3391cd9832",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 2.7691193195059896,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.8301789164543152,
+        "gaussians": 24000
+      },
+      "600": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/600.pt",
+        "sha256": "67afe8a5d33b1478b0e450770809398cf91f9f0cf96c9e267eb8ef33eafcf6d7",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 4.501853889785707,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7497883439064026,
+        "gaussians": 24000
+      },
+      "1000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/1000.pt",
+        "sha256": "3b91c354553b37c73396e75729c55585f7790d5a7831a33b938fd2700c80d23d",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 14.279687001369894,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6775527000427246,
+        "gaussians": 24000
+      },
+      "1500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/1500.pt",
+        "sha256": "10674596a2717d149d556082d7091a208ab04ee669c14e5baff7dbd29fbf6c3a",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 19.231676743365824,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6330244541168213,
+        "gaussians": 24000
+      },
+      "2000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/2000.pt",
+        "sha256": "c0f52cefe2ddaa2421c5f48a6a6eb69cd45961ee6701b8a70d951caa01b7881c",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 21.54639608040452,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6232125163078308,
+        "gaussians": 24000
+      },
+      "2500": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/2500.pt",
+        "sha256": "99566b1fe24b86bdccdc4022a6cb7b47ab8a991b96d1300f8e155bd196fbd45e",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 23.753920807503164,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.6023553609848022,
+        "gaussians": 24000
+      },
+      "3000": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5-F/3000.pt",
+        "sha256": "e68f52afc4edd88033885374a03ce3937b31bc0bc1cc816a83a9305ef3ffec33",
+        "bytes": 1364932,
+        "camera_sha": "7dd66c4963f0d587fa12e5bd9ad7bf9260e199496a50cdfbca062f014273eb8e",
+        "duration_s": 30.38691894710064,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.5263313055038452,
+        "gaussians": 24000
+      }
+    },
+    "curve": "11f4edbc75a1a9337091ba1c6b509f3885c2b8d6cd52c7e7513f5df4b62005bc"
+  }
+}
