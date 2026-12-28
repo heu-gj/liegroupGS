@@ -1,0 +1,108 @@
+{
+  "passed": 77,
+  "historical": 61,
+  "step14c": 16,
+  "runs": {
+    "step14a": {
+      "count": 20,
+      "result": "OK",
+      "sha256": "33e1cbb0cf957b82376a8769a0a267bc925397c479c8a270d361661c88d7024c",
+      "transcript": [
+        "....................",
+        "----------------------------------------------------------------------",
+        "Ran 20 tests in 12.881s",
+        "",
+        "OK"
+      ]
+    },
+    "step14as": {
+      "count": 20,
+      "result": "OK",
+      "sha256": "8ba93c57d346a3dc88a4ea4c0d9be664f4403b8010fbd93543807255c4d830ef",
+      "transcript": [
+        "..........TRAIN scale decision metric B0-S 367.2708139222982 B0-L 55.91534853277962 wins 14",
+        "TRAIN scale decision rotation B0-S 289.92159146587346 B0-L 296.8457923900828 wins 2",
+        "TRAIN scale decision rotation B0-S 289.92159146587346 B0-L 296.8457923900828 wins 2",
+        "..........",
+        "----------------------------------------------------------------------",
+        "Ran 20 tests in 9.629s",
+        "",
+        "OK"
+      ]
+    },
+    "step14b": {
+      "count": 15,
+      "result": "OK",
+      "sha256": "77ee6251d474263a7fbdc6aa89c25ff2ff1c00628aa2e0d8e5e96c6dc627262f",
+      "transcript": [
+        "smoke M1 supervised horizons=(1,)",
+        "smoke M6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "smoke D1 supervised horizons=(1,)",
+        "smoke D6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "pilot M1 supervised horizons=(1,)",
+        "pilot M6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "pilot D1 supervised horizons=(1,)",
+        "pilot D6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "..smoke M1 supervised horizons=(1,)",
+        "pilot M1 supervised horizons=(1,)",
+        ".......TRAIN L ('M1',)",
+        "smoke M1 supervised horizons=(1,)",
+        "pilot M1 supervised horizons=(1,)",
+        "TRAIN R ('M1', 'M6', 'D1', 'D6')",
+        "smoke M1 supervised horizons=(1,)",
+        "smoke M6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "smoke D1 supervised horizons=(1,)",
+        "smoke D6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "pilot M1 supervised horizons=(1,)",
+        "pilot M6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "pilot D1 supervised horizons=(1,)",
+        "pilot D6 supervised horizons=(1, 2, 3, 5, 8, 10)",
+        "......",
+        "----------------------------------------------------------------------",
+        "Ran 15 tests in 12.955s",
+        "",
+        "OK"
+      ]
+    },
+    "direct14b": {
+      "count": 6,
+      "result": "OK",
+      "sha256": "647d7ccb7ccc2c213d6dafe3f897a043a2d77f2d267e6b81357b2bc97f8d135f",
+      "transcript": [
+        "......",
+        "----------------------------------------------------------------------",
+        "Ran 6 tests in 5.112s",
+        "",
+        "OK"
+      ]
+    },
+    "step14c": {
+      "count": 16,
+      "result": "OK",
+      "sha256": "0e70e918ef383d702692067c59b31d03fa05866c30e49ea6afd4cb0fafef539e",
+      "transcript": [
+        "test_archive_unchanged (step14c.test_step14c.Regression) ... ok",
+        "test_calibration (step14c.test_step14c.Regression) ... ok",
+        "test_frozen_input (step14c.test_step14c.Regression) ... ok",
+        "test_geometric (step14c.test_step14c.Regression) ... ok",
+        "test_group (step14c.test_step14c.Regression) ... ok",
+        "test_history_and_p0 (step14c.test_step14c.Regression) ... ok",
+        "test_masks (step14c.test_step14c.Regression) ... ok",
+        "test_mlp (step14c.test_step14c.Regression) ... ok",
+        "test_paths (step14c.test_step14c.Regression) ... ok",
+        "test_probe (step14c.test_step14c.Regression) ... ok",
+        "test_scale (step14c.test_step14c.Regression) ... ok",
+        "test_smoke (step14c.test_step14c.Regression) ... ok",
+        "test_complete (step14c.test_sealed.Freeze) ... ok",
+        "test_manifest_guard (step14c.test_sealed.Freeze) ... ok",
+        "test_replay (step14c.test_sealed.Freeze) ... ok",
+        "test_score_guard (step14c.test_sealed.Freeze) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 16 tests in 3.376s",
+        "",
+        "OK"
+      ]
+    }
+  }
+}

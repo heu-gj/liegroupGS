@@ -1,0 +1,24 @@
+{
+  "stage": "Step14C",
+  "status": "exploratory_pilot_complete_paused",
+  "scene": "office_2",
+  "seed": 401,
+  "previously_observed_val": true,
+  "training_configurations": 22,
+  "evaluated_methods": 23,
+  "steps_per_configuration": {"smoke": 100, "pilot_fresh": 1000},
+  "val_selected_configuration": null,
+  "formal_checkpoint_selected": false,
+  "matched_D_vs_M_aggregate_wins_out_of_six": {
+    "position": 6, "rotation": 1, "translation_rpe": 6, "rotation_rpe": 1,
+    "absolute_shape": 0, "post_hoc_scale_residual": 0
+  },
+  "joint_position_rotation_gain_all_three_trajectories": ["D-V4 vs M-V4"],
+  "supported_scope": "Paired position and translation RPE improvements in the observed cell. V4 has joint position and rotation gains relative to M-V4.",
+  "unresolved": ["scale-independent shape", "short-gap motion", "cross-scene and seed generalization", "dimension optimality"],
+  "next_recommendation": "Trajectory-level inner TRAIN validation with fold-specific supervision before choosing a protocol. Keep geometry, MLP and scale controls.",
+  "step14d_design_ready": true,
+  "step14d_started": false,
+  "nine_formal_runs_started": false,
+  "3dgs_started": false
+}

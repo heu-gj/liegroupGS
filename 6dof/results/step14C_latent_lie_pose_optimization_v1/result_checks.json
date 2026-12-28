@@ -1,0 +1,192 @@
+{
+  "sealed_exports": 46,
+  "checkpoints": 44,
+  "total_steps": 24200,
+  "prefix_replay": true,
+  "gradients_replayed": true,
+  "stability_rows": 1926,
+  "latent_rows": 60,
+  "pooled_and_scale_identity": true,
+  "figures": {
+    "01_position": {
+      "pixels": [
+        1051,
+        775
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "09e9189e88355dafa0cbfbba4a9613fff893f3ef16cf8f159d6429e86067093a",
+      "pdf": "6217e16a3b4727efa2f02de8d677a017368678bd0b5ea6e63aa2942d5a3e4ad4"
+    },
+    "02_rotation": {
+      "pixels": [
+        1051,
+        775
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "5e6062504d1addf5d080ca9409fdcf9b4ecf0e28199b0789fc4853bd2d517007",
+      "pdf": "c77a239a93362efd1ab54773429fc909efea12a81373bc87e1cd7c68c07b374d"
+    },
+    "03_latent_mask": {
+      "pixels": [
+        2149,
+        667
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "3202c5de02b307ec2331ccced330d9fb214bac46b9a9847dc439576642d5db39",
+      "pdf": "2661bc370271acd8914e171cb75406384655df64ad46c8931d9ad7eb23bf23c6"
+    },
+    "04_motion_residual": {
+      "pixels": [
+        2149,
+        760
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "fa41f2b429479e508e6a62e20e0590fb72c777d8520642bec81dca2b6c08e396",
+      "pdf": "8b18e44161f9fb89743520efb0c4056b874f3aec77b1ed01750c19a22e849bb9"
+    },
+    "05_group_action": {
+      "pixels": [
+        2149,
+        757
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "fc1178e3e6542a25b7f5ea3fe5e5c3a38d66d3a2c8c2be1b9ebe72c40a55755c",
+      "pdf": "76ad65160016f01931e541bdd91a71158f029efcc7e77475dca809a1ced9d86e"
+    },
+    "06_gradient_balance": {
+      "pixels": [
+        2149,
+        745
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "8403ef81d52d71396a053c8eb891007ccf32c05ac9718a2f7db5873b484d5b89",
+      "pdf": "9eb80cf091c3d1d716bb0cc948ab68a6f34c292680a3985bbb6b62cc9069e7ca"
+    },
+    "07_regularization": {
+      "pixels": [
+        2149,
+        1213
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "996b24c8c0005b15fd93d1f2d6f567065ca3c8e60fab46ce3b56d547f2a0d359",
+      "pdf": "6acdfdae431122cbcfacb663eba1fac0febbb8e7803780b88c829cb86c5398d6"
+    },
+    "08_factorial": {
+      "pixels": [
+        2158,
+        1132
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "1b5a30414b15d053d642d9e044d3e23d1cee81a33b6f19846ad15f3a84dc832d",
+      "pdf": "2123b69beb80ec2b64f87aa5f03bc8ae2034e6e49904e08c8ec14013f44a2735"
+    },
+    "09_gradient_norms": {
+      "pixels": [
+        2158,
+        1216
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "face5837cda17819d92434670a91cecb573d58ec33671e9e288abc038384e6e5",
+      "pdf": "0503dba76e4bb91e03b156bd9ebe4d21859d6044a0930b689305582a7073a7d6"
+    },
+    "10_gradient_cosine": {
+      "pixels": [
+        2149,
+        790
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "7ee99cd6967df827e21993265d47b83aa3df290119a164f14d3c2a026f143b86",
+      "pdf": "47a1144097daf83d9e9423024203e92babf0d83cf4c7fe362ad77301339afd32"
+    },
+    "11_latent_rank": {
+      "pixels": [
+        2149,
+        811
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "054869b36e4077b440d20924d9e2f8fabfbf0b7744003dca0145a612800f21e8",
+      "pdf": "04282daf3195cf4ead3315d8e112be9250003fdce0758cb0d208ded480d76bc6"
+    },
+    "12_residual_error": {
+      "pixels": [
+        2149,
+        1396
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "38ffd058c6e821640a6221f81143c0b6c255dffa035ece0191dc2d27e4eec12a",
+      "pdf": "7d8d50c0082727c5a7c102cadabab8005c47bcb59f77625505a9fc3fde411c40"
+    },
+    "13_scale_only": {
+      "pixels": [
+        2149,
+        742
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "7fffc5fef49713edd4e568c1ca463f9c665687de1381492f76622ea1bf0e7141",
+      "pdf": "acbd5aa5d9e57e8c77d0a01be71d4c3014d6bca397bf11610bdeba5236c0c2f9"
+    },
+    "14_scale_decomposition": {
+      "pixels": [
+        1483,
+        1060
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "e566019e2c37e1e40c70b7f76374b0e7fce519d3dbb5bdffceab8bea4cb12d20",
+      "pdf": "022300fb12a84242e60795bdcbf69fcabb61d7c0633a3b495455b29d19c83aa2"
+    },
+    "15_trajectories": {
+      "pixels": [
+        2052,
+        951
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "bd578712ef861e2760d0f1e0b6b4a06fee9ccb3068239ebf3ad08c268b93ff8c",
+      "pdf": "0701f96b9d815bf89078bcdd5aec080c84d3d5c4fffe1ed886d6acbe393c28e8"
+    },
+    "16_rpe": {
+      "pixels": [
+        2149,
+        880
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "91df6ca0d1c238d48d60ff0ef0ee4fad6ddd39b93590dab58a87dc3a0c3ae0f4",
+      "pdf": "43fb2e5cebd19909d58c7fe9da0c1afe24e0208aa7905c56dec4b5fceda4b902"
+    },
+    "17_convergence": {
+      "pixels": [
+        2149,
+        1219
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "b0fa5bdbf12c05c615094d1ea6b12d78b543fcb9a07307e7b1eebbd15908337f",
+      "pdf": "ebfedad500f86474bf53f37de50191a38c392a086ffb34fd91cbe5915e6544f7"
+    },
+    "18_paired_changes": {
+      "pixels": [
+        2149,
+        1348
+      ],
+      "dpi": 300,
+      "raster_objects_in_pdf": 0,
+      "png": "af1b7890af3997544292734aae4b138e9be46440462e18ce44ed9279cc4af32e",
+      "pdf": "06e6c22b5fac478897692ca6e594731951c5818f165d62144b8462a410a6f6d6"
+    }
+  }
+}
