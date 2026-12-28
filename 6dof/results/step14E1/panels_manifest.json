@@ -1,0 +1,209 @@
+{
+  "selection": "At 160x120, take the lowest-PSNR J-A0 P0 blank on each track. If none is blank, take the highest-PSNR view of that track. Exclude these three examples and select the remaining E2-F P2 minimum, nearest median and maximum PSNR. Break ties by increasing frame ID. Figures 16–17 use the within-track median E2-F P2 PSNR, one view from each track. Selection is for display only.",
+  "use": "Frozen diagnostic display only",
+  "RGB": [
+    0,
+    1
+  ],
+  "error": "Mean absolute RGB channel error at each pixel on a common linear [0, 1] scale.",
+  "mean_scores": "All 45 including blank images. Display arrays are FP16 at 640x480 and FP32 at 160x120.",
+  "sources": [
+    {
+      "method": "J-A0",
+      "protocol": "P0",
+      "resolution": "160x120",
+      "archive": "history_J-A0_val_160x120.npz",
+      "sha256": "0b43e96d2b2ad365902fc2438f96207d8e5839c4b6851a4135ff658a10806e77",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 1.6689300537109375e-06,
+      "scores_sha256": "19f000340847f62785c699e0592318fdd678b6dc37375a3a5c787fd2a237b20c"
+    },
+    {
+      "method": "J-A0",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "history_J-A0_val_160x120.npz",
+      "sha256": "0b43e96d2b2ad365902fc2438f96207d8e5839c4b6851a4135ff658a10806e77",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 3.337860107421875e-06,
+      "scores_sha256": "19f000340847f62785c699e0592318fdd678b6dc37375a3a5c787fd2a237b20c"
+    },
+    {
+      "method": "E0-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E0-F_val_160x120.npz",
+      "sha256": "bde8071ea8bee9754448118fc96585226ed328d4e83a7e655f6cad228e97afcc",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 3.337860107421875e-06,
+      "scores_sha256": "9eefff3cc7e1711443ef501bada3c33f9637e571397fdc79dad51d8db1f11eb7"
+    },
+    {
+      "method": "E2-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E2-F_val_160x120.npz",
+      "sha256": "8b9ccfaa2e2c982a979e7d70d82a160a93e33bd7f876d64e2cb2eae9a70d7c0e",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 2.86102294921875e-06,
+      "scores_sha256": "18fd53dd7186166bcb0a555ae4da3c565a5cff83a0951fa845c037dbfc0d66f6"
+    },
+    {
+      "method": "E3c-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E3c-F_val_160x120.npz",
+      "sha256": "8fe845b1de667810377d3a3e07be589b053f238061db1d87c055dfd559122b94",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 3.3378601038691613e-06,
+      "scores_sha256": "6db37d033706042700fc05957233b476917270dd18c286c3177a73e13f3add1c"
+    },
+    {
+      "method": "E4-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E4-F_val_160x120.npz",
+      "sha256": "f4afb9be7960a9905605d31588aa51285aa582e268551122374e7456b6272565",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 2.86102294921875e-06,
+      "scores_sha256": "ec37b7fa88e5708e017e9dcefbfa64acaa7ea1766fdca9f4aaadd63a10d24044"
+    },
+    {
+      "method": "E5e-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E5e-F_val_160x120.npz",
+      "sha256": "7f6b12270a7f077386f68ed814939cf041c174f2410084e2d97f1dea8782b815",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 2.86102294921875e-06,
+      "scores_sha256": "bfba8fe8f72bb3c7f6024933e1b9322f76ab8a0132b5402762b18a0e54136453"
+    },
+    {
+      "method": "E5a-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E5a-F_val_160x120.npz",
+      "sha256": "310062c221a3e42829740eb27f5c038a31e97ce2b1d297851f6fa0670822d3af",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 3.337860107421875e-06,
+      "scores_sha256": "2157a03029d7611fc5e48b7037f1f1b0f6535e811503a0af816c9f5b0b8d692a"
+    },
+    {
+      "method": "E5b-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E5b-F_val_160x120.npz",
+      "sha256": "1983990d713a435cf5554968afd4ec76af60c414fff8a69baa02c7359de791b6",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 3.337860107421875e-06,
+      "scores_sha256": "13e31e3550f0336528bc5dd2900407020aa9639d8a9f8b77423fa9cc2878cca0"
+    },
+    {
+      "method": "E5c-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E5c-F_val_160x120.npz",
+      "sha256": "05f0aa13eb9a5d2f6c99131ec6b517c73d250a350d3fa11376e45c9b391b0caf",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 3.337860107421875e-06,
+      "scores_sha256": "19dcbc416a4d3db3f318a20ef4e56939970ba44ed658da7f640503cbe16e6fcf"
+    },
+    {
+      "method": "E5d-F",
+      "protocol": "P2",
+      "resolution": "160x120",
+      "archive": "E5d-F_val_160x120.npz",
+      "sha256": "b941b6555f2f62a1cc270e7228b13ee523aaa7d78c41ebe0dcf56a34b3742597",
+      "dtype": "float32",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 2.86102294921875e-06,
+      "scores_sha256": "f1d32573d7a1ab8aac5408532e62feaf78d9095949b6371d7848e9c3b6c566c8"
+    },
+    {
+      "method": "E2-F",
+      "protocol": "P2",
+      "resolution": "640x480",
+      "archive": "E2-F_val_640x480.npz",
+      "sha256": "f50b8999ae34617284f4b452f05f9dd78e2f82a6603754e72f64d930c132e517",
+      "dtype": "float16",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 0.0020089149475133183,
+      "scores_sha256": "18fd53dd7186166bcb0a555ae4da3c565a5cff83a0951fa845c037dbfc0d66f6"
+    },
+    {
+      "method": "E5a-F",
+      "protocol": "P2",
+      "resolution": "640x480",
+      "archive": "E5a-F_val_640x480.npz",
+      "sha256": "3ef20ba3ad551e90be495f1bed62ef8f346f40878a0aa4c0bc0c5623b0b20e4b",
+      "dtype": "float16",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 0.002071380615234375,
+      "scores_sha256": "2157a03029d7611fc5e48b7037f1f1b0f6535e811503a0af816c9f5b0b8d692a"
+    },
+    {
+      "method": "E5b-F",
+      "protocol": "P2",
+      "resolution": "640x480",
+      "archive": "E5b-F_val_640x480.npz",
+      "sha256": "6a4e538c6ca3b01d71c9454ec57dcbe95640ac5321f8e0c7babcc5ef38d7db1e",
+      "dtype": "float16",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 0.0021185874938964844,
+      "scores_sha256": "13e31e3550f0336528bc5dd2900407020aa9639d8a9f8b77423fa9cc2878cca0"
+    },
+    {
+      "method": "E5c-F",
+      "protocol": "P2",
+      "resolution": "640x480",
+      "archive": "E5c-F_val_640x480.npz",
+      "sha256": "3f83c5a5007ac9e6333f4a870da2c2eb990c1aee802d6985268cddce1e4757b3",
+      "dtype": "float16",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 0.002009868621826172,
+      "scores_sha256": "19dcbc416a4d3db3f318a20ef4e56939970ba44ed658da7f640503cbe16e6fcf"
+    },
+    {
+      "method": "E5d-F",
+      "protocol": "P2",
+      "resolution": "640x480",
+      "archive": "E5d-F_val_640x480.npz",
+      "sha256": "54eb4bade9cedcd243dcdc5d9637cd087043ed2eb3d12708c981b7efa92b1cc7",
+      "dtype": "float16",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 0.0019817352294921875,
+      "scores_sha256": "f1d32573d7a1ab8aac5408532e62feaf78d9095949b6371d7848e9c3b6c566c8"
+    },
+    {
+      "method": "E5e-F",
+      "protocol": "P2",
+      "resolution": "640x480",
+      "archive": "E5e-F_val_640x480.npz",
+      "sha256": "1ca76023396891f57d0e2d93aa9a2965f8c2ef9f392770a2ac4f15274729d37b",
+      "dtype": "float16",
+      "views": 45,
+      "max_recomputed_psnr_difference_db": 0.0020079612731933594,
+      "scores_sha256": "bfba8fe8f72bb3c7f6024933e1b9322f76ab8a0132b5402762b18a0e54136453"
+    }
+  ],
+  "files": {
+    "16_resolution.pdf": "40ceb5a74e1fd50bea6779c07f9cd803d13bd0ecd0a73639c92ab681bbe6b95e",
+    "16_resolution.png": "cd3f4ecdcc532a6988ef25d2adace8c2f288ed2fed9b4840802860460f1da8e0",
+    "17_capacity.pdf": "b0be19aa64a73c3045781c07bb3bd8712dc2244bb2583aa5de3473a63a78fb7f",
+    "17_capacity.png": "9e60f6a65128acbaf20e1be1cf67ee21b2dc7ab1a2c3facb83fda8f3e805797c",
+    "18_rgb.pdf": "e8b49e643b879f4ae6f26bf07becbec40e6bdab87515742427333fafeaa41a00",
+    "18_rgb.png": "60c05b5ce90e0a5f9f38713a18f5e28f48459d956664d755596e92a8cca7d0fa",
+    "19_error.pdf": "28b241bc6ee9335c5735f1273ecfc9b7a5631929fade419409b20a25dd579ab3",
+    "19_error.png": "3e199ce3545387afaab74357e4d8059268df977da26b25031ddf86028e340bea"
+  }
+}

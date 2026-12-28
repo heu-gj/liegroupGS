@@ -1,0 +1,22 @@
+{
+  "grid": "160x120",
+  "frames": 210,
+  "pixels": 4031979,
+  "excluded_nonpositive_or_nonfinite_reference": 21,
+  "split": "TRAIN",
+  "diagnostic": "After freezing, optical z, positive reference pixels only. All estimates evaluated.",
+  "z_reference_check": {
+    "optical_z": {
+      "pairs": 196,
+      "count": 3347465,
+      "median_m": 0.00012459131319797478,
+      "p90_m": 0.0010060131669028757
+    },
+    "range": {
+      "pairs": 196,
+      "count": 3282084,
+      "median_m": 0.02588036554838341,
+      "p90_m": 0.0773831140186571
+    }
+  }
+}

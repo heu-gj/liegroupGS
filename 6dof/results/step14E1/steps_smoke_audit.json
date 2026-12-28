@@ -1,0 +1,77 @@
+{
+  "smoke": true,
+  "protocol": "P2",
+  "size": [
+    160,
+    120
+  ],
+  "alignment": "each frozen snapshot, all TRAIN centres",
+  "intermediate_count": 2,
+  "frames": 90,
+  "failures": [],
+  "metric": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "model_to_gt": {
+    "E0-F_s600.pt": {
+      "scale": 1.0000000019583535,
+      "rotation": [
+        [
+          0.9999999999999999,
+          6.088426043149235e-12,
+          4.598031286675123e-10
+        ],
+        [
+          -6.088611292280288e-12,
+          0.9999999999999999,
+          1.6267134224418564e-09
+        ],
+        [
+          -4.5980313605161494e-10,
+          -1.6267128894637799e-09,
+          0.9999999999999999
+        ]
+      ],
+      "translation": [
+        1.9158596931134753e-10,
+        -4.523466323735903e-10,
+        2.29857355371621e-09
+      ]
+    },
+    "E0-F_s1500.pt": {
+      "scale": 1.0000000019583535,
+      "rotation": [
+        [
+          0.9999999999999999,
+          6.088426043149235e-12,
+          4.598031286675123e-10
+        ],
+        [
+          -6.088611292280288e-12,
+          0.9999999999999999,
+          1.6267134224418564e-09
+        ],
+        [
+          -4.5980313605161494e-10,
+          -1.6267128894637799e-09,
+          0.9999999999999999
+        ]
+      ],
+      "translation": [
+        1.9158596931134753e-10,
+        -4.523466323735903e-10,
+        2.29857355371621e-09
+      ]
+    }
+  },
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "duration_s": 6.549486971460283,
+  "peak_mib": 706.39013671875,
+  "selection": "None. All terminal scores retained.",
+  "continuation": "E5e-F extends E5d-F. Shared prefix counted once. Step 5000 carries the E5d-F run ID."
+}

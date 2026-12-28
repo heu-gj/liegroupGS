@@ -1,0 +1,53 @@
+{
+  "paths": {
+    "points": 42641760,
+    "nonpositive_z": 11,
+    "point_distance_over_depth": {
+      "median": 0.023957809433341026,
+      "p90": 0.07752704024314883,
+      "mean": 0.039969749424539736
+    },
+    "projected_residual_160px": {
+      "median": 1.4887995719909668,
+      "p90": 4.64901170730591,
+      "mean": 2.2954294741103927
+    },
+    "confidence_floor_fraction": null
+  },
+  "E2": {
+    "points": 42641760,
+    "nonpositive_z": 270271,
+    "point_distance_over_depth": {
+      "median": 0.17749018967151642,
+      "p90": 0.47999852895736694,
+      "mean": 0.23589559317644612
+    },
+    "projected_residual_160px": {
+      "median": 13.415421485900879,
+      "p90": 37.991802978515636,
+      "mean": 34.55832462227339
+    },
+    "confidence_floor_fraction": {
+      "depth": 0.3166597954681045,
+      "world_points": 0.9997437723020813
+    }
+  },
+  "E5a": {
+    "points": 42641760,
+    "nonpositive_z": 341263,
+    "point_distance_over_depth": {
+      "median": 0.02324732020497322,
+      "p90": 0.07525660321116451,
+      "mean": 0.053238000746655176
+    },
+    "projected_residual_160px": {
+      "median": 1.4282158613204956,
+      "p90": 5.292053890228271,
+      "mean": 7.911440291702083
+    },
+    "confidence_floor_fraction": {
+      "depth": 0.0,
+      "world_points": 0.08575208903197241
+    }
+  }
+}

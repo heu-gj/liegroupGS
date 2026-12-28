@@ -1,0 +1,10 @@
+frame,trajectory,reason,tag,legacy_blank,legacy_psnr,global_psnr,figures
+95,traj_006,P2 median within track,Median,True,9.824480056762695,24.39877700805664,16-17
+128,traj_008,P2 median within track,Median,True,9.430561065673828,14.46238136291504,16-17
+199,traj_013,P2 median within track,Median,False,10.574363708496094,23.262523651123047,16-17
+93,traj_006,P0 lowest PSNR among blanks,Blank,True,9.191469192504885,22.126480102539062,18-19
+131,traj_008,P0 lowest PSNR among blanks,Blank,True,9.270858764648438,14.898041725158691,18-19
+202,traj_013,P0 highest PSNR on track,High,False,10.681266784667969,23.98311424255371,18-19
+123,traj_008,P2 min among remaining views,Low,True,9.396276473999023,14.338397979736328,18-19
+104,traj_006,P2 median among remaining views,Median,False,10.547491073608398,22.89730834960937,18-19
+99,traj_006,P2 max among remaining views,High,False,10.056055068969728,25.857465744018555,18-19

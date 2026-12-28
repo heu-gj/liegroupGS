@@ -1,0 +1,230 @@
+{
+  "split": "TRAIN",
+  "status": "benchmark only",
+  "device": "NVIDIA A100 80GB PCIe",
+  "gpu": "0",
+  "memory": {
+    "free": 55316381696,
+    "total": 85093777408,
+    "peak_allocated": 7727378944,
+    "peak_reserved": 11945377792
+  },
+  "preflight_s": 29.642429063096642,
+  "runs": [
+    {
+      "track": "traj_000",
+      "forward_s": 1.2664849199354649,
+      "preprocess_to_cpu_s": 1.4261713437736034,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.00039908289909362793,
+        "world_points": 0.008229970932006836
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_001",
+      "forward_s": 0.8822400942444801,
+      "preprocess_to_cpu_s": 1.0236698500812054,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0007839202880859375,
+        "world_points": 0.020836353302001953
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_002",
+      "forward_s": 0.6829057969152927,
+      "preprocess_to_cpu_s": 0.8244627509266138,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0016438961029052734,
+        "world_points": 0.01160275936126709
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_003",
+      "forward_s": 0.7379668662324548,
+      "preprocess_to_cpu_s": 0.8803929602727294,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0016885995864868164,
+        "world_points": 0.013080000877380371
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_004",
+      "forward_s": 0.6833838224411011,
+      "preprocess_to_cpu_s": 0.8282207762822509,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0002148747444152832,
+        "world_points": 0.00769805908203125
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_005",
+      "forward_s": 0.6819719020277262,
+      "preprocess_to_cpu_s": 0.8243738375604153,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.00042635202407836914,
+        "world_points": 0.005956768989562988
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_007",
+      "forward_s": 0.6832392374053597,
+      "preprocess_to_cpu_s": 0.8249194892123342,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.003863096237182617,
+        "world_points": 0.018040716648101807
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_009",
+      "forward_s": 0.683616790920496,
+      "preprocess_to_cpu_s": 0.8251952547580004,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0006539225578308105,
+        "world_points": 0.007125735282897949
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_010",
+      "forward_s": 0.6842300798743963,
+      "preprocess_to_cpu_s": 0.826931593939662,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0004036426544189453,
+        "world_points": 0.00495535135269165
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_011",
+      "forward_s": 0.6847665999084711,
+      "preprocess_to_cpu_s": 0.8287976579740644,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0014563798904418945,
+        "world_points": 0.015119493007659912
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_012",
+      "forward_s": 0.6846407633274794,
+      "preprocess_to_cpu_s": 0.8254843624308705,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0008088350296020508,
+        "world_points": 0.009244382381439209
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_014",
+      "forward_s": 0.6830113241448998,
+      "preprocess_to_cpu_s": 0.823758639395237,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.001269698143005371,
+        "world_points": 0.00886547565460205
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_015",
+      "forward_s": 0.6843435410410166,
+      "preprocess_to_cpu_s": 0.8258911818265915,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.0003286004066467285,
+        "world_points": 0.008664965629577637
+      },
+      "tokens": 15615
+    },
+    {
+      "track": "traj_016",
+      "forward_s": 0.6839583031833172,
+      "preprocess_to_cpu_s": 0.8250230113044381,
+      "max_abs_difference": {
+        "pose_enc": 0.0,
+        "w2c": 0.0,
+        "K": 0.0,
+        "depth": 0.00014269351959228516,
+        "world_points": 0.004290282726287842
+      },
+      "tokens": 15615
+    }
+  ],
+  "forward_s": 10.406760041601956,
+  "identity": {
+    "revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+    "weights_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+    "config": {
+      "img_size": 518,
+      "patch_size": 14,
+      "embed_dim": 1024,
+      "enable_camera": true,
+      "enable_point": true,
+      "enable_depth": true,
+      "enable_track": true
+    },
+    "precision": "torch.bfloat16",
+    "adapter_sha256": "40731ff22a87fe6bc4ff96c8d5643ba8e9b9ed997fc6e1bec01cdc1f426248cc",
+    "versions": {
+      "numpy": "1.26.4",
+      "Pillow": "10.2.0",
+      "torch": "2.2.2+cu121",
+      "torchvision": "0.17.2+cu121",
+      "huggingface_hub": "1.24.0",
+      "einops": "0.8.2",
+      "safetensors": "0.7.0"
+    },
+    "preprocessing": "official load_and_preprocess_images(crop), RGB [0,1], W=518, H multiple of 14"
+  },
+  "max_abs_difference": {
+    "pose_enc": 0.0,
+    "w2c": 0.0,
+    "K": 0.0,
+    "depth": 0.003863096237182617,
+    "world_points": 0.020836353302001953
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "endpoints": 36,
+  "frozen_historical": 16,
+  "new_endpoints": 20,
+  "training_starts": 19,
+  "new_updates": 64000,
+  "intermediate_checkpoints": 39,
+  "intermediate_views": 1755,
+  "endpoint_render_rows": 15840,
+  "failures": 0,
+  "shared_families": [
+    "A",
+    "B",
+    "E0",
+    "Oracle",
+    "E1n",
+    "low",
+    "high"
+  ],
+  "figure_pairs": 25,
+  "server_files_excluding_logs": 399
+}
