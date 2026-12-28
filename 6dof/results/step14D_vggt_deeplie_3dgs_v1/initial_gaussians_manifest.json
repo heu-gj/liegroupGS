@@ -1,0 +1,311 @@
+{
+  "snapshots": {
+    "A": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/A_gaussians.pt",
+      "sha256": "5568c03013380e5bc165d289377f53c70f4eeb433bdfed797eb864445f6ff923",
+      "bytes": 1346060,
+      "source": "A0",
+      "count": 24000,
+      "depth_range": [
+        0.11955425544505045,
+        3.3273156832507356
+      ],
+      "depth_scale": [
+        1.0,
+        0.6150991832686875,
+        0.510514928252778,
+        0.6000646234294648,
+        0.5925230053022378,
+        1.1127602696343015,
+        0.5231445713006001,
+        0.9751361077317621,
+        0.46158177702318787,
+        0.9207450660908085,
+        1.2205150585273041,
+        0.770006198296893,
+        0.7054423661730468,
+        0.8527205309077884
+      ],
+      "camera_extra_scale": [
+        1.0,
+        0.6150991832686875,
+        0.510514928252778,
+        0.6000646234294648,
+        0.5925230053022378,
+        1.1127602696343015,
+        0.5231445713006001,
+        0.9751361077317621,
+        0.46158177702318787,
+        0.9207450660908085,
+        1.2205150585273041,
+        0.770006198296893,
+        0.7054423661730468,
+        0.8527205309077884
+      ],
+      "stride_valid": 1.0,
+      "scale_range": [
+        0.0012100996151129181,
+        0.029066127872468792
+      ],
+      "log_scale_clipped": 0.0,
+      "camera_coverage": 210,
+      "sample_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+      "parameters": {
+        "xyz": "da3fd140918c206d3126f993aa5fb1805f4e8608926f179de25d4b18ef8c7d97",
+        "color": "852e433864cffae53955494d419dd3c334207bcd5ce57458c20fc19e8dc1672b",
+        "log_scale": "b33d100adfe45cb9991c9e3e986e34d46a7f2862a2e4adf32f52ce79415fa31b",
+        "quaternion": "2dc2d1e12ca7b134898907899d38225c4f9a5a44433ee3ef11ec5cf4a0f29814",
+        "opacity_logit": "55873fecc61a79e87ca550c7072e38ccdd7ecb600ace286fe4717952a97c42b0"
+      }
+    },
+    "B": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/B_gaussians.pt",
+      "sha256": "80b47a57e876adb4904d090ac256bc5fc9db575cacc9f5406bb21dc9c85a1f79",
+      "bytes": 1346060,
+      "source": "B0",
+      "count": 24000,
+      "depth_range": [
+        0.28222836910206583,
+        19.172394776424547
+      ],
+      "depth_scale": [
+        2.453233360968048,
+        2.8578353305300426,
+        3.0075550686678443,
+        1.7290959254617368,
+        2.5003001876645596,
+        2.884664032395425,
+        1.93316846222882,
+        2.301976389825489,
+        1.9067641879297936,
+        5.305444260789675,
+        2.4961823560336525,
+        2.3742898162911112,
+        2.5966055576385965,
+        3.522965805214815
+      ],
+      "camera_extra_scale": [
+        1.0,
+        0.9999999999999997,
+        1.0000000000000007,
+        1.0000000000000002,
+        1.0000000000000013,
+        1.0000000000000007,
+        1.0,
+        1.0000000000000007,
+        1.0,
+        0.9999999999999994,
+        1.0,
+        1.0,
+        1.000000000000002,
+        0.9999999999999997
+      ],
+      "stride_valid": 1.0,
+      "scale_range": [
+        0.0028566481347987475,
+        0.16748253885202957
+      ],
+      "log_scale_clipped": 0.0,
+      "camera_coverage": 210,
+      "sample_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+      "parameters": {
+        "xyz": "e33bcb53976f5fcc20e1388a0c51d2074335ed231c8c44fc0767f7113e0bea8c",
+        "color": "852e433864cffae53955494d419dd3c334207bcd5ce57458c20fc19e8dc1672b",
+        "log_scale": "6fe6c1191f11c35b2df7ab2aef8599fabd03a9f3e67edc8c8988cd2aad470357",
+        "quaternion": "2dc2d1e12ca7b134898907899d38225c4f9a5a44433ee3ef11ec5cf4a0f29814",
+        "opacity_logit": "55873fecc61a79e87ca550c7072e38ccdd7ecb600ace286fe4717952a97c42b0"
+      }
+    }
+  },
+  "scene": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/scene.npz",
+    "sha256": "6af923d45506107abd40f6801054dc50510c660ee099629c8124976f8278107b",
+    "bytes": 12354708
+  },
+  "cloud": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/cloud.npz",
+    "sha256": "b18426281005f4b8af65e8ff45de1dce0d91fcbb9afa9f700cec0fcba9535eb9",
+    "bytes": 4610702
+  },
+  "registration": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/registration.npz",
+    "sha256": "514873959e2c0dc94d5a6d1c2be50a352dc4b2ce3bcfce58fe999ccfcca8dd28",
+    "bytes": 3180910
+  },
+  "schedule": {
+    "images": 3054721922,
+    "gaussians": 2125424453,
+    "sha256": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95"
+  },
+  "trainer": {
+    "width": 160,
+    "height": 120,
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_rotation_correction_deg": 20.0,
+    "loss_dssim_weight": 0.2,
+    "appearance": "RGB degree-0; fixed Gaussian count, no densification",
+    "fixed_final": true,
+    "precision": "FP32",
+    "tf32": false,
+    "amp": false,
+    "densification": false,
+    "seed": 401,
+    "gaussian_clip_norm": 10.0,
+    "pose_max_translation_units": 0.2,
+    "pose_update": "T_init @ Exp([rho,phi]), cumulative local delta with block norm caps",
+    "gauge": "camera 0 excluded from Adam, bounded per-camera displacement",
+    "pose_optimizer": "Adam on a dense 209 x 6 tensor from step 601 in Joint only",
+    "optimizer": "Adam",
+    "near": 0.05,
+    "far": 30.0,
+    "background_rgb": [
+      0.03,
+      0.03,
+      0.03
+    ],
+    "log_scale_min": -8.0,
+    "log_scale_max": -1.0,
+    "prior": false,
+    "noise": false
+  },
+  "initial": {
+    "A0": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 1.0062813477736172,
+        "p90_px": 3.1899485939995045,
+        "positive": 1.0,
+        "within5": 0.9678302026327467,
+        "covered": 190
+      },
+      "c2w_sha256": "b25b3f0708ce7884d300fd5bcd7266082d28a7055a75a0f0fc6ecb0787b9047b",
+      "centers_span": [
+        1.065192536574247,
+        0.5387392560019004,
+        1.4026854982411705
+      ]
+    },
+    "A1": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 24.018867877531292,
+        "p90_px": 83.21888057585222,
+        "positive": 0.9962389333784097,
+        "within5": 0.08844845437065522,
+        "covered": 142
+      },
+      "c2w_sha256": "52149b80c5f935206dabf9b04923db8c454dc422544044814771ce126d3e5778",
+      "centers_span": [
+        1.7014477538143313,
+        0.7409631863299344,
+        2.330250703697862
+      ]
+    },
+    "A2": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 28.937605283334427,
+        "p90_px": 106.06340900960996,
+        "positive": 0.991622118452469,
+        "within5": 0.05850782851226573,
+        "covered": 139
+      },
+      "c2w_sha256": "c485dda2a5834b1d3744912bcd2ef39fee36a84e2aa696fc054076df0d66efb0",
+      "centers_span": [
+        1.8147551621153708,
+        0.8043078912118742,
+        2.485977006443788
+      ]
+    },
+    "A3": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 29.21078909039706,
+        "p90_px": 108.22695408273162,
+        "positive": 0.9937456420225241,
+        "within5": 0.05734570118536987,
+        "covered": 136
+      },
+      "c2w_sha256": "245710eab75010aa87f427fde8ddb1ab32569e2dd5fc0326827f7d9e92a6eb6c",
+      "centers_span": [
+        1.752771830858399,
+        0.788145716494653,
+        2.508677149483872
+      ]
+    },
+    "B0": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 3.1334064791849445,
+        "p90_px": 15.171068136769927,
+        "positive": 0.9996302322141695,
+        "within5": 0.6341728822870666,
+        "covered": 176
+      },
+      "c2w_sha256": "3660a5efc9ebae7a12efb7ca0657ba2806f5dcdeaaed77a13c8494e0cf4a9a95",
+      "centers_span": [
+        5.7360873238393335,
+        3.6055147490443282,
+        4.885212463722102
+      ]
+    },
+    "B1": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 8.127299235996155,
+        "p90_px": 19.282284623889115,
+        "positive": 0.9996091026264078,
+        "within5": 0.27037420499926046,
+        "covered": 165
+      },
+      "c2w_sha256": "3fac05a25b8da0f6ed90606080c3722f4c04fc135747eccce2f4e70f135a7e71",
+      "centers_span": [
+        5.777902053991903,
+        3.6266220380600913,
+        4.863564577070154
+      ]
+    },
+    "B2": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 9.259484293386665,
+        "p90_px": 21.544426062180463,
+        "positive": 0.9996091026264078,
+        "within5": 0.23294314027933316,
+        "covered": 165
+      },
+      "c2w_sha256": "7acb1232eb48b1776b9abc49698d6fe104c73161ecc3ea7152479378704c60d8",
+      "centers_span": [
+        5.808240494282417,
+        3.5754881518542945,
+        4.895633154257279
+      ]
+    },
+    "B3": {
+      "reprojection": {
+        "matches": 47327,
+        "median_px": 8.444157821077132,
+        "p90_px": 20.664114559410923,
+        "positive": 0.9996407970080504,
+        "within5": 0.26335918186236185,
+        "covered": 161
+      },
+      "c2w_sha256": "2593b8f9a4612e1ca687e40cf836a3e40ea6c49e67d380be0b35262e2511c4d2",
+      "centers_span": [
+        5.751187412828733,
+        3.545032350971052,
+        4.966311608479359
+      ]
+    }
+  }
+}
