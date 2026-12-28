@@ -1,0 +1,9 @@
+{
+  "status": "pilot_complete",
+  "trained": 16,
+  "smoke": 100,
+  "pilot": 1000,
+  "scope": "office_2/401 exploratory VAL",
+  "expand": false,
+  "start_3dgs": false
+}
