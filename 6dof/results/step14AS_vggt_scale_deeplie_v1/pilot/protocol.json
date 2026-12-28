@@ -1,0 +1,68 @@
+{
+  "cell": "office_2/seed401",
+  "source_commit": "7d05c15ec653344feb3302d4fdb0b6a8677e1f91",
+  "stage": "pilot",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "device": "cuda:0",
+    "gpu": "NVIDIA A100 80GB PCIe"
+  },
+  "feature_definition": {
+    "order": [
+      "log_fx_w_median",
+      "log_fy_h_median",
+      "log_depth_q25",
+      "log_depth_q50",
+      "log_depth_q75",
+      "log_step_q25",
+      "log_step_q50",
+      "log_step_q75"
+    ],
+    "log": "natural",
+    "floor_native": 1e-08,
+    "focal": "median over 15 frames of log(fx/W), log(fy/H), using processed depth dimensions",
+    "quantiles": "log(max(Qp(x), floor_native)), p=0.25, 0.50, 0.75, linear interpolation",
+    "depth": "pool finite positive predicted depth pixels across all 15 frames",
+    "step": "14 Euclidean distances between consecutive raw c2w camera centres",
+    "inputs": [
+      "predicted K",
+      "predicted depth",
+      "adjacent camera centre differences"
+    ],
+    "excluded": [
+      "GT",
+      "trajectory ID",
+      "frame ID",
+      "absolute camera locations",
+      "split"
+    ]
+  },
+  "code_sha256": {
+    "scripts/step14as/__init__.py": "f56fe48bdb3ad13430cc1c292dab9f830ee5be401dbf4a3e04565da862f01f15",
+    "scripts/step14as/archived.py": "dd801c4c6c2f30d96bb93d0cd7650f6f02c71f8cadad92a902f2edb10ff68a94",
+    "scripts/step14as/cache.py": "6628d442cea2cd9739b040fff29da8f7e5a36ba78c1d21ea678f9df7be2fa1ec",
+    "scripts/step14as/correction.py": "7818cb4aabc602f03d3ef5210282e52d2cf3c1a81afbf401affa25fb1c921493",
+    "scripts/step14as/figure.py": "ca781b86defb24bae10884e0ad7f23e03f08336dc40d2c6de158ddbb60221d54",
+    "scripts/step14as/run.py": "03215d81eeaff4bb8c0b0173c397a25458fd4a0ad0ae5f96b55ed3be639496b4",
+    "scripts/step14as/scale.py": "c2665e84cd8310bf7f11a40997beef2951441e683fa30cd64c4c64c77730f0c8",
+    "scripts/step14as/scoring.py": "a13cb9b26eea3f1a7add1b8ce9d9c2d2b45263b87e8e0d021d673a87ea011d37",
+    "scripts/step14as/test_cache.py": "45042098c0e25c2a44074639ab5e07cf46a360c7e6950f3ebb44228ce633e532",
+    "scripts/step14as/test_correction.py": "0e0336ca7a32c209fef3afcc5c462b1441a80fab7e521cc05d1877a9460b20ca",
+    "scripts/step14as/test_run.py": "336d70fcfd30517dcac3188925729c626af1ef5ce8999580d7b9176dcfc7bbc3",
+    "scripts/step14as/test_scale.py": "c8c8f421796f0347788ba6a8752551fdc8ba9ccc4ef2822067d8724dea783a37",
+    "scripts/step14as/test_scoring.py": "92fe945ee99cd498dd9166c4b95aa53e54c038637f77e66605510656ca9cb682",
+    "scripts/step14a/assets.py": "651a7eeee5bb9a21b520aea68d3b4e84e9204ec7fe54bdb32b41de8ae4620559",
+    "scripts/step14a/train.py": "d09264e61f1530e3822aa6bfe33435a64af1e6d4cf24751f9251800111d32fa0",
+    "scripts/step14a/model.py": "947c931a2f0d67f82d34b7b0a9015a1de2ba831240f57e555c938e74168dda00",
+    "scripts/step14a/metrics.py": "2ced31bf7484fde48e4897a030b17cdc483a56e56bc14beda96401368761afef",
+    "scripts/step14a/vggt.py": "40731ff22a87fe6bc4ff96c8d5643ba8e9b9ed997fc6e1bec01cdc1f426248cc",
+    "src/cameras/se3.py": "72df5ce80ab3e1551930c0c0f26639bdfa91d73556d6b83f0e277bd8783bc6ed",
+    "src/se3_deeplie_v1/representation.py": "e8a166eb0332f78b207041301d6aa39170016e85da30807435300a9783ff1d67",
+    "src/se3_deeplie_v1/losses.py": "ea160c3517501fd3c0d8dbf0d26110c9b300e2abef4c7dd92ca31f89db3d57ba"
+  },
+  "training_source": "TRAIN OOF",
+  "test": false,
+  "replica_in_vggt_training": true
+}

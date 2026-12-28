@@ -1,0 +1,60 @@
+{
+  "TRAIN": {
+    "B1": {
+      "max_translation_m": 5.339525159797631e-07,
+      "max_rotation_rad": 1.3789542663289467e-07,
+      "max_body_delta_component": 2.3096799850463867e-07,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "B2": {
+      "max_translation_m": 1.5511528772549354e-06,
+      "max_rotation_rad": 2.2304142532902915e-07,
+      "max_body_delta_component": 1.4007091522216797e-06,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "B3": {
+      "max_translation_m": 8.690072945682914e-07,
+      "max_rotation_rad": 1.74849930090204e-07,
+      "max_body_delta_component": 8.21426510810852e-07,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    }
+  },
+  "VAL": {
+    "B1": {
+      "max_translation_m": 4.814712610823335e-07,
+      "max_rotation_rad": 1.1662801568945724e-07,
+      "max_body_delta_component": 1.5459954738616943e-07,
+      "transforms_per_path": 8,
+      "paths": 3,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "B2": {
+      "max_translation_m": 5.5033518719938e-07,
+      "max_rotation_rad": 1.5003941200575355e-07,
+      "max_body_delta_component": 5.718320608139038e-07,
+      "transforms_per_path": 8,
+      "paths": 3,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "B3": {
+      "max_translation_m": 6.750078114237112e-07,
+      "max_rotation_rad": 1.8337894402975508e-07,
+      "max_body_delta_component": 5.122274160385132e-07,
+      "transforms_per_path": 8,
+      "paths": 3,
+      "tolerance": 0.0001,
+      "passed": true
+    }
+  }
+}

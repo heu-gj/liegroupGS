@@ -1,0 +1,11 @@
+{
+  "status": "pilot_complete",
+  "cell": "office_2/seed401",
+  "mode": "metric",
+  "scale_gate_passed": true,
+  "input_arm": "B0-L",
+  "expand_to_nine": false,
+  "start_3dgs": false,
+  "next": "scientific review",
+  "scope": "Replica VAL only, no independent TEST"
+}

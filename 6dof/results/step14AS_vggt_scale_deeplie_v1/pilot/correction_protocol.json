@@ -1,0 +1,59 @@
+{
+  "cell": "office_2/seed401",
+  "mode": "metric",
+  "seed": 401,
+  "smoke_steps": 100,
+  "pilot_steps": 1000,
+  "optimizer": "fresh Adam per arm and phase",
+  "lr": 0.0003,
+  "clip": 1.0,
+  "batch": 4,
+  "paired_schedule": true,
+  "split": "TRAIN",
+  "tf32": false,
+  "initialization": "Same verified D1, pilot restarts from D1 after all smoke gates",
+  "labels": "TRAIN c2w",
+  "inputs": "TRAIN out-of-fold calibrated poses",
+  "update": "T @ Exp([rho,phi])",
+  "twist_units": {
+    "rotation_deg": 5,
+    "translation_m": 0.05
+  },
+  "B1": "D1 encoder with basis folded in, residual motion MLP, no explicit group action",
+  "B2": "D1 latent group action with k=1 motion and latent losses",
+  "B3": "D1 latent group action with balanced multi-horizon losses",
+  "context_horizons": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    10
+  ],
+  "motion_and_latent_horizons": {
+    "B1": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "B2": [
+      1
+    ],
+    "B3": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ]
+  },
+  "supervised_terms": "Translation and SO(3) geodesic pose, SE(3) motion, twist norm",
+  "geometry_terms": "Latent prediction, reconstruction, embedding metric and variance floor .01",
+  "geometry_targets": "TRAIN poses",
+  "calibration": "Initial full TRAIN gradients per arm. Inactive hinge shares metric coefficient",
+  "jacobian": "Rank of the D1 chart encoder differential, independent of correction head dimension"
+}

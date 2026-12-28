@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "experiment": "step14as",
+    "cell": "office_2/seed401",
+    "mode": "metric",
+    "d1_state_sha256": "340063f982b75f1eeb15d23b72e2acbabeddc5eff3da23f2dceb26cdb1c39ade",
+    "train_schedule_sha256": "d83abe48636f2c8aa7227b383194c6badaf3aab38d02026ab4e69f2f62304c20",
+    "train_paths": [
+      "traj_000",
+      "traj_001",
+      "traj_002",
+      "traj_003",
+      "traj_004",
+      "traj_005",
+      "traj_007",
+      "traj_009",
+      "traj_010",
+      "traj_011",
+      "traj_012",
+      "traj_014",
+      "traj_015",
+      "traj_016"
+    ],
+    "train_tensor_sha256": "a98aa0fd55bf6169197b750aad213dc7e502cc1cfe7800fca4702679b1aaa601"
+  },
+  "passed": true,
+  "arms": {
+    "B1": {
+      "passed": true,
+      "steps": 100,
+      "gates": {
+        "finite": true,
+        "gradient": true,
+        "head_changed": true,
+        "equivariance": true,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "jacobian_passed": true
+      },
+      "geometry": {
+        "train_frames": 210,
+        "latent_rms": 0.7406620317016008,
+        "effective_rank": 2.7583298990233054,
+        "max_translation_twist_m": 0.06587045639753342,
+        "max_rotation_twist_rad": 0.035573918372392654,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "min_rank": 6,
+        "min_singular_value": 0.18708606762077146,
+        "fd_max_abs": 4.81469308866167e-11,
+        "jacobian_passed": true
+      },
+      "equivariance": {
+        "max_translation_m": 4.915124804938387e-07,
+        "max_rotation_rad": 1.3822672428887017e-07,
+        "max_body_delta_component": 3.725290298461914e-08,
+        "transforms_per_path": 8,
+        "paths": 14,
+        "tolerance": 0.0001,
+        "passed": true
+      },
+      "head_initial_sha256": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+      "head_min_gradient": 0.5501763820648193,
+      "encoder_min_gradient": 0.11173223704099655,
+      "initial_loss": 94.20079040527344,
+      "last_loss": 71.00021362304688,
+      "calibration": {
+        "norms": {
+          "pose": 1.6974551677703857,
+          "motion": 1.5456278324127197,
+          "latent": 0.07148519903421402,
+          "corr": 0.3696807324886322,
+          "reconstruction": 1.7089436054229736,
+          "metric": 4.863556387135759e-05,
+          "variance_floor": 0.017075276002287865
+        },
+        "weights": {
+          "pose": 1.0,
+          "motion": 1.0982302027524078,
+          "latent": 23.74554720002885,
+          "corr": 4.591678761139067,
+          "reconstruction": 0.99327746239482,
+          "metric": 34901.521287184034,
+          "variance_floor": 99.41011597955716
+        },
+        "trajectories": 14,
+        "split": "TRAIN"
+      },
+      "checkpoint": "B1_smoke_step100.pt",
+      "sha256": "9061f13d9cd4b50058f84230a2efc38f0d930b49e27a515beab4a78f86ec68b3",
+      "model_sha256": "cc16bdb8f0a13e2e9a0271f7d7f9df484a875e9657d2c40eb9471807c227e8d2",
+      "parameters": 36575
+    },
+    "B2": {
+      "passed": true,
+      "steps": 100,
+      "gates": {
+        "finite": true,
+        "gradient": true,
+        "head_changed": true,
+        "equivariance": true,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "jacobian_passed": true,
+        "group_passed": true
+      },
+      "geometry": {
+        "train_frames": 210,
+        "latent_rms": 0.6616079209926007,
+        "effective_rank": 2.544023308071842,
+        "max_translation_twist_m": 0.071425661444664,
+        "max_rotation_twist_rad": 0.04434197396039963,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "composition_max_abs": 1.9984014443252818e-15,
+        "group_passed": true,
+        "min_rank": 6,
+        "min_singular_value": 0.1682969892325667,
+        "fd_max_abs": 3.977371210162062e-11,
+        "jacobian_passed": true
+      },
+      "equivariance": {
+        "max_translation_m": 4.951133405484143e-07,
+        "max_rotation_rad": 1.1035498204137184e-07,
+        "max_body_delta_component": 5.960464477539063e-08,
+        "transforms_per_path": 8,
+        "paths": 14,
+        "tolerance": 0.0001,
+        "passed": true
+      },
+      "head_initial_sha256": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+      "head_min_gradient": 0.5864563584327698,
+      "encoder_min_gradient": 0.13805517554283142,
+      "initial_loss": 107.40695190429688,
+      "last_loss": 68.82554626464844,
+      "calibration": {
+        "norms": {
+          "pose": 1.6888964176177979,
+          "motion": 0.08988896757364273,
+          "latent": 0.0004004141956102103,
+          "corr": 0.3569498658180237,
+          "reconstruction": 1.7445279359817505,
+          "metric": 4.86355675093364e-05,
+          "variance_floor": 0.017075276002287865
+        },
+        "weights": {
+          "pose": 1.0,
+          "motion": 18.78869524487693,
+          "latent": 4217.873482342473,
+          "corr": 4.73146673902607,
+          "reconstruction": 0.9681108469423017,
+          "metric": 34725.54149375529,
+          "variance_floor": 98.90887956314778
+        },
+        "trajectories": 14,
+        "split": "TRAIN"
+      },
+      "checkpoint": "B2_smoke_step100.pt",
+      "sha256": "65a1700f4e3f4b839c2f8270c590a51f5d861ab6f52b9c29d5669c4968856fa6",
+      "model_sha256": "19a5c5a3a7d573dd399d822291d1c4a15de8daa26eb2759bd01fa340c561ad4d",
+      "parameters": 36055
+    },
+    "B3": {
+      "passed": true,
+      "steps": 100,
+      "gates": {
+        "finite": true,
+        "gradient": true,
+        "head_changed": true,
+        "equivariance": true,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "jacobian_passed": true,
+        "group_passed": true
+      },
+      "geometry": {
+        "train_frames": 210,
+        "latent_rms": 0.6614049725105963,
+        "effective_rank": 2.6922006768598474,
+        "max_translation_twist_m": 0.03821178898215294,
+        "max_rotation_twist_rad": 0.02372833341360092,
+        "finite_and_bounded": true,
+        "noncollapsed": true,
+        "composition_max_abs": 2.886579864025407e-15,
+        "group_passed": true,
+        "min_rank": 6,
+        "min_singular_value": 0.19874315318126567,
+        "fd_max_abs": 4.101331774197803e-11,
+        "jacobian_passed": true
+      },
+      "equivariance": {
+        "max_translation_m": 4.915124804938387e-07,
+        "max_rotation_rad": 1.526914843452687e-07,
+        "max_body_delta_component": 2.60770320892334e-08,
+        "transforms_per_path": 8,
+        "paths": 14,
+        "tolerance": 0.0001,
+        "passed": true
+      },
+      "head_initial_sha256": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+      "head_min_gradient": 0.6001362204551697,
+      "encoder_min_gradient": 0.14056693017482758,
+      "initial_loss": 95.05065155029297,
+      "last_loss": 72.33289337158203,
+      "calibration": {
+        "norms": {
+          "pose": 1.6888964176177979,
+          "motion": 1.5070865154266357,
+          "latent": 0.011503336951136589,
+          "corr": 0.3569498658180237,
+          "reconstruction": 1.7445279359817505,
+          "metric": 4.86355675093364e-05,
+          "variance_floor": 0.017075276002287865
+        },
+        "weights": {
+          "pose": 1.0,
+          "motion": 1.1206366723676073,
+          "latent": 146.8179559367707,
+          "corr": 4.73146673902607,
+          "reconstruction": 0.9681108469423017,
+          "metric": 34725.54149375529,
+          "variance_floor": 98.90887956314778
+        },
+        "trajectories": 14,
+        "split": "TRAIN"
+      },
+      "checkpoint": "B3_smoke_step100.pt",
+      "sha256": "c3df6ad32f25845175e31db13f0918200dd8c09a32bf6e3fd5c5ed7d4b02ad7a",
+      "model_sha256": "45917cac7bb48b9253f2157f46f77115827b316764fa8f92d08d17b4ec12269d",
+      "parameters": 36055
+    }
+  }
+}

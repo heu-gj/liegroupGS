@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "experiment": "step14as",
+    "cell": "office_2/seed401",
+    "mode": "metric",
+    "d1_state_sha256": "340063f982b75f1eeb15d23b72e2acbabeddc5eff3da23f2dceb26cdb1c39ade",
+    "train_schedule_sha256": "d83abe48636f2c8aa7227b383194c6badaf3aab38d02026ab4e69f2f62304c20",
+    "train_paths": [
+      "traj_000",
+      "traj_001",
+      "traj_002",
+      "traj_003",
+      "traj_004",
+      "traj_005",
+      "traj_007",
+      "traj_009",
+      "traj_010",
+      "traj_011",
+      "traj_012",
+      "traj_014",
+      "traj_015",
+      "traj_016"
+    ],
+    "train_tensor_sha256": "a98aa0fd55bf6169197b750aad213dc7e502cc1cfe7800fca4702679b1aaa601"
+  },
+  "phases": {
+    "smoke": {
+      "B1": {
+        "checkpoint": "B1_smoke_step100.pt",
+        "sha256": "9061f13d9cd4b50058f84230a2efc38f0d930b49e27a515beab4a78f86ec68b3",
+        "model_sha256": "cc16bdb8f0a13e2e9a0271f7d7f9df484a875e9657d2c40eb9471807c227e8d2"
+      },
+      "B2": {
+        "checkpoint": "B2_smoke_step100.pt",
+        "sha256": "65a1700f4e3f4b839c2f8270c590a51f5d861ab6f52b9c29d5669c4968856fa6",
+        "model_sha256": "19a5c5a3a7d573dd399d822291d1c4a15de8daa26eb2759bd01fa340c561ad4d"
+      },
+      "B3": {
+        "checkpoint": "B3_smoke_step100.pt",
+        "sha256": "c3df6ad32f25845175e31db13f0918200dd8c09a32bf6e3fd5c5ed7d4b02ad7a",
+        "model_sha256": "45917cac7bb48b9253f2157f46f77115827b316764fa8f92d08d17b4ec12269d"
+      }
+    },
+    "pilot": {
+      "B1": {
+        "checkpoint": "B1_pilot_step1000.pt",
+        "sha256": "dd53fee34edcecea9133a298147e76fa58efd6716325b0001748ecfac58d0cf8",
+        "model_sha256": "82c69697ba3709987c302ca3794c9e458fb3f93d17d1909e5496525859703089"
+      },
+      "B2": {
+        "checkpoint": "B2_pilot_step1000.pt",
+        "sha256": "48119bc86b6f5e88ca2484ad6e4fec79e086d9bff15aab1654e943fb9ef6f51b",
+        "model_sha256": "fd25b07c4ffc84c797159d5a5dba2b568b7ffcf76dbff74f09a76bf2bf4dbee9"
+      },
+      "B3": {
+        "checkpoint": "B3_pilot_step1000.pt",
+        "sha256": "bf3c19b19da70fc7576b0e2cfad17e88c224043c334d8f00eb137107fd4ba23f",
+        "model_sha256": "bfe77c2d1539d5bed3dcd4c85c61672739d9f7702f3b2dfc82541e0920aade75"
+      }
+    }
+  },
+  "frozen": true
+}
