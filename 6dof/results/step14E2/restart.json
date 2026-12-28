@@ -1,0 +1,28 @@
+{
+  "run": "S5-J",
+  "reason": "Process session exited with code 143 before completion. No endpoint. All partial files were retained outside the analysis.",
+  "partial": [
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/interrupted-S5-J/100.pt",
+      "sha256": "02b9788858af47908310259541d4ac8b10430c658de2d28e6d6bcf38f21b2316",
+      "bytes": 1364932
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/interrupted-S5-J/1000.pt",
+      "sha256": "080ec136c21ed4e39609c0afb8e6da362bdb63f01177f70a843eda6a135cff56",
+      "bytes": 1364932
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/interrupted-S5-J/300.pt",
+      "sha256": "38d734c8787f3ee7f72e8ade7c80d08b2645a3e4e75f8ed2e5c9a1df7957f24e",
+      "bytes": 1364932
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/interrupted-S5-J/600.pt",
+      "sha256": "a5c56c13d3b9302ee6cfef3738317e4caafa6582617163e22a95ab792c0cbdc8",
+      "bytes": 1364932
+    }
+  ],
+  "restarted_from_zero": true,
+  "accepted": "d1b0882bc2060df19be6f535694fa5aadaea77ba91f735df85ef4a730f175539"
+}
