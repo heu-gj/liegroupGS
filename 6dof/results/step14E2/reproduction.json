@@ -1,0 +1,33 @@
+{
+  "same_cameras": true,
+  "same_init": true,
+  "same_schedule": true,
+  "first_loss_delta": 0.0,
+  "loss_mae": 1.7760407490035454e-05,
+  "last500_loss_delta": -1.3540647923991622e-06,
+  "sampled_psnr_last500_delta": 0.0006212463378894029,
+  "endpoint_mean_abs": {
+    "xyz": 0.0015679426724091172,
+    "color": 0.007093650754541159,
+    "log_scale": 0.007383204996585846,
+    "quaternion": 0.0054028574377298355,
+    "opacity_logit": 0.02808653749525547
+  },
+  "reference": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E5a-F.pt",
+    "sha256": "045e0dc9ffde43e347611c5f11b3722abd794a3ddc633edc6c327a09cd56feb9",
+    "bytes": 1364932
+  },
+  "replay": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/replay-F/3000.pt",
+    "sha256": "7d7fd4e788accb7e551eddbf8fe57d89674fa33911b07d852d0b843c978588a7",
+    "bytes": 1364932,
+    "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+    "duration_s": 25.84788439422846,
+    "scale_clipped": 0.0,
+    "alpha_below_001": 0.0,
+    "quat_min_norm": 0.6225702166557312,
+    "gaussians": 24000
+  },
+  "note": "Independent 3000-step replication using E5a initialization. Checkpoints never feed main training. GPU reductions may differ. Full NVS comparison is deferred to the common post-seal reader."
+}

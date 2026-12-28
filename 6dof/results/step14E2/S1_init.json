@@ -1,0 +1,70 @@
+{
+  "key": "S1",
+  "origin": "C1-R1",
+  "scale": 2.889471433489709,
+  "scene_sha": "b170933c54e600c56a45314536e3e41a466cbea3494cc1e16a233585e7d3764c",
+  "init_sha": "7c17cc8b97fd9b42ca3474b443f3efe8c8b2e701a667f276103d29499f40e92a",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      100.1683354771384,
+      0.0,
+      80.15444015443988
+    ],
+    [
+      0.0,
+      99.50991460950316,
+      60.15306122448968
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "visual",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.35618090629577637,
+    0.9682389616966247,
+    2.0000001192092896,
+    3.423027586936951,
+    6.599159240722656
+  ],
+  "min_sigma": 0.0036653441982252366,
+  "max_sigma": 0.0870152288552691,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 1.0,
+  "sample_indices_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+  "sample_cameras": 210,
+  "duration_s": 0.013083233498036861,
+  "camera_sha": "78d6c99273ddfdd5f6cd85e9e21e833ecd691f452866bfec0d342ec3037e4209",
+  "depth_sha": "e94e752990c08b5525448d0e5b31be6af8e1f572fbb7976c4c75c87ceb5b857b",
+  "intrinsics_sha": "6bc3553d04aaf3ca5749aca1f37fc553167d379408ff1d889dc99a7f70a7aa88",
+  "train_rgb_sha": "8e36636f8bc8dd53dcc981c373a450920bd3869bf473c8a42036e2d60d1d62d6",
+  "scene": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1.npz",
+  "initial": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S1_init.pt",
+  "same_cloud_as_S0": false,
+  "parameter_hashes": {
+    "xyz": "ffe3accd549b1802a58c909fb1ff3ee4ed7de33375b31550466f8ada732d0984",
+    "color": "852e433864cffae53955494d419dd3c334207bcd5ce57458c20fc19e8dc1672b",
+    "log_scale": "c820c15d156de013880768623218e31c80c1703b550cd45ee1be51900e111fb2",
+    "quaternion": "2dc2d1e12ca7b134898907899d38225c4f9a5a44433ee3ef11ec5cf4a0f29814",
+    "opacity_logit": "55873fecc61a79e87ca550c7072e38ccdd7ecb600ace286fe4717952a97c42b0"
+  },
+  "source_median_px": 7.160453362862301e-06,
+  "source_p90_px": 1.5779875534305757e-05,
+  "source_positive_fraction": 1.0,
+  "source_within5_fraction": 1.0,
+  "source_max_px": 5.233696772045172e-05,
+  "sample_pixel_sha": "f8181c3a1b20f003cd73bd767f1e245b0bb0525f11f5d18e075430fbb68e3aea",
+  "cloud_shift_rms": 0.8431912668084606
+}

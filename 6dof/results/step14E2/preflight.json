@@ -1,0 +1,35 @@
+{
+  "fixed": 30,
+  "boundary": 602,
+  "first_gradient": 601,
+  "first_change": 601,
+  "reference_fixed": true,
+  "smoke_checkpoints": [
+    {
+      "30": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/smoke/30.pt",
+        "sha256": "d8acc7713b52a1069b34caee4ec60d19c64cf20f94bea10dd6ea5fb362e3484b",
+        "bytes": 1364932,
+        "camera_sha": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+        "duration_s": 6.064123088493943,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.9946955442428589,
+        "gaussians": 24000
+      }
+    },
+    {
+      "602": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/boundary/602.pt",
+        "sha256": "95ad6c64e29dd7cd2a22ef492eee53377d64f29055fa2df575fdc2ff10fbd552",
+        "bytes": 1364932,
+        "camera_sha": "0a568d01ac9010bad0172d5d8aaef13fbe73939be6f7ac005628dbcadffe8ddb",
+        "duration_s": 3.174263016320765,
+        "scale_clipped": 0.0,
+        "alpha_below_001": 0.0,
+        "quat_min_norm": 0.7640991806983948,
+        "gaussians": 24000
+      }
+    }
+  ]
+}

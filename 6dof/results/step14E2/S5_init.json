@@ -1,0 +1,70 @@
+{
+  "key": "S5",
+  "origin": "E4 solver on E5a",
+  "scale": 2.889471433489709,
+  "scene_sha": "165fa8f30f463b5aa6af16e754427683f82b9f1954a01eabf824770ee99f4093",
+  "init_sha": "6273bdd09e18f7cdc0b492d0778a149f5fffc379bf08a6b53e2c014530d37fa5",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      96.17469787597656,
+      0.0,
+      80.15444015443988
+    ],
+    [
+      0.0,
+      96.17469787597656,
+      60.15306122448968
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "visual",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.35514023900032043,
+    0.9620559871196748,
+    2.02665913105011,
+    3.462636709213257,
+    6.659559726715088
+  ],
+  "min_sigma": 0.0049111589591426495,
+  "max_sigma": 0.08779996089104944,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 1.0,
+  "sample_indices_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+  "sample_cameras": 210,
+  "duration_s": 0.013217486441135406,
+  "camera_sha": "2e117e225ff757c89cec1d04f869d2c331420bf31ed324ec6312baf437a236d8",
+  "depth_sha": "3f808967310508af228d9e274ee2a85a6cc21b3db9cb85390344d145454ee956",
+  "intrinsics_sha": "08294e12722279654a2e766a0819b1fceea7c580df4538ec037ea2aaca8b0ec6",
+  "train_rgb_sha": "8e36636f8bc8dd53dcc981c373a450920bd3869bf473c8a42036e2d60d1d62d6",
+  "scene": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5.npz",
+  "initial": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/S5_init.pt",
+  "same_cloud_as_S0": false,
+  "parameter_hashes": {
+    "xyz": "20e9dd63e8c8f4aa81257b1a0bf03064a795633473e7f1186345884fcd703b1a",
+    "color": "852e433864cffae53955494d419dd3c334207bcd5ce57458c20fc19e8dc1672b",
+    "log_scale": "86649a3f1fb20914f6d43c18a22eeac89ebc709c05daa53344da0a05e05d2ed8",
+    "quaternion": "2dc2d1e12ca7b134898907899d38225c4f9a5a44433ee3ef11ec5cf4a0f29814",
+    "opacity_logit": "55873fecc61a79e87ca550c7072e38ccdd7ecb600ace286fe4717952a97c42b0"
+  },
+  "source_median_px": 7.22126206350757e-06,
+  "source_p90_px": 1.5572800298210456e-05,
+  "source_positive_fraction": 1.0,
+  "source_within5_fraction": 1.0,
+  "source_max_px": 5.574032056569794e-05,
+  "sample_pixel_sha": "f8181c3a1b20f003cd73bd767f1e245b0bb0525f11f5d18e075430fbb68e3aea",
+  "cloud_shift_rms": 0.10427791130212408
+}
