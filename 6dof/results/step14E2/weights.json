@@ -1,0 +1,109 @@
+{
+  "models": {
+    "U-G1-V4": {
+      "method": "U-G1-V4",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/deployment/U-G1-V4.pt",
+      "sha256": "658700bb5665725758a378261e9243d426609af55ca1d60a32c9da963b7f1fcd",
+      "state_sha256": "162b253da0acf22490c29a75afa89695c6fea4312e4f67d14b4d287b03578d7f",
+      "source_sha256": "9a96d3cb94d59b0e70d2800aec27e74c4a54e5b1a9675806ddd886348c9370c5",
+      "explicit_scale_recovery": false,
+      "parameters": 30426,
+      "pilot": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/U-G1-V4_pilot.pt",
+        "sha256": "9a96d3cb94d59b0e70d2800aec27e74c4a54e5b1a9675806ddd886348c9370c5",
+        "bytes": 373503
+      },
+      "steps": 1000,
+      "initial_state": "7fba3016962775cf162e770f4acdbac2e8f81e9dc0c4c15930e8b2055e3f3038",
+      "head_initial": "66206cc7df043719697da0f7c87685cb82ea37ae4b1661b6d88036ebe673a055",
+      "training_parameters": 30426,
+      "latent_dim": 0,
+      "history": "fixed D1 normalizer",
+      "head_width": 130,
+      "features": 96,
+      "units": [
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.0872664600610733,
+        0.0872664600610733,
+        0.0872664600610733
+      ],
+      "strict_equal": true
+    },
+    "U-M1-V4": {
+      "method": "U-M1-V4",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/deployment/U-M1-V4.pt",
+      "sha256": "d7714697b344fd8f58eab5d507d2b831453ac43a0bced3579c423d3d92a8e658",
+      "state_sha256": "213c2a9445d4051d8f28580b020762199ecfba382ea7ea64eecaa8db86dbfb24",
+      "source_sha256": "afb046d8d3c353019879ebf5d64745080733e5692a5a91041bb112c0477e66fd",
+      "explicit_scale_recovery": false,
+      "parameters": 30742,
+      "pilot": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/U-M1-V4_pilot.pt",
+        "sha256": "afb046d8d3c353019879ebf5d64745080733e5692a5a91041bb112c0477e66fd",
+        "bytes": 466623
+      },
+      "steps": 1000,
+      "initial_state": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+      "head_initial": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+      "training_parameters": 36575,
+      "latent_dim": 16,
+      "history": "gauge folded into encoder, same D1 decoder",
+      "head_width": 64,
+      "features": 304,
+      "units": [
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.0872664600610733,
+        0.0872664600610733,
+        0.0872664600610733
+      ],
+      "strict_equal": true
+    },
+    "U-D1-V4": {
+      "method": "U-D1-V4",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/deployment/U-D1-V4.pt",
+      "sha256": "45e87ecabe46e3f911d676f11793e91f1a94256f3615cae001fcdd46c53d6bdf",
+      "state_sha256": "788d0e9c850223aed856ca373bef57388f2f7fa06b81bf6e64b239e13b0c04ba",
+      "source_sha256": "42ee4de8a45667cabcbb2309565b73b5a9cf0198e45baa3d41a5138503ec9251",
+      "explicit_scale_recovery": false,
+      "parameters": 30222,
+      "pilot": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/U-D1-V4_pilot.pt",
+        "sha256": "42ee4de8a45667cabcbb2309565b73b5a9cf0198e45baa3d41a5138503ec9251",
+        "bytes": 459233
+      },
+      "steps": 1000,
+      "initial_state": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+      "head_initial": "87c4f27093fe1db56966c9eb849b213a55390527a0880faea6e548320d25d1a1",
+      "training_parameters": 36055,
+      "latent_dim": 16,
+      "history": "same D1 encoder, decoder, gauge",
+      "head_width": 64,
+      "features": 304,
+      "units": [
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.0872664600610733,
+        0.0872664600610733,
+        0.0872664600610733
+      ],
+      "strict_equal": true
+    }
+  },
+  "d1": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed401/D1_step8000.pt",
+    "sha256": "88820bfcc387a8aecbfecb4c151b0f70a8f7c425357101068687bfd1d1fc2f82",
+    "bytes": 882720
+  },
+  "center": [
+    -0.06351642310619354,
+    0.3946491479873657,
+    -1.786770224571228
+  ],
+  "scale": 1.769039511680603,
+  "supervision": "TRAIN first-relative target translations in metres, componentwise 0.05 and 5 deg units; original U input visual. H1 only bounds rotational twist components. No physical calibration assumed."
+}

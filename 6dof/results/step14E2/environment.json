@@ -1,0 +1,20 @@
+{
+  "parent": "exp/step14e1-vggt-global-reconstruction",
+  "base": "b032b87b5680bd8d3b06d10f58508a0f7ced3391",
+  "branch": "exp/step14e2-global-vggt-deeplie",
+  "python": "/data1/users/zhangqun/conda-envs/py310/bin/python",
+  "version": "3.10.20",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.3.3",
+    "gsplat": "1.4.0",
+    "torch": "2.2.2+cu121",
+    "torchvision": "0.17.2+cu121",
+    "lpips": "0.1.4",
+    "matplotlib": "3.8.2",
+    "Pillow": "10.2.0"
+  },
+  "cuda": "12.1",
+  "devices": "index, name, memory.total [MiB], driver_version\n0, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n1, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n2, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04"
+}
