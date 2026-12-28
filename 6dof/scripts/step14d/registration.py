@@ -162,11 +162,12 @@ def pair_estimate(m, p, d, scaled, seed):
     if not good.any():
         return None
     R, t, s = R[good], t[good], s[good]
-    val = rng.choice(selected, size=min(len(selected), 384), replace=False)
+    candidates = rng.choice(selected, size=min(len(selected), 384), replace=False)
     err = np.linalg.norm(
-        (R @ x[val].T) * s[:, None, None] + t[:, :, None] - y[val].T, axis=1
+        (R @ x[candidates].T) * s[:, None, None] + t[:, :, None] - y[candidates].T,
+        axis=1,
     )
-    denom = np.sqrt(d[val, 0] * d[val, 1] * s[:, None])
+    denom = np.sqrt(d[candidates, 0] * d[candidates, 1] * s[:, None])
     best = np.maximum(1.0 - np.square(err / (0.06 * denom)), 0.0).sum(1).argmax()
     R, t, s = R[best], t[best], s[best]
     for threshold in [0.07, 0.06, 0.05, 0.05]:
@@ -363,7 +364,7 @@ def fit():
         m = cached_matches(z["rgb"], W / "sift_train.npz")
         d = sample_depth(m, z["depth"])
         assert np.isfinite(d).all() and np.all(d > 0)
-        names = z["names"].tolist()
+        assert z["names"][0] == "traj_000" and z["ids"][0, 0] == 0
         K = z["K"]
         groups = m[:, :2].astype(int) // L
         p = points(z["A0"], K, m, d)
@@ -371,6 +372,7 @@ def fit():
         # Validate redundant links against the independent maximum-support path.
         A, s = unpack(T)
         err, pos = reprojection(assemble(z["A0"], A, s), K, m, d * s[groups])
+        err[~pos] = np.inf
         rejected = {
             k: float(np.median(err[e["ids"]]))
             for k, e in graph.items()
@@ -520,6 +522,10 @@ def triangulation_validation(c, K, m):
     src = np.r_[np.arange(len(center)), ids.ravel()]
     views = np.concatenate([center, view[:, ::-1].reshape(-1, 3)])
     idx = views[:, 0].astype(int)
+    # Multiple SIFT orientations can yield several pairs from one image.
+    # Retain one observation per view to require a true three-camera baseline.
+    _, unique = np.unique(np.column_stack([src, idx]), axis=0, return_index=True)
+    src, idx, views = src[unique], idx[unique], views[unique]
     mask = np.bincount(src)[src] >= 3
     src, idx, uv = src[mask], idx[mask], views[mask, 1:]
     _, group = np.unique(src, return_inverse=True)
@@ -548,7 +554,7 @@ def triangulation_validation(c, K, m):
 
 
 def audit(result, details, rejected):
-    from .common import W, OUT, read, write, sha, table
+    from .common import W, OUT, write, sha, table, METHODS
 
     reg = W / "registration.npz"
     m = result["matches"]
@@ -562,12 +568,27 @@ def audit(result, details, rejected):
         K = f["K"]
         r = f["r_scale"]
         baseline = {x: f[x + "0"] for x in ["A", "B"]}
+        # Undo each shared anchor and (for A) the one extra path scale.
+        # The original corrected 15-frame poses must be recovered exactly.
+        recovery = {}
+        for method in METHODS:
+            anchors, scale = (
+                result["anchors_" + method[0]],
+                result["scale_" + method[0]],
+            )
+            original = f[method].astype(float)
+            world = assemble(original, anchors, scale)
+            restored = np.linalg.inv(anchors)[:, None] @ world
+            restored[..., :3, 3] /= scale[:, None, None]
+            np.testing.assert_allclose(restored, original, atol=1e-10, rtol=0.0)
+            recovery[method] = float(np.max(np.abs(restored - original)))
     assert names[0] == "traj_000" and frame_ids[0, 0] == 0
     report = dict(
         scene="office_2",
         pilot_seed=401,
         split="TRAIN",
         reference=dict(trajectory=names[0], frame=int(frame_ids[0, 0])),
+        inverse_registration_max_abs_pose_error=recovery,
         input_sha256=sha(W / "vision.npz"),
         registration_sha256=sha(reg),
         raw_matches_sha256=sha(W / "sift_train.npz"),
@@ -589,7 +610,7 @@ def audit(result, details, rejected):
         effective_trajectory_pairs=len(np.unique(q // L, axis=0)),
         camera_frames_with_matches=len(np.unique(q)),
         fit_matches=len(result["fit_idx"]),
-        rejected_tree_edges=[[names[i], names[j]] for i, j in rejected],
+        rejected_non_tree_edges=[[names[i], names[j]] for i, j in rejected],
         groups={},
     )
     rows = []
@@ -633,6 +654,8 @@ def audit(result, details, rejected):
                     image_pairs=edge["n_pairs"],
                     scale_j_to_i=edge["s"],
                     normalized_3d_median=edge["median"],
+                    spread_i=edge["spread"][0],
+                    spread_j=edge["spread"][1],
                     views_i=edge["n_frames"][0],
                     views_j=edge["n_frames"][1],
                 )
@@ -660,6 +683,11 @@ def audit(result, details, rejected):
             triangulation=triangulation_validation(c, K, m),
         )
         report["groups"][name] = stats
+    # A visual scaling is justified only by a lower median and tail error.
+    rigid, visual = [
+        report["groups"][key]["reprojection_px"] for key in ["A_rigid", "A"]
+    ]
+    assert all(visual[key] < rigid[key] for key in ("median", "p90"))
     report["decision"] = (
         "A: raw VGGT local corrections + TRAIN visual scale registration. A rigid-only has large cross-trajectory reprojection tails. A scaling applies to both local translations and depth. B: historical radius recovery, rigid registration only. A and B scale conventions differ."
     )

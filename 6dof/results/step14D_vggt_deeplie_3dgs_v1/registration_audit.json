@@ -6,6 +6,16 @@
     "trajectory": "traj_000",
     "frame": 0
   },
+  "inverse_registration_max_abs_pose_error": {
+    "A0": 3.3306690738754696e-16,
+    "A1": 4.440892098500626e-16,
+    "A2": 4.440892098500626e-16,
+    "A3": 4.440892098500626e-16,
+    "B0": 1.5265566588595902e-15,
+    "B1": 1.0547118733938987e-15,
+    "B2": 1.1102230246251565e-15,
+    "B3": 1.1102230246251565e-15
+  },
   "input_sha256": "925329f17c14f99f66551cd4af514e5019e02510a244aed45f4145f084c9fa69",
   "registration_sha256": "514873959e2c0dc94d5a6d1c2be50a352dc4b2ce3bcfce58fe999ccfcca8dd28",
   "raw_matches_sha256": "3d96b8fae661c76e4512c2aea1b814b4afd83ec33b491fcc92c283c300ed4287",
@@ -42,7 +52,7 @@
   "effective_trajectory_pairs": 56,
   "camera_frames_with_matches": 194,
   "fit_matches": 18000,
-  "rejected_tree_edges": [
+  "rejected_non_tree_edges": [
     [
       "traj_002",
       "traj_004"
@@ -624,15 +634,15 @@
         }
       },
       "triangulation": {
-        "stars": 7967,
-        "conditioned": 7956,
-        "positive_fraction": 0.996479728089342,
+        "stars": 7874,
+        "conditioned": 7866,
+        "positive_fraction": 0.9967441613023355,
         "reprojection_px": {
-          "count": 98508,
-          "mean": 3.463503122988506,
-          "median": 1.7167376057261445,
-          "p90": 6.285186350127035,
-          "max": 9627.533608495169
+          "count": 93679,
+          "mean": 4.096836157579339,
+          "median": 1.7284894384555736,
+          "p90": 6.351348965205813,
+          "max": 53858.61272614281
         }
       }
     },
@@ -1199,15 +1209,15 @@
         }
       },
       "triangulation": {
-        "stars": 7967,
-        "conditioned": 7949,
+        "stars": 7874,
+        "conditioned": 7859,
         "positive_fraction": 1.0,
         "reprojection_px": {
-          "count": 98826,
-          "mean": 0.7255879742574773,
-          "median": 0.5253720641391977,
-          "p90": 1.486095621524133,
-          "max": 12.695621824498998
+          "count": 93956,
+          "mean": 0.7301217061128704,
+          "median": 0.5280632712454117,
+          "p90": 1.4918521369795044,
+          "max": 12.695621824498842
         }
       }
     },
@@ -1774,15 +1784,15 @@
         }
       },
       "triangulation": {
-        "stars": 7967,
-        "conditioned": 7937,
-        "positive_fraction": 0.9958381854083338,
+        "stars": 7874,
+        "conditioned": 7854,
+        "positive_fraction": 0.9959548648073239,
         "reprojection_px": {
-          "count": 98344,
-          "mean": 3.6916305957689604,
-          "median": 1.7002083802100205,
-          "p90": 6.349072428193502,
-          "max": 47852.161786367236
+          "count": 93560,
+          "mean": 5.346563246678526,
+          "median": 1.7081933850420423,
+          "p90": 6.378985501843023,
+          "max": 152168.01403787461
         }
       }
     }

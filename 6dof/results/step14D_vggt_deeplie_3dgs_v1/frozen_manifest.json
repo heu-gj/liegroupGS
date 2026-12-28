@@ -1,0 +1,372 @@
+{
+  "steps": 48000,
+  "selection": "all step 3000, no heldout reader in trainer",
+  "runs": {
+    "F-A0": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A0.pt",
+      "sha256": "0be48ef68fac960bfa8fc1622a9dcf926e9f58aca090b4ec3dbb18e478207121",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A0.json",
+        "sha256": "a5356a4fb0a14679bad328590250cebc961dcfa5624850d1e2f133c7cc0ec293",
+        "bytes": 857942
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "159028b55547b629c23d71e351ed71b38e5c8c4002200b5576595d143dd998b0",
+        "color": "d6dff5267c909462107ff8e8d6c9d5903d3ac06073a2ff4e2256e7fa8dc3529a",
+        "log_scale": "25972eb3f7a56cb4d5bc2bfaf2dd9b7bac937ada7a6657341f8f45f531faa1b1",
+        "quaternion": "df09c51eef343053371f7704fe788596bc8db48980a05b9dfc6e56ac743b6ee6",
+        "opacity_logit": "1fcbc89a366487f68e90aff238ec5acb76adcd25edb34751629db2b915257deb"
+      },
+      "c2w": "c530a823f0a75de9249e27605899d5465f17de085afd959b0b23c7913069bc09"
+    },
+    "F-A1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A1.pt",
+      "sha256": "0762b40282703b379e9fdd8a5c1f98b47cb2072af240dd10cacf1b12c90b0025",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A1.json",
+        "sha256": "b53052263ca5ae4735d4c79b6f2b497e6c5d35df87a7037040d118621f0a5a7c",
+        "bytes": 854937
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "208d87fb39b353f4f92ecb2a487c8abd711d79e8d0d9b9629e85ac1198907214",
+        "color": "0cdcb0ccbfb1c448ffdea99693eddec944c52489dc40134b86ac02aba0271fca",
+        "log_scale": "75db85cad99c5eaddd3b5e573598b9d717e51fa131b2259da10d7b82ee610657",
+        "quaternion": "de24d1588e34e7c2bf8644dfa2dff96be83a63796e3a7de91eb09740c15dc35a",
+        "opacity_logit": "176459214939f3183388c9e6a53898e5cf418b57973b60d08f33e337f43609e2"
+      },
+      "c2w": "8d5f5afdbeefb5db4da32c3748d580bc743b3b519ee794affee08e4205422ef4"
+    },
+    "F-A2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A2.pt",
+      "sha256": "d006d57fccbc0719bf3eb5f3307c4c764c2f3a0204ad1ec0dba7a504ef265330",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A2.json",
+        "sha256": "5472e849aef4e10538248513aa4d6d3590a684ec5039bc7a5313fd17b9d30a13",
+        "bytes": 854566
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "64b0894f8250b95fd1c1560e53e18b79091839623eb28092428cca36b4476725",
+        "color": "2e88f58781016d7d5f4e964b25927f149dfb21271776990012d36ba57fed175c",
+        "log_scale": "5a004e299029277390a96359118cf793dae023e3b21ed212731230ec3a68047b",
+        "quaternion": "d1e6b83d68e0976cf716678a034214a6c139b7bd7e312447202f961778f03a13",
+        "opacity_logit": "e7f744d3f3356f9503ac94e8e3ca2d567ba4dd1115883fb1165ceb9007dbdd41"
+      },
+      "c2w": "4e271c79b82386583b2402d24d9c2746ee0c230b1a76f057e41901130f735932"
+    },
+    "F-A3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A3.pt",
+      "sha256": "2d4d00f3319deb689ffcca0331eadc02f3adc8d454f24d74b31eae43c128cc1b",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A3.json",
+        "sha256": "ab6bfacbd1badff03ca36d901f54ff2af646b09490e97763fc8fa7bfc4cd6ca6",
+        "bytes": 854334
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "05814658ef63ffea6e8bbb1c454c4782ff6d88448152d8933e82229975c1dcb6",
+        "color": "5e52bef636d1f5fbd94c2064af8bdddf68f5399ee8373c343d71e3adc6b350b7",
+        "log_scale": "00861720259272300c09d1e99f1aabd3c664df50767d48a14bafa03f7f1be6bc",
+        "quaternion": "2dd9a9b4e67824adacb1a902d30b625f91e7d8c85e9c0bd906826299c162702a",
+        "opacity_logit": "bc480f9b5b4937b5d67c2c29a2584f4287050907429b9b591bf32cb37de79271"
+      },
+      "c2w": "a83585942df7c31d499ab33909206d6ec5cedbf14bbb1ba09b3f64363710c5f6"
+    },
+    "F-B0": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B0.pt",
+      "sha256": "3bcb90321e981c91b63193ac882e6c4540a7310cbf3d27d3fc9aac9440c70486",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B0.json",
+        "sha256": "7897adfa56c4625f80bacce887e1eed7bbc9b7ca0a2ab3f26348f0cb495bf3c8",
+        "bytes": 858882
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "b000f4f718d45d3582e5f79bac43c2feb5dabf673144cdaa8951ffe60861c7ca",
+        "color": "b961ffda7ad3aadea0a29c78183c4c25d830cdac25040a96227c2cd8a3038375",
+        "log_scale": "7751ed7c2908deee6943cd7f39dbd281c3e107561f1d1adb40913b7b2e16763a",
+        "quaternion": "821d7fc076136884c2fd994fc7103285f112677e71028201ccf224d087e89498",
+        "opacity_logit": "4ae7d9dcba7f1c97155324e1a40cc1d0802b3b56e5b90f9151e95505df8de290"
+      },
+      "c2w": "e9709d0f33ff63ba1ec1535a9b3d37f784a26bba1d0a28792dc722573cee8023"
+    },
+    "F-B1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B1.pt",
+      "sha256": "fbdd862092ec0a590acba4ce29a0c37a6e4985ea10c6d5081ff6433f32a0dd0c",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B1.json",
+        "sha256": "da82be6e45c3be1802c0e40c98e3d42a6fd205df883b1dfac45d887631e366bc",
+        "bytes": 858382
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "c8acd9f6c5f06fcfbf548553cbf2e17505cd1e7e612375a56d978d2b2a385dfa",
+        "color": "8952467556d08c149e003559ffa7dac34abd4c01f546dcf38b1f4e76c76395b4",
+        "log_scale": "2d090d3ac072486519997b2004e4c7b0f55286eca108685af8304abe06f3d621",
+        "quaternion": "b853f44a5b339b06ebf05e3cb5d778592b7bba019761f5f493dfcc483b0327fc",
+        "opacity_logit": "1b9386e719e637225c6f039525220acad8941e97d5ca74b0dc737b6dd55893ad"
+      },
+      "c2w": "abf62ddf631870365ee7ce8017aa52ea8c674b4fa4729f43e9b2f367821dcb3e"
+    },
+    "F-B2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B2.pt",
+      "sha256": "d60b4fedb70b860726aa0830a61e49ae4883d0e3a3f20887bc33c26c0b1b9a49",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B2.json",
+        "sha256": "b5007c98a6ce181d93fa872fdaf0f08bbc0203bbc30869c39b5ece20a138a486",
+        "bytes": 858235
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "b6c9f164fcc5d716c0cde982507a89a114468742d7ebda23537c74949ec25b07",
+        "color": "a91b29e08fa24ba6646b1e12545b01e9312c107305f22c24cc98e7cc10e01123",
+        "log_scale": "00e65993ef95d674ad3448a4e769f1938fd05e64108db50f842fc53efdb5afb3",
+        "quaternion": "e9fffa3a57fcfaf69e57eaf1ce5025195f05688cdfc25ebecd6dfd72951d3e28",
+        "opacity_logit": "cd72700c8f3586e2685a0c93560e3e2def0660be83d5543a51301b39688d55b3"
+      },
+      "c2w": "68c92ad23b5ca0112acec400241c08a61ad5668d2e12c3eeda68991a04510e0b"
+    },
+    "F-B3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B3.pt",
+      "sha256": "f0abc6f3fff56710953f06b3ed046f17efd9b80186729f5aa84b7e093d3a33ea",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-B3.json",
+        "sha256": "13c9c97798b35d37c1632aa646f5f5c1397f333af9c9bbe0835a14019128c85f",
+        "bytes": 858140
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "3ae4708f3e743a6378b4ca8c453667309f8590b7b61d2220de4232a6fd186cc0",
+        "color": "3617b0fa7480cc53fcbe12faf790b9edc5c08ce96de0d3439a6fa3747af575e6",
+        "log_scale": "31967ee3ec0bc4bbcf4417305b88ad28961ec92f28f17e79a2f0d625519ef672",
+        "quaternion": "45b669da181594c8b287f02780c23a5022ccf975204e0a54cd30e8449b44b3b8",
+        "opacity_logit": "8e62fd824a196359834bfd278c20e98969f359821da1b02a046cdb4865f30982"
+      },
+      "c2w": "3f01c60a73586811ccf0ac998b8b07bcab7a00237597f782554633b136c50148"
+    },
+    "J-A0": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A0.pt",
+      "sha256": "856a80273ced36b044ff88b06eb7ede3e00a1da997e411035f7da895ed73aac6",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A0.json",
+        "sha256": "992063336093ad27999a540b8e233d12dbe50dfc046ca9ed23e89a8c764d1107",
+        "bytes": 933703
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "d84c4a4328131703a40a68e5622cbb1421f20ad5240502c1f95088a2e1b951cc",
+        "color": "02bf517d845f59b6307a7d2e2fe8aea329c71eb32a5106642c0644391bb98c0c",
+        "log_scale": "8f0c32cb0e41537e2fd0948b219a7fd6560dc8dd0a135aa4279fe8da60f4c946",
+        "quaternion": "865dfb06d0659b72c2acb553115f99c582a5cb1f6c1e289400c624304257e8ec",
+        "opacity_logit": "6135b5f21daac9424a83f2f5603c8a016a967ea916d25a203edc12ae8425c5b8"
+      },
+      "c2w": "93bfcd34d56a357f279093c7e3ffbb3a4308a17b5337a48f47774647dbbbbea8"
+    },
+    "J-A1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A1.pt",
+      "sha256": "69d231e6dad325d8c02f8093c26bb2968aeb4724ecca710645274f6290a84f6c",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A1.json",
+        "sha256": "b9cb58662e601998656986c47375ed381c936cdbcf1e9a6c486a082c35d2c376",
+        "bytes": 931781
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "dbda375c5e67395af9caf47a51a37d50a4bc2e85bc30de449b4cfc1ffc65818d",
+        "color": "40fcc1abefb3634acaa75cb92a3ae318a0eca050904cec84dd02084687ac70ff",
+        "log_scale": "da1cc82e5b82ed76a37af28c4035789d6e9ecabee9caf6ff26f7db16e586659e",
+        "quaternion": "d64e1d447afbfb46fef6a16cd6ba5b823a73ddc1a7eb588ba2b56316e36a0708",
+        "opacity_logit": "96f4ac3850cce43426f490d92cd60711231db321f1b580e3dcada05f3a7813bd"
+      },
+      "c2w": "04c3622b48f01e527f171a52fb2294d2b1922c3f35657e8dbc5ab349aa7b0b33"
+    },
+    "J-A2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A2.pt",
+      "sha256": "bc921deda7b4089649039e83ccde422b150352a691b3b54bce9ff21b8ded0934",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A2.json",
+        "sha256": "d2943527410600d8ffdde4b9a40cdce3e4972ef14f080dfc2707c4032444ab46",
+        "bytes": 931167
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "2eb3670c5996397ef72a2ff3f5511513a8e1e0655f28b8e7bada8ed249c22a2f",
+        "color": "043fa4cd1c4410b61ab18359f937bf82681412430867c033eafff79e62c1d2d4",
+        "log_scale": "a2fa6a0183c2f2749c26e66a3e02abbcb1f90ffe254f17b4e14d999077fd64c9",
+        "quaternion": "4d60d3c5a6d6946606961d12cc04aff50b8f7b78153858bf2afd1c0dbdf14ff3",
+        "opacity_logit": "0d058a22481e8e5f2ab0a50b5597eb8906e943ba2cafc241d3779fa47f6c7c1d"
+      },
+      "c2w": "528497a73a1a870238297bf05a2134553ace003491660cc842541db1c439fb3c"
+    },
+    "J-A3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A3.pt",
+      "sha256": "05e8cea706b7437fbd751cedab486887e72a17e89c83b21e477ba9a6b97b2673",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-A3.json",
+        "sha256": "68e7834340c413ab1e9a109c4828e80bc417c163ef28a52fa152314848e5438f",
+        "bytes": 930817
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "71aec074211aa71e33cebbbc7ad5313a33f4acc899969ee30077f595c978f7eb",
+        "color": "f8690754e1504314d89708a010bc0acff303cdd7ceedefb515d42e42440f8f1d",
+        "log_scale": "5def8ddf5a0f44f5b44f007e8fca26c84ac996d36d155cf419ca9de991dc5d37",
+        "quaternion": "6130e24840fe0d5afc6c921b4feeaf4e7fd9290f44f3aac12a12c5f8c640f2aa",
+        "opacity_logit": "b2d688c92c9928efe6b5653ec4f1b7e455dfee7e7f4f80e91eb493d906c650fd"
+      },
+      "c2w": "222379a57380d4b16dd258530c3d7fdc505ce3a928393ca22c48946247b765d3"
+    },
+    "J-B0": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B0.pt",
+      "sha256": "d3906fafc4b6202bdddfbfcfac86ed475f4eff89b3cc9c41d38585e8bd538fd8",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B0.json",
+        "sha256": "f3e585481e8cf1523abaea4426def0e6ac685f3216f628137ea04683ee12eed7",
+        "bytes": 936989
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "3848fc0a5f25729a3e4230b216f4e32815ad3cd2a4a3d9b50a91131f68be4c38",
+        "color": "daf0e779a73c0b13cd10715a64ccf69348ed3c80d0b3c1636353ba84742a68dd",
+        "log_scale": "38d3c91eac253decfc3999fcc70ddec61a0589cd5ce35048969461ac7cad6ec3",
+        "quaternion": "318434a7c18686807dd1ee0988fa9d8956e930d934a173fc06a97e4084ad4a29",
+        "opacity_logit": "7c882b0ce6fbd403ac79c42662308f9b107f065b10cfbbdfb56fbafa41ff8951"
+      },
+      "c2w": "781fe38113635bb711f0f008d0c9de3b3a4d9c9c5f46a58d10eafd6749eac488"
+    },
+    "J-B1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B1.pt",
+      "sha256": "ecd7610f9a6600fd5bbf314220c2479b7f55ce750679f0476d10801074940076",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B1.json",
+        "sha256": "05337696aa4e3cd9fec15bed6dd27312b72a2ed140fb849c120fa252c1b9e206",
+        "bytes": 936955
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "41821b27737ca7110a03ac258cabb080c2e6658582cb0b1a31a4797364634348",
+        "color": "ecc0c651a81f10e9b9206199814a0b182b859347672a36c526762c07e4dc6447",
+        "log_scale": "fabcc0903c5912e8a6df22674e3fbf801b4610e791c12320a9bb85711c619df9",
+        "quaternion": "8886cd216a9ab0ad34995a988588134d69d438606bb4a3b53026d57d87b5bd33",
+        "opacity_logit": "cfd265953986e5d4b458523e1db2e9358451d03ace783a3da680cec448659806"
+      },
+      "c2w": "7a6eb41e7edf2fbc9fcfcb436bacb6bc7442c649c426e63f4844bffe18684ce1"
+    },
+    "J-B2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B2.pt",
+      "sha256": "d6320f030b3cf00ed1400faed965cc680411b6add0fb69d07ade675749efd46f",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B2.json",
+        "sha256": "2aab29a438dc710ba0b7a660d926a212ad9c9423dc4860bd3c62a82b272e6650",
+        "bytes": 936929
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "009b7c0685ebc2c9742d623292e467c2e5f67365b2f62133ed0ecc6e4007f9bc",
+        "color": "2d92abdb193f49e0454dbc464b90b13115335ba46154d401822c5a8d087d1242",
+        "log_scale": "a96379dd2da933705d95f351968edab3fccdff20960037d3a71bac652ee03837",
+        "quaternion": "d56a42714448d56c9e26cca4eb53c897962b5bef1d0735cce44b7d5080ffc7e2",
+        "opacity_logit": "251bce6216e8cecae9ac90bb19e2773b03c4cfa7f6397abb272e7c6b3fa9e0c1"
+      },
+      "c2w": "3426aa43f50347cdfdc8957cc0bfc7f5b0976d6833cfa73bd1cb583d1b8b2bd0"
+    },
+    "J-B3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B3.pt",
+      "sha256": "017abe19b6ca2a683521d3ebda937be003560657af0e8f29e24d482c710a0139",
+      "bytes": 1365923,
+      "log": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/J-B3.json",
+        "sha256": "d3635380baa328963f0b8b594359e8efcc7a2856ddf2f0694fade79655c532d3",
+        "bytes": 936836
+      },
+      "steps": 3000,
+      "gaussians": {
+        "xyz": "6c441f9ef806a1d48638c94f5f89d9947363348ee294e93a39428210e05d0248",
+        "color": "da931a7f927e09fb13b74e016d4cb298fde00d29b2a72d9bf1205743a673843c",
+        "log_scale": "4eebc7d4d65fe56dc98a5d8719cb15d063aa84d95d013955e01820f296749b02",
+        "quaternion": "129ac8b2d219d016782a0d9300c57421619fa7da391559cad50226b6b1434365",
+        "opacity_logit": "e592835140e07474273e093569136573068ed2023056348cfe1236a9f679e36c"
+      },
+      "c2w": "e1bc00b97bee1b10b1aef93d164bd5ccd85bde41029beda14ff0e6e7eaac5db0"
+    }
+  },
+  "inputs": [
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/results/step14D_vggt_deeplie_3dgs_v1/experiment_protocol.json",
+      "sha256": "55f2dd55253f2848f8e37d543357826fb8b2160e8fb4b0ed2e5947826f881dab",
+      "bytes": 3035
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/results/step14D_vggt_deeplie_3dgs_v1/registration_audit.json",
+      "sha256": "385e44c7b6ff9d41179a2d1bcea1a6237341cb8c58af8b91075203ae4d580169",
+      "bytes": 43026
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/results/step14D_vggt_deeplie_3dgs_v1/initial_gaussians_manifest.json",
+      "sha256": "0ff7fc5633bf0fb72a6afaf48242f209b44a47ea667dfcb762f36a6ee95257a6",
+      "bytes": 9583
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/results/step14D_vggt_deeplie_3dgs_v1/camera_initialization.json",
+      "sha256": "79e8da76665d73798decba342f88173260a33b07f09d31891e7709c2686b0a3a",
+      "bytes": 10038
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/results/step14D_vggt_deeplie_3dgs_v1/input_manifest.json",
+      "sha256": "861a81feb48460b1b139c1d60d537e8bd21690243650cf067200acd6803310bb",
+      "bytes": 37911
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/vision.npz",
+      "sha256": "925329f17c14f99f66551cd4af514e5019e02510a244aed45f4145f084c9fa69",
+      "bytes": 28446554
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/scene.npz",
+      "sha256": "6af923d45506107abd40f6801054dc50510c660ee099629c8124976f8278107b",
+      "bytes": 12354708
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/registration.npz",
+      "sha256": "514873959e2c0dc94d5a6d1c2be50a352dc4b2ce3bcfce58fe999ccfcca8dd28",
+      "bytes": 3180910
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/endpoints.npz",
+      "sha256": "940094e16f622dc2611a05f987cb7764ee3a37e40217e74d9e0df1044776b382",
+      "bytes": 218902
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/A_gaussians.pt",
+      "sha256": "5568c03013380e5bc165d289377f53c70f4eeb433bdfed797eb864445f6ff923",
+      "bytes": 1346060
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/B_gaussians.pt",
+      "sha256": "80b47a57e876adb4904d090ac256bc5fc9db575cacc9f5406bb21dc9c85a1f79",
+      "bytes": 1346060
+    },
+    {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/cloud.npz",
+      "sha256": "b18426281005f4b8af65e8ff45de1dce0d91fcbb9afa9f700cec0fcba9535eb9",
+      "bytes": 4610702
+    }
+  ]
+}
