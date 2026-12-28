@@ -1,0 +1,120 @@
+{
+  "source_commit": "7d05c15ec653344feb3302d4fdb0b6a8677e1f91",
+  "source_audit_sha256": "ea4a789adec8bc3c9315d5687720f6d1072a8ce8dbc3ace1d9833f2d04ba7884",
+  "source_review_sha256": "432a38b3005cf9ee19fdd894fd9a9b1788326b83b34ce525e15101c717da5531",
+  "scope": "historical summary replay, no new VGGT or correction training",
+  "cell": "office_2/seed401",
+  "first_frame_fixed": true,
+  "raw_one_native_unit_as_one_meter": true,
+  "sole_predictor": "log centered VGGT camera radius in native units",
+  "target": "log TRAIN first-frame projection scalar",
+  "verification": "all 14 archived projection scalars and held-out errors reproduced",
+  "train_only_double_criterion": true,
+  "controls_main_experiment": false,
+  "scoring": "post-freeze scalar error from raw MSE, radii and common-rotation fit offsets",
+  "scores": {
+    "TRAIN": {
+      "B0": {
+        "pooled_mm": 728.2728196103442,
+        "median_mm": 683.438521621342,
+        "worst_mm": 1156.391214690293,
+        "worst_path": "traj_009",
+        "per_path_mm": {
+          "traj_000": 786.2149212385583,
+          "traj_001": 563.4467465630952,
+          "traj_002": 276.1073727430208,
+          "traj_003": 781.8383121859023,
+          "traj_004": 472.024897234536,
+          "traj_005": 658.831172973586,
+          "traj_007": 435.91867686442407,
+          "traj_009": 1156.391214690293,
+          "traj_010": 420.49173561292514,
+          "traj_011": 460.60900655324264,
+          "traj_012": 1050.7374781052042,
+          "traj_014": 1030.9777725610936,
+          "traj_015": 708.045870269098,
+          "traj_016": 748.8835369364491
+        }
+      },
+      "B0-S": {
+        "pooled_mm": 452.70805895558374,
+        "median_mm": 383.7309441114111,
+        "worst_mm": 874.4459543767101,
+        "worst_path": "traj_007",
+        "per_path_mm": {
+          "traj_000": 292.724186480839,
+          "traj_001": 69.48913070329455,
+          "traj_002": 254.20299901167192,
+          "traj_003": 558.5604985648142,
+          "traj_004": 416.62754012779806,
+          "traj_005": 161.1727059006866,
+          "traj_007": 874.4459543767101,
+          "traj_009": 506.5680436585741,
+          "traj_010": 729.7818769585882,
+          "traj_011": 296.9593752307885,
+          "traj_012": 452.92703233166213,
+          "traj_014": 369.46303562242747,
+          "traj_015": 245.8893945460538,
+          "traj_016": 397.9988526003947
+        }
+      },
+      "B0-R": {
+        "pooled_mm": 327.6825373774568,
+        "median_mm": 279.2855105321189,
+        "worst_mm": 600.7445621818185,
+        "worst_path": "traj_009",
+        "per_path_mm": {
+          "traj_000": 294.01054512724073,
+          "traj_001": 99.50616380871477,
+          "traj_002": 371.4845061874373,
+          "traj_003": 200.56385917846384,
+          "traj_004": 373.5617657005527,
+          "traj_005": 117.33167790404812,
+          "traj_007": 334.4506996845023,
+          "traj_009": 600.7445621818185,
+          "traj_010": 264.56047593699714,
+          "traj_011": 117.5200067180941,
+          "traj_012": 471.68845864927596,
+          "traj_014": 439.3302196442017,
+          "traj_015": 242.92796481166957,
+          "traj_016": 210.49205364639045
+        }
+      }
+    },
+    "VAL": {
+      "B0": {
+        "pooled_mm": 445.5973249283458,
+        "median_mm": 388.4378794291007,
+        "worst_mm": 622.4461608422569,
+        "worst_path": "traj_013",
+        "per_path_mm": {
+          "traj_006": 239.4738370412354,
+          "traj_008": 388.4378794291007,
+          "traj_013": 622.4461608422569
+        }
+      },
+      "B0-S": {
+        "pooled_mm": 891.1541674142127,
+        "median_mm": 314.7824247210054,
+        "worst_mm": 1506.7999830316974,
+        "worst_path": "traj_006",
+        "per_path_mm": {
+          "traj_006": 1506.7999830316974,
+          "traj_008": 113.72372892935647,
+          "traj_013": 314.7824247210054
+        }
+      },
+      "B0-R": {
+        "pooled_mm": 220.03352646579677,
+        "median_mm": 198.94683397300204,
+        "worst_mm": 319.03352022965163,
+        "worst_path": "traj_006",
+        "per_path_mm": {
+          "traj_006": 319.03352022965163,
+          "traj_008": 198.94683397300204,
+          "traj_013": 62.30592691645574
+        }
+      }
+    }
+  }
+}
