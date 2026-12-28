@@ -1,0 +1,874 @@
+{
+  "U-G1": {
+    "method": "U-G1",
+    "steps": 100,
+    "initial": "7fba3016962775cf162e770f4acdbac2e8f81e9dc0c4c15930e8b2055e3f3038",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G1_smoke.pt",
+    "sha256": "53b9347adf9fbd0ca23557085228dfec3704be6036d545f42175eb85386eacd5",
+    "digest": "2a544b6d12e9d3c26dc8b58032daa07b31b233f63959c97d669d274ea383db60",
+    "geometry": {
+      "train_frames": 210,
+      "max_translation_twist_m": 0.05839196592569351,
+      "max_rotation_twist_rad": 0.01558754127472639,
+      "finite_anchor_and_limits": true,
+      "min_rank": 6,
+      "min_singular_value": 0.5652784308658356,
+      "fd_max_abs": 1.87158066822235e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 2.731428025981586e-07,
+      "max_rotation_rad": 1.2250821157522296e-07,
+      "max_body_delta_component": 1.6763806343078613e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 10.980266571044922,
+        "motion": 0.08348105102777481,
+        "corr": 0.3410164713859558
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 131.5300470689055,
+        "corr": 32.19863992615673
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 3.845068734139204,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-G6": {
+    "method": "U-G6",
+    "steps": 100,
+    "initial": "7fba3016962775cf162e770f4acdbac2e8f81e9dc0c4c15930e8b2055e3f3038",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G6_smoke.pt",
+    "sha256": "8929db0b71bb36120bf26283f6c932ae3e3972ba87bf5a2c3ac9794352e574c7",
+    "digest": "c3b9a5867cf1626cbc4fa1d36be6bf0381354486e04a92a07d0401ad312b1c70",
+    "geometry": {
+      "train_frames": 210,
+      "max_translation_twist_m": 0.060826390981674194,
+      "max_rotation_twist_rad": 0.010749367997050285,
+      "finite_anchor_and_limits": true,
+      "min_rank": 6,
+      "min_singular_value": 0.565278422985903,
+      "fd_max_abs": 1.8603896201341286e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.401253252377501e-07,
+      "max_rotation_rad": 1.1946151801112137e-07,
+      "max_body_delta_component": 2.60770320892334e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 10.980266571044922,
+        "motion": 2.445202350616455,
+        "corr": 0.3410164713859558
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 4.490534931915434,
+        "corr": 32.19863992615673
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 3.874329593963921,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-M1": {
+    "method": "U-M1",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1_smoke.pt",
+    "sha256": "23bbfc1e6fd6ce55756f1dd57bbddda54cc958a240bbbfbd33b8fb40af12b776",
+    "digest": "e67bc830a141125a5123a3ac62a0029008a4ce8eeee8d52f7d71cb2cd9b16113",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.4134107173300096,
+      "effective_rank": 3.5719780506858934,
+      "max_translation_twist_m": 0.05840221792459488,
+      "max_rotation_twist_rad": 0.023314936086535454,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.18870586495421274,
+      "fd_max_abs": 2.9426960868050855e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.3717478231665154e-07,
+      "max_rotation_rad": 1.2384336400828033e-07,
+      "max_body_delta_component": 1.862645149230957e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 9.618396759033203,
+        "motion": 0.06646083295345306,
+        "latent": 0.07105439156293869,
+        "corr": 0.3697704076766968,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 144.7227838051564,
+        "latent": 135.36667540828074,
+        "corr": 26.011807757863913,
+        "reconstruction": 5.628270428884394,
+        "metric": 197764.6806866294,
+        "variance_floor": 563.2937797166185
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.66037861444056,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-M6": {
+    "method": "U-M6",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M6_smoke.pt",
+    "sha256": "01e81e2d2d676c921bf898bc5de01005668fb539e2975def4da0760728de1ad3",
+    "digest": "af6060f118f62bce8eae8095e17f2cef170923b725b058f8662a7b3dc09f5c21",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.42228521581023193,
+      "effective_rank": 3.2718784635391764,
+      "max_translation_twist_m": 0.06481889635324478,
+      "max_rotation_twist_rad": 0.015326324850320816,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.18189260113418004,
+      "fd_max_abs": 2.5411270310193856e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.5762786865234375e-07,
+      "max_rotation_rad": 1.159388460791888e-07,
+      "max_body_delta_component": 2.60770320892334e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 9.618396759033203,
+        "motion": 1.7123758792877197,
+        "latent": 0.07065249979496002,
+        "corr": 0.3697704076766968,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 5.616989164221394,
+        "latent": 136.13668004595257,
+        "corr": 26.011807757863913,
+        "reconstruction": 5.628270428884394,
+        "metric": 197764.6806866294,
+        "variance_floor": 563.2937797166185
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.591829332523048,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-D1": {
+    "method": "U-D1",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1_smoke.pt",
+    "sha256": "585a760958e1a31f3ab98218418ae93ca93d4fd55d0bd682237b11e084d920fc",
+    "digest": "b4d9acc263d302d70e094b28d18781ac84a83f56b99e9b2d98a3d25d29602bc3",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.3322555356011062,
+      "effective_rank": 2.9480308446239323,
+      "max_translation_twist_m": 0.04708821326494217,
+      "max_rotation_twist_rad": 0.025919953361153603,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 2.220446049250313e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.154589648406697,
+      "fd_max_abs": 2.5974555839525237e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.424026147058612e-07,
+      "max_rotation_rad": 1.1894685769675561e-07,
+      "max_body_delta_component": 3.3527612686157227e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 9.534811019897461,
+        "motion": 0.06356675177812576,
+        "latent": 0.0002471462939865887,
+        "corr": 0.3565499782562256,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 149.99682622100767,
+        "latent": 38579.62369613709,
+        "corr": 26.74186397802978,
+        "reconstruction": 5.465553645337098,
+        "metric": 196046.05247110763,
+        "variance_floor": 558.3986471796954
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 18.071712619625032,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-D6": {
+    "method": "U-D6",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D6_smoke.pt",
+    "sha256": "a9cc481917eec7468c02c9ea096fae73ed627ea45056f43fb61764c487d1fa1c",
+    "digest": "134911cec39e8d890ea63d1510d647fb3ce6e589f179880ff5985b7469d77dc2",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.3608639655402719,
+      "effective_rank": 2.8563628580229867,
+      "max_translation_twist_m": 0.05013333261013031,
+      "max_rotation_twist_rad": 0.012810983695089817,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 1.7763568394002505e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.15349896151096132,
+      "fd_max_abs": 2.4103996576485542e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 2.731428025981586e-07,
+      "max_rotation_rad": 1.3923495600920432e-07,
+      "max_body_delta_component": 4.842877388000488e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 9.534811019897461,
+        "motion": 1.6347452402114868,
+        "latent": 0.0057150195352733135,
+        "corr": 0.3565499782562256,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 5.832597511440953,
+        "latent": 1668.3776776349148,
+        "corr": 26.74186397802978,
+        "reconstruction": 5.465553645337098,
+        "metric": 196046.05247110763,
+        "variance_floor": 558.3986471796954
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 19.911760911345482,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "R-M1": {
+    "method": "R-M1",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M1_smoke.pt",
+    "sha256": "4c81f9a6c90bf00c591d9fe01c498ed6583c64ecb1c4e0500e4281954c2cdb13",
+    "digest": "5de6f6bddc3734911fbac3ea0687d0d23d2ec48f4cd8775174f2fa16e20d6fe1",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.7712752289215739,
+      "effective_rank": 2.5746876309195863,
+      "max_translation_twist_m": 0.08892923593521118,
+      "max_rotation_twist_rad": 0.05935323238372803,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.1898668976932914,
+      "fd_max_abs": 3.862367370377484e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.5762786865234375e-07,
+      "max_rotation_rad": 1.300144134575021e-07,
+      "max_body_delta_component": 5.21540641784668e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 3.2917497158050537,
+        "motion": 0.08289288729429245,
+        "latent": 0.07087520509958267,
+        "corr": 0.369942307472229,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 39.710882601042,
+        "latent": 46.44430603311843,
+        "corr": 8.89800828214859,
+        "reconstruction": 1.926189784940461,
+        "metric": 67681.94822438623,
+        "variance_floor": 192.77871206087693
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.581315021030605,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "R-M6": {
+    "method": "R-M6",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M6_smoke.pt",
+    "sha256": "07ae47b11026438190803741acf758395c307280644c1e24240261b4665bc61b",
+    "digest": "3d4d5ea88901e857178c95ed2fad7aaaf9f2d2a95e90230d106551cba6e07887",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.7149267143530316,
+      "effective_rank": 2.8402304494244266,
+      "max_translation_twist_m": 0.07365404069423676,
+      "max_rotation_twist_rad": 0.03148052096366882,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.1885349434270939,
+      "fd_max_abs": 4.258532415590821e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 4.76837158203125e-07,
+      "max_rotation_rad": 1.2120366932322213e-07,
+      "max_body_delta_component": 2.9802322387695312e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 3.2917497158050537,
+        "motion": 1.4819475412368774,
+        "latent": 0.07144025713205338,
+        "corr": 0.369942307472229,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 2.2212322799615847,
+        "latent": 46.076957837937734,
+        "corr": 8.89800828214859,
+        "reconstruction": 1.926189784940461,
+        "metric": 67681.94822438623,
+        "variance_floor": 192.77871206087693
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.720772799104452,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "R-D1": {
+    "method": "R-D1",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D1_smoke.pt",
+    "sha256": "456d770bd9e44f050f65f19ed0fefd7412b337260cf0598b911ec1f6be41c9ef",
+    "digest": "d61801ba9a597ae4b62491b19ce0c0f297e9fb058ade2a96a00eec28d0b0147d",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.6428326331552842,
+      "effective_rank": 2.5610158476573135,
+      "max_translation_twist_m": 0.05790131539106369,
+      "max_rotation_twist_rad": 0.03682476654648781,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 2.4424906541753444e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.16955562808703975,
+      "fd_max_abs": 4.1714728893360586e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 5.057621592641226e-07,
+      "max_rotation_rad": 1.4353553012824705e-07,
+      "max_body_delta_component": 5.587935447692871e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 3.269761085510254,
+        "motion": 0.07917194813489914,
+        "latent": 0.0003939417074434459,
+        "corr": 0.3571431636810303,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 41.29949006608992,
+        "latent": 8300.114011105714,
+        "corr": 9.155323181351791,
+        "reconstruction": 1.8742956292472113,
+        "metric": 67229.83308218968,
+        "variance_floor": 191.4909653625598
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 15.141996659338474,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "R-D6": {
+    "method": "R-D6",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D6_smoke.pt",
+    "sha256": "ff68be353c96fb10bdfe70a47a5addb582aee74c267ab3045a8feca8aa88f13c",
+    "digest": "70f1a9cbc36b883f744778cba1d2b558265a2fe193f27c372ba62846bbdd82d8",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.6539054093224403,
+      "effective_rank": 2.685810625950641,
+      "max_translation_twist_m": 0.04256808012723923,
+      "max_rotation_twist_rad": 0.020117541775107384,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 2.4424906541753444e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.19975154249616106,
+      "fd_max_abs": 4.193162483900892e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 4.915124804938387e-07,
+      "max_rotation_rad": 1.2427618401034124e-07,
+      "max_body_delta_component": 2.9802322387695312e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 3.269761085510254,
+        "motion": 1.4391402006149292,
+        "latent": 0.011200944893062115,
+        "corr": 0.3571431636810303,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 2.272024007190627,
+        "latent": 291.9183262418825,
+        "corr": 9.155323181351791,
+        "reconstruction": 1.8742956292472113,
+        "metric": 67229.83308218968,
+        "variance_floor": 191.4909653625598
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 17.399548772722483,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "L-M1": {
+    "method": "L-M1",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M1_smoke.pt",
+    "sha256": "d0faad75683423f3b63b4836067c87d66d11c81af184b76ede0ea77edb8d2d29",
+    "digest": "b25a88d79739d955f67ca2a8189684966b6a18117ed42821d3533771ad4d308d",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.797339003928546,
+      "effective_rank": 2.5066487488425566,
+      "max_translation_twist_m": 0.11850325018167496,
+      "max_rotation_twist_rad": 0.07202745974063873,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.1904245594989138,
+      "fd_max_abs": 4.5670356385585364e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.4530847869973513e-07,
+      "max_rotation_rad": 1.1932084476029559e-07,
+      "max_body_delta_component": 5.960464477539063e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 1.6980220079421997,
+        "motion": 0.09363359212875366,
+        "latent": 0.07088818401098251,
+        "corr": 0.36991313099861145,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 18.13475238253472,
+        "latent": 23.953526693237475,
+        "corr": 4.590326391924091,
+        "reconstruction": 0.9936091527853134,
+        "metric": 34913.17613657189,
+        "variance_floor": 99.44331252476896
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.45466401707381,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "L-M6": {
+    "method": "L-M6",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M6_smoke.pt",
+    "sha256": "42d650a54ae33075bd1eebadf8f899f9517433003709f7505c924fb4b33134da",
+    "digest": "5b9cfce2eac8bbd2e1cbba1bb215df2e0330aee94a3f19c05fa0d01a29803151",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.7411265586539411,
+      "effective_rank": 2.757338551759103,
+      "max_translation_twist_m": 0.06821044534444809,
+      "max_rotation_twist_rad": 0.03572850301861763,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.18708671829693443,
+      "fd_max_abs": 4.041522672082465e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 5.432285661299829e-07,
+      "max_rotation_rad": 1.1768376140253167e-07,
+      "max_body_delta_component": 3.725290298461914e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 1.6980220079421997,
+        "motion": 1.5456997156143188,
+        "latent": 0.07148519903421402,
+        "corr": 0.36991313099861145,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 1.098545850005117,
+        "latent": 23.753476676052866,
+        "corr": 4.590326391924091,
+        "reconstruction": 0.9936091527853134,
+        "metric": 34913.17613657189,
+        "variance_floor": 99.44331252476896
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.500777632929385,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "L-D1": {
+    "method": "L-D1",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D1_smoke.pt",
+    "sha256": "fed7dd50e053a0e886e3c731b93434e37283f40bb126325dcd34ef2990aaf384",
+    "digest": "1bfb50fe97e5ecbe50d755c44bd187409415c5e1409ab0500fba5bd0c1287c9a",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.6623404075714981,
+      "effective_rank": 2.5426029947667317,
+      "max_translation_twist_m": 0.07470021396875381,
+      "max_rotation_twist_rad": 0.044757600873708725,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 2.1094237467877974e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.16823870818447167,
+      "fd_max_abs": 4.777402085043292e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.3848931479951716e-07,
+      "max_rotation_rad": 1.1708296199230972e-07,
+      "max_body_delta_component": 7.450580596923828e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 1.6894558668136597,
+        "motion": 0.08991535007953644,
+        "latent": 0.00040041422471404076,
+        "corr": 0.3571906089782715,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 18.78940431549471,
+        "latent": 4219.270351896712,
+        "corr": 4.729844022624996,
+        "reconstruction": 0.9684315349544125,
+        "metric": 34737.044375792284,
+        "variance_floor": 98.94164326171328
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 7.647132596001029,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "L-D6": {
+    "method": "L-D6",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D6_smoke.pt",
+    "sha256": "367ed158ca56b029b3d7b02d92ee2c03ea2d261a407d041304b76e3f3305e298",
+    "digest": "d9d93ec0b706825b83fe1af094578bfe676fe7932a33f8b85d3877c7eeb17b26",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.6615197119238083,
+      "effective_rank": 2.6923485066745236,
+      "max_translation_twist_m": 0.03858666494488716,
+      "max_rotation_twist_rad": 0.023764718323946,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 3.1086244689504383e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.19872680432748827,
+      "fd_max_abs": 4.685501986401164e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 4.995779363525799e-07,
+      "max_rotation_rad": 1.2485409683904436e-07,
+      "max_body_delta_component": 2.9802322387695312e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 1.6894558668136597,
+        "motion": 1.5071567296981812,
+        "latent": 0.011503338813781738,
+        "corr": 0.3571906089782715,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 1.1209556601004498,
+        "latent": 146.86656579997305,
+        "corr": 4.729844022624996,
+        "reconstruction": 0.9684315349544125,
+        "metric": 34737.044375792284,
+        "variance_floor": 98.94164326171328
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 8.465650004334748,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-M1-H0": {
+    "method": "U-M1-H0",
+    "steps": 100,
+    "initial": "a0d20b1222d4016407b0693f22b6452ee18913f98c78e8ac5867aab3082136b9",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1-H0_smoke.pt",
+    "sha256": "81998fad6b278e82b9c8bde32ebecbd4c310649feb8d8b7e65fd47b1ef4c9651",
+    "digest": "b9cfb4165097e075b009be940f97343c98214dc3049239fdb2dc3b337ccf9206",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.41338445734582496,
+      "effective_rank": 3.5727597838429754,
+      "max_translation_twist_m": 0.05725894123315811,
+      "max_rotation_twist_rad": 0.02324962243437767,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.18880276196591064,
+      "fd_max_abs": 2.6854324319813827e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.3848931479951716e-07,
+      "max_rotation_rad": 1.3780483243408526e-07,
+      "max_body_delta_component": 1.862645149230957e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 9.615478515625,
+        "motion": 0.06644517928361893,
+        "latent": 0.07105439156293869,
+        "corr": 0.36953991651535034,
+        "reconstruction": 1.7089436054229736,
+        "metric": 4.863556387135759e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 144.71295915361543,
+        "latent": 135.32560485171115,
+        "corr": 26.02013500001855,
+        "reconstruction": 5.626562798861412,
+        "metric": 197704.67843362948,
+        "variance_floor": 563.1228751053073
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 5.38805525097996,
+    "clipped_fraction": 1.0,
+    "passed": true
+  },
+  "U-D1-H0": {
+    "method": "U-D1-H0",
+    "steps": 100,
+    "initial": "526b115f08fe62c3b4c29870a5c340af2c2c3fe13b4c4df0e41b2d50267bbe52",
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1-H0_smoke.pt",
+    "sha256": "d73b895636cedf51a028359bd6b8cc413b1a9c37f51830359a52956e0012da29",
+    "digest": "420d27889a624c24252fde82b2fa52a6e84e43e522b749de6c3dfae281d0bcb0",
+    "geometry": {
+      "train_frames": 210,
+      "latent_rms": 0.3321725270611797,
+      "effective_rank": 2.9482423636117607,
+      "max_translation_twist_m": 0.04651172086596489,
+      "max_rotation_twist_rad": 0.025873644277453423,
+      "finite_anchor_and_limits": true,
+      "noncollapsed": true,
+      "composition_max_abs": 1.6653345369377348e-15,
+      "group_passed": true,
+      "min_rank": 6,
+      "min_singular_value": 0.15459540727494694,
+      "fd_max_abs": 3.0445729271022515e-11,
+      "jacobian_passed": true
+    },
+    "equivariance": {
+      "max_translation_m": 3.5762786865234375e-07,
+      "max_rotation_rad": 1.1322286042059204e-07,
+      "max_body_delta_component": 2.9802322387695312e-08,
+      "transforms_per_path": 8,
+      "paths": 14,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "calibration": {
+      "norms": {
+        "pose": 9.532125473022461,
+        "motion": 0.06355219334363937,
+        "latent": 0.0002471463230904192,
+        "corr": 0.3563120663166046,
+        "reconstruction": 1.7445279359817505,
+        "metric": 4.86355675093364e-05,
+        "variance_floor": 0.017075276002287865
+      },
+      "weights": {
+        "pose": 1.0,
+        "motion": 149.98892990963128,
+        "latent": 38568.752930769304,
+        "corr": 26.75218263462511,
+        "reconstruction": 5.4640142335457424,
+        "metric": 195990.8347156145,
+        "variance_floor": 558.2413702563449
+      },
+      "trajectories": 14,
+      "split": "TRAIN"
+    },
+    "train_seconds": 16.82430597860366,
+    "clipped_fraction": 1.0,
+    "passed": true
+  }
+}

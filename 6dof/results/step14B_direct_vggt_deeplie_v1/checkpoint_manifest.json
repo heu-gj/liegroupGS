@@ -1,0 +1,82 @@
+{
+  "U-G1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G1_smoke.pt",
+    "sha256": "53b9347adf9fbd0ca23557085228dfec3704be6036d545f42175eb85386eacd5",
+    "digest": "2a544b6d12e9d3c26dc8b58032daa07b31b233f63959c97d669d274ea383db60"
+  },
+  "U-G6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G6_smoke.pt",
+    "sha256": "8929db0b71bb36120bf26283f6c932ae3e3972ba87bf5a2c3ac9794352e574c7",
+    "digest": "c3b9a5867cf1626cbc4fa1d36be6bf0381354486e04a92a07d0401ad312b1c70"
+  },
+  "U-M1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1_smoke.pt",
+    "sha256": "23bbfc1e6fd6ce55756f1dd57bbddda54cc958a240bbbfbd33b8fb40af12b776",
+    "digest": "e67bc830a141125a5123a3ac62a0029008a4ce8eeee8d52f7d71cb2cd9b16113"
+  },
+  "U-M6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M6_smoke.pt",
+    "sha256": "01e81e2d2d676c921bf898bc5de01005668fb539e2975def4da0760728de1ad3",
+    "digest": "af6060f118f62bce8eae8095e17f2cef170923b725b058f8662a7b3dc09f5c21"
+  },
+  "U-D1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1_smoke.pt",
+    "sha256": "585a760958e1a31f3ab98218418ae93ca93d4fd55d0bd682237b11e084d920fc",
+    "digest": "b4d9acc263d302d70e094b28d18781ac84a83f56b99e9b2d98a3d25d29602bc3"
+  },
+  "U-D6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D6_smoke.pt",
+    "sha256": "a9cc481917eec7468c02c9ea096fae73ed627ea45056f43fb61764c487d1fa1c",
+    "digest": "134911cec39e8d890ea63d1510d647fb3ce6e589f179880ff5985b7469d77dc2"
+  },
+  "R-M1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M1_smoke.pt",
+    "sha256": "4c81f9a6c90bf00c591d9fe01c498ed6583c64ecb1c4e0500e4281954c2cdb13",
+    "digest": "5de6f6bddc3734911fbac3ea0687d0d23d2ec48f4cd8775174f2fa16e20d6fe1"
+  },
+  "R-M6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M6_smoke.pt",
+    "sha256": "07ae47b11026438190803741acf758395c307280644c1e24240261b4665bc61b",
+    "digest": "3d4d5ea88901e857178c95ed2fad7aaaf9f2d2a95e90230d106551cba6e07887"
+  },
+  "R-D1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D1_smoke.pt",
+    "sha256": "456d770bd9e44f050f65f19ed0fefd7412b337260cf0598b911ec1f6be41c9ef",
+    "digest": "d61801ba9a597ae4b62491b19ce0c0f297e9fb058ade2a96a00eec28d0b0147d"
+  },
+  "R-D6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D6_smoke.pt",
+    "sha256": "ff68be353c96fb10bdfe70a47a5addb582aee74c267ab3045a8feca8aa88f13c",
+    "digest": "70f1a9cbc36b883f744778cba1d2b558265a2fe193f27c372ba62846bbdd82d8"
+  },
+  "L-M1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M1_smoke.pt",
+    "sha256": "d0faad75683423f3b63b4836067c87d66d11c81af184b76ede0ea77edb8d2d29",
+    "digest": "b25a88d79739d955f67ca2a8189684966b6a18117ed42821d3533771ad4d308d"
+  },
+  "L-M6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M6_smoke.pt",
+    "sha256": "42d650a54ae33075bd1eebadf8f899f9517433003709f7505c924fb4b33134da",
+    "digest": "5b9cfce2eac8bbd2e1cbba1bb215df2e0330aee94a3f19c05fa0d01a29803151"
+  },
+  "L-D1_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D1_smoke.pt",
+    "sha256": "fed7dd50e053a0e886e3c731b93434e37283f40bb126325dcd34ef2990aaf384",
+    "digest": "1bfb50fe97e5ecbe50d755c44bd187409415c5e1409ab0500fba5bd0c1287c9a"
+  },
+  "L-D6_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D6_smoke.pt",
+    "sha256": "367ed158ca56b029b3d7b02d92ee2c03ea2d261a407d041304b76e3f3305e298",
+    "digest": "d9d93ec0b706825b83fe1af094578bfe676fe7932a33f8b85d3877c7eeb17b26"
+  },
+  "U-M1-H0_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1-H0_smoke.pt",
+    "sha256": "81998fad6b278e82b9c8bde32ebecbd4c310649feb8d8b7e65fd47b1ef4c9651",
+    "digest": "b9cfb4165097e075b009be940f97343c98214dc3049239fdb2dc3b337ccf9206"
+  },
+  "U-D1-H0_smoke": {
+    "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1-H0_smoke.pt",
+    "sha256": "d73b895636cedf51a028359bd6b8cc413b1a9c37f51830359a52956e0012da29",
+    "digest": "420d27889a624c24252fde82b2fa52a6e84e43e522b749de6c3dfae281d0bcb0"
+  }
+}
