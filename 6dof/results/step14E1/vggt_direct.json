@@ -1,0 +1,221 @@
+{
+  "cloud_source": "All prediction pixels resampled at 160x120. No Gaussian training or GT.",
+  "units": "Each scene centered at first camera with its median TRAIN depth scaled to 2; shared display up from negative mean global camera y axis.",
+  "view": "Orthographic, nearest visible pixel z-buffer. Oblique and side share the same units.",
+  "gauge_A0": {
+    "scale": 3.2932084721320756,
+    "rotation": [
+      [
+        0.9882532760828331,
+        -0.1528247851613091,
+        1.6339621757186734e-19
+      ],
+      [
+        -0.14809516122529884,
+        -0.9576688424308983,
+        -0.24685664893842899
+      ],
+      [
+        0.037725814706766524,
+        0.24395690407816947,
+        -0.9690519811628451
+      ]
+    ],
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "gauge_B0": {
+    "scale": 1.0161118009293661,
+    "rotation": [
+      [
+        0.9882532760828331,
+        -0.1528247851613091,
+        1.6339621757186734e-19
+      ],
+      [
+        -0.14809516122529884,
+        -0.9576688424308983,
+        -0.24685664893842899
+      ],
+      [
+        0.037725814706766524,
+        0.24395690407816947,
+        -0.9690519811628451
+      ]
+    ],
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "head_discrepancy_over_depth_p50_p90": {
+    "depth_conf": {
+      "all": [
+        0.17747023701667786,
+        0.479859483242035
+      ],
+      "below_q25_inclusive": [
+        0.20139925181865692,
+        0.5646376013755798
+      ],
+      "above_q75_inclusive": [
+        0.1592818722128868,
+        0.36368365585803986
+      ]
+    },
+    "world_points_conf": {
+      "all": [
+        0.17747023701667786,
+        0.479859483242035
+      ],
+      "below_q25_inclusive": [
+        0.1774754598736763,
+        0.47986931800842286
+      ],
+      "above_q75_inclusive": [
+        0.17747023701667786,
+        0.479859483242035
+      ]
+    }
+  },
+  "gauge_E2": {
+    "scale": 2.462824663659653,
+    "rotation": [
+      [
+        0.9881093608156714,
+        -0.15372848605275677,
+        0.0027108929304832186
+      ],
+      [
+        -0.14827912659101466,
+        -0.9574491993688122,
+        -0.24759708919576603
+      ],
+      [
+        0.040658268689797286,
+        0.24425105679156825,
+        -0.9688592400963166
+      ]
+    ],
+    "translation": [
+      -0.0005226927905236428,
+      -0.0011944631605788935,
+      -0.000985213195455831
+    ]
+  },
+  "center": [
+    0.30104321166339976,
+    -0.09309916426763797,
+    -0.5
+  ],
+  "width": 10.0,
+  "cut_height": 0.35690083573236203,
+  "02_paths": {
+    "A0   Visual scales": {
+      "points": 4032000,
+      "Top_in_frame": 0.999171875,
+      "Side_in_frame": 0.9998410218253968,
+      "Oblique_in_frame": 0.9984923115079365
+    },
+    "B0   Radius scales": {
+      "points": 4032000,
+      "Top_in_frame": 0.9912876984126984,
+      "Side_in_frame": 0.9981850198412698,
+      "Oblique_in_frame": 0.9957219742063492
+    }
+  },
+  "03_global": {
+    "Point head": {
+      "points": 4032000,
+      "Top_in_frame": 1.0,
+      "Side_in_frame": 1.0,
+      "Oblique_in_frame": 1.0
+    },
+    "Depth + K": {
+      "points": 4032000,
+      "Top_in_frame": 0.9999933035714286,
+      "Side_in_frame": 1.0,
+      "Oblique_in_frame": 1.0
+    }
+  },
+  "03_cutaway": {
+    "A0": {
+      "points": 2972856,
+      "Top_in_frame": 0.9999266698420644,
+      "Side_in_frame": 1.0,
+      "Oblique_in_frame": 0.9998836136025425
+    },
+    "B0": {
+      "points": 2916609,
+      "Top_in_frame": 0.9936439886182893,
+      "Side_in_frame": 0.9999842282595988,
+      "Oblique_in_frame": 0.997081542297922
+    },
+    "E2": {
+      "points": 2726588,
+      "Top_in_frame": 0.9999900975138158,
+      "Side_in_frame": 1.0,
+      "Oblique_in_frame": 1.0
+    }
+  },
+  "07_thresholds": {
+    "Bottom threshold": {
+      "points": 1278701,
+      "Top_in_frame": 0.999978884821393,
+      "Side_in_frame": 1.0,
+      "Oblique_in_frame": 1.0
+    },
+    "Top threshold": {
+      "points": 1008066,
+      "Top_in_frame": 1.0,
+      "Side_in_frame": 1.0,
+      "Oblique_in_frame": 1.0
+    }
+  },
+  "Depth head": {
+    "percentiles": [
+      0,
+      10,
+      25,
+      50,
+      75,
+      90,
+      100
+    ],
+    "values": [
+      1.0,
+      1.0,
+      1.0,
+      1.0000040531158447,
+      1.0001672506332397,
+      1.0024274706840515,
+      1.2380698919296265
+    ],
+    "fraction_at_floor": 0.31713814484126984
+  },
+  "Point head": {
+    "percentiles": [
+      0,
+      10,
+      25,
+      50,
+      75,
+      90,
+      100
+    ],
+    "values": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.000001311302185
+    ],
+    "fraction_at_floor": 0.9999627976190476
+  }
+}
