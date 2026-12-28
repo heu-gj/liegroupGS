@@ -1,0 +1,49 @@
+{
+  "key": "Oracle",
+  "origin": "GT camera and K, GT depth Oracle",
+  "scale": 1.0,
+  "scene_sha": "0aa7e4b82a0acafa7e2d363ba1ef0a9d969fa8211d28e46fa7496d1231ed57e8",
+  "init_sha": "25d9557a4ba3a92648fc8df1a8528e79c508254012ebbe4456f32f75fcc940c5",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      95.34028740753648,
+      0.0,
+      80.0
+    ],
+    [
+      0.0,
+      95.34028740753648,
+      60.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "metres",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.0,
+    0.8250857710838319,
+    1.9138720035552979,
+    3.306344509124756,
+    6.329416751861572
+  ],
+  "min_sigma": 0.0035005016529818557,
+  "max_sigma": 0.083830775578744,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 0.9999937996031746,
+  "sample_indices_sha": "0d8521df43a9cac805807259983747d03599123a2687e720f0f9e316f5316c40",
+  "sample_cameras": 210,
+  "duration_s": 0.20029951725155115
+}

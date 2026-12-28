@@ -1,0 +1,49 @@
+{
+  "key": "E0",
+  "origin": "GT camera and K, B0 estimated depth",
+  "scale": 1.0,
+  "scene_sha": "9e106810492c84e803e16442302c6de0dcfc9f1e01108ff74bad6935236f4526",
+  "init_sha": "4432f33868b79109fcf862f18b599d8a057bbac4c417dc45da7ef3ede24694ee",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      95.34028740753648,
+      0.0,
+      80.0
+    ],
+    [
+      0.0,
+      95.34028740753648,
+      60.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "metres",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.28222836910206583,
+    1.0996720354868001,
+    1.968287346107722,
+    4.083538104529582,
+    19.172394776424547
+  ],
+  "min_sigma": 0.004440331736209524,
+  "max_sigma": 0.21730236043331624,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 1.0,
+  "sample_indices_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+  "sample_cameras": 210,
+  "duration_s": 0.22532051894813776
+}

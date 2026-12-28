@@ -1,0 +1,137 @@
+{
+  "method": "Oracle-F",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "inputs": {
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/Oracle-F.pt": "619232f5c71b1a099cf41cfbfbc28a09569c58bf85cf9d4cc2b2c12ea6cf6999",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/Oracle.npz": "0aa7e4b82a0acafa7e2d363ba1ef0a9d969fa8211d28e46fa7496d1231ed57e8"
+  },
+  "metric": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "frozen": true,
+  "fitting": "TRAIN only, prediction to GT, inverse to query",
+  "transforms": {
+    "P0": {
+      "scale": 1.0,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P1": {
+      "scale": 1.0,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P2": {
+      "scale": 1.0000000019583535,
+      "rotation": [
+        [
+          0.9999999999999999,
+          6.088426043149235e-12,
+          4.598031286675123e-10
+        ],
+        [
+          -6.088611292280288e-12,
+          0.9999999999999999,
+          1.6267134224418564e-09
+        ],
+        [
+          -4.5980313605161494e-10,
+          -1.6267128894637799e-09,
+          0.9999999999999999
+        ]
+      ],
+      "translation": [
+        1.9158596931134753e-10,
+        -4.523466323735903e-10,
+        2.29857355371621e-09
+      ]
+    },
+    "P2_shared": {
+      "scale": 0.9999999999999996,
+      "rotation": [
+        [
+          1.0000000000000004,
+          9.590452056751892e-16,
+          2.261190384171787e-16
+        ],
+        [
+          -1.0099530949641903e-15,
+          1.0000000000000002,
+          -8.46043396603509e-17
+        ],
+        [
+          -1.3399806607586123e-16,
+          -6.472680148377083e-16,
+          1.0000000000000002
+        ]
+      ],
+      "translation": [
+        -5.551115123125783e-17,
+        4.718447854656915e-16,
+        0.0
+      ]
+    }
+  },
+  "shared_centres_sha256": "c7182d967d6fa5d35ec0e1cd296b13d91434832af1fb0f418c80511077cbed8f",
+  "train_ids_sha256": "97cad3d29aee90e9262a256fb3eb12f42068fadeee3a020a03facc04b932ac83",
+  "endpoint_sha256": "cb8b8cdf1d8a07141daa54717f7b321a8e858429087189db71e1b63a1d7953b7",
+  "query_sha256": "207f85f700f1a131a010debbf19e0ab720ce67a9e6aca6e6f172e7d1904876b5",
+  "validation_images_sha256": "09d7bb9273d77fc8a0f95cfe10242e98d5fe4e43fa136ff5a3166bc987e6c919",
+  "rows": 390,
+  "failures": [],
+  "renders": {
+    "160x120": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/Oracle-F_val_160x120.npz",
+      "sha256": "3acd6bc9c76207ff3f1c1ec9bd9bf7ccb42ef80b7adc3c8d7c22c91bb5cf2c48",
+      "bytes": 51841814,
+      "display_dtype": "float32"
+    }
+  },
+  "duration_s": 2.6172711858525872,
+  "peak_mib": 706.40576171875
+}

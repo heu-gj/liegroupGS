@@ -1,0 +1,151 @@
+{
+  "method": "F-A1",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "inputs": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A1.pt",
+    "sha256": "0762b40282703b379e9fdd8a5c1f98b47cb2072af240dd10cacf1b12c90b0025",
+    "bytes": 1365923,
+    "log": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14d/6dof/outputs/step14D_vggt_deeplie_3dgs_v1/F-A1.json",
+      "sha256": "b53052263ca5ae4735d4c79b6f2b497e6c5d35df87a7037040d118621f0a5a7c",
+      "bytes": 854937
+    },
+    "steps": 3000,
+    "gaussians": {
+      "xyz": "208d87fb39b353f4f92ecb2a487c8abd711d79e8d0d9b9629e85ac1198907214",
+      "color": "0cdcb0ccbfb1c448ffdea99693eddec944c52489dc40134b86ac02aba0271fca",
+      "log_scale": "75db85cad99c5eaddd3b5e573598b9d717e51fa131b2259da10d7b82ee610657",
+      "quaternion": "de24d1588e34e7c2bf8644dfa2dff96be83a63796e3a7de91eb09740c15dc35a",
+      "opacity_logit": "176459214939f3183388c9e6a53898e5cf418b57973b60d08f33e337f43609e2"
+    },
+    "c2w": "8d5f5afdbeefb5db4da32c3748d580bc743b3b519ee794affee08e4205422ef4"
+  },
+  "metric": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "frozen": true,
+  "fitting": "TRAIN only, prediction to GT, inverse to query",
+  "transforms": {
+    "P0": {
+      "scale": 1.0,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P1": {
+      "scale": 2.626783932105689,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P2": {
+      "scale": 2.597174694174533,
+      "rotation": [
+        [
+          0.9906531968548559,
+          0.12382101039934615,
+          -0.057224129044834315
+        ],
+        [
+          -0.12498962919654237,
+          0.9920071888717622,
+          -0.017301150830367894
+        ],
+        [
+          0.05462450141251357,
+          0.024291863049780867,
+          0.9982114351353649
+        ]
+      ],
+      "translation": [
+        0.432286155618788,
+        0.14724541506319297,
+        -0.8693481229190021
+      ]
+    },
+    "P2_shared": {
+      "scale": 3.4589225681942697,
+      "rotation": [
+        [
+          0.98392686715949,
+          0.1410678952788214,
+          -0.10948867066192462
+        ],
+        [
+          -0.14028290027316215,
+          0.9899996620316608,
+          0.014878745516612248
+        ],
+        [
+          0.11049266026601871,
+          0.0007197908040838385,
+          0.9938766794369093
+        ]
+      ],
+      "translation": [
+        0.5120797438837823,
+        0.01785710296867246,
+        -0.8615459236585277
+      ]
+    }
+  },
+  "shared_centres_sha256": "bdc5e6e787108dfaab3a101d01a368c297f0014e3eecf6749ae47a45a9c767e8",
+  "train_ids_sha256": "97cad3d29aee90e9262a256fb3eb12f42068fadeee3a020a03facc04b932ac83",
+  "endpoint_sha256": "8d5f5afdbeefb5db4da32c3748d580bc743b3b519ee794affee08e4205422ef4",
+  "query_sha256": "207f85f700f1a131a010debbf19e0ab720ce67a9e6aca6e6f172e7d1904876b5",
+  "validation_images_sha256": "09d7bb9273d77fc8a0f95cfe10242e98d5fe4e43fa136ff5a3166bc987e6c919",
+  "rows": 390,
+  "failures": [],
+  "renders": {
+    "160x120": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/history_F-A1_val_160x120.npz",
+      "sha256": "8316a5ef3ee7ec1f06073403b0f342a67218c489d1d48f4a6f7ba1dd3ed282e9",
+      "bytes": 51841814
+    }
+  },
+  "duration_s": 3.3360954532399774,
+  "peak_mib": 706.40576171875
+}
