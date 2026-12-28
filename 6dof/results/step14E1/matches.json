@@ -1,0 +1,1309 @@
+{
+  "rejected": [
+    {
+      "pair": [
+        0,
+        112
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        1,
+        165
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        2,
+        109
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        3,
+        107
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        4,
+        107
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        5,
+        92
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        5,
+        94
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        5,
+        108
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        5,
+        195
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        6,
+        107
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        6,
+        108
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        7,
+        112
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        18,
+        57
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        18,
+        88
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        19,
+        55
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        19,
+        85
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        20,
+        51
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        20,
+        82
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        21,
+        54
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        21,
+        59
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        21,
+        84
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        22,
+        47
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        22,
+        53
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        23,
+        52
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        23,
+        53
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        23,
+        87
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        24,
+        77
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        24,
+        78
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        24,
+        82
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        24,
+        147
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        27,
+        63
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        28,
+        36
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        28,
+        37
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        28,
+        87
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        28,
+        149
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        47,
+        87
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        48,
+        88
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        48,
+        173
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        50,
+        76
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        50,
+        77
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        50,
+        175
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        50,
+        179
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        51,
+        77
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        52,
+        77
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        52,
+        89
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        52,
+        175
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        54,
+        97
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        55,
+        92
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        55,
+        95
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        55,
+        97
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        55,
+        99
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        55,
+        160
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        56,
+        176
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        57,
+        97
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        57,
+        103
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        57,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        58,
+        90
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        58,
+        104
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        58,
+        143
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        58,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        59,
+        82
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        59,
+        101
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        59,
+        143
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        59,
+        148
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        59,
+        169
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        59,
+        171
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        61,
+        79
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        61,
+        83
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        63,
+        93
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        64,
+        181
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        67,
+        110
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        68,
+        182
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        70,
+        112
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        75,
+        95
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        76,
+        99
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        76,
+        100
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        77,
+        97
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        77,
+        145
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        77,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        77,
+        171
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        78,
+        94
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        78,
+        145
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        78,
+        171
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        79,
+        97
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        79,
+        169
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        79,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        80,
+        174
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        80,
+        175
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        83,
+        103
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        83,
+        104
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        85,
+        104
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        85,
+        178
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        87,
+        102
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        87,
+        173
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        88,
+        91
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        88,
+        99
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        89,
+        143
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        90,
+        139
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        90,
+        141
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        90,
+        172
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        91,
+        140
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        91,
+        146
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        91,
+        153
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        92,
+        148
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        92,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        93,
+        143
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        93,
+        148
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        94,
+        143
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        95,
+        151
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        96,
+        167
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        96,
+        173
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        97,
+        169
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        97,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        97,
+        172
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        98,
+        167
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        98,
+        168
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        99,
+        138
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        99,
+        139
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        100,
+        168
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        101,
+        168
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        101,
+        169
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        101,
+        172
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        102,
+        146
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        102,
+        154
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        102,
+        155
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        109
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        140
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        155
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        157
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        166
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        169
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        103,
+        172
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        104,
+        165
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        106,
+        183
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        108,
+        182
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        109,
+        167
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        110,
+        167
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        110,
+        168
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        111,
+        182
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        114,
+        181
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        116,
+        183
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        138,
+        155
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        142,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        143,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        143,
+        171
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        143,
+        173
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        144,
+        171
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        144,
+        172
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        145,
+        170
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        146,
+        150
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        147,
+        171
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        147,
+        173
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        148,
+        152
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        6,
+        9
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        26,
+        28
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        30,
+        35
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        33,
+        43
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        48,
+        55
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        49,
+        51
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        49,
+        56
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        52,
+        57
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        63,
+        68
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        67,
+        68
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        75,
+        77
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        76,
+        78
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        76,
+        85
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        79,
+        88
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        81,
+        86
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        88,
+        89
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        90,
+        104
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        92,
+        103
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        96,
+        100
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        96,
+        102
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        106,
+        113
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        137,
+        144
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        138,
+        145
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        140,
+        144
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        142,
+        143
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        145,
+        149
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        174,
+        179
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        184,
+        185
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        188,
+        193
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    },
+    {
+      "pair": [
+        202,
+        205
+      ],
+      "error": "OpenCV(4.9.0) /io/opencv/modules/calib3d/src/usac/estimator.cpp:353: error: (-215:Assertion failed) !model.empty() in function 'setModelParameters'\n"
+    }
+  ],
+  "sha": "61242f35a26ea07e96b3dca43c1681fcaccc3859b8f45af79e8290f7c7b66a2f",
+  "raw_cross": 93114,
+  "raw_within": 40701,
+  "fit": {
+    "matches": 51705,
+    "cross": 25915,
+    "cameras": 195,
+    "pairs": 2084
+  },
+  "hold": {
+    "matches": 13453,
+    "cross": 6251,
+    "cameras": 173,
+    "pairs": 522
+  },
+  "rule": "Mutual RootSIFT ratio 0.8. At least 12 raw, 10 MAGSAC F-inliers at 1.5px. Hold every fifth pair after RNG401 permutation. No poses or depths for selection.",
+  "scope": "Held out of E4 matching objective only. Same TRAIN images as VGGT/3DGS. Step14D registration may have used these pairs."
+}

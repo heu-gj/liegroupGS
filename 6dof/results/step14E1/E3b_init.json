@@ -1,0 +1,49 @@
+{
+  "key": "E3b",
+  "origin": "median TRAIN K",
+  "scale": 2.462824663659653,
+  "scene_sha": "5feba00001180a1ba2e143d316c8fd91c8475648532d960ce8e2cc7370d72476",
+  "init_sha": "c09f2c2d7582fed275e967217bdad55b17d3e81ec2a8032e5585d54dd0fbee27",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      122.6200342362454,
+      0.0,
+      80.15444015443988
+    ],
+    [
+      0.0,
+      119.74105523557117,
+      60.15306122448968
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "visual",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.2983446419239044,
+    0.927642697095871,
+    1.9999998807907104,
+    3.408350419998169,
+    5.617115497589111
+  ],
+  "min_sigma": 0.003330390611542565,
+  "max_sigma": 0.0586495580264249,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 1.0,
+  "sample_indices_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+  "sample_cameras": 210,
+  "duration_s": 0.1963339690119028
+}

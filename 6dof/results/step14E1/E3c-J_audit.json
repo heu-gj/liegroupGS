@@ -1,0 +1,138 @@
+{
+  "method": "E3c-J",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "inputs": {
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E3c-J.pt": "fed5fe07a57b6f1b97e583cfa4fed25c116a8504c805df9fbd53385f77d29a09",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E3c.npz": "5a4cb554ac34da37f7b17764e716ad34ac58489f7f6bf5a3c5fa9948a7b1635f",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E2.npz": "526d1b244772bfcb272273baa5ec58cead57b8422b225c7a2942cc69b22eff4c"
+  },
+  "metric": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "frozen": true,
+  "fitting": "TRAIN only, prediction to GT, inverse to query",
+  "transforms": {
+    "P0": {
+      "scale": 1.0,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P1": {
+      "scale": 1.0550629087327985,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P2": {
+      "scale": 0.9969516904435825,
+      "rotation": [
+        [
+          0.9944238794079908,
+          0.08714679867005728,
+          -0.059385044790104105
+        ],
+        [
+          -0.0881571848666859,
+          0.9959994692594584,
+          -0.014607121251572654
+        ],
+        [
+          0.05787450923803294,
+          0.019760888553849346,
+          0.9981282725501867
+        ]
+      ],
+      "translation": [
+        0.25406654499657033,
+        0.010807174593549879,
+        -0.1711464316944023
+      ]
+    },
+    "P2_shared": {
+      "scale": 0.9925249450062597,
+      "rotation": [
+        [
+          0.9940008180949834,
+          0.09264497914351381,
+          -0.05813158750628916
+        ],
+        [
+          -0.09352544923164595,
+          0.9955370686864171,
+          -0.012606951149056566
+        ],
+        [
+          0.05670417949783158,
+          0.01796810259191946,
+          0.9982293240116343
+        ]
+      ],
+      "translation": [
+        0.25758227940691597,
+        0.009942107113280751,
+        -0.16896911661154757
+      ]
+    }
+  },
+  "shared_centres_sha256": "db47b814dbde9cad25167baa6acb8016d31c1b2d2291132b9eebe5127d8b814b",
+  "train_ids_sha256": "97cad3d29aee90e9262a256fb3eb12f42068fadeee3a020a03facc04b932ac83",
+  "endpoint_sha256": "c02a6dfc1fa1ef7429406bd276595bb0a3efecce1c200d86cf4984fda5232688",
+  "query_sha256": "207f85f700f1a131a010debbf19e0ab720ce67a9e6aca6e6f172e7d1904876b5",
+  "validation_images_sha256": "09d7bb9273d77fc8a0f95cfe10242e98d5fe4e43fa136ff5a3166bc987e6c919",
+  "rows": 390,
+  "failures": [],
+  "renders": {
+    "160x120": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E3c-J_val_160x120.npz",
+      "sha256": "e68508f6622258d382c0f79c23987c13d635866234cdefa1d7cefe3fc8a3d45e",
+      "bytes": 51841814,
+      "display_dtype": "float32"
+    }
+  },
+  "duration_s": 2.5229632453992963,
+  "peak_mib": 706.40576171875
+}
