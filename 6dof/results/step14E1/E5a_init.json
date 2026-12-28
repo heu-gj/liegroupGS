@@ -1,0 +1,49 @@
+{
+  "key": "E5a",
+  "origin": "per-frame predicted K",
+  "scale": 2.889471433489709,
+  "scene_sha": "cebfbc648a6c21bbfaca75a35ad0bc763fc144716781d424a3974ce1edaa9f18",
+  "init_sha": "197f13d4fff108cc4fc372e27c3b8e4514402b581d4927db0f8345efadfb9156",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      100.1683354771384,
+      0.0,
+      80.15444015443988
+    ],
+    [
+      0.0,
+      99.50991460950316,
+      60.15306122448968
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "visual",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.35618090629577637,
+    0.9682389616966247,
+    2.0000001192092896,
+    3.423027586936951,
+    6.599159240722656
+  ],
+  "min_sigma": 0.0036653441982252366,
+  "max_sigma": 0.0870152288552691,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 1.0,
+  "sample_indices_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+  "sample_cameras": 210,
+  "duration_s": 0.20873386971652508
+}

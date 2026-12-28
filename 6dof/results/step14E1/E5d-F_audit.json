@@ -1,0 +1,145 @@
+{
+  "method": "E5d-F",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "inputs": {
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E5d-F.pt": "b665663157549450a249299b4cad8f637ff627cf42c0a2410ec31a31735fa7fb",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E5b.npz": "9441e118cc9f2ab78131e1865fac1f648ede1cd1d719ad98368d048449cf4e79",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E5a.npz": "cebfbc648a6c21bbfaca75a35ad0bc763fc144716781d424a3974ce1edaa9f18",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/highres_val.npz": "07a45ce526a8314720429b1c9fc7393e0a7603f2f01c821a479ef32ea0a6eeb0"
+  },
+  "metric": {
+    "metric": "LPIPS v0.1 VGG; pretrained ImageNet trunk + calibrated LPIPS linear weights",
+    "local_vgg_weights": "/data1/users/zhangqun/.cache/torch/hub/checkpoints/vgg16-397923af.pth",
+    "vgg_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "lpips_weights": "/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth",
+    "lpips_sha256": "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868",
+    "downloads": false
+  },
+  "frozen": true,
+  "fitting": "TRAIN only, prediction to GT, inverse to query",
+  "transforms": {
+    "P0": {
+      "scale": 1.0,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P1": {
+      "scale": 1.0042223292590398,
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "P2": {
+      "scale": 0.9826630649257908,
+      "rotation": [
+        [
+          0.999613713185911,
+          0.027460884418147147,
+          0.0042806819140518
+        ],
+        [
+          -0.027466653034104765,
+          0.9996218819147191,
+          0.0012946692164733501
+        ],
+        [
+          -0.004243510549089703,
+          -0.0014117451077096728,
+          0.9999899997469833
+        ]
+      ],
+      "translation": [
+        0.03934465821857536,
+        -0.03693827645246134,
+        0.05444194457968776
+      ]
+    },
+    "P2_shared": {
+      "scale": 0.982663065523567,
+      "rotation": [
+        [
+          0.999613713147778,
+          0.027460885723347525,
+          0.004280682445843647
+        ],
+        [
+          -0.02746665434574903,
+          0.9996218818769445,
+          0.001294670555562819
+        ],
+        [
+          -0.004243511042056285,
+          -0.0014117464664535283,
+          0.9999899997429732
+        ]
+      ],
+      "translation": [
+        0.0393446582527236,
+        -0.03693827512197345,
+        0.0544419447243053
+      ]
+    }
+  },
+  "shared_centres_sha256": "aac0b0f44fa829620ede7af70ea114a4041acaf6c20e52b6ae882f4acac69dc6",
+  "train_ids_sha256": "97cad3d29aee90e9262a256fb3eb12f42068fadeee3a020a03facc04b932ac83",
+  "endpoint_sha256": "83c62f5316c576677e24848052ddffb2d12b80bfd414f5da3d7f2dae5f89191c",
+  "query_sha256": "207f85f700f1a131a010debbf19e0ab720ce67a9e6aca6e6f172e7d1904876b5",
+  "validation_images_sha256": "09d7bb9273d77fc8a0f95cfe10242e98d5fe4e43fa136ff5a3166bc987e6c919",
+  "rows": 690,
+  "failures": [],
+  "renders": {
+    "160x120": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E5d-F_val_160x120.npz",
+      "sha256": "b941b6555f2f62a1cc270e7228b13ee523aaa7d78c41ebe0dcf56a34b3742597",
+      "bytes": 51841814,
+      "display_dtype": "float32"
+    },
+    "640x480": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/E5d-F_val_640x480.npz",
+      "sha256": "54eb4bade9cedcd243dcdc5d9637cd087043ed2eb3d12708c981b7efa92b1cc7",
+      "bytes": 248833342,
+      "display_dtype": "float16"
+    }
+  },
+  "duration_s": 21.489228299818933,
+  "peak_mib": 1777.54150390625
+}

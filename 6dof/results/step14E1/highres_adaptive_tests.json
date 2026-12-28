@@ -1,0 +1,151 @@
+{
+  "highres_frames": {
+    "train": 210,
+    "val": 45
+  },
+  "cpu": {
+    "rgb": [
+      {
+        "step": 500,
+        "before": 3,
+        "candidates": 2,
+        "duplicated": 1,
+        "split": 1,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 1,
+        "opacity_reset": false,
+        "sh_degree": null
+      },
+      {
+        "step": 1500,
+        "before": 4,
+        "candidates": 0,
+        "duplicated": 0,
+        "split": 0,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 0,
+        "opacity_reset": true,
+        "sh_degree": null
+      },
+      {
+        "step": 2500,
+        "before": 4,
+        "candidates": 0,
+        "duplicated": 0,
+        "split": 0,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 0,
+        "opacity_reset": false,
+        "sh_degree": null
+      }
+    ],
+    "sh": [
+      {
+        "step": 500,
+        "before": 3,
+        "candidates": 2,
+        "duplicated": 1,
+        "split": 1,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 1,
+        "opacity_reset": false,
+        "sh_degree": 0
+      },
+      {
+        "step": 1500,
+        "before": 4,
+        "candidates": 0,
+        "duplicated": 0,
+        "split": 0,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 0,
+        "opacity_reset": true,
+        "sh_degree": 2
+      },
+      {
+        "step": 2500,
+        "before": 4,
+        "candidates": 0,
+        "duplicated": 0,
+        "split": 0,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 0,
+        "opacity_reset": false,
+        "sh_degree": 3
+      }
+    ],
+    "cap": [
+      {
+        "step": 500,
+        "before": 3,
+        "candidates": 3,
+        "duplicated": 0,
+        "split": 1,
+        "cap_skipped": 2,
+        "after": 4,
+        "pruned": 0,
+        "opacity_reset": false,
+        "sh_degree": null
+      }
+    ]
+  },
+  "gpu": {
+    "device": "NVIDIA A100 80GB PCIe",
+    "gsplat": "1.4.0",
+    "first_frame_rgb_error": 7.450580596923828e-09,
+    "sh_non_dc_grad_norm1": {
+      "1": 0.0,
+      "500": 0.0,
+      "750": 0.0018882651347666979,
+      "1500": 0.004563941620290279,
+      "2250": 9.386720921611413e-05,
+      "2500": 9.41429752856493e-05,
+      "3000": 9.100795432459563e-05,
+      "10000": 9.433563536731526e-05
+    },
+    "events": [
+      {
+        "step": 500,
+        "before": 3,
+        "candidates": 1,
+        "duplicated": 0,
+        "split": 1,
+        "cap_skipped": 0,
+        "after": 4,
+        "pruned": 0,
+        "opacity_reset": false,
+        "sh_degree": 0
+      },
+      {
+        "step": 1500,
+        "before": 4,
+        "candidates": 2,
+        "duplicated": 0,
+        "split": 2,
+        "cap_skipped": 0,
+        "after": 6,
+        "pruned": 0,
+        "opacity_reset": true,
+        "sh_degree": 2
+      },
+      {
+        "step": 2500,
+        "before": 6,
+        "candidates": 0,
+        "duplicated": 0,
+        "split": 0,
+        "cap_skipped": 0,
+        "after": 6,
+        "pruned": 0,
+        "opacity_reset": false,
+        "sh_degree": 3
+      }
+    ]
+  }
+}

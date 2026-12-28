@@ -1,0 +1,75 @@
+{
+  "native_renderer": "Habitat-Sim PINHOLE",
+  "habitat_sim": "0.3.3",
+  "scene": "office_2",
+  "gpu": 1,
+  "hfov_deg": 80.0,
+  "seed": 9202,
+  "split_sha256": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755",
+  "transforms_sha256": "568519afbd0c8c658e74ade6010a61b19bfcf82fbaff385bbdf208ec8a9ab9c6",
+  "assets_sha256": {
+    "mesh.ply": "b5cd58e54584a5f244ea0c8e02e0a0e1853de287acc95327a8c863f7b8c3e4e8",
+    "habitat/mesh_semantic.navmesh": "d97764c479a7159847f31efb315c6b2d62d558ad00910540253634a89878ef6a",
+    "textures/parameters.json": "7ba6d867f40840147b2c3c5ac5d1c1fe7407c0af334966b03b48ec69adece868",
+    "textures/0-color-ptex.hdr": "2a7f26e58818d83db21c390288c480856cdcf75fa4aa658dd2545f849b695dbd",
+    "textures/1-color-ptex.hdr": "c0238815a56b63ed9b45e36d9511e532216532d1ab03442eec4cd1d6c62cbaf2",
+    "textures/2-color-ptex.hdr": "eb305930408625eb231522091851ea0941265d63d816d362a7e0b592692f318f",
+    "textures/3-color-ptex.hdr": "1ebba51a622bc882c41253e49487a49da57417dae90acbd6e62ca1e64dc19813",
+    "textures/4-color-ptex.hdr": "193cc9d36aef627ee7e0a3b04fe2e0028e6755313c631571caf106a09d119e35",
+    "textures/5-color-ptex.hdr": "a51253a1372d1a414d338cd31d977323069994fdc32713dc7dfa86e4cd35d1c6",
+    "textures/6-color-ptex.hdr": "83960ae283a279f805bc03c5487389b7f74041d54bd3c01731ef9fa54a6ee4a0",
+    "textures/7-color-ptex.hdr": "901ba66ca79905f6744dce792abbd0578e8fa94540b61097ab2dbf5317f1a0f5"
+  },
+  "K": [
+    [
+      381.3611496301472,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      381.3611496301472,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "output": {
+    "train": {
+      "name": "highres_train.npz",
+      "sha256": "508163cc7870738261325e55fd168cad082ef5e8a6f3ae80d461b710318a8501",
+      "shape": [
+        210,
+        480,
+        640,
+        3
+      ],
+      "seconds": 6.605202463455498,
+      "lowres_box_mae_uint8_mean": 0.9330791997354497,
+      "lowres_box_mae_uint8_max": 1.700341796875
+    },
+    "val": {
+      "name": "highres_val.npz",
+      "sha256": "07a45ce526a8314720429b1c9fc7393e0a7603f2f01c821a479ef32ea0a6eeb0",
+      "shape": [
+        45,
+        480,
+        640,
+        3
+      ],
+      "seconds": 1.4183911085128784,
+      "lowres_box_mae_uint8_mean": 0.8718092930169752,
+      "lowres_box_mae_uint8_max": 1.33595703125
+    }
+  },
+  "center_error_max_m": 0.0,
+  "rotation_max_abs_error": 0.0,
+  "archived_frame_count": 255,
+  "pixel_centers": "u+0.5, v+0.5",
+  "depth_exported": false,
+  "poses_exported": false,
+  "low_resolution_box_filter": "QC only, mean absolute uint8 error per channel."
+}
