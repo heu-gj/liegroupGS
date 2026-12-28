@@ -1,0 +1,34 @@
+{
+  "method": "E4K",
+  "source": "E3c",
+  "shared_f": false,
+  "known_k": true,
+  "solver_steps": 650,
+  "train_pair_matches": 49567,
+  "candidate_matches": 51705,
+  "cameras": 195,
+  "fit_px_start": [
+    5.649902583036946,
+    16.264037782679637
+  ],
+  "fit_px_end": [
+    0.4489050992351858,
+    2.3546772804100513
+  ],
+  "fx_start": 95.3402874075368,
+  "fx_end": 95.34028625488281,
+  "fy_end": 95.34028625488281,
+  "depth_ratio": [
+    0.8550994396209717,
+    1.0,
+    1.0705363869667053
+  ],
+  "shift_rms": 0.28405970335006714,
+  "rotation_rms_deg": 4.895723342895508,
+  "radius_before": 1.8075894117355347,
+  "radius_after": 1.8075894117355347,
+  "anchor": 0,
+  "duration_s": 5.337413379922509,
+  "peak_mib": 114.734375,
+  "gpu": "0"
+}

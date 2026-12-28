@@ -1,0 +1,87 @@
+{
+  "method": "E4-F",
+  "scene": "E4",
+  "scene_sha": "27854295f6f89d6e022ded1d112e1a687dcb082cd41d6794d93b55bb4bb2efa3",
+  "init_sha": "7b812fd7a043d3fe0ebafe119701aab45c51a9200ad506e7eaffeced6edcaf2e",
+  "cfg": {
+    "width": 160,
+    "height": 120,
+    "gaussian_count": 24000,
+    "iterations": 3000,
+    "warmup": 600,
+    "batch_size": 1,
+    "xyz_lr": 0.0005,
+    "color_lr": 0.0025,
+    "scale_lr": 0.002,
+    "rotation_lr": 0.001,
+    "opacity_lr": 0.01,
+    "pose_translation_lr": 0.00015,
+    "pose_rotation_lr": 0.00015,
+    "pose_max_rotation_correction_deg": 20.0,
+    "loss_dssim_weight": 0.2,
+    "appearance": "RGB logits",
+    "fixed_final": true,
+    "precision": "FP32",
+    "tf32": false,
+    "amp": false,
+    "densification": false,
+    "seed": 401,
+    "gaussian_clip_norm": 10.0,
+    "pose_max_translation_units": 0.2,
+    "pose_update": "T_init @ Exp([rho,phi]), cumulative local delta with block norm caps",
+    "gauge": "camera 0 excluded from Adam, bounded per-camera displacement",
+    "pose_optimizer": "Adam on a dense 209 x 6 tensor from step 601 in Joint only",
+    "optimizer": "Adam",
+    "near": 0.05,
+    "far": 30.0,
+    "background_rgb": [
+      0.03,
+      0.03,
+      0.03
+    ],
+    "log_scale_min": -8.0,
+    "log_scale_max": -1.0,
+    "prior": false,
+    "noise": false
+  },
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "checkpoint": "E4-F.pt",
+  "checkpoint_sha": "472fd15a3ae2b329c56e728fb87d277aa2dab6629f98327d040e5e365c282c76",
+  "steps": 3000,
+  "gaussians": 24000,
+  "extent": 2.902122974395752,
+  "train_seconds": 14.735436319373548,
+  "peak_mib": 88.59521484375,
+  "gpu": "0",
+  "gpu_name": "NVIDIA A100 80GB PCIe",
+  "movement": {
+    "translation_rms": 0.0,
+    "rotation_rms_deg": 0.0,
+    "translation_max": 0.0,
+    "rotation_max_deg": 0.0,
+    "changed_cameras": 0
+  },
+  "snapshots": {
+    "600": {
+      "path": "E4-F_s600.pt",
+      "sha256": "c137452f9e258175ae51dab36f8b423d291d04e8b00b7b89dcd0d52613796cdc",
+      "gaussians": 24000,
+      "duration_s": 3.3527751620858908
+    },
+    "1500": {
+      "path": "E4-F_s1500.pt",
+      "sha256": "82058ea682c19f0254f3eabddbdbd9877d36d3b3e828803ff349558fc764ff9a",
+      "gaussians": 24000,
+      "duration_s": 7.24596159812063
+    },
+    "3000": {
+      "path": "E4-F.pt",
+      "sha256": "472fd15a3ae2b329c56e728fb87d277aa2dab6629f98327d040e5e365c282c76",
+      "gaussians": 24000,
+      "duration_s": 14.735436319373548
+    }
+  },
+  "events": [],
+  "source_sha": "4da05bc2dfb8840991deef39a03e41bcc5999e99356ea0398c1966589ed10f75",
+  "last_loss": 0.025928081944584846
+}

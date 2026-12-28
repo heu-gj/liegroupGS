@@ -1,0 +1,49 @@
+{
+  "key": "E4K",
+  "origin": "Visual refinement of E3c",
+  "scale": 2.462824663659653,
+  "scene_sha": "620f542d3ebc0ec7e14faa31a571aa5fbea022d109437ee7544b897707dab45b",
+  "init_sha": "289df76bd2a44e6dafdb0c4b14d1ed86b93fe27f64070ff473d75c3a4826f5fe",
+  "schedule_sha": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95",
+  "train_frames": 210,
+  "depth_grid": "160x120",
+  "rgb_shape": [
+    210,
+    120,
+    160,
+    3
+  ],
+  "K": [
+    [
+      95.34028625488281,
+      0.0,
+      80.0
+    ],
+    [
+      0.0,
+      95.34028625488281,
+      60.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "xyz_units": "visual",
+  "gaussians": 24000,
+  "depth_quantiles": [
+    0.2983446419239044,
+    0.8888701796531677,
+    1.9844827055931091,
+    3.3362783193588257,
+    6.046041965484619
+  ],
+  "min_sigma": 0.004283316390677442,
+  "max_sigma": 0.07746370426878306,
+  "sigma_clip_fraction": 0.0,
+  "eligible": 1.0,
+  "sample_indices_sha": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+  "sample_cameras": 210,
+  "duration_s": 0.21225190069526434
+}
