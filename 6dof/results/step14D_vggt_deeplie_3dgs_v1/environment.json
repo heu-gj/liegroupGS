@@ -1,0 +1,23 @@
+{
+  "python": "/data1/users/zhangqun/conda-envs/py310/bin/python",
+  "version": "3.10.20",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "gsplat": "1.4.0",
+    "lpips": "0.1.4",
+    "torch": "2.2.2+cu121",
+    "torchvision": "0.17.2+cu121",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.3.3",
+    "Pillow": "10.2.0",
+    "matplotlib": "3.8.2"
+  },
+  "gpu": "index, name, memory.total [MiB], driver_version\n0, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n1, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n2, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n",
+  "cuda": "12.1",
+  "visible_train_devices": [
+    0,
+    1
+  ],
+  "opencv": "4.9.0"
+}

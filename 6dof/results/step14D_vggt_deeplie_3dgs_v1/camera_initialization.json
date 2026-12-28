@@ -1,0 +1,215 @@
+{
+  "local": {
+    "A0": {
+      "method": "U0",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/TRAIN_U0.npz",
+      "sha256": "cb6a346ed0dc4fc960d779d8a1dbcea1e2587e165dd19b35f9e8fb9b11c7bfe8",
+      "frozen_array_sha256": "b9cde3389ea24d28364f6425400e138603deb288afefb21cf5cb8c48b6350855",
+      "source_input_sha256": "4d976539f2851b3c9bf2bf53c848647d3a4680c1f56d588e9fbd94e5ef78c344",
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "A1": {
+      "method": "U-G1-V4",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/TRAIN_U-G1-V4.npz",
+      "sha256": "1b1ea6ecd616c16badde0d09ab7a24d108219682d65cb67ac1f1236f4f8e83c2",
+      "frozen_array_sha256": "f5788e60d484bc0534d83fcb748f48d4dd41f3e368329cdb6affeff4244552eb",
+      "source_input_sha256": "4d976539f2851b3c9bf2bf53c848647d3a4680c1f56d588e9fbd94e5ef78c344",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/U-G1-V4_pilot.pt",
+      "checkpoint_sha256": "9a96d3cb94d59b0e70d2800aec27e74c4a54e5b1a9675806ddd886348c9370c5",
+      "historical_costs": {
+        "inference_ms": 2.65646455809474,
+        "block_ms": [
+          2.653094520792365,
+          2.65646455809474,
+          2.6510844472795725,
+          2.6573529466986656,
+          2.6572464033961296
+        ],
+        "forward_extra_MB": 1.094656
+      },
+      "bundle": {
+        "method": "U-G1-V4",
+        "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/deployment/U-G1-V4.pt",
+        "sha256": "658700bb5665725758a378261e9243d426609af55ca1d60a32c9da963b7f1fcd",
+        "state_sha256": "162b253da0acf22490c29a75afa89695c6fea4312e4f67d14b4d287b03578d7f",
+        "source_sha256": "9a96d3cb94d59b0e70d2800aec27e74c4a54e5b1a9675806ddd886348c9370c5",
+        "explicit_scale_recovery": false,
+        "parameters": 30426
+      },
+      "forward_batch_s": 0.32982285507023335,
+      "trainable_parameters": 0,
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "A2": {
+      "method": "U-M1-V4",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/TRAIN_U-M1-V4.npz",
+      "sha256": "154fbb488fb80e40f86df1220fe29778328ef232e67405ed02a0a5e53304c6ba",
+      "frozen_array_sha256": "d6c507ec97a3a6445457f38a99dd6395053edaddad95066b54a531822b76c80d",
+      "source_input_sha256": "4d976539f2851b3c9bf2bf53c848647d3a4680c1f56d588e9fbd94e5ef78c344",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/U-M1-V4_pilot.pt",
+      "checkpoint_sha256": "afb046d8d3c353019879ebf5d64745080733e5692a5a91041bb112c0477e66fd",
+      "historical_costs": {
+        "inference_ms": 2.9737237375229597,
+        "block_ms": [
+          2.9835583176463842,
+          2.9737237375229597,
+          2.973130950704217,
+          2.9801477678120136,
+          2.9736249707639217
+        ],
+        "forward_extra_MB": 1.135104
+      },
+      "bundle": {
+        "method": "U-M1-V4",
+        "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/deployment/U-M1-V4.pt",
+        "sha256": "d7714697b344fd8f58eab5d507d2b831453ac43a0bced3579c423d3d92a8e658",
+        "state_sha256": "213c2a9445d4051d8f28580b020762199ecfba382ea7ea64eecaa8db86dbfb24",
+        "source_sha256": "afb046d8d3c353019879ebf5d64745080733e5692a5a91041bb112c0477e66fd",
+        "explicit_scale_recovery": false,
+        "parameters": 30742
+      },
+      "forward_batch_s": 0.010445578955113888,
+      "trainable_parameters": 0,
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "A3": {
+      "method": "U-D1-V4",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/TRAIN_U-D1-V4.npz",
+      "sha256": "66c3adf434d74c98f5f4ad4d4bc7cb48ec826733738d2914234e38dc467cd5cd",
+      "frozen_array_sha256": "47e2841069c47885e9e12422d143a3fb28de1cb726e8392bbaf4d6ceafa4300c",
+      "source_input_sha256": "4d976539f2851b3c9bf2bf53c848647d3a4680c1f56d588e9fbd94e5ef78c344",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/U-D1-V4_pilot.pt",
+      "checkpoint_sha256": "42ee4de8a45667cabcbb2309565b73b5a9cf0198e45baa3d41a5138503ec9251",
+      "historical_costs": {
+        "inference_ms": 4.887015651911497,
+        "block_ms": [
+          4.883160861209035,
+          4.887049505487084,
+          4.8989384435117245,
+          4.887015651911497,
+          4.88388454541564
+        ],
+        "forward_extra_MB": 1.135104
+      },
+      "bundle": {
+        "method": "U-D1-V4",
+        "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1/deployment/U-D1-V4.pt",
+        "sha256": "45e87ecabe46e3f911d676f11793e91f1a94256f3615cae001fcdd46c53d6bdf",
+        "state_sha256": "788d0e9c850223aed856ca373bef57388f2f7fa06b81bf6e64b239e13b0c04ba",
+        "source_sha256": "42ee4de8a45667cabcbb2309565b73b5a9cf0198e45baa3d41a5138503ec9251",
+        "explicit_scale_recovery": false,
+        "parameters": 30222
+      },
+      "forward_batch_s": 0.05247322376817465,
+      "trainable_parameters": 0,
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "B0": {
+      "method": "R0",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R0.npz",
+      "sha256": "fdf46a26c5912954f95b8ee62224bfc3d97f8409e09a9e347691532ea8fa6bea",
+      "frozen_array_sha256": "8926e218075428edb4c9e42e6d53b81288f89d973a71d5dff347d98b8528ea68",
+      "source_input_sha256": "b9cde3389ea24d28364f6425400e138603deb288afefb21cf5cb8c48b6350855",
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "B1": {
+      "method": "R-G1-V4",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V4.npz",
+      "sha256": "53d54e6e1e2bb2f2900c415ae14a58d250de127b0b4f62732c9bb30770f0e6ff",
+      "frozen_array_sha256": "6233851f87659173f408b35319314b3be14bad2e0c0c152c2c885bc3faaf7704",
+      "source_input_sha256": "8926e218075428edb4c9e42e6d53b81288f89d973a71d5dff347d98b8528ea68",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V4_pilot.pt",
+      "checkpoint_sha256": "f2d48bd946f01b5a1396d3eb63ab05da10dc37d69b7511d7883229b3f70e4f0d",
+      "historical_costs": {
+        "inference_ms": 2.7141256723552942,
+        "block_ms": [
+          2.7141256723552942,
+          2.7085757348686457,
+          2.7128984220325947,
+          2.7212406042963266,
+          2.719479100778699
+        ],
+        "forward_extra_MB": 1.094656
+      },
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "B2": {
+      "method": "R-M1-V4",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V4.npz",
+      "sha256": "0eabea4c08358b0af69bb98613b35a320e3332a7f78e4282c133bd9516b4c2ab",
+      "frozen_array_sha256": "fbe688bcd07c6967228001bb72ee1eafeb8bbfb19bd2622d8aa87133f96962e3",
+      "source_input_sha256": "8926e218075428edb4c9e42e6d53b81288f89d973a71d5dff347d98b8528ea68",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V4_pilot.pt",
+      "checkpoint_sha256": "fa57c5c5cdd28e47effc2bc1372d2b63948dd09cc346284a536ff25c89e29110",
+      "historical_costs": {
+        "inference_ms": 3.039542492479086,
+        "block_ms": [
+          3.0357441399246454,
+          3.039542492479086,
+          3.0423330143094063,
+          3.0378518626093864,
+          3.0407726299017668
+        ],
+        "forward_extra_MB": 1.135104
+      },
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    },
+    "B3": {
+      "method": "R-D1-V4",
+      "file": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V4.npz",
+      "sha256": "e51b2563f93e2f86abf189bc0ccc790e32c4a22e1ac93203a2127533900c5492",
+      "frozen_array_sha256": "589871a27faca5ea59e2cb83bd3a87478a2cae1c6730eef2c397dc5989d46d90",
+      "source_input_sha256": "8926e218075428edb4c9e42e6d53b81288f89d973a71d5dff347d98b8528ea68",
+      "checkpoint": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V4_pilot.pt",
+      "checkpoint_sha256": "c26c974d7529aee56b137fb525be081333006fc377c17b3035fd8a0f3d9f6d79",
+      "historical_costs": {
+        "inference_ms": 4.999606916680932,
+        "block_ms": [
+          5.0047485157847404,
+          4.999855067580938,
+          4.999606916680932,
+          4.993038950487971,
+          4.987295484170318
+        ],
+        "forward_extra_MB": 1.135104
+      },
+      "max_abs_diff": 0.0,
+      "first_identity": true,
+      "valid_se3": true
+    }
+  },
+  "r_depth_scale": {
+    "traj_000": 2.453233360968048,
+    "traj_001": 2.8578353305300435,
+    "traj_002": 3.007555068667842,
+    "traj_003": 1.7290959254617364,
+    "traj_004": 2.500300187664556,
+    "traj_005": 2.884664032395423,
+    "traj_007": 1.93316846222882,
+    "traj_009": 2.3019763898254877,
+    "traj_010": 1.9067641879297936,
+    "traj_011": 5.3054442607896775,
+    "traj_012": 2.4961823560336525,
+    "traj_014": 2.3742898162911112,
+    "traj_015": 2.596605557638591,
+    "traj_016": 3.5229658052148163
+  },
+  "noise": false,
+  "gt_initialized": false,
+  "first": "traj_000",
+  "axes": "OpenCV C2W"
+}

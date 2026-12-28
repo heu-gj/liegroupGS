@@ -1,0 +1,39 @@
+{
+  "origin": {
+    "exp/step14c-latent-lie-pose-optimization": "b56634aaa758646c533f47d9782e046dfc6cd639",
+    "exp/step14cu-optimized-direct-pose-refinement": "7f68faa3604376e390e1e1e83aa76427e5d2178d"
+  },
+  "base": "7f68faa3604376e390e1e1e83aa76427e5d2178d",
+  "sha256": {
+    "scripts/step14cu/inference.py": "a66734a39602a7be8c3369136ad3ae3072e09086d5f84bec8c723fecd2d617a9",
+    "scripts/step14a/vggt.py": "40731ff22a87fe6bc4ff96c8d5643ba8e9b9ed997fc6e1bec01cdc1f426248cc",
+    "scripts/step13b/campaign13b.py": "4ff7782badcfb35cf0b49f33e24ee9416ef1c5aaba4df78b3d3015b5e60da458",
+    "scripts/step12b/campaign.py": "873fa75efeb4843b44091b15f9f8705e2c00efafbb0ede100af5e38e1cb8421d",
+    "scripts/run_po3dgs_6dof.py": "cf77f395c10a5c8b14748bf6fd0186cc518157923dce8bac6be4b41168b9e5d4",
+    "scripts/run_step7a_deeplie_3dgs.py": "2ec111de1d394cbb912b9c84e4c948239c8b05ae6bdfe1376a682b304c9452b4",
+    "scripts/step7a_constraints.py": "27fd2dd22de981c9da59b3a9c4bd1a3641479da43243fc362f0a9f6a70f21cd3",
+    "src/gs/renderer_6dof.py": "b80750bb3adca181f14c356d868779d6b1a736da148e82155e48b9f511c91735",
+    "src/gs/gaussian_model.py": "b1ff7d7c5453879ea07570bdc8cda4e0e889c740e6dfbe6fd693e27dab018ae9",
+    "src/gs/losses.py": "a9d5dc3722767f7f0d8983f9e2d2413ecd3514f77f844ba26a00bb0e8ed24886",
+    "src/gs/perceptual.py": "16934821150ddf1621ed708d94d70fe3826f51ffaddcf066b0b91069166df08f",
+    "results/step14CU_optimized_direct_refinement_v1/step14d_3dgs_integration_plan.md": "b85e9b4a67faac545ed90d7fa6649d52f6ef8df04329dd11af0ffb82c54a1896",
+    "results/step14CU_optimized_direct_refinement_v1/inference_interface.md": "bd8c1a8c68679989043e2cf96f578de6bbefc9d7e08f221a1953b65ae9d11b9c",
+    "results/step14CU_optimized_direct_refinement_v1/inference_manifest.json": "f3bfad545bc557f6873faa6c49b27b6fbf35f22bb1965adc80ed4f5a9a96f0ac",
+    "results/step9_preflight_replica_recovery_v1/train_val_split_manifest.json": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755",
+    "results/step14AS_vggt_scale_deeplie_v1/radius_ablation/frozen_scales.json": "abb26e4b0e71cc93f2631994d1f3d2ee5020cbab000c236935547e9a19a16545",
+    "results/step14CU_optimized_direct_refinement_v1/checkpoint_manifest.json": "b449bc1471fea20a5a2f6c9b8200125c5a4e4279bc3c04f83f52f2e41e9492c7",
+    "results/step14CU_optimized_direct_refinement_v1/frozen_prediction_manifest.json": "037ba3bd8dd556c088c74d047cd4ffc8fd5aa09c5b355d60b9a277429923d30a",
+    "results/step14C_latent_lie_pose_optimization_v1/checkpoint_manifest.json": "b2c8da12361e707cf95ffe82c1cc3766e355ac01a84e5dc8b34dd449ff7d8bf9",
+    "results/step14C_latent_lie_pose_optimization_v1/frozen_prediction_manifest.json": "b1922b1b4eac15a0ed4a2f32d60f20aa9a008984ec10f37e6d0d13fa963e8439"
+  },
+  "reused": [
+    "GaussianModel, Adam groups, renderer, losses, VGG LPIPS",
+    "Step9 train image stream and Gaussian sample stream",
+    "Step14CU V4 frozen deployment, Step14C frozen V4 arrays, TRAIN radius factors"
+  ],
+  "excluded": [
+    "noisy_cameras, RGB-D init and edges, Step7a priors, GT normalizer",
+    "Step12B VAL refinement, legacy dataset reader in trainer"
+  ],
+  "previous_supervision": "U/R learned on this scene TRAIN. Radius uses archived TRAIN out-of-fold factors. Historical VAL already observed. Exploratory only."
+}
