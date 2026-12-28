@@ -1,0 +1,171 @@
+{
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "identity_max": 6.661338147750939e-16,
+  "checks": {
+    "R0": {
+      "orthogonal_max": 3.454058021823414e-07,
+      "det_max": 2.6708277589548857e-07
+    },
+    "C1-R1": {
+      "orthogonal_max": 3.4162721984642985e-07,
+      "det_max": 3.758546452958811e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "6d4f92747e5653b88e4b08087471974d3e2d822e691ebeba0e9ef072682bc0e4",
+      "anchors_unchanged": true,
+      "component_deg_max": 9.37075138092041,
+      "translation_twist_norm_max": 1.0750644207000732,
+      "shift_max_scene_units": 3.1059075650517016,
+      "rotation_max_deg": 10.748801973033466,
+      "radius_ratio_median": 1.6228741169671603
+    },
+    "C2-R1": {
+      "orthogonal_max": 3.7435469979474334e-07,
+      "det_max": 3.923918407977567e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "cd3a92b014899b2fa2d1b4635cbb9d9dc9d27c0a0cf0a2a791161bff05f2796a",
+      "anchors_unchanged": true,
+      "component_deg_max": 9.930363655090332,
+      "translation_twist_norm_max": 2.4741251468658447,
+      "shift_max_scene_units": 2.472660612686053,
+      "rotation_max_deg": 10.7994618463112,
+      "radius_ratio_median": 1.5875723668243285
+    },
+    "C3-R1": {
+      "orthogonal_max": 3.4162721984642985e-07,
+      "det_max": 3.758546452958811e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "6d4f92747e5653b88e4b08087471974d3e2d822e691ebeba0e9ef072682bc0e4",
+      "anchors_unchanged": true,
+      "component_deg_max": 9.37075138092041,
+      "translation_twist_norm_max": 1.0750644207000732,
+      "shift_max_scene_units": 0.8150108937612534,
+      "rotation_max_deg": 10.748801973033466,
+      "radius_ratio_median": 0.9999999999999998
+    },
+    "C1-R2": {
+      "orthogonal_max": 3.970877364700698e-07,
+      "det_max": 3.1188891869149415e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "6d4f92747e5653b88e4b08087471974d3e2d822e691ebeba0e9ef072682bc0e4",
+      "anchors_unchanged": true,
+      "component_deg_max": 8.181727409362793,
+      "translation_twist_norm_max": 1.1516287326812744,
+      "shift_max_scene_units": 3.327165091384174,
+      "rotation_max_deg": 8.618863409392787,
+      "radius_ratio_median": 1.8028951440177656
+    },
+    "C2-R2": {
+      "orthogonal_max": 4.412271651377253e-07,
+      "det_max": 3.3806020138804627e-07,
+      "equivariance_max": 1.3322676295501878e-15,
+      "input_sha": "cd3a92b014899b2fa2d1b4635cbb9d9dc9d27c0a0cf0a2a791161bff05f2796a",
+      "anchors_unchanged": true,
+      "component_deg_max": 10.640881538391113,
+      "translation_twist_norm_max": 1.9864625930786133,
+      "shift_max_scene_units": 1.9851654841256425,
+      "rotation_max_deg": 11.868204417956916,
+      "radius_ratio_median": 1.652500815728273
+    },
+    "C3-R2": {
+      "orthogonal_max": 3.970877364700698e-07,
+      "det_max": 3.1188891869149415e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "6d4f92747e5653b88e4b08087471974d3e2d822e691ebeba0e9ef072682bc0e4",
+      "anchors_unchanged": true,
+      "component_deg_max": 8.181727409362793,
+      "translation_twist_norm_max": 1.1516287326812744,
+      "shift_max_scene_units": 0.742719523919186,
+      "rotation_max_deg": 8.618863409392787,
+      "radius_ratio_median": 0.9999999999999999
+    },
+    "C1-R3": {
+      "orthogonal_max": 3.56986374683288e-07,
+      "det_max": 3.262622432220752e-07,
+      "equivariance_max": 1.7763568394002505e-15,
+      "input_sha": "6d4f92747e5653b88e4b08087471974d3e2d822e691ebeba0e9ef072682bc0e4",
+      "anchors_unchanged": true,
+      "component_deg_max": 10.463282585144043,
+      "translation_twist_norm_max": 1.1656601428985596,
+      "shift_max_scene_units": 3.3680690680216587,
+      "rotation_max_deg": 11.85868257945623,
+      "radius_ratio_median": 1.7723742223439949
+    },
+    "C2-R3": {
+      "orthogonal_max": 4.546369460900479e-07,
+      "det_max": 3.523568987695569e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "cd3a92b014899b2fa2d1b4635cbb9d9dc9d27c0a0cf0a2a791161bff05f2796a",
+      "anchors_unchanged": true,
+      "component_deg_max": 11.398279190063477,
+      "translation_twist_norm_max": 2.108405351638794,
+      "shift_max_scene_units": 2.107989697555253,
+      "rotation_max_deg": 12.152735616720301,
+      "radius_ratio_median": 1.6038198898627316
+    },
+    "C3-R3": {
+      "orthogonal_max": 3.56986374683288e-07,
+      "det_max": 3.262622432220752e-07,
+      "equivariance_max": 8.881784197001252e-16,
+      "input_sha": "6d4f92747e5653b88e4b08087471974d3e2d822e691ebeba0e9ef072682bc0e4",
+      "anchors_unchanged": true,
+      "component_deg_max": 10.463282585144043,
+      "translation_twist_norm_max": 1.1656601428985596,
+      "shift_max_scene_units": 0.6605820045896803,
+      "rotation_max_deg": 11.85868257945623,
+      "radius_ratio_median": 1.0
+    }
+  },
+  "costs": {
+    "U-G1-V4": {
+      "whole": {
+        "ms": 11.829517781734467,
+        "min_ms": 11.089766398072243,
+        "max_ms": 13.61173577606678,
+        "repeats": 9
+      },
+      "single": {
+        "ms": 7.133732549846172,
+        "min_ms": 6.1674537137150764,
+        "max_ms": 9.344934485852718,
+        "repeats": 9
+      },
+      "historical_prediction_sha": "1b1ea6ecd616c16badde0d09ab7a24d108219682d65cb67ac1f1236f4f8e83c2",
+      "exact_replay": true
+    },
+    "U-M1-V4": {
+      "whole": {
+        "ms": 12.730271555483341,
+        "min_ms": 11.833330616354942,
+        "max_ms": 14.523189514875412,
+        "repeats": 9
+      },
+      "single": {
+        "ms": 7.57964700460434,
+        "min_ms": 7.064678706228733,
+        "max_ms": 8.02061427384615,
+        "repeats": 9
+      },
+      "historical_prediction_sha": "154fbb488fb80e40f86df1220fe29778328ef232e67405ed02a0a5e53304c6ba",
+      "exact_replay": true
+    },
+    "U-D1-V4": {
+      "whole": {
+        "ms": 20.922858268022537,
+        "min_ms": 17.18293037265539,
+        "max_ms": 23.5292948782444,
+        "repeats": 9
+      },
+      "single": {
+        "ms": 14.113045297563076,
+        "min_ms": 11.4050954580307,
+        "max_ms": 20.079446025192738,
+        "repeats": 9
+      },
+      "historical_prediction_sha": "66c3adf434d74c98f5f4ad4d4bc7cb48ec826733738d2914234e38dc467cd5cd",
+      "exact_replay": true
+    }
+  },
+  "timing": "Median A100 direct API wall ms, CPU conversions, transfers and checks included. Three warm-ups. Shared server. No VGGT.",
+  "source": "OpenCV C2W, anchors are retained, left action for latent motion and right-local pose update. All C1 outputs returned to visual units before applying s once.",
+  "convention": "C2 uses already normalized numbers. C3 enforces per-track first-relative RMS radius equality with the visual input only. No physical calibration."
+}

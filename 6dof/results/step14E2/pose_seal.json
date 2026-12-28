@@ -1,0 +1,22 @@
+{
+  "poses": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2/6dof/outputs/step14E2/poses.npz",
+    "sha256": "96abb3ac8f977d41de806da03074cbd3f9b37b17e2be16e65877c0e27e964551",
+    "bytes": 273154
+  },
+  "arrays": {
+    "R0": "cd3a92b014899b2fa2d1b4635cbb9d9dc9d27c0a0cf0a2a791161bff05f2796a",
+    "C1-R1": "78d6c99273ddfdd5f6cd85e9e21e833ecd691f452866bfec0d342ec3037e4209",
+    "C1-R2": "f220f9985eebea0187af8104e6b0adfe19d36c4db7e7f837290205eae693ba62",
+    "C1-R3": "584e23fbafb93aae1c0b2b8956465ece1e7b8a396e034289b8a277d850d3f817",
+    "C2-R1": "6dbcb750dc5d2ed952296dc9637b0da514a97a90942e26cbc07a3bcfeb7ddd6a",
+    "C2-R2": "4598ad66c42232e39e04cd357cb7d76a47f64771790be055fb5dc6eaff96fecb",
+    "C2-R3": "8247202fcad49e829b49984658f5933522440721bc89bba45a5fe8c117a77bbb",
+    "C3-R1": "12d38dc7f30879db2f5f41a54d2c6d5bb98a4c96e2c8a67ea9648f55577374c3",
+    "C3-R2": "c041253b6bdbd38581afeaa2ada6430c440d6575a756ea832798efaf1d0356f9",
+    "C3-R3": "1f6320b86ef671984ea9234844fc8060bedb3ab5b2781620bf3f6bdac6dfaaea"
+  },
+  "ids": "97cad3d29aee90e9262a256fb3eb12f42068fadeee3a020a03facc04b932ac83",
+  "protocol_sha": "cb0202cec2873b870d9c540acc4302b5144bf011c40f7d86fb4d023cb5d14f7a",
+  "frozen_before_gt": true
+}
