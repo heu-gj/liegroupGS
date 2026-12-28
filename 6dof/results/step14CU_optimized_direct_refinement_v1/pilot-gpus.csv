@@ -1,0 +1,4 @@
+index, uuid, timestamp, memory.used [MiB], memory.free [MiB], utilization.gpu [%]
+0, GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa, 2026/12/28 07:54:26.424, 16 MiB, 81137 MiB, 0 %
+1, GPU-a37b4a9f-8755-d5a4-2720-a7ecfc600ba5, 2026/12/28 07:54:26.430, 16 MiB, 81137 MiB, 0 %
+2, GPU-2e392202-6b83-0163-a101-e9512f65d284, 2026/12/28 07:54:26.435, 36300 MiB, 44853 MiB, 3 %
