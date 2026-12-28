@@ -1,0 +1,54 @@
+{
+  "models": [
+    "R-G1-V0",
+    "R-M1-V0",
+    "R-D1-V0",
+    "R-G1-V1",
+    "R-M1-V1",
+    "R-D1-V1",
+    "R-G1-V2",
+    "R-M1-V2",
+    "R-D1-V2",
+    "R-G1-V3",
+    "R-M1-V3",
+    "R-D1-V3",
+    "R-G1-V4",
+    "R-M1-V4",
+    "R-D1-V4",
+    "R-G1-V5",
+    "R-M1-V5",
+    "R-D1-V5",
+    "R-D1-MaskAll",
+    "R-D1-ZOnly",
+    "R-D1-ResidualOnly",
+    "R-ScaleOnly"
+  ],
+  "scene": "office_2",
+  "seed": 401,
+  "context": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    10
+  ],
+  "supervision": [
+    1
+  ],
+  "head": "H1 right-local; anchor locked",
+  "input": "historical R only",
+  "Adam": {
+    "lr": 0.0003,
+    "batch": 4,
+    "clip": 1
+  },
+  "steps": [
+    100,
+    1000
+  ],
+  "restart": true,
+  "exploratory_VAL": true,
+  "work": "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1",
+  "scale_only": "12 first-camera relative matrix values per frame -> Linear32 SiLU Linear1; average 15 logits and exponentiate; translation squared / 0.05^2, non-anchor frames"
+}
