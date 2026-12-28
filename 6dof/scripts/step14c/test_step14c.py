@@ -40,6 +40,13 @@ class Regression(unittest.TestCase):
         cls.cfg = read(OUT / "gradient_calibration.json")
         cls.info = read(OUT / "smoke_metrics.json")
 
+    def test_archive_unchanged(self):
+        audit = read(OUT / "historical_audit.json")
+        for key, expected in audit["hashes"].items():
+            self.assertEqual(assets.sha(b.ROOT / key), expected, key)
+        for folder in (OUT, W):
+            self.assertTrue(folder.name.startswith("step14C_"))
+
     def test_paths(self):
         self.assertNotEqual(OUT, OLD)
         self.assertNotEqual(W, H)

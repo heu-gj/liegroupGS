@@ -1,0 +1,12 @@
+{
+  "R-M1-V0": {
+    "all_1000_loss_and_gradient_rows": true,
+    "full_train_pose_gradient": 54.63058133391986,
+    "model_digest_match": true
+  },
+  "R-D1-V0": {
+    "all_1000_loss_and_gradient_rows": true,
+    "full_train_pose_gradient": 38.7289027606939,
+    "model_digest_match": true
+  }
+}
