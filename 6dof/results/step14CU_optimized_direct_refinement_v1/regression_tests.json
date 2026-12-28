@@ -151,9 +151,14 @@
       "OK"
     ]
   },
-  "protocol": {
-    "count": 10,
+  "step14cu": {
+    "count": 19,
     "transcript": [
+      "test_all_reloads_match_sealed_predictions (step14cu.test_inference.Deployment) ... ok",
+      "test_first_gauge_and_preservation_of_input_scale (step14cu.test_inference.Deployment) ... ok",
+      "test_identity_and_strict_load (step14cu.test_inference.Deployment) ... ok",
+      "test_no_gt_or_training_dependency (step14cu.test_inference.Deployment) ... ok",
+      "test_portable_single_path_export (step14cu.test_inference.Deployment) ... ok",
       "test_all_smoke_states (step14cu.test_protocol.Protocol) ... ok",
       "test_inputs_preserve_native_centers (step14cu.test_protocol.Protocol) ... ok",
       "test_no_pathwise_scaling (step14cu.test_protocol.Protocol) ... ok",
@@ -164,9 +169,13 @@
       "test_step14b_replay (step14cu.test_protocol.Protocol) ... ok",
       "test_train_val_disjoint (step14cu.test_protocol.Protocol) ... ok",
       "test_u_r_pairing (step14cu.test_protocol.Protocol) ... ok",
+      "test_hash_mismatch_blocks_scoring (step14cu.test_seal.Seal) ... ok",
+      "test_matched_comparisons (step14cu.test_seal.Seal) ... ok",
+      "test_missing_output_blocks_scoring (step14cu.test_seal.Seal) ... ok",
+      "test_sealed_prediction_integrity (step14cu.test_seal.Seal) ... ok",
       "",
       "----------------------------------------------------------------------",
-      "Ran 10 tests in 3.939s",
+      "Ran 19 tests in 2.836s",
       "",
       "OK"
     ]

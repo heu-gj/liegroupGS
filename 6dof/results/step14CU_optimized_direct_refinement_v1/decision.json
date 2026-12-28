@@ -1,0 +1,32 @@
+{
+  "stage": "Step14C-U",
+  "status": "exploratory_pilot_complete_paused",
+  "scene": "office_2",
+  "seed": 401,
+  "seen_VAL_not_TEST": true,
+  "trained_arms": 18,
+  "fresh_smoke_and_pilot_steps": [100, 1000],
+  "training_horizons": [1],
+  "raw_input": true,
+  "explicit_scale_recovery": false,
+  "retrained_R": false,
+  "unit_note": "U0 assumes one metre per native VGGT unit for diagnostics only.",
+  "selected_checkpoint_or_hyperparameters": null,
+  "predeclared_reference_config": "V4",
+  "supported": [
+    "U-D1-V4 reduces pooled position and orientation errors against U0 and U-D1-V0.",
+    "D-V4 gains over U MLP in rotation and normalized shape survive all three single-trajectory omissions."
+  ],
+  "limits": [
+    "Position gain over MLP reverses when traj_006 is omitted.",
+    "U-D1-V4 worsens normalized shape and adjacent movement direction against U0.",
+    "R reduces position and shape errors in all 18 same-config comparisons.",
+    "One previously observed scene and seed. No reconstruction quality evidence."
+  ],
+  "frozen_single_trajectory_api_ready": true,
+  "scene_registration_and_point_cloud_consistency_verified": false,
+  "next": "Validate on TRAIN-only folds, then pair raw and radius inputs under matched visual registration, point initialization and camera optimization.",
+  "new_multihorizon_training_started": false,
+  "nine_formal_runs_started": false,
+  "3dgs_training_started": false
+}

@@ -21,6 +21,7 @@ python -m step14cu.evaluate freeze
 python -m unittest -v step14cu.test_seal
 python -m step14cu.evaluate score
 python -m step14cu.analysis
+python -m step14cu.direction
 python -m step14cu.latent
 python -m step14cu.inference
 python -m unittest -v step14cu.test_inference
