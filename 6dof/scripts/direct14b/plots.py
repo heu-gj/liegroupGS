@@ -103,7 +103,7 @@ def main():
                 ax.plot(sub[x], sub[field], marker=marker, label=a, ms=3, lw=1.1)
             ax.grid(alpha=0.2)
             ax.set(xlabel=xlabel, ylabel=labels[field], xticks=sorted(d[x].unique()))
-        axes[0].legend(frameon=False, fontsize=7)
+        axes[0].legend(loc="upper center",bbox_to_anchor=(1.07,1.18),ncol=4,frameon=False, fontsize=7)
         save(f, key)
     f, axes = plt.subplots(1, 2, figsize=(7, 2.9), layout="constrained")
     for ax, key, label in zip(
@@ -121,7 +121,8 @@ def main():
     arrays = frozen_arrays()
     entry, _, _ = data()
     gt = assets.labels(Path(entry["root"]), entry, "val")
-    f = plt.figure(figsize=(10, 3.6), layout="constrained")
+    f = plt.figure(figsize=(10.5, 4.4))
+    f.subplots_adjust(left=.035,right=.97,bottom=.18,top=.83,wspace=.19)
     for i, n in enumerate(sorted(gt)):
         ax = f.add_subplot(1, 3, i + 1, projection="3d")
         series = {
