@@ -1,0 +1,13 @@
+{
+  "scope": "All 15 frozen M and D variants. Same trained encoder evaluated at R0 input and corresponding output. CPU float64. No G or ScaleOnly encoder.",
+  "frame": "First-camera frame, zero-based indices. All 15 frames for distributions and Jacobians. Correlations use 14 non-anchor destinations per trajectory.",
+  "rank": "Effective rank = exp(entropy of normalized centered covariance eigenvalues). Historical noncollapse check uses centered RMS >= .01 and effective rank > 1.05. Per-channel population variance.",
+  "derivatives": "16x6 derivative of E(Q Exp(dx)) at dx=0, chart fixed. Right-local metres and radians. FD central step 1e-5. Rank cutoff 1e-6 times maximum singular value. Sensitivity per block is RMS of three column norms. at_50mm and at_5deg are local linear estimates.",
+  "residual": "Euclidean latent transport error from predecessor to current frame (k=1), using that stage's own poses as motion input, before any head feature masking.",
+  "context": "RMS of unmasked outgoing residual norms over all valid forward/backward head slots at the same frame, with that stage's own poses.",
+  "gt_reference": "Separate post hoc k=1 latent transport with GT relative motion and predicted embeddings, as in latent supervision. Not observable at inference. Association with motion error can be mechanical.",
+  "errors": "Pointwise position (mm), orientation (degrees), predecessor-to-current RPE (mm, degrees). Gain = input minus corrected for every signal and error.",
+  "correlation": "ALL pools non-anchor frames. within demeans each trajectory's values or pooled ranks before correlation. Separate per-path rows also supplied. Counts in gain rows use strict decreases before centering. Frames are dependent. Coefficients are descriptive, not causal. No cross-encoder comparability of absolute residual scales assumed.",
+  "dimensions": "The current representation conjugates four copies of the 4D homogeneous action by a learned orthogonal basis. Testing fewer or more copies would require redefining the gauge, encoder, decoder, correction input and training the corresponding priors. Full local Jacobian rank does not identify an optimal latent dimension.",
+  "composition": "Max matrix error of consecutive pairs of left actions for D. Equivariance uses eight global rigid transforms per trajectory. Evaluation of corrected poses a second time is diagnostic only and does not enter the score."
+}
