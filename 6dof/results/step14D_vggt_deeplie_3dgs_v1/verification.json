@@ -1,0 +1,21 @@
+{
+  "tests": 114,
+  "figure_pairs": 30,
+  "training_steps": 48000,
+  "total_train_loop_gpu_seconds": 316.92708912678063,
+  "independent_fp64_psnr_max_abs": 2.8683136861218372e-06,
+  "background_rgb_0p03_posthoc_mean_psnr_db": 9.82866051163734,
+  "posthoc_note": "Analytic PSNR reference for the fixed background against all real targets. No extra training or data selection.",
+  "primary_views": 720,
+  "primary_and_sensitivity_replays": 1440,
+  "fixed_warmup_vs_joint_max_abs_difference": {
+    "A0": 0.0004952624440193003,
+    "A1": 0.001426108181476593,
+    "A2": 0.0032967627048492987,
+    "A3": 0.00022545829415319962,
+    "B0": 1.7382204532602474e-05,
+    "B1": 4.0661543607697914e-05,
+    "B2": 1.8559396266895622e-05,
+    "B3": 2.506375312810033e-05
+  }
+}

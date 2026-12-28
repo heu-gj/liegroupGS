@@ -1,0 +1,46 @@
+{
+  "split": "TRAIN only, independent post-seal diagnostics. No fitted pose or scale.",
+  "units": "A assumes 1 scene unit = 1 m. B uses estimated metres. Angles in degrees.",
+  "t_rmse": "Centre RMSE equals unaligned ATE in the first TRAIN camera frame.",
+  "local": "Per-track first-frame relative camera errors, including the first frame.",
+  "anchor": "First camera of every track in the global frame, including reference zero.",
+  "shape": "RMS difference between local centres separately divided by each track's RMS distance from its own first camera.",
+  "map_radius_ratio": "RMS predicted camera distance from global origin / same statistic for reference. Local ratio uses track origins.",
+  "rpe": "Within-track relative transforms, 196 pairs at lag 1 and 70 at lag 10.",
+  "direction_deg": "Mean angle of one-step relative translation vectors in their source cameras. Exclude either norm <= 1e-8. Lag 10 separately.",
+  "reprojection_px": "Median positive-depth symmetric reprojection error of TRAIN visual associations, in pixels. Per-track rows count projections into target cameras.",
+  "coverage": "Fraction of TRAIN cameras with at least one positive-depth correspondence within 5 pixels. This differs from graph connectivity.",
+  "cloud_px": "Median displacement in source images of fixed baseline snapshot samples, positive depth only. Diagnostic of pose vs initial geometry, not trained Gaussian fidelity.",
+  "intrinsics": {
+    "fx": {
+      "known": 95.3402874075368,
+      "mean_prediction": 129.94292275873607,
+      "bias_px": 34.60263535119929,
+      "mae_px": 34.60263535119929,
+      "rmse_px": 37.88463856156337,
+      "mape_percent": 36.293823201191536
+    },
+    "fy": {
+      "known": 95.3402874075368,
+      "mean_prediction": 128.3894268514116,
+      "bias_px": 33.0491394438748,
+      "mae_px": 33.0491394438748,
+      "rmse_px": 36.38035665235132,
+      "mape_percent": 34.6644008976023
+    },
+    "cx": {
+      "known": 80.0,
+      "mean_prediction": 80.15444015444015,
+      "bias_px": 0.15444015444015236,
+      "mae_px": 0.15444015444015236,
+      "rmse_px": 0.15444015444015236
+    },
+    "cy": {
+      "known": 60.0,
+      "mean_prediction": 60.15306122448979,
+      "bias_px": 0.15306122448979664,
+      "mae_px": 0.15306122448979664,
+      "rmse_px": 0.15306122448979667
+    }
+  }
+}

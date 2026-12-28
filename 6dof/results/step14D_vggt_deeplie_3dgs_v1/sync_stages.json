@@ -1,0 +1,70 @@
+{
+  "branch": "exp/step14d-vggt-deeplie-3dgs-pilot",
+  "base": "7f68faa3604376e390e1e1e83aa76427e5d2178d",
+  "previous_pushes": [
+    {
+      "stage": 1,
+      "verified_origin": "2e86acfcb6704bd8ba6d1611d84a526e7b00cce7",
+      "files": [
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/camera_initialization.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/environment.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/experiment_protocol.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/historical_audit.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/input_manifest.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/intrinsics_audit.csv",
+        "6dof/scripts/step14d/__init__.py",
+        "6dof/scripts/step14d/adapter.py",
+        "6dof/scripts/step14d/common.py",
+        "6dof/scripts/step14d/lock.py"
+      ],
+      "link": "https://github.com/heu-gj/liegroupGS/commit/2e86acfcb6704bd8ba6d1611d84a526e7b00cce7"
+    },
+    {
+      "stage": 2,
+      "verified_origin": "3674239f2034bad52c42b34da00280e74081951b",
+      "files": [
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/initial_gaussians_manifest.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/registration_audit.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/registration_edges.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/registration_frames.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/smoke_metrics.json",
+        "6dof/scripts/step14d/batch.sh",
+        "6dof/scripts/step14d/collect.py",
+        "6dof/scripts/step14d/cuda.sh",
+        "6dof/scripts/step14d/initialize.py",
+        "6dof/scripts/step14d/registration.py",
+        "6dof/scripts/step14d/test_core.py",
+        "6dof/scripts/step14d/test_pipeline.py",
+        "6dof/scripts/step14d/train.py"
+      ],
+      "link": "https://github.com/heu-gj/liegroupGS/commit/3674239f2034bad52c42b34da00280e74081951b"
+    },
+    {
+      "stage": 3,
+      "verified_origin": "0205270372476cc330b99dd2861d424512c376f6",
+      "files": [
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/camera_updates.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/fixed_training.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/run_status.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/training_curves.csv"
+      ],
+      "link": "https://github.com/heu-gj/liegroupGS/commit/0205270372476cc330b99dd2861d424512c376f6"
+    },
+    {
+      "stage": 4,
+      "verified_origin": "fdce40f458dd610035114d7e333f1fb8bdb1e6df",
+      "files": [
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/camera_updates.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/frozen_manifest.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/joint_training.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/registration_audit.json",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/registration_edges.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/run_status.csv",
+        "6dof/results/step14D_vggt_deeplie_3dgs_v1/training_curves.csv",
+        "6dof/scripts/step14d/registration.py"
+      ],
+      "link": "https://github.com/heu-gj/liegroupGS/commit/fdce40f458dd610035114d7e333f1fb8bdb1e6df"
+    }
+  ],
+  "final_stage": "The commit introducing this file publishes the evaluation, figures and analysis. Its SHA is recorded by the Git branch history and the delivery message."
+}

@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering\small
+\caption{Replica office\_2, seed 401, exploratory pilot. Primary queries. A assumes one visual unit per metre and is dominated by background. B uses estimated metric units. Scores include all 45 views. $N$ counts nonempty views.}
+\label{tab:step14dsummary}
+\begin{tabular}{lrrrrrrrr}
+\hline
+ & \multicolumn{4}{c}{Fixed} & \multicolumn{4}{c}{Joint} \\
+ID & PSNR $\uparrow$ & SSIM $\uparrow$ & LPIPS $\downarrow$ & $N$ & PSNR $\uparrow$ & SSIM $\uparrow$ & LPIPS $\downarrow$ & $N$ \\ \hline
+A0 & 9.9420 & 0.14580 & 0.69223 & 23 & 9.9408 & 0.14588 & 0.69204 & 23 \\
+A1 & 9.9574 & 0.14626 & 0.69203 & 22 & 9.9566 & 0.14641 & 0.69185 & 23 \\
+A2 & 9.9654 & 0.14712 & 0.69195 & 23 & 9.9615 & 0.14674 & 0.69170 & 23 \\
+A3 & 9.9679 & 0.14705 & 0.69181 & 23 & 9.9669 & 0.14696 & 0.69233 & 23 \\
+B0 & 15.7553 & 0.54264 & 0.70509 & 45 & 15.7131 & 0.54085 & 0.70705 & 45 \\
+B1 & 16.1850 & 0.56064 & 0.69911 & 45 & 16.1415 & 0.55999 & 0.70078 & 45 \\
+B2 & 15.9479 & 0.55381 & 0.70151 & 45 & 16.0997 & 0.55857 & 0.70009 & 45 \\
+B3 & 15.8675 & 0.55537 & 0.70675 & 45 & 15.9397 & 0.55965 & 0.70368 & 45 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{Replica office\_2, seed 401, exploratory pilot. Query translation converted by the predeclared first TRAIN trajectory after freezing. All models remain unchanged. Scores include all 45 views. $N$ counts nonempty views.}
+\label{tab:step14dsensitivity}
+\begin{tabular}{lrrrrrrrr}
+\hline
+ & \multicolumn{4}{c}{Fixed} & \multicolumn{4}{c}{Joint} \\
+ID & PSNR $\uparrow$ & SSIM $\uparrow$ & LPIPS $\downarrow$ & $N$ & PSNR $\uparrow$ & SSIM $\uparrow$ & LPIPS $\downarrow$ & $N$ \\ \hline
+A0 & 11.5399 & 0.27412 & 0.69564 & 40 & 11.5313 & 0.27285 & 0.69647 & 41 \\
+A1 & 12.0505 & 0.31174 & 0.68663 & 43 & 12.0756 & 0.31001 & 0.68605 & 42 \\
+A2 & 12.5223 & 0.33281 & 0.68945 & 45 & 12.4143 & 0.32968 & 0.68870 & 45 \\
+A3 & 12.4578 & 0.33216 & 0.68947 & 45 & 12.4684 & 0.32997 & 0.69096 & 44 \\
+B0 & 16.7207 & 0.63355 & 0.70825 & 45 & 16.7241 & 0.63329 & 0.71223 & 45 \\
+B1 & 16.8109 & 0.63232 & 0.71003 & 45 & 16.9268 & 0.63831 & 0.71026 & 45 \\
+B2 & 16.5080 & 0.62561 & 0.71255 & 45 & 16.8892 & 0.63851 & 0.71216 & 45 \\
+B3 & 16.6406 & 0.62822 & 0.71392 & 45 & 16.5437 & 0.63269 & 0.71286 & 45 \\
+\hline
+\end{tabular}
+\end{table*}
