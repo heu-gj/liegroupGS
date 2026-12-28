@@ -1,0 +1,26 @@
+{
+  "max_abs": {
+    "train_pose_metrics_U0": 0.0,
+    "train_pose_metrics_U-G1-V0": 0.0,
+    "train_pose_metrics_U-M1-V0": 0.0,
+    "train_pose_metrics_U-D1-V0": 0.0,
+    "val_pose_metrics_U0": 0.0,
+    "val_pose_metrics_U-G1-V0": 0.0,
+    "val_pose_metrics_U-M1-V0": 0.0,
+    "val_pose_metrics_U-D1-V0": 0.0,
+    "per_trajectory_metrics_U0": 0.0,
+    "per_trajectory_metrics_U-G1-V0": 0.0,
+    "per_trajectory_metrics_U-M1-V0": 0.0,
+    "per_trajectory_metrics_U-D1-V0": 0.0,
+    "multihorizon_rpe_U0": 0.0,
+    "multihorizon_rpe_U-G1-V0": 0.0,
+    "multihorizon_rpe_U-M1-V0": 0.0,
+    "multihorizon_rpe_U-D1-V0": 0.0,
+    "scale_decomposition_U0": 0.0,
+    "scale_decomposition_U-G1-V0": 0.0,
+    "scale_decomposition_U-M1-V0": 0.0,
+    "scale_decomposition_U-D1-V0": 0.0
+  },
+  "exact_within_1e_9": true,
+  "excluded": "Wall times and method aliases. Compare all TRAIN/VAL pooled, per-path, horizon, decomposition and parameter fields."
+}
