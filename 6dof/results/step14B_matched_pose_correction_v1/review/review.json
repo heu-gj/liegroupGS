@@ -1,0 +1,182 @@
+{
+  "TRAIN": {
+    "B0-L": {
+      "translation_rmse_mm": 337.0931397869692,
+      "rotation_rmse_deg": 4.128512357845917,
+      "shape_rmse": 0.17383831713903433,
+      "motion_rmse_mm": 276.242741713926,
+      "motion_rmse_deg": 4.269594025524838,
+      "motion_shape_rmse": 0.1721800188056365,
+      "residual_rms_mm": 197.8378673307296,
+      "removable_rms_mm": 272.93215849633
+    },
+    "B0-R": {
+      "translation_rmse_mm": 327.68253737745647,
+      "rotation_rmse_deg": 4.128512357845917,
+      "shape_rmse": 0.17383831713903433,
+      "motion_rmse_mm": null,
+      "motion_rmse_deg": 4.269594025524838,
+      "motion_shape_rmse": 0.1721800188056365,
+      "residual_rms_mm": 197.8378673307296,
+      "removable_rms_mm": 261.22025869399334
+    },
+    "B1": {
+      "translation_rmse_mm": 265.0551885420872,
+      "rotation_rmse_deg": 3.627134841625932,
+      "shape_rmse": 0.1325206470638049,
+      "motion_rmse_mm": 188.014917142652,
+      "motion_rmse_deg": 3.5085411618554834,
+      "motion_shape_rmse": 0.11212042663217005,
+      "residual_rms_mm": 152.02470002148868,
+      "removable_rms_mm": 217.12379776629226
+    },
+    "B2": {
+      "translation_rmse_mm": 280.27894803658785,
+      "rotation_rmse_deg": 3.3414212779750585,
+      "shape_rmse": 0.1273089905615213,
+      "motion_rmse_mm": 213.3882616352706,
+      "motion_rmse_deg": 3.0040632266599054,
+      "motion_shape_rmse": 0.108741348366821,
+      "residual_rms_mm": 143.94650208886767,
+      "removable_rms_mm": 240.49052631834778
+    },
+    "B3": {
+      "translation_rmse_mm": 264.88119819115633,
+      "rotation_rmse_deg": 3.519544603835081,
+      "shape_rmse": 0.13151470524859885,
+      "motion_rmse_mm": 185.05448373816606,
+      "motion_rmse_deg": 3.2967898013118835,
+      "motion_shape_rmse": 0.11032847146955858,
+      "residual_rms_mm": 152.41411609863732,
+      "removable_rms_mm": 216.63791535429286
+    }
+  },
+  "VAL": {
+    "B0-L": {
+      "translation_rmse_mm": 288.0083455197358,
+      "rotation_rmse_deg": 4.555149636760272,
+      "shape_rmse": 0.11158423431127558,
+      "motion_rmse_mm": 223.55271013141896,
+      "motion_rmse_deg": 3.3690431694293608,
+      "motion_shape_rmse": 0.09868383480108166,
+      "residual_rms_mm": 79.18328288100253,
+      "removable_rms_mm": 276.90939818143164
+    },
+    "B0-R": {
+      "translation_rmse_mm": 220.0335264657968,
+      "rotation_rmse_deg": 4.555149636760272,
+      "shape_rmse": 0.11158423431127558,
+      "motion_rmse_mm": null,
+      "motion_rmse_deg": 3.3690431694293608,
+      "motion_shape_rmse": 0.09868383480108166,
+      "residual_rms_mm": 79.18328288100253,
+      "removable_rms_mm": 205.29189092889578
+    },
+    "B1": {
+      "translation_rmse_mm": 250.19914200373717,
+      "rotation_rmse_deg": 3.940608933000838,
+      "shape_rmse": 0.12356313332078453,
+      "motion_rmse_mm": 151.3510774213224,
+      "motion_rmse_deg": 3.3142912341698048,
+      "motion_shape_rmse": 0.1076915885616153,
+      "residual_rms_mm": 94.67082046264089,
+      "removable_rms_mm": 231.5967323006451
+    },
+    "B2": {
+      "translation_rmse_mm": 231.40319774505983,
+      "rotation_rmse_deg": 3.817357197131932,
+      "shape_rmse": 0.09304200121516443,
+      "motion_rmse_mm": 162.11272576582726,
+      "motion_rmse_deg": 2.914413173694219,
+      "motion_shape_rmse": 0.08411807680834432,
+      "residual_rms_mm": 71.49637064876475,
+      "removable_rms_mm": 220.08114165165023
+    },
+    "B3": {
+      "translation_rmse_mm": 240.66470258261253,
+      "rotation_rmse_deg": 3.8981558979675315,
+      "shape_rmse": 0.12555693292636572,
+      "motion_rmse_mm": 157.57110211988547,
+      "motion_rmse_deg": 3.3172762011909986,
+      "motion_shape_rmse": 0.11587282876705053,
+      "residual_rms_mm": 101.22775688188936,
+      "removable_rms_mm": 218.340193976827
+    }
+  },
+  "fraction_of_position_mse_gain": {
+    "B2_vs_B0-L": {
+      "residual_rms_mm": 0.03939480995800416,
+      "removable_rms_mm": 0.9606051900419945
+    },
+    "B2_vs_B1": {
+      "residual_rms_mm": 0.425404396890662,
+      "removable_rms_mm": 0.5745956031093378
+    }
+  },
+  "source": "2d11daac6731a8227c893be8f98bb4e3f3b4b9cd",
+  "logs": {
+    "verified_source_files": 21,
+    "smoke_matches_pilot_prefix": true,
+    "pilot_steps_above_clip": {
+      "B1": 1000,
+      "B2": 1000,
+      "B3": 1000
+    },
+    "supervision": {
+      "B1": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "B2": [
+        1
+      ],
+      "B3": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        10
+      ]
+    },
+    "context": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "coefficient_per_active_span": {
+      "B1": {
+        "motion": 0.1830383671254013,
+        "latent": 3.957591200004808
+      },
+      "B2": {
+        "motion": 18.78869524487693,
+        "latent": 4217.873482342473
+      },
+      "B3": {
+        "motion": 0.18677277872793455,
+        "latent": 24.469659322795113
+      }
+    },
+    "B3_over_B2_k1": {
+      "motion": 0.009940699782166164,
+      "latent": 0.005801420887855897
+    }
+  },
+  "single_update_bound": {
+    "max_rms_position_change_mm": 334.66401061363024,
+    "raw_as_metres_lower_bound_mm": {
+      "TRAIN": 430.736870642695,
+      "VAL": 169.02681735708416
+    }
+  },
+  "training_launched": false,
+  "scope": "Post-hoc review only. No VAL fit used for a prediction."
+}
