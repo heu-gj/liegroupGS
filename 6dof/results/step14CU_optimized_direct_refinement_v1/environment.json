@@ -1,0 +1,7 @@
+{
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "numpy": "1.26.4",
+  "gpu": "index, uuid, name, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%]\n0, GPU-1fc81482-b816-16ba-76b8-cefcb60ca1fa, NVIDIA A100 80GB PCIe, 580.178.04, 81920 MiB, 81137 MiB, 0 %\n1, GPU-a37b4a9f-8755-d5a4-2720-a7ecfc600ba5, NVIDIA A100 80GB PCIe, 580.178.04, 81920 MiB, 80590 MiB, 21 %\n2, GPU-2e392202-6b83-0163-a101-e9512f65d284, NVIDIA A100 80GB PCIe, 580.178.04, 81920 MiB, 44865 MiB, 91 %\n"
+}

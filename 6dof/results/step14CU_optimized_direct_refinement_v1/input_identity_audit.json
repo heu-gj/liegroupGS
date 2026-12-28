@@ -1,0 +1,894 @@
+{
+  "c2w": "OpenCV inv(C0) @ Ci per sequence, first frame set to exact identity",
+  "explicit_scale_recovery": false,
+  "raw_unit": "VGGT native. U0 position scores assume one native unit equals one metre for diagnostics.",
+  "splits": {
+    "TRAIN": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U.npz",
+      "sha256": "cb6a346ed0dc4fc960d779d8a1dbcea1e2587e165dd19b35f9e8fb9b11c7bfe8",
+      "identical_B0": "/data1/users/zhangqun/projects/LiePoseGS-step14as/6dof/outputs/step14AS_vggt_scale_deeplie_v1/runs/pilot_p7czggsg/TRAIN_B0.npz",
+      "tensor_fp32_sha256": "a4fae580ff3c6bae53794865c7edfa62b4f05e1b4d8c3f31c00113618ff4d6c5",
+      "order": [
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016"
+      ],
+      "paths": {
+        "traj_000": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_000/predictions.npz",
+          "sha256": "6bd9cbddd4df718553c43f41607781a8ccae8e4ecee3fa8d8fc40a0b50dedd85",
+          "frame_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "first_c2w": [
+            [
+              0.9999999403953552,
+              0.000273296405794099,
+              0.00016128444985952228,
+              -0.00013292888698857413
+            ],
+            [
+              -0.0002733112487476319,
+              0.9999999403953552,
+              9.200958447763696e-05,
+              -3.282811468479483e-05
+            ],
+            [
+              -0.0001612593187019229,
+              -9.20536695048213e-05,
+              1.0,
+              0.00012194837702800481
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "f6fdfae3ea25edb11450b3191e42c14b1678aadff1318a88028dd10ad9afb6e1"
+        },
+        "traj_001": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_001/predictions.npz",
+          "sha256": "db636f6be8fca49201bdf46021238fe99ba7aae450f76b073119d2c67089f93b",
+          "frame_ids": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "first_c2w": [
+            [
+              0.9999999403953552,
+              0.00021417730022221804,
+              -0.0002384730032645166,
+              6.58225524838051e-05
+            ],
+            [
+              -0.00021425349405035377,
+              0.9999999403953552,
+              -0.0003195078461430967,
+              5.874563025569233e-05
+            ],
+            [
+              0.00023840455105528235,
+              0.0003195588942617178,
+              0.9999999403953552,
+              0.00015673320152577894
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 3.8869139435684344e-20,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "3ad999e8a5200a7be5dcc806f48bc5945287f27e83cbe04eeca77c1998d6aed9"
+        },
+        "traj_002": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_002/predictions.npz",
+          "sha256": "15f2046a8af985bb144b15da27494507b52b3c5fae9c5a9ede5e25aa6294b22e",
+          "frame_ids": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "first_c2w": [
+            [
+              0.9999998807907104,
+              0.000133067078422755,
+              -0.0004371118266135454,
+              3.087745165473784e-06
+            ],
+            [
+              -0.00013329109060578048,
+              0.9999998807907104,
+              -0.0005124633316881955,
+              -8.838987571566071e-05
+            ],
+            [
+              0.0004370435490272939,
+              0.0005125215393491089,
+              0.9999997615814209,
+              0.00022688090902633453
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "dd47ad2de3cc35e7747e58545b74b4283980fe3d2da5f25516c4eff40743ed06"
+        },
+        "traj_003": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_003/predictions.npz",
+          "sha256": "778d87d31270aef59efcbea93b62044a892fd4b57deab2ac882a071ed0a10d31",
+          "frame_ids": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ],
+          "first_c2w": [
+            [
+              0.9999997019767761,
+              0.0002934221411123872,
+              -0.0007373724365606904,
+              -9.651968530904744e-05
+            ],
+            [
+              -0.00029340520268306136,
+              0.9999999403953552,
+              2.3070117094903253e-05,
+              -0.00011834794000140806
+            ],
+            [
+              0.0007373791886493564,
+              -2.2853761038277298e-05,
+              0.9999997019767761,
+              0.00034034089989527344
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "81d120ed6281a1c606178750a5ca005491bd5fc3b821dfc308a7596d46f2d0f2"
+        },
+        "traj_004": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_004/predictions.npz",
+          "sha256": "9261c3d52b0d680ec7ce248ea9f9426e1d0155ae2313e8e487302f5eb5fa7a03",
+          "frame_ids": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "first_c2w": [
+            [
+              0.9999999403953552,
+              0.0002842509711626917,
+              -0.0002148462226614356,
+              -0.00032900658470113003
+            ],
+            [
+              -0.0002842733811121434,
+              0.9999999403953552,
+              -0.00010415027645649388,
+              0.00010511944606987489
+            ],
+            [
+              0.00021481660951394588,
+              0.00010421133629279211,
+              1.0,
+              0.00014607294630681068
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 2.220446049250313e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "a7ecdc952e21093a1890025f93cf4f9f5a669c9cf7bb2af7b8c238e42ab71300"
+        },
+        "traj_005": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_005/predictions.npz",
+          "sha256": "c649add7d90460f8cd3e40a855aaff1bd61a5e07115d4f6eed4615103f430272",
+          "frame_ids": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89
+          ],
+          "first_c2w": [
+            [
+              0.9999999403953552,
+              0.00026548391906544566,
+              -0.00022267166059464216,
+              -6.362793698339516e-05
+            ],
+            [
+              -0.00026552032795734704,
+              0.9999999403953552,
+              -0.0001636851520743221,
+              6.019989449367143e-06
+            ],
+            [
+              0.0002226281794719398,
+              0.00016374427650589496,
+              0.9999999403953552,
+              0.00020387841974961828
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 2.220446049250313e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "50cc2a9bad9dbb081e99926e9dffe84a84d312226666c259f761252649543471"
+        },
+        "traj_007": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_007/predictions.npz",
+          "sha256": "09bca0a5ae64d54607f60330016dcb2ef6fbd25054f5e870d01fd37c2e9d9204",
+          "frame_ids": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119
+          ],
+          "first_c2w": [
+            [
+              0.9999998807907104,
+              0.00027591746766120195,
+              -0.00039004377322271466,
+              0.0003169157463579201
+            ],
+            [
+              -0.0002759806520771235,
+              0.9999999403953552,
+              -0.0001619657123228535,
+              -4.703124840098966e-05
+            ],
+            [
+              0.0003899990697391331,
+              0.00016207335283979774,
+              0.9999999403953552,
+              0.0005865613901404118
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 5.421010862427522e-20,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "9120d3b71e1e0b5b09ac005d61fc313404d4cf4e72bf2ec2c1c418d539c5a427"
+        },
+        "traj_009": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_009/predictions.npz",
+          "sha256": "8f3cfe0424e28df1855c6d68d347940680ee0567bbe5dcc29182768340c86740",
+          "frame_ids": [
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149
+          ],
+          "first_c2w": [
+            [
+              1.0,
+              0.00022064027143642306,
+              2.1106474378029816e-05,
+              -0.00014257292946582976
+            ],
+            [
+              -0.0002206397766713053,
+              1.0,
+              -2.321922147530131e-05,
+              7.479691880409208e-06
+            ],
+            [
+              -2.1111594833200797e-05,
+              2.321456304343883e-05,
+              1.0,
+              4.11004623178542e-06
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "3760aefc1074f690113f9d01bcc8e989aa548e3ab4b1b647e62f1750be8876fd"
+        },
+        "traj_010": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_010/predictions.npz",
+          "sha256": "e7344ec1cbd09ba1e66897f40f6e06d89e7325b0ff5d49d16d8ee86d9ba401d8",
+          "frame_ids": [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ],
+          "first_c2w": [
+            [
+              0.9999998807907104,
+              0.0004793933767359704,
+              0.00017072212358471006,
+              -0.0006708368701117641
+            ],
+            [
+              -0.0004793629050254822,
+              0.9999998807907104,
+              -0.0001785625790944323,
+              0.0002757394508822398
+            ],
+            [
+              -0.00017080768884625286,
+              0.0001784807100193575,
+              0.9999999403953552,
+              8.966437229930102e-05
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 7.610185122235679e-20,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "4882e7359f0f9192d3c85424f1188e2888110c3471b86f2c3437a908dcc30ae5"
+        },
+        "traj_011": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_011/predictions.npz",
+          "sha256": "335458d10d241ef52d7fba9774b283235bacd64c332fedf93b9a3ceedfd84aea",
+          "frame_ids": [
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "first_c2w": [
+            [
+              0.9999998211860657,
+              0.00030283458181656897,
+              -0.00046119155013002455,
+              5.3077163466482775e-05
+            ],
+            [
+              -0.00030282334773801267,
+              0.9999999403953552,
+              2.449852581776213e-05,
+              -0.00011025945910332364
+            ],
+            [
+              0.00046119894250296056,
+              -2.4358861992368475e-05,
+              0.9999998807907104,
+              0.00022998747994845006
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "d2981ca9c4002b65a133aa3dfce33979aa07470a6578f7385509cd7765cb939b"
+        },
+        "traj_012": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_012/predictions.npz",
+          "sha256": "8dd7eaaf854a7c7e49e87762a76bd6a30ec1b4ba8517806daddf243c3fc9e552",
+          "frame_ids": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194
+          ],
+          "first_c2w": [
+            [
+              0.9999999403953552,
+              0.0002535349049139768,
+              0.00020832527661696076,
+              -7.494552167946129e-05
+            ],
+            [
+              -0.00025355201796628535,
+              0.9999999403953552,
+              8.21802532300353e-05,
+              -1.5063106207696786e-05
+            ],
+            [
+              -0.00020830442372243851,
+              -8.223306940635666e-05,
+              1.0,
+              4.870373457840947e-05
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "ed8a0873fd97d36b2462db322af2566c93c2a04de0c0155b36fd4687466f8315"
+        },
+        "traj_014": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_014/predictions.npz",
+          "sha256": "aa71acea82248dfdf6c54f98cb8a9ecf280cf511ccd58081dbc7c7bc7bc664e3",
+          "frame_ids": [
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "first_c2w": [
+            [
+              0.9999997019767761,
+              0.00037767484900541604,
+              -0.0006410193745978177,
+              7.223778434251137e-05
+            ],
+            [
+              -0.00037779126432724297,
+              0.9999999403953552,
+              -0.00018145238573197275,
+              -4.5053457035938457e-05
+            ],
+            [
+              0.0006409508059732616,
+              0.00018169451504945755,
+              0.9999997615814209,
+              0.00046072191369134137
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 9.485744080770422e-20,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "96ac31845cd83e4ae1200ff46e28e12adada11b4ea12da87e784e5d09568a24a"
+        },
+        "traj_015": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_015/predictions.npz",
+          "sha256": "bbd0bce784e7827d916696989ab959ae5908d384afae3361bae5f11d41ee4d80",
+          "frame_ids": [
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239
+          ],
+          "first_c2w": [
+            [
+              0.9999998807907104,
+              0.00048641025205142796,
+              1.1371855180186685e-05,
+              -3.646737414297007e-05
+            ],
+            [
+              -0.00048641019384376705,
+              0.9999998807907104,
+              -5.165570200915681e-06,
+              -6.139539120206039e-05
+            ],
+            [
+              -1.1374367204552982e-05,
+              5.1600377446447965e-06,
+              1.0,
+              -0.00015337122454952477
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "3f485a1946716edac282cfc9b1796233390a56372a315f86df05085b2dee5891"
+        },
+        "traj_016": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/train/traj_016/predictions.npz",
+          "sha256": "45f7243104c3f3049f0c81d36ba16bd5d9d6cf9d0b19640a093713411e290a11",
+          "frame_ids": [
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ],
+          "first_c2w": [
+            [
+              0.9999998807907104,
+              0.0002296421444043517,
+              -0.0003687090065795928,
+              -1.3338723189997873e-05
+            ],
+            [
+              -0.0002297003084095195,
+              0.9999999403953552,
+              -0.00015772829647175968,
+              2.466688933617885e-05
+            ],
+            [
+              0.00036867274320684373,
+              0.00015781297406647354,
+              0.9999999403953552,
+              0.00033749272904744215
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "ed4820099581348b4411e497ecf052e872ddfdc7544a83e92ef944a26bc0804c"
+        }
+      }
+    },
+    "VAL": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U.npz",
+      "sha256": "0af4d4fa11315d286ba88647f45cd2c58bc2f160e051420fdbceadf02ce5b6c4",
+      "identical_B0": "/data1/users/zhangqun/projects/LiePoseGS-step14as/6dof/outputs/step14AS_vggt_scale_deeplie_v1/runs/pilot_p7czggsg/VAL_B0.npz",
+      "tensor_fp32_sha256": "7693a69559c7aa68112c5afa671390da0223f629bc7d300bf2ff02098d957462",
+      "order": [
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "paths": {
+        "traj_006": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/val/traj_006/predictions.npz",
+          "sha256": "e87fde3bf1dcd3607df9a0a75395b40c97d5c88e756d809f91cae562f5812090",
+          "frame_ids": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "first_c2w": [
+            [
+              1.0,
+              8.241786417784169e-05,
+              -0.00011798409832408652,
+              -0.00019856943177659693
+            ],
+            [
+              -8.241313480539247e-05,
+              1.0,
+              4.018608888145536e-05,
+              0.00013751720936802203
+            ],
+            [
+              0.00011798740888480097,
+              -4.0176364564104006e-05,
+              1.0,
+              0.00029698669956687037
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 5.421010862427522e-20,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "2202ae08ff6795477fa193d997e254ce2f7726bbf288536e9d8652b80a4444fd"
+        },
+        "traj_008": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/val/traj_008/predictions.npz",
+          "sha256": "7f8ae6889422177bcd4d87cb619eebf451569695077566d50705063555cfaa53",
+          "frame_ids": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ],
+          "first_c2w": [
+            [
+              0.9999997615814209,
+              0.000636495475191623,
+              0.0001559700904181227,
+              -0.0002816093230359002
+            ],
+            [
+              -0.000636518350802362,
+              0.9999997615814209,
+              0.00014676785212941468,
+              -8.71475378928928e-05
+            ],
+            [
+              -0.0001558766234666109,
+              -0.00014686709619127214,
+              1.0,
+              0.00041490028672267073
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 2.220446049250313e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "f54a2f4ed1dd97ae25fd0855e0b837969faef3ef018f3aed743adac49179fba3"
+        },
+        "traj_013": {
+          "cache": "/data1/users/zhangqun/projects/LiePoseGS-step14a/6dof/outputs/step14A_vggt_deeplie_pose_refinement_v1/vggt/office_2/val/traj_013/predictions.npz",
+          "sha256": "2df57faf6c7b420b05c894f1c979b24a0162f3399785f73a68ae858ddd15b80f",
+          "frame_ids": [
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209
+          ],
+          "first_c2w": [
+            [
+              0.9999997615814209,
+              0.00047677193651907146,
+              -0.0005522366263903677,
+              2.5723208086311505e-05
+            ],
+            [
+              -0.00047683040611445904,
+              0.9999998807907104,
+              -0.00010577619832474738,
+              -0.0001407684510988223
+            ],
+            [
+              0.0005521861603483558,
+              0.00010603949340293184,
+              0.9999998211860657,
+              0.0003344820013121998
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "inverse_roundoff_frame0": 1.1102230246251565e-16,
+          "max_abs_vs_anchored_relative": 0.0,
+          "translation_sha256": "92557086e3e1a08be7097eb95ccdd8e58d8c1460880ba1c5ff835f6c13dc15c4"
+        }
+      }
+    }
+  }
+}

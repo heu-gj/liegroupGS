@@ -1,0 +1,54 @@
+{
+  "base": {
+    "G": {
+      "pose": 1.0,
+      "motion": 131.5300470689055,
+      "corr": 32.19863992615673
+    },
+    "M": {
+      "pose": 1.0,
+      "motion": 144.7227838051564,
+      "latent": 135.36667540828074,
+      "corr": 26.011807757863913,
+      "reconstruction": 5.628270428884394,
+      "metric": 197764.6806866294,
+      "variance_floor": 563.2937797166185
+    },
+    "D": {
+      "pose": 1.0,
+      "motion": 149.99682622100767,
+      "latent": 38579.62369613709,
+      "corr": 26.74186397802978,
+      "reconstruction": 5.465553645337098,
+      "metric": 196046.05247110763,
+      "variance_floor": 558.3986471796954
+    }
+  },
+  "variants": {
+    "V0": [
+      0,
+      1
+    ],
+    "V1": [
+      0,
+      0.1
+    ],
+    "V2": [
+      0,
+      0
+    ],
+    "V3": [
+      1,
+      1
+    ],
+    "V4": [
+      1,
+      0.1
+    ],
+    "V5": [
+      1,
+      0
+    ]
+  },
+  "P1": "Same Step14C calibration() on the full U TRAIN, frozen once. Correction multipliers applied last."
+}

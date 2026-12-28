@@ -1,0 +1,81 @@
+{
+  "base": "b56634aaa758646c533f47d9782e046dfc6cd639",
+  "scene": "office_2",
+  "seed": 401,
+  "models": [
+    "U-G1-V0",
+    "U-M1-V0",
+    "U-D1-V0",
+    "U-G1-V1",
+    "U-M1-V1",
+    "U-D1-V1",
+    "U-G1-V2",
+    "U-M1-V2",
+    "U-D1-V2",
+    "U-G1-V3",
+    "U-M1-V3",
+    "U-D1-V3",
+    "U-G1-V4",
+    "U-M1-V4",
+    "U-D1-V4",
+    "U-G1-V5",
+    "U-M1-V5",
+    "U-D1-V5"
+  ],
+  "baseline": "U0",
+  "input": "frozen VGGT, OpenCV first-frame C2W, no scale correction",
+  "train_paths": 14,
+  "val_paths": 3,
+  "frames_per_path": 15,
+  "adam": {
+    "lr": 0.0003,
+    "batch": 4,
+    "clip": 1
+  },
+  "steps": [
+    100,
+    1000
+  ],
+  "restart": true,
+  "context": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    10
+  ],
+  "supervision": [
+    1
+  ],
+  "head": "H1 right local, anchor fixed",
+  "explicit_scale_recovery": false,
+  "train_order_file_sha256": "def430ab0ab04b9ae39a12d75bb5adf867994809643e0b13b9fe10a53dbfd02f",
+  "schedule_tensor_sha256": "d83abe48636f2c8aa7227b383194c6badaf3aab38d02026ab4e69f2f62304c20",
+  "train_tensor_sha256": "a4fae580ff3c6bae53794865c7edfa62b4f05e1b4d8c3f31c00113618ff4d6c5",
+  "D1_sha256": "88820bfcc387a8aecbfecb4c151b0f70a8f7c425357101068687bfd1d1fc2f82",
+  "D1_state": "340063f982b75f1eeb15d23b72e2acbabeddc5eff3da23f2dceb26cdb1c39ade",
+  "prior": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed401/D1_step8000.pt",
+  "work": "/data1/users/zhangqun/projects/LiePoseGS-step14cu/6dof/outputs/step14CU_optimized_direct_refinement_v1",
+  "contrasts": [
+    "vs U0",
+    "M-G",
+    "D-G",
+    "D-M",
+    "P1-P0",
+    "C1-C0",
+    "C2-C0",
+    "C2-C1",
+    "vs V0",
+    "matched R vs U, all 18",
+    "raw vs radius baselines"
+  ],
+  "exploratory_previously_observed_VAL": true,
+  "selection": "none, only final step",
+  "locked": {
+    "model_config.json": "d40906bf2da40b5b165512208d75a716c123d37e344347f3dcf2d25e2b4ec357",
+    "gradient_calibration.json": "140201ef00c273768a8570c6e1218e929e93b71e3ed28de1eb74f1d3c713f713",
+    "input_identity_audit.json": "abc00ea42cd5782baaae7fa78d3dccf209ef7fe5a9d9d2e694e2903aca54dffe",
+    "loss_configuration.json": "ef3523243fdadc421ca95d4ba29534dd81ff833cd25038aa4be28436c3795bfe"
+  }
+}

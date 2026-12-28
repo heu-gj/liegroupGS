@@ -1,0 +1,3788 @@
+{
+  "step14b": "b67b1be68430ee9d9d3848a55b4154e9db71f709",
+  "step14c": "b56634aaa758646c533f47d9782e046dfc6cd639",
+  "files": {
+    "scripts/step14a/README.md": {
+      "sha256": "b1a54ace596886420d18602d68054d1e5f08a55c62b0efe85d7de643f0c87790",
+      "lines": 72
+    },
+    "scripts/step14a/VGGT.md": {
+      "sha256": "59b0573f4e055b266b59890ced43273ed4540e23d7626acbb0b5658556bbbf8d",
+      "lines": 67
+    },
+    "scripts/step14a/__init__.py": {
+      "sha256": "19ec4cd6de172f1ceb15684f3960d0c79be6374a050f5a7c57aa9288372a9484",
+      "definitions": []
+    },
+    "scripts/step14a/assets.py": {
+      "sha256": "651a7eeee5bb9a21b520aea68d3b4e84e9204ec7fe54bdb32b41de8ae4620559",
+      "definitions": [
+        "sha",
+        "read",
+        "write",
+        "require",
+        "history",
+        "capture_paths",
+        "labels",
+        "export_labels",
+        "digest",
+        "load_d1"
+      ]
+    },
+    "scripts/step14a/check_pipeline.py": {
+      "sha256": "e06d73eed655ccf41a77b68ec03f9dad5322fbf26eb4ded196c36e5232a17ec3",
+      "definitions": [
+        "main"
+      ]
+    },
+    "scripts/step14a/inventory.py": {
+      "sha256": "37ae0b8bc9cb3b7392b868b9248a69b33ce95a42ee6f53c1af696a1aa7fa67ae",
+      "definitions": [
+        "sha",
+        "save",
+        "capture",
+        "history"
+      ]
+    },
+    "scripts/step14a/metrics.py": {
+      "sha256": "2ced31bf7484fde48e4897a030b17cdc483a56e56bc14beda96401368761afef",
+      "definitions": [
+        "checked",
+        "relative",
+        "_rms",
+        "errors",
+        "_pose_stats",
+        "_diagnostics",
+        "_audit_rows",
+        "scale_audit",
+        "canonical",
+        "_motions",
+        "rpe",
+        "_score",
+        "_write",
+        "_direction",
+        "_directions",
+        "evaluate"
+      ]
+    },
+    "scripts/step14a/model.py": {
+      "sha256": "947c931a2f0d67f82d34b7b0a9015a1de2ba831240f57e555c938e74168dda00",
+      "definitions": [
+        "MLPPrior",
+        "PoseCorrectionHead",
+        "Corrector"
+      ]
+    },
+    "scripts/step14a/plots.py": {
+      "sha256": "d47b46e3dd04ff263ff5a0ba9f1afac4078c77d51b0cafcd8e10fc1ecdc40a28",
+      "definitions": [
+        "_save",
+        "_line",
+        "_trajectories",
+        "scene_effects",
+        "make_figures",
+        "baseline_report"
+      ]
+    },
+    "scripts/step14a/prepare_vggt.sh": {
+      "sha256": "16fa3c221ff802edd076fec73619a136a3775d0ecf080816b8556d02c1dfb221",
+      "lines": 65
+    },
+    "scripts/step14a/report.py": {
+      "sha256": "ca7f2d7a47f4f366692bdf27f989190e2033bcdf427a601d1c22e3d167f4b086",
+      "definitions": [
+        "_rows",
+        "_table",
+        "_delta",
+        "_change",
+        "_comparison",
+        "_num",
+        "_scale_table",
+        "_direction_table",
+        "_centering",
+        "diagnose"
+      ]
+    },
+    "scripts/step14a/run.py": {
+      "sha256": "f81b6c74606a4c1c86281935cf9f146515ced4c8cd4233ae3908b65eada33d50",
+      "definitions": [
+        "protocol",
+        "infer",
+        "stop",
+        "execute",
+        "main"
+      ]
+    },
+    "scripts/step14a/run.sh": {
+      "sha256": "02fd6e395c157eb8d68603ca9f50ff7f5361d782c1ef2a1deb93f53ebb97ff54",
+      "lines": 62
+    },
+    "scripts/step14a/scale_review.py": {
+      "sha256": "b989497edf9e2c55fabcd1d90249bcd47fc86730d120bf7e0405701658b7c970",
+      "definitions": [
+        "diagnose_scale"
+      ]
+    },
+    "scripts/step14a/setup_env.sh": {
+      "sha256": "a9739d6a2ea3faa7cd91b2265c7a91be18ea667b0cea168cc376a8574067bee6",
+      "lines": 19
+    },
+    "scripts/step14a/test_metrics.py": {
+      "sha256": "c7b1d4555a5d5c821c403221e942cb3fcd2811106f755e74a71dbaaf6111d7a1",
+      "definitions": [
+        "path",
+        "rot",
+        "MetricTests"
+      ]
+    },
+    "scripts/step14a/test_model.py": {
+      "sha256": "33aaec5c63c6ef9aec6d95ed63125538c62d848127e466ca8650fe0540da2cfa",
+      "definitions": [
+        "CorrectionTest"
+      ]
+    },
+    "scripts/step14a/test_run.py": {
+      "sha256": "fafb89baec08cd3259008bb0fc358f3babd2d8195af45d12390afac0c3ce290a",
+      "definitions": [
+        "PipelineTests"
+      ]
+    },
+    "scripts/step14a/test_scale_review.py": {
+      "sha256": "883cf660544976ec6874ccb0cfc9ec842d998c2d2f197d4d29d09e29eae6de89",
+      "definitions": [
+        "ScaleReviewTests"
+      ]
+    },
+    "scripts/step14a/test_vggt.py": {
+      "sha256": "f6c96bd213d0905263cce150bfbf3b5b593fffb3c5955ceaeee4480f32543e78",
+      "definitions": [
+        "VGGTTests"
+      ]
+    },
+    "scripts/step14a/train.py": {
+      "sha256": "d09264e61f1530e3822aa6bfe33435a64af1e6d4cf24751f9251800111d32fa0",
+      "definitions": [
+        "tensor",
+        "_norm",
+        "calibrate",
+        "equivariance",
+        "geometry",
+        "_run_arm",
+        "train",
+        "frozen",
+        "predict"
+      ]
+    },
+    "scripts/step14a/vggt.py": {
+      "sha256": "40731ff22a87fe6bc4ff96c8d5643ba8e9b9ed997fc6e1bec01cdc1f426248cc",
+      "definitions": [
+        "_sha",
+        "_write",
+        "to_c2w",
+        "roundtrip",
+        "_source",
+        "_versions",
+        "preflight",
+        "FrozenVGGT"
+      ]
+    },
+    "scripts/step14as/README.md": {
+      "sha256": "d6b4b10e6be5ef8902569e133f31c0f5f6ddbeaf254264777b5b6cc8c15f9275",
+      "lines": 60
+    },
+    "scripts/step14as/__init__.py": {
+      "sha256": "f56fe48bdb3ad13430cc1c292dab9f830ee5be401dbf4a3e04565da862f01f15",
+      "definitions": []
+    },
+    "scripts/step14as/archived.py": {
+      "sha256": "dd801c4c6c2f30d96bb93d0cd7650f6f02c71f8cadad92a902f2edb10ff68a94",
+      "definitions": [
+        "features",
+        "archived_target",
+        "audit",
+        "derive"
+      ]
+    },
+    "scripts/step14as/cache.py": {
+      "sha256": "6628d442cea2cd9739b040fff29da8f7e5a36ba78c1d21ea678f9df7be2fa1ec",
+      "definitions": [
+        "_checked_json",
+        "verified_manifest",
+        "_log_quantiles",
+        "extract_features",
+        "_trajectory",
+        "load_split"
+      ]
+    },
+    "scripts/step14as/correction.py": {
+      "sha256": "7818cb4aabc602f03d3ef5210282e52d2cf3c1a81afbf401affa25fb1c921493",
+      "definitions": [
+        "_RotationProjection",
+        "RotationCorrector",
+        "_model_class",
+        "_check_train",
+        "_protocol",
+        "_reload",
+        "train_and_freeze",
+        "predict"
+      ]
+    },
+    "scripts/step14as/figure.py": {
+      "sha256": "ca781b86defb24bae10884e0ad7f23e03f08336dc40d2c6de158ddbb60221d54",
+      "definitions": [
+        "draw"
+      ]
+    },
+    "scripts/step14as/frame_check.py": {
+      "sha256": "1d2cd15040a937397780f17919b06d739aa707b7c12f4496ba8feed2d65f1541",
+      "definitions": [
+        "replay"
+      ]
+    },
+    "scripts/step14as/run.py": {
+      "sha256": "03215d81eeaff4bb8c0b0173c397a25458fd4a0ad0ae5f96b55ed3be639496b4",
+      "definitions": [
+        "save_csv",
+        "paths_with_scale",
+        "scale_arms",
+        "check_identity",
+        "select_scale",
+        "verify_radius",
+        "run_study",
+        "main"
+      ]
+    },
+    "scripts/step14as/run.sh": {
+      "sha256": "fb049b6e8967dfa7cf4707b9d13bf9045d9eb9c650fdfe7bddd9633c98964290",
+      "lines": 57
+    },
+    "scripts/step14as/scale.py": {
+      "sha256": "c2665e84cd8310bf7f11a40997beef2951441e683fa30cd64c4c64c77730f0c8",
+      "definitions": [
+        "Target",
+        "apply_scale",
+        "_matrix",
+        "_fit",
+        "_infer",
+        "_select_fit",
+        "predict",
+        "crossfit",
+        "score_scales",
+        "intercept_control",
+        "gate"
+      ]
+    },
+    "scripts/step14as/scoring.py": {
+      "sha256": "a13cb9b26eea3f1a7add1b8ce9d9c2d2b45263b87e8e0d021d673a87ea011d37",
+      "definitions": [
+        "_radius",
+        "_divisor",
+        "_validated",
+        "_errors",
+        "_rms",
+        "_measures",
+        "_score",
+        "_pooled",
+        "_differences",
+        "_compare",
+        "_write",
+        "evaluate",
+        "_plot",
+        "_table",
+        "_diagnosis"
+      ]
+    },
+    "scripts/step14as/test_cache.py": {
+      "sha256": "45042098c0e25c2a44074639ab5e07cf46a360c7e6950f3ebb44228ce633e532",
+      "definitions": [
+        "sample",
+        "CacheTests"
+      ]
+    },
+    "scripts/step14as/test_correction.py": {
+      "sha256": "0e0336ca7a32c209fef3afcc5c462b1441a80fab7e521cc05d1877a9460b20ca",
+      "definitions": [
+        "CorrectionTests"
+      ]
+    },
+    "scripts/step14as/test_run.py": {
+      "sha256": "336d70fcfd30517dcac3188925729c626af1ef5ce8999580d7b9176dcfc7bbc3",
+      "definitions": [
+        "RunTests"
+      ]
+    },
+    "scripts/step14as/test_scale.py": {
+      "sha256": "c8c8f421796f0347788ba6a8752551fdc8ba9ccc4ef2822067d8724dea783a37",
+      "definitions": [
+        "ScaleTests"
+      ]
+    },
+    "scripts/step14as/test_scoring.py": {
+      "sha256": "92fe945ee99cd498dd9166c4b95aa53e54c038637f77e66605510656ca9cb682",
+      "definitions": [
+        "_path",
+        "_batch",
+        "ScoringTest"
+      ]
+    },
+    "scripts/step14b/README.md": {
+      "sha256": "d349ad396d082e71d8ba9d84a6710ddf94e7526682c719e9552d179fdc80bb4a",
+      "lines": 59
+    },
+    "scripts/step14b/__init__.py": {
+      "sha256": "5d648943165c8deea237617625c317c0fedabaa7d1e87bf59f77b81c726144f1",
+      "definitions": [
+        "verify_archive"
+      ]
+    },
+    "scripts/step14b/paired.py": {
+      "sha256": "debcefdeeb88931210a897e7fb8132d1f589110fe2f26621efd2cd64c05f86ba",
+      "definitions": [
+        "_arms",
+        "_spans",
+        "_set_single_span",
+        "PairedCorrector",
+        "_gradient_vector",
+        "_cosine",
+        "_initial_gradients",
+        "_save_gradients",
+        "replay_initial_gradients",
+        "_arm_identity",
+        "_reload",
+        "train_and_freeze",
+        "predict"
+      ]
+    },
+    "scripts/step14b/review.py": {
+      "sha256": "77cb1f63dfcc233d1555d7dd5650b1a0a0c33eba01dddae3e6656632fdf0561a",
+      "definitions": [
+        "decompose",
+        "rows",
+        "save",
+        "audit_logs",
+        "audit_paths",
+        "raw_bound",
+        "horizon_differences",
+        "main"
+      ]
+    },
+    "scripts/step14b/run.py": {
+      "sha256": "685a2ebfaa3794eb74cac37359f5389fb2ea46a12244315a40e7de550b3c2fff",
+      "definitions": [
+        "find_run",
+        "inputs",
+        "check_pair",
+        "study",
+        "verify_scores",
+        "publish",
+        "main"
+      ]
+    },
+    "scripts/step14b/run.sh": {
+      "sha256": "070f64b2e92cfefd8208ab99922f68c652f39274e215fb4ba0ec58a0d8bfc78a",
+      "lines": 57
+    },
+    "scripts/step14b/scoring.py": {
+      "sha256": "2b1bcda0489de4952b6958c91cfecaee4b32eb40c60a8e645189d9fb3921622c",
+      "definitions": [
+        "_prepare",
+        "_scores",
+        "_pairs",
+        "_tag",
+        "_counts",
+        "_contrast",
+        "_factorial",
+        "_position_decomposition",
+        "evaluate",
+        "_figures",
+        "_diagnosis"
+      ]
+    },
+    "scripts/step14b/test_paired.py": {
+      "sha256": "2ca26b302bd2ae20571015067fef728b5f8cd274f950fec2183748eb06b24688",
+      "definitions": [
+        "PairedTests"
+      ]
+    },
+    "scripts/step14b/test_run.py": {
+      "sha256": "d97f6a8ca95cc7da7eafc1f3c64710958605c3bad2189ac728c5290d6b0db663",
+      "definitions": [
+        "ReviewTests",
+        "RunnerTests"
+      ]
+    },
+    "scripts/step14b/test_scoring.py": {
+      "sha256": "7d636e56a3eeea2be1edb13f0b9340c9d0682682ac5424061f4e7b62a680b865",
+      "definitions": [
+        "_path",
+        "_fixture",
+        "TestScoring"
+      ]
+    },
+    "scripts/direct14b/README.md": {
+      "sha256": "8503695f41eb813caa0f838925b39eb6cd1cad9a9ee1b44b78d5dca4df4017f6",
+      "lines": 28
+    },
+    "scripts/direct14b/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "definitions": []
+    },
+    "scripts/direct14b/audit.py": {
+      "sha256": "b84be9c43acde808c8ad8ea877fb63539d28926d527d45650d5c5de36daae378",
+      "definitions": [
+        "inventory",
+        "audit_training"
+      ]
+    },
+    "scripts/direct14b/diagnostics.py": {
+      "sha256": "f0251f80007087a69b3b38212ffe95b38913a4347582ef4aa8b849a2fee58bf3",
+      "definitions": [
+        "main"
+      ]
+    },
+    "scripts/direct14b/evaluate.py": {
+      "sha256": "2775573464851eb5734ce5978620b98df69bc57276c8170f14db9b4fdff7b7e9",
+      "definitions": [
+        "benchmark",
+        "freeze",
+        "frozen_arrays",
+        "score"
+      ]
+    },
+    "scripts/direct14b/model.py": {
+      "sha256": "b07fc113da3bb1a5c8a09dc19c9b8f033729adf5d98ad7ff2c486462768dd8c4",
+      "definitions": [
+        "Geometry",
+        "Direct",
+        "geometry"
+      ]
+    },
+    "scripts/direct14b/phase.sh": {
+      "sha256": "9c499b59d165506ade4328b00f838ed2caa0129e16e6c8309032c2dda64c7fec",
+      "lines": 16
+    },
+    "scripts/direct14b/plots.py": {
+      "sha256": "433df7abeb7984f5c2d605dd34649f84ba8e91b98a661984cf218b2256d9f478",
+      "definitions": [
+        "save",
+        "main"
+      ]
+    },
+    "scripts/direct14b/run.py": {
+      "sha256": "7fa6b443b72286aa06e053f7cb62d03ee4f112203ebf06b05969a5a9415e7694",
+      "definitions": [
+        "data",
+        "raw",
+        "prepare",
+        "create",
+        "source",
+        "probe",
+        "relative_tensor",
+        "fit",
+        "reload_model",
+        "worker",
+        "collect"
+      ]
+    },
+    "scripts/direct14b/test_direct.py": {
+      "sha256": "7d45067e20bf05fb17ee3b6cee462338fcc20be25f6ed0b8dc5ae86f1d3dd584",
+      "definitions": [
+        "Tests"
+      ]
+    },
+    "scripts/direct14b/test_frozen.py": {
+      "sha256": "7baabe2420e6a44760e8a376b67614c6e4619033608f8b1c793c42e924de5aec",
+      "definitions": [
+        "FrozenTests"
+      ]
+    },
+    "scripts/step14c/README.md": {
+      "sha256": "0094490469f59e3b51f0504fa948ecdc97f547504a2a8958acf21a29de7abb82",
+      "lines": 39
+    },
+    "scripts/step14c/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "definitions": []
+    },
+    "scripts/step14c/evaluate.py": {
+      "sha256": "889cf42f1c5e3d2984441ef1f5a5563bfeb1ab42ec647876067ad1a2d3b335ec",
+      "definitions": [
+        "time_one",
+        "freeze",
+        "frozen_arrays",
+        "labels",
+        "parameter_counts",
+        "audit_history",
+        "score",
+        "comparisons"
+      ]
+    },
+    "scripts/step14c/fit.py": {
+      "sha256": "bf5f62939d47171cc9ff0c4d40418ee647c58da8e15a762731acd51133ae3434",
+      "definitions": [
+        "reload",
+        "fit",
+        "collect"
+      ]
+    },
+    "scripts/step14c/latent.py": {
+      "sha256": "732e27d70f8b4baeb8bf5bfbe2a11293e3733ff0e0ae74ed73836acce85fa6e1",
+      "definitions": [
+        "derivatives",
+        "transport",
+        "analyze",
+        "correlations",
+        "main"
+      ]
+    },
+    "scripts/step14c/optimization.py": {
+      "sha256": "359fb559add48692142efea28425e7e6ecc3722759c8bc20e252e043ae7d595e",
+      "definitions": [
+        "main"
+      ]
+    },
+    "scripts/step14c/phase.sh": {
+      "sha256": "e498a0b5199cd7da75c295bb24b1c5f9cd0500879af65b333062c22e8d875c0e",
+      "lines": 14
+    },
+    "scripts/step14c/plots.py": {
+      "sha256": "d4e84b51f4de8df62fcdb918bd9edd45e821658f6844dd536aa529b8b718f8bd",
+      "definitions": [
+        "read_csv",
+        "save",
+        "header",
+        "factorial",
+        "profiles",
+        "bar_panels",
+        "masks",
+        "gains",
+        "heatmaps",
+        "gradient_plots",
+        "latent_plots",
+        "scale_plots",
+        "trajectories",
+        "motion_curves",
+        "paired_changes",
+        "main"
+      ]
+    },
+    "scripts/step14c/run.py": {
+      "sha256": "6b14b0c7272d300f1f456aa0e694faa0a45cf9f7b7ce81d0aa0b5afdb4d69fd0",
+      "definitions": [
+        "source",
+        "schedule",
+        "ScaleOnly",
+        "feature_mask",
+        "model",
+        "parts",
+        "calibration",
+        "losses",
+        "probe",
+        "prepare"
+      ]
+    },
+    "scripts/step14c/tables.py": {
+      "sha256": "1c19b25722b7b1d407ab484a605463db01f24d628f9b199fe91f8538068d9205",
+      "definitions": [
+        "df",
+        "table",
+        "scale_pairs",
+        "main"
+      ]
+    },
+    "scripts/step14c/test_sealed.py": {
+      "sha256": "fc4f76062d7ebdf22d6388e2174ac9859fb2650afb7c6f1ad4c2f3bd2c8ea04e",
+      "definitions": [
+        "Freeze"
+      ]
+    },
+    "scripts/step14c/test_step14c.py": {
+      "sha256": "551038e0bc6279fe58e51150a3157b5555facd159583a85194c3efbd71a9a3ec",
+      "definitions": [
+        "Regression"
+      ]
+    },
+    "scripts/step14c/verify_results.py": {
+      "sha256": "4780565d80894078d241b3a855f38f3d8d25a5028174dbbe3d0bf08f0a14e932",
+      "definitions": [
+        "table",
+        "main"
+      ]
+    },
+    "src/se3_deeplie_v1/__init__.py": {
+      "sha256": "bc8c7688abb2ffc5e829cad613eea871626b3e8d38cde7dd2465fd87c5494936",
+      "definitions": []
+    },
+    "src/se3_deeplie_v1/data.py": {
+      "sha256": "f66166241232c63cdc8fb464ed8a35db7496fce250b6424473522f43368bf587",
+      "definitions": [
+        "split_poses",
+        "pair_indices",
+        "pair_geometry",
+        "summarize",
+        "prepare"
+      ]
+    },
+    "src/se3_deeplie_v1/evaluation.py": {
+      "sha256": "a1e601cd7e4cdf30a44c75865dc7ef5f82e5e5c65bd6211d3e3bec8e4193aa26",
+      "definitions": [
+        "ranks",
+        "evaluate",
+        "gradient_metrics"
+      ]
+    },
+    "src/se3_deeplie_v1/losses.py": {
+      "sha256": "ea160c3517501fd3c0d8dbf0d26110c9b300e2abef4c7dd92ca31f89db3d57ba",
+      "definitions": [
+        "representation_terms",
+        "representation_loss"
+      ]
+    },
+    "src/se3_deeplie_v1/representation.py": {
+      "sha256": "e8a166eb0332f78b207041301d6aa39170016e85da30807435300a9783ff1d67",
+      "definitions": [
+        "PoseNormalizer",
+        "physical_embedding",
+        "rotation_from_columns",
+        "PoseRepresentation",
+        "relative_left",
+        "relative_right"
+      ]
+    },
+    "src/se3_deeplie_v1/utils.py": {
+      "sha256": "bb8496d7b6d7a9c7a8149a27fb3907298fd4f0f1d3cfb5814d45f68294b0877b",
+      "definitions": [
+        "write_json",
+        "protocol",
+        "sha",
+        "tensor_digest",
+        "stats"
+      ]
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-D1_pilot.csv": {
+      "sha256": "6f74e5201bef2e522ebac75eab8077dc6c5c649b9c81566766e1cccd33672d89",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-D1_smoke.csv": {
+      "sha256": "e6764b6b3d53e8d71bdb2ffebeb3ed06ec630c5a6c5d2149e6a6346a84d6c949",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-D6_pilot.csv": {
+      "sha256": "6c92e609ab73d4aee2dd9a52387329d8dc5cbb2d11cd790a76b30a765234e483",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-D6_smoke.csv": {
+      "sha256": "646b95bb199f3d4384045db6d117bbede0428719b8ab3c5659da8baababf9320",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-M1_pilot.csv": {
+      "sha256": "bcbc9ec215408ffe089b2d3b3883259cc87c85f02946ad368cf39cdd2eed3249",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-M1_smoke.csv": {
+      "sha256": "7a36ef3d72b241d044d18b1fa026cd7d1dea1382a3484d748259dc78c740516e",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-M6_pilot.csv": {
+      "sha256": "8f8a84b62d3e7d101482a429de9ab14367c4d351af1eb4926ba57de9f16fca88",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/L-M6_smoke.csv": {
+      "sha256": "fc6557e07b22816ffc6c04f70a7d4423c701bac94dfffaeb4cf7aecf1a237987",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-D1_pilot.csv": {
+      "sha256": "b70d77ecb1ab9cfdf1449816c66bdc17554e34b314b2960ed36e1ac1bbb5ed22",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-D1_smoke.csv": {
+      "sha256": "25c2efb7a6ca7a5a883ecfb7919f8e595ba4e901b4c1f1bee3061abe56343c02",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-D6_pilot.csv": {
+      "sha256": "60efdcad251b9ffb5e32cd668e95b7031e7e8ab6c5797c621a59b868ed250790",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-D6_smoke.csv": {
+      "sha256": "1f467b56b09815b4273e5f40aed0635ac9637f463af5c1d36bf9428058dae304",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-M1_pilot.csv": {
+      "sha256": "d757bfcdedc086c61ec409171113e40cd6961b36c2c7fc348acbdff494b5f0de",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-M1_smoke.csv": {
+      "sha256": "1ce350f8752768b1af1c0163209f83eb7d963b1cbb4aaa7d53cce0776618357b",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-M6_pilot.csv": {
+      "sha256": "76b179d149b4f6be297fbbd767c17ba011dd5d91f9a8af04f4ebe9dc50c80cca",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/R-M6_smoke.csv": {
+      "sha256": "eb4b5c93fc2677794dd4cafccbcca17ae2a52050ad8af5d4ad48c8465340aba9",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/TRAIN_cache.json": {
+      "sha256": "6e01bdcfe9725fbf3494d636db4d861f90f4b5ed2413da464e7b3021e6bb49ff"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-D1-H0_pilot.csv": {
+      "sha256": "af916b08b5d74b11d6b8d4d8e0573b182dac65c8826e91b6592a8aaf632894ef",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-D1-H0_smoke.csv": {
+      "sha256": "cafdd2e4e48dcad2c4c303e15e71b7e4983a69085e39deaab836499cb4b80aaf",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-D1_pilot.csv": {
+      "sha256": "c2fa4a3491c403f14869bbe46f4a4a3c52f8e451c6c081eb78b6625efa891649",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-D1_smoke.csv": {
+      "sha256": "6dbaae9e9dc3691b04306fad76b902c98373ce53fcfdd3202caedca82b8bcc2d",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-D6_pilot.csv": {
+      "sha256": "2c2a99e8a5653e58d1de9f806cb34f1765b75df05424a66abe1904720aba57a4",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-D6_smoke.csv": {
+      "sha256": "208114362aa960e8836f584b80d1651aae4467c4e2b9513ac407048134c96e9e",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-G1_pilot.csv": {
+      "sha256": "ae6149364776d49aa202dcf52e8859041fb7f3481693df2a09cc22bc65f07925",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "total",
+        "grad_before_clip",
+        "head"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-G1_smoke.csv": {
+      "sha256": "5814b353ff33f49cac9393bafb5bb6863066d1f7edd1aae3e3a760b4fc3a7e69",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "total",
+        "grad_before_clip",
+        "head"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-G6_pilot.csv": {
+      "sha256": "64f351e56ce298086857ddd4054535acd7151633f2944479b29a835eac4811ed",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "total",
+        "grad_before_clip",
+        "head"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-G6_smoke.csv": {
+      "sha256": "7f431a7a2c6d67de2145d0564f1150506b609f4bd6ff0af444e364ffa51a67aa",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "total",
+        "grad_before_clip",
+        "head"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-M1-H0_pilot.csv": {
+      "sha256": "8a35642cad443ca6a8a562afeb61ad2202430e2d739ddfc1c3322a8f582de4dd",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-M1-H0_smoke.csv": {
+      "sha256": "303921d036ecf8af9d6ac2f63ea1b49ee180724844cf44a8e084a9f6f4fd9cc3",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-M1_pilot.csv": {
+      "sha256": "ec01a4424cb6f881cafa7706e9aef3988428928e48c1abaad7b5cd8408290039",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-M1_smoke.csv": {
+      "sha256": "79a4e175d3d3bc044d2561731106d1385c7e9a8443e1542148a753e8a2fa615b",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-M6_pilot.csv": {
+      "sha256": "d9dea0d2189c88a02099468a2fa62c7104e34a78f33660dac1b1e9b766995b23",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 1000
+    },
+    "results/step14B_direct_vggt_deeplie_v1/U-M6_smoke.csv": {
+      "sha256": "ec25127411600a5c8cc2b7b730ecd2ca484cc51896227945636d36a58703c0a5",
+      "columns": [
+        "step",
+        "pose",
+        "weighted_pose",
+        "grad_pose",
+        "motion",
+        "weighted_motion",
+        "grad_motion",
+        "latent",
+        "weighted_latent",
+        "grad_latent",
+        "corr",
+        "weighted_corr",
+        "grad_corr",
+        "reconstruction",
+        "weighted_reconstruction",
+        "grad_reconstruction",
+        "metric",
+        "weighted_metric",
+        "grad_metric",
+        "variance_floor",
+        "weighted_variance_floor",
+        "grad_variance_floor",
+        "total",
+        "grad_before_clip",
+        "head",
+        "encoder"
+      ],
+      "rows": 100
+    },
+    "results/step14B_direct_vggt_deeplie_v1/VAL_cache.json": {
+      "sha256": "e96446c043cb5c397e34dc20061026371fafc8569a100dc325a78a291c75887a"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/checkpoint_manifest.json": {
+      "sha256": "c45d4a071eaf2ddf4852a347fe7bdf4eb491cbcbc170eb132c57d813a4e1d7e9"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/decision.json": {
+      "sha256": "f0df4243bbb241a5786146e9aa634fa3a634d3eff051580a0cb1c85aeda6b73a"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/diagnosis.md": {
+      "sha256": "625d4b808be31158bd3905453bb0d7b30e3735ae33baa61635d3323990e0e07d",
+      "lines": 147
+    },
+    "results/step14B_direct_vggt_deeplie_v1/environment.json": {
+      "sha256": "8ab34ec19e0b24bae3bef6bec76f56862dd46874be6b43dc1f67af13341bd8fe"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/experiment_protocol.json": {
+      "sha256": "8f56476fb1144db6d27e740dca8fa08ff85c5d404d3c46bff19398a09363ed09"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/frozen.json": {
+      "sha256": "ea74ea94e8714ad7b1138de1ce535e7f61e9d17f8d34f91656bece5f27ff690a"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/gradient_diagnostics.csv": {
+      "sha256": "e3d3a647c4bc4808e7de2744b2f62a04f533d15be9c9fe1908631d1c8d6a28af",
+      "columns": [
+        "phase",
+        "method",
+        "step",
+        "k",
+        "term",
+        "raw",
+        "weight",
+        "gradient",
+        "weighted_gradient",
+        "cos_k1",
+        "cos_pose"
+      ],
+      "rows": 1144
+    },
+    "results/step14B_direct_vggt_deeplie_v1/head_range_ablation.csv": {
+      "sha256": "055470d3c171bf3b417e2970e31c3e5a0dc13cc33a49bf540f227476cfb79ddd",
+      "columns": [
+        "split",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "by_path_gain",
+        "by_path_percent"
+      ],
+      "rows": 24
+    },
+    "results/step14B_direct_vggt_deeplie_v1/historical_audit.json": {
+      "sha256": "97d9e558daca37bb5f9bf36d5b6e1ed426d3514326951b54194fb854f6037c38"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/leave_one_out.csv": {
+      "sha256": "dcb08239646c65b27a21bcfc03fe4e1dd31bf53de242874a6a30a3c82900fe44",
+      "columns": [
+        "method",
+        "omitted",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse"
+      ],
+      "rows": 57
+    },
+    "results/step14B_direct_vggt_deeplie_v1/model_config.json": {
+      "sha256": "17c317355c2c3cababfe7594708f03be34bd71f463bd68652c4f7ccec371a6a9"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/multihorizon_rpe.csv": {
+      "sha256": "684e01f8408b54d334f104b3d96da06e0aad6a0ff20fc7f406f8a99eb7fdbf0e",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "k",
+        "pairs",
+        "translation_rpe_mm",
+        "rotation_rpe_deg",
+        "shape_rpe"
+      ],
+      "rows": 2166
+    },
+    "results/step14B_direct_vggt_deeplie_v1/paired_comparison.csv": {
+      "sha256": "721c457fb32c214ceab3090361368e6229cdb6a50a9a7b960c33e2607ea79389",
+      "columns": [
+        "split",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "by_path_gain",
+        "by_path_percent"
+      ],
+      "rows": 600
+    },
+    "results/step14B_direct_vggt_deeplie_v1/per_trajectory_metrics.csv": {
+      "sha256": "9581631872f06baa9b1a22e3d2a4d095c930c5dee387f1180d14170a4eca374b",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m"
+      ],
+      "rows": 323
+    },
+    "results/step14B_direct_vggt_deeplie_v1/pilot_metrics.json": {
+      "sha256": "aa7d78de0093132416b6ca4409b3583e3b784a3178d6bf021c4a59d5e610ae6f"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/scale_decomposition.csv": {
+      "sha256": "e171d053d38f8dd46f7be89baa11fa01268d55f935e42aa97bed9858e6cd0866",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "translation_rmse_mm",
+        "residual_rms_mm",
+        "removable_rms_mm"
+      ],
+      "rows": 361
+    },
+    "results/step14B_direct_vggt_deeplie_v1/scale_robustness.csv": {
+      "sha256": "650191149ab26f50bb81c21480332f23d706dbe5a610e0961726b2d5fad69ac9",
+      "columns": [
+        "method",
+        "multiplier",
+        "trajectory",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m"
+      ],
+      "rows": 96
+    },
+    "results/step14B_direct_vggt_deeplie_v1/smoke_metrics.json": {
+      "sha256": "79906d574be969abf1e46c9f0f5bebde98161f8b50433fad68b56201308cce84"
+    },
+    "results/step14B_direct_vggt_deeplie_v1/train_pose_metrics.csv": {
+      "sha256": "f9189648b668cccfcd0d0751b07dd969ad4e515fa558f4841b46b56c25252044",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m",
+        "median_trajectory_mm",
+        "worst_trajectory_mm",
+        "worst_id_mm",
+        "median_trajectory_deg",
+        "worst_trajectory_deg",
+        "worst_id_deg",
+        "median_trajectory_shape",
+        "worst_trajectory_shape",
+        "worst_id_shape",
+        "median_translation_rmse_mm",
+        "worst_translation_rmse_mm",
+        "median_rotation_rmse_deg",
+        "worst_rotation_rmse_deg",
+        "median_shape_rmse",
+        "worst_shape_rmse",
+        "median_motion_rmse_mm",
+        "worst_motion_rmse_mm",
+        "median_motion_rmse_deg",
+        "worst_motion_rmse_deg",
+        "median_motion_shape_rmse",
+        "worst_motion_shape_rmse",
+        "parameters",
+        "train_s",
+        "inference_ms"
+      ],
+      "rows": 19
+    },
+    "results/step14B_direct_vggt_deeplie_v1/training_audit.csv": {
+      "sha256": "ce5b61e941f38b1f3448b36a81ebb32a5cb752c1dab17217982d863b29bcb485",
+      "columns": [
+        "method",
+        "identical_prefix",
+        "clip_fraction",
+        "median_grad",
+        "mean_first100",
+        "mean_last100",
+        "pose_weighted_grad_median",
+        "motion_weighted_grad_median",
+        "corr_weighted_grad_median",
+        "latent_weighted_grad_median",
+        "reconstruction_weighted_grad_median",
+        "metric_weighted_grad_median",
+        "variance_floor_weighted_grad_median"
+      ],
+      "rows": 16
+    },
+    "results/step14B_direct_vggt_deeplie_v1/twist_ranges.csv": {
+      "sha256": "9d391e8668dc6bfa7f62879a10a914adece5eaa7f8c8663f25b45ea538828af8",
+      "columns": [
+        "method",
+        "split",
+        "n",
+        "max_abs_component_m",
+        "above_H0_frames",
+        "near_H0_frames",
+        "position_update_rms_mm",
+        "rotation_update_rms_deg"
+      ],
+      "rows": 32
+    },
+    "results/step14B_direct_vggt_deeplie_v1/val_pose_metrics.csv": {
+      "sha256": "011a572e833c08b85fd0fe18d4eb91e18c3beec7f85a12b722cf3e38e603b72f",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m",
+        "median_trajectory_mm",
+        "worst_trajectory_mm",
+        "worst_id_mm",
+        "median_trajectory_deg",
+        "worst_trajectory_deg",
+        "worst_id_deg",
+        "median_trajectory_shape",
+        "worst_trajectory_shape",
+        "worst_id_shape",
+        "median_translation_rmse_mm",
+        "worst_translation_rmse_mm",
+        "median_rotation_rmse_deg",
+        "worst_rotation_rmse_deg",
+        "median_shape_rmse",
+        "worst_shape_rmse",
+        "median_motion_rmse_mm",
+        "worst_motion_rmse_mm",
+        "median_motion_rmse_deg",
+        "worst_motion_rmse_deg",
+        "median_motion_shape_rmse",
+        "worst_motion_shape_rmse",
+        "parameters",
+        "train_s",
+        "inference_ms"
+      ],
+      "rows": 19
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-MaskAll_pilot.csv": {
+      "sha256": "87ccfc19e96f9c0a8526a5357559c7681a003663a9e2aa8ff9bf9b9477058e26",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-MaskAll_smoke.csv": {
+      "sha256": "1572e5f9c741e0d16aade6ddd3f7804d327305cafded7d504c2ef4dc7be3179f",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-ResidualOnly_pilot.csv": {
+      "sha256": "c4c490001a6f74d5ada811ec2be09da0ea5cc6f08dbee0c69a193cfbd0cef91f",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-ResidualOnly_smoke.csv": {
+      "sha256": "ae7bb4e54e70ef4e75f06bb070af46ef1c7808fea5269d6aaa84b8775dbae651",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V0_pilot.csv": {
+      "sha256": "ec6c2438962091bed8c5be9fcc3cb2e937de551b913656d120a3b4925d78c351",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V0_smoke.csv": {
+      "sha256": "fabbfbb1a7718096f5627f77b9926c6aa9f74735f4238449f93bf2d60a2807d0",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V1_pilot.csv": {
+      "sha256": "c6a448c33de19b0de708298f8d9e030d261bc990cad3dad4a7dbd8abf2ef35d5",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V1_smoke.csv": {
+      "sha256": "417794d47b7ab910cea90d258319f19f198be40be84a9e34abc74e77824499a2",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V2_pilot.csv": {
+      "sha256": "fbb6488bef258c5ff973f2ee4cc8b2e180d4d664737208d668def13ef3cb6505",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V2_smoke.csv": {
+      "sha256": "5c76903e501b397edb7a1cfeb800245caf961d159bc29c7cca5ce9dab1fa3c7a",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V3_pilot.csv": {
+      "sha256": "1bb5f61992dd6b9035f874c4332feb1023035ebd027c650665ec51003a91c929",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V3_smoke.csv": {
+      "sha256": "58e52e9ec775d53085c1987765064ba688daf20d63ea97c64f031f5416e950c9",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V4_pilot.csv": {
+      "sha256": "7e54eb9052653b80ae2fc109dd41fcdf5649d24a5cad49c007e29824663528c2",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V4_smoke.csv": {
+      "sha256": "6ae71e428c25b13a93aca22fcacfe9da40271d2ab955a751a2dd388b17bc9677",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V5_pilot.csv": {
+      "sha256": "cdf13d78694daffd3f613b2081f1a675c9095c137b1cc14cee9d2a4ca9b89488",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-V5_smoke.csv": {
+      "sha256": "38389c9bb193c35d2f1d0d1ce658717c7dde000c783b22ee02a92e24668a930e",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-ZOnly_pilot.csv": {
+      "sha256": "ca56a8407f62f9de881a2b2a22b7a5e5104f426c6ebd3804455bf40763de2ebe",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-D1-ZOnly_smoke.csv": {
+      "sha256": "f072cf6b91c1bf7799a52c712a3ee2b609a76bf782187a6457c44b9bb552537c",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V0_pilot.csv": {
+      "sha256": "28dd4b8b9aca6445779ab5aceece5c432ad7ab1428b22ecf60e94c4ad63c659f",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V0_smoke.csv": {
+      "sha256": "494c1bd43972a8364b8b8dc3b45fd971cf7a3a1fe5c511e9dcc4995853976315",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V1_pilot.csv": {
+      "sha256": "1b556180b05106e3528d86dab5dfe4ca46870c1c8132e6f7d9af4f5bdbc70a17",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V1_smoke.csv": {
+      "sha256": "8d03ecf5f2ccb7937098ec6afb8434396520d97b49fa90f34c08fa772d4b55b4",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V2_pilot.csv": {
+      "sha256": "b4a254e21943af12994b46cd3a3adec95d751ace8769264a43afe45de9fa0f9a",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V2_smoke.csv": {
+      "sha256": "8aee2ff13c554f68ed781e635476a70a1d7a3879faac0e29add6a40bc805a071",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V3_pilot.csv": {
+      "sha256": "dba1a8a596775e8e4b03183ffc894aaaf97528966c3cbe248d4fd2309c295b67",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V3_smoke.csv": {
+      "sha256": "0811ed3e93a0d5ad6c95827fcd9c0a2470e571d4614c690ec58aa35918f6a26f",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V4_pilot.csv": {
+      "sha256": "d7c8a6fd4f960e999f94d1c7807c49b16a33006cbe1694a48a536b0886ea84d4",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V4_smoke.csv": {
+      "sha256": "f3a1605ee1fae51c97395a49e3f706b7bd645cbef13f8cdae531ea14ef25fd52",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V5_pilot.csv": {
+      "sha256": "ef35686b099fd865167b861c42a19a16604ba91711ae312ce11b25efe7dea5c9",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-G1-V5_smoke.csv": {
+      "sha256": "af3dbe83831e02bed5c95e2e09cfba6a3658115812d0f057dce53517101f0bcf",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose",
+        "motion",
+        "corr"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V0_pilot.csv": {
+      "sha256": "6fe18f54d7cd8ec01ce4063cb1ed7f82e034f7358067598846df460702105984",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V0_smoke.csv": {
+      "sha256": "4814830dc562f67d13191c3aa5972555d6ad1b91f5f36cc7c4857493d22839f6",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V1_pilot.csv": {
+      "sha256": "abd9ff66667acc05c88373c3f8e525630ddc0455891359d34d4f6254e3e363bf",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V1_smoke.csv": {
+      "sha256": "0697fadf4caa05f1556e9562649d209d2359dcb5f40493d8387d2450faf53fc4",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V2_pilot.csv": {
+      "sha256": "c226bb64fc4245ddb35b29bf9c7de71cf532b93e99226c3e3cf496b395418740",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V2_smoke.csv": {
+      "sha256": "965728d7ce292170a8c8d1c5f109b9ae57a8b0660040dbc99a90a10ae41718aa",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V3_pilot.csv": {
+      "sha256": "779686e298ec5bec9db607c678819daf63c0d2e8378f25f3cc54a9e7841ffc04",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V3_smoke.csv": {
+      "sha256": "f20bb4ccc8940446a1b2cb93c67b0c723da37c4b0c1347b4a10f7fd2754e0049",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V4_pilot.csv": {
+      "sha256": "cb408bd7b3ee5e7fba31d517eacd6cae8c3520d783c63c7036c318f7c6dd25d0",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V4_smoke.csv": {
+      "sha256": "77f20af159046021bb40153df5e0fbbbff363169db8acb25608e9944ff42b856",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V5_pilot.csv": {
+      "sha256": "1b444fbe54be2a9034161af9d8a14862a8df54cfa47f748764a3cdd75408da8b",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-M1-V5_smoke.csv": {
+      "sha256": "ac5eaba733fa61e7f7b48884b860891b86f548b46004dbd030a07d819b7db99e",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "encoder",
+        "transport",
+        "pose",
+        "motion",
+        "latent",
+        "corr",
+        "reconstruction",
+        "metric",
+        "variance_floor"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-ScaleOnly_pilot.csv": {
+      "sha256": "1bd3fb905e7394033a1d421aef77dee8b9428b0dffb30a24cf0a46a68ed6349e",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose"
+      ],
+      "rows": 1000
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/R-ScaleOnly_smoke.csv": {
+      "sha256": "46930693b3b1f109cb629f915ddf7d1671968a0c05b710508fd01b59f73179ad",
+      "columns": [
+        "step",
+        "total",
+        "pre",
+        "post",
+        "head",
+        "pose"
+      ],
+      "rows": 100
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/checkpoint_manifest.json": {
+      "sha256": "b2c8da12361e707cf95ffe82c1cc3766e355ac01a84e5dc8b34dd449ff7d8bf9"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/correction_distribution.csv": {
+      "sha256": "40493d4242a14bc7ac6da2d2c1f808ac89294d3dcddc98214e479e23d3635184",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "quantity",
+        "rms",
+        "mean",
+        "std",
+        "p0",
+        "p25",
+        "p50",
+        "p75",
+        "p90",
+        "p95",
+        "p100"
+      ],
+      "rows": 92
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/correction_regularization_ablation.csv": {
+      "sha256": "be34db8c02144934c569e254ce689ec2daa31b199666ce77bce29cbd7cf33a17",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 216
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/decision.json": {
+      "sha256": "8232c64f7f3821994bb1239a290a8a47deb8c5d6ed7e39c86c0a43f7f5c0dc53"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/diagnosis.md": {
+      "sha256": "6aeff944575c52dde417a0ff3b1c3382a3e2d933559c3b810420b14adcb8b3b4",
+      "lines": 136
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/environment.json": {
+      "sha256": "19c299d192c2595092bc4586cd1b97aa595c5ffc13ab96539625f687d26c2292"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/experiment_protocol.json": {
+      "sha256": "698b36d0302ade50bcc83fa8bc9f1ca72326f1eb41687a7bc6d6d984cea52bfe"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/factorial.tex": {
+      "sha256": "2441853abe07aecb622c74be78ff4707e44d74c7f24b89beeef11e29044ee9ae",
+      "lines": 21
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/feature_mask_ablation.csv": {
+      "sha256": "55e607046c79a5844d6127f975e4b6970a7d9fbe3e7cde46242249aeb54d0562",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 72
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/frame_updates.csv": {
+      "sha256": "3f1b0e51e50b1b961390d5c6aa9e00288ba8eacdc68934589eb2f886dadfbabd",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "frame",
+        "position_mm",
+        "angle_deg"
+      ],
+      "rows": 5474
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/frozen_prediction_manifest.json": {
+      "sha256": "b1922b1b4eac15a0ed4a2f32d60f20aa9a008984ec10f37e6d0d13fa963e8439"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/gradient_balance_ablation.csv": {
+      "sha256": "ec2499f4b0e33e2660a438aebe7a1b03127d27d050ed963bffb4b48518c73323",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 108
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/gradient_balance_diagnostics.csv": {
+      "sha256": "bc47b92742b1402caaf088f574fee86439fdfd12ae49169e917016b9525a2e9a",
+      "columns": [
+        "method",
+        "step",
+        "raw_t_to_r",
+        "weighted_t_to_r",
+        "t_r_cos",
+        "penalty_over_pose",
+        "raw_penalty_cos",
+        "signed_penalty_projection",
+        "cumulative_clip_rate"
+      ],
+      "rows": 126
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/gradient_calibration.json": {
+      "sha256": "11ac7386e2f795de8f573bc6948b20826bd4496ee91b56b18f3af656d960623e"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/gradient_cosine.csv": {
+      "sha256": "10a6a272aa3f03e6f1ab60c21db2caaec912e6693e2ca3f6eeb21174f18a46ae",
+      "columns": [
+        "method",
+        "step",
+        "left",
+        "right",
+        "cos"
+      ],
+      "rows": 10320
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/gradient_diagnostics.csv": {
+      "sha256": "209c1286a62e155d42cdf733c7bef68b2c8b99d0ab3759266069182933f3ab31",
+      "columns": [
+        "method",
+        "step",
+        "term",
+        "loss",
+        "weight",
+        "raw",
+        "weighted",
+        "post_clip",
+        "cos_pose",
+        "head",
+        "encoder",
+        "transport",
+        "clip_fraction"
+      ],
+      "rows": 1128
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/historical_audit.json": {
+      "sha256": "0054b9b226c53be226ed8153374d81402f777acd9cec9b553a891f2380d58ba1"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/history_replay.json": {
+      "sha256": "4038dd964e4380b4da353b15afa0271f629341781097029cfa0a3a7e898d2a90"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_ablation.csv": {
+      "sha256": "8e62895346a63c757c629858e2a8fd01752e84f2399a1d0f334b9ccab6c0a15c",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 144
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_channels.csv": {
+      "sha256": "0e1ea4b99060c0d32cbddb6c786c689d5a26590b83291b54c1732ff4a5d8b839",
+      "columns": [
+        "split",
+        "method",
+        "stage",
+        "channel",
+        "mean",
+        "variance",
+        "p00",
+        "p05",
+        "p25",
+        "p50",
+        "p75",
+        "p95",
+        "p100"
+      ],
+      "rows": 960
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_error_correlation.csv": {
+      "sha256": "01544f00208d0f28e0c3dde22fbdf89a956883ed27bfdba59e33ce0bb454a34a",
+      "columns": [
+        "method",
+        "split",
+        "trajectory",
+        "n",
+        "stage",
+        "signal",
+        "error",
+        "pearson",
+        "spearman",
+        "residual_decreased",
+        "error_decreased",
+        "both_decreased"
+      ],
+      "rows": 11340
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_frames.csv": {
+      "sha256": "63d74084e4b6c86dd5a6acaaef81c2246c5038be15fbe88d4d02f831ed805d36",
+      "columns": [
+        "method",
+        "split",
+        "trajectory",
+        "frame",
+        "residual_input",
+        "context_input",
+        "gt_reference_input",
+        "translation_mm_input",
+        "rotation_deg_input",
+        "motion_mm_input",
+        "motion_deg_input",
+        "residual_corrected",
+        "context_corrected",
+        "gt_reference_corrected",
+        "translation_mm_corrected",
+        "rotation_deg_corrected",
+        "motion_mm_corrected",
+        "motion_deg_corrected",
+        "residual_gain",
+        "context_gain",
+        "gt_reference_gain",
+        "translation_mm_gain",
+        "rotation_deg_gain",
+        "motion_mm_gain",
+        "motion_deg_gain"
+      ],
+      "rows": 3570
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_jacobian.csv": {
+      "sha256": "a01e6a9fdf16d6d5bb25958a4c78af1ac368e92993f966bb9f49a5562c76bf5c",
+      "columns": [
+        "split",
+        "method",
+        "stage",
+        "trajectory",
+        "frame",
+        "rank",
+        "fd_max_abs",
+        "per_m",
+        "per_rad",
+        "at_50mm",
+        "at_5deg",
+        "sv1",
+        "sv2",
+        "sv3",
+        "sv4",
+        "sv5",
+        "sv6"
+      ],
+      "rows": 7650
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_protocol.json": {
+      "sha256": "65ed6d0663a5acfbc3d9d92dc05e680d6bc05fcb01b25b9a8c962a3a6a4d0f51"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/latent_statistics.csv": {
+      "sha256": "ae6e538ac6062a0aa351c5ce5f995a4747bc198f40098e9df9e45ba15114e7ba",
+      "columns": [
+        "split",
+        "method",
+        "stage",
+        "frames",
+        "latent_dim",
+        "latent_rms",
+        "effective_rank",
+        "noncollapsed",
+        "min_rank",
+        "max_fd_abs",
+        "min_singular",
+        "max_singular",
+        "median_per_m",
+        "median_per_rad",
+        "median_at_50mm",
+        "median_at_5deg",
+        "equivariance_max_translation_m",
+        "equivariance_max_rotation_rad",
+        "equivariance_max_body_delta_component",
+        "equivariance_transforms_per_path",
+        "equivariance_paths",
+        "equivariance_tolerance",
+        "equivariance_passed",
+        "residual_rms",
+        "context_rms",
+        "gt_reference_rms",
+        "composition_max"
+      ],
+      "rows": 60
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/lie_structure_ablation.csv": {
+      "sha256": "436b87d3d9e1ff5fe2314399169ab702eec9d93340f16257aa92f8b649a70e6a",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 72
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/loss_configuration.json": {
+      "sha256": "29262b96c8c354691902836b8c7cdcf4ea9d53e78302d637a3d1e0271ea5b2eb"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/model_config.json": {
+      "sha256": "45d55b040d8bce1c18662575e60912fc9940467d6d327e0bfb515ae4bf0359bc"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/multihorizon_rpe.csv": {
+      "sha256": "a77be76753b83c723ec729f270ed4fb8db0b90be6cbaa407bdcc60c604edd5be",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "k",
+        "pairs",
+        "translation_rpe_mm",
+        "rotation_rpe_deg",
+        "shape_rpe"
+      ],
+      "rows": 2622
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/paired_comparison.csv": {
+      "sha256": "8f96f3b2324154dd1e30613bd3ba67503960b277e146ffc246633e59d833ec74",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 1284
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/paired_scale_mse.csv": {
+      "sha256": "3ddb781e9e993e553c407c43bb5aba6657228bfb573bcc84bb900d3a3de85996",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "trajectory",
+        "gain_mm2",
+        "scale_gain_mm2",
+        "residual_gain_mm2",
+        "scale_percent"
+      ],
+      "rows": 2033
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/per_trajectory_metrics.csv": {
+      "sha256": "e88108435d21c23e70ae4dc317b407025b31d14e286f564c20795f17cf994da0",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m"
+      ],
+      "rows": 391
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/pilot_metrics.json": {
+      "sha256": "56bceaaf69d9485d0723728bb49bdfd07323613fdb508676375f962a5f9b2f14"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/regression_tests.json": {
+      "sha256": "59c818bda97df4f3471b00530acb5f458e04abc1d4aa67d26ac7f52915e1670d"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/result_checks.json": {
+      "sha256": "42a02b14e88cb8a5725655ea3e0c3cd9193d3e133041639f471832a2767c38f4"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/scale_decomposition.csv": {
+      "sha256": "47b08eb990152bf9d6a4789d2a40ed497dc8d70b49d71f02f7774aa114e4df54",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "trajectory",
+        "translation_rmse_mm",
+        "residual_rms_mm",
+        "removable_rms_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "gain_mse",
+        "scale_gain_mse",
+        "residual_gain_mse",
+        "scale_share_pct"
+      ],
+      "rows": 437
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/scale_only_ablation.csv": {
+      "sha256": "938695567f69e4f8b45949cbc21d89793d109b507699b4bb948dfac13a1b7dce",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 228
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/smoke_gradient_cosine.csv": {
+      "sha256": "58cf08a81fd5cd40dae9891a26660d40c2d7e462c10d58ad77cbb8e8d1416034",
+      "columns": [
+        "method",
+        "step",
+        "left",
+        "right",
+        "cos"
+      ],
+      "rows": 3440
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/smoke_gradient_diagnostics.csv": {
+      "sha256": "ca565967c9502a67f40f149d07fc675eaaafb44b97318ac870163c32dbb5079d",
+      "columns": [
+        "method",
+        "step",
+        "term",
+        "loss",
+        "weight",
+        "raw",
+        "weighted",
+        "post_clip",
+        "cos_pose",
+        "head",
+        "encoder",
+        "transport",
+        "clip_fraction"
+      ],
+      "rows": 376
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/smoke_metrics.json": {
+      "sha256": "ba897a50dc99160d34598002a4984126c5ea1cc046aae46a1588530e472dad17"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/sync_manifest.json": {
+      "sha256": "4a017d20f9a0028f269856e328017d8e091b231bbe494cb285d46d0e256a84a6"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/tables.md": {
+      "sha256": "6b90b4032a525299ab7f5715dcc6d9b96d1d098ac296a3e20c64597a57c08610",
+      "lines": 328
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/train_pose_metrics.csv": {
+      "sha256": "fa3f12a28fc3ffcdcdfbcc6270a5a32ec265a1d86a73ff7425c6c772e7223838",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m",
+        "median_trajectory_mm",
+        "worst_trajectory_mm",
+        "worst_id_mm",
+        "median_trajectory_deg",
+        "worst_trajectory_deg",
+        "worst_id_deg",
+        "median_trajectory_shape",
+        "worst_trajectory_shape",
+        "worst_id_shape",
+        "median_translation_rmse_mm",
+        "worst_translation_rmse_mm",
+        "wins_vs_R0_translation_rmse_mm",
+        "median_rotation_rmse_deg",
+        "worst_rotation_rmse_deg",
+        "wins_vs_R0_rotation_rmse_deg",
+        "median_shape_rmse",
+        "worst_shape_rmse",
+        "wins_vs_R0_shape_rmse",
+        "median_motion_rmse_mm",
+        "worst_motion_rmse_mm",
+        "wins_vs_R0_motion_rmse_mm",
+        "median_motion_rmse_deg",
+        "worst_motion_rmse_deg",
+        "wins_vs_R0_motion_rmse_deg",
+        "median_motion_shape_rmse",
+        "worst_motion_shape_rmse",
+        "wins_vs_R0_motion_shape_rmse",
+        "parameters",
+        "inference_parameters",
+        "connected_parameters",
+        "train_s",
+        "inference_ms",
+        "train_peak_MB",
+        "forward_extra_MB"
+      ],
+      "rows": 23
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/training_audit.csv": {
+      "sha256": "ada1550bdb76b53ec4c687da7bc24b0b900550e46f64d25149190e21bd3cde81",
+      "columns": [
+        "phase",
+        "method",
+        "steps",
+        "gpu",
+        "concurrent_workers",
+        "seconds",
+        "peak_MB",
+        "clip_rate",
+        "max_post_clip",
+        "first_50_mean",
+        "last_50_mean",
+        "checkpoint_sha",
+        "state_digest"
+      ],
+      "rows": 44
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/training_replay.json": {
+      "sha256": "1e998d6e3eaf7ed8f2395a85831d7d780541e81e1020fcc09d367ae26ebf47be"
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/trajectory_stability.csv": {
+      "sha256": "cd48d8fbdf67cb39f762418f5f0aa2e863a5e0157a372ffa7adcfca552fcd427",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "omitted",
+        "candidate_rmse",
+        "reference_rmse",
+        "gain",
+        "percent",
+        "improves"
+      ],
+      "rows": 1926
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/val_pose_metrics.csv": {
+      "sha256": "e763f56cb7e7af8daa3cab077a5e5b3352f1e6c032f0e5dde4d077df9665d29f",
+      "columns": [
+        "split",
+        "method",
+        "unit",
+        "frames",
+        "translation_rmse_mm",
+        "rotation_rmse_deg",
+        "shape_rmse",
+        "motion_rmse_mm",
+        "motion_rmse_deg",
+        "motion_shape_rmse",
+        "ate_m",
+        "median_trajectory_mm",
+        "worst_trajectory_mm",
+        "worst_id_mm",
+        "median_trajectory_deg",
+        "worst_trajectory_deg",
+        "worst_id_deg",
+        "median_trajectory_shape",
+        "worst_trajectory_shape",
+        "worst_id_shape",
+        "median_translation_rmse_mm",
+        "worst_translation_rmse_mm",
+        "wins_vs_R0_translation_rmse_mm",
+        "median_rotation_rmse_deg",
+        "worst_rotation_rmse_deg",
+        "wins_vs_R0_rotation_rmse_deg",
+        "median_shape_rmse",
+        "worst_shape_rmse",
+        "wins_vs_R0_shape_rmse",
+        "median_motion_rmse_mm",
+        "worst_motion_rmse_mm",
+        "wins_vs_R0_motion_rmse_mm",
+        "median_motion_rmse_deg",
+        "worst_motion_rmse_deg",
+        "wins_vs_R0_motion_rmse_deg",
+        "median_motion_shape_rmse",
+        "worst_motion_shape_rmse",
+        "wins_vs_R0_motion_shape_rmse",
+        "parameters",
+        "inference_parameters",
+        "connected_parameters",
+        "train_s",
+        "inference_ms",
+        "train_peak_MB",
+        "forward_extra_MB"
+      ],
+      "rows": 23
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/vs_input_ablation.csv": {
+      "sha256": "a180d8f554e3e0f296fa77d42d13b4db97181c0f9c63fd1fef3d313ea66430b0",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 264
+    },
+    "results/step14C_latent_lie_pose_optimization_v1/vs_v0_ablation.csv": {
+      "sha256": "35d5c20e6976aa5f0771e0865dbf35e0da9dbf716a6c78dce0bc3dda17fd86c5",
+      "columns": [
+        "split",
+        "group",
+        "candidate",
+        "reference",
+        "metric",
+        "gain",
+        "percent",
+        "improved",
+        "worse",
+        "tied",
+        "both",
+        "shape",
+        "both_paths",
+        "traj_000",
+        "traj_001",
+        "traj_002",
+        "traj_003",
+        "traj_004",
+        "traj_005",
+        "traj_007",
+        "traj_009",
+        "traj_010",
+        "traj_011",
+        "traj_012",
+        "traj_014",
+        "traj_015",
+        "traj_016",
+        "traj_006",
+        "traj_008",
+        "traj_013"
+      ],
+      "rows": 180
+    }
+  },
+  "local": {
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G1_smoke.pt": "53b9347adf9fbd0ca23557085228dfec3704be6036d545f42175eb85386eacd5",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G6_smoke.pt": "8929db0b71bb36120bf26283f6c932ae3e3972ba87bf5a2c3ac9794352e574c7",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1_smoke.pt": "23bbfc1e6fd6ce55756f1dd57bbddda54cc958a240bbbfbd33b8fb40af12b776",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M6_smoke.pt": "01e81e2d2d676c921bf898bc5de01005668fb539e2975def4da0760728de1ad3",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1_smoke.pt": "585a760958e1a31f3ab98218418ae93ca93d4fd55d0bd682237b11e084d920fc",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D6_smoke.pt": "a9cc481917eec7468c02c9ea096fae73ed627ea45056f43fb61764c487d1fa1c",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M1_smoke.pt": "4c81f9a6c90bf00c591d9fe01c498ed6583c64ecb1c4e0500e4281954c2cdb13",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M6_smoke.pt": "07ae47b11026438190803741acf758395c307280644c1e24240261b4665bc61b",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D1_smoke.pt": "456d770bd9e44f050f65f19ed0fefd7412b337260cf0598b911ec1f6be41c9ef",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D6_smoke.pt": "ff68be353c96fb10bdfe70a47a5addb582aee74c267ab3045a8feca8aa88f13c",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M1_smoke.pt": "d0faad75683423f3b63b4836067c87d66d11c81af184b76ede0ea77edb8d2d29",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M6_smoke.pt": "42d650a54ae33075bd1eebadf8f899f9517433003709f7505c924fb4b33134da",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D1_smoke.pt": "fed7dd50e053a0e886e3c731b93434e37283f40bb126325dcd34ef2990aaf384",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D6_smoke.pt": "367ed158ca56b029b3d7b02d92ee2c03ea2d261a407d041304b76e3f3305e298",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1-H0_smoke.pt": "81998fad6b278e82b9c8bde32ebecbd4c310649feb8d8b7e65fd47b1ef4c9651",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1-H0_smoke.pt": "d73b895636cedf51a028359bd6b8cc413b1a9c37f51830359a52956e0012da29",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G1_pilot.pt": "c956d1b48d90b07cdbc946fd76391471ede85ccbe90234732d9eaf223bf1e606",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-G6_pilot.pt": "00e89645e380bd73f8e8f172e1c573f143eb029e528aa68aebefb0d16963bfb7",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1_pilot.pt": "abc8403cc7f40b1b4d87613611eeceafd1853690388ce7af102bed7f67ccf70c",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M6_pilot.pt": "5e127242b9f38bc23b3cf3fea81ce84d2fa39a834cc797b6a8a01a23041ed76a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1_pilot.pt": "798863e9bc082fc80d81430e7605f98cf70186ace1827cc908f250b19f9a2215",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D6_pilot.pt": "72056e52dfc55404a972c5109acef1f57f808752a1f7d4d3e547841677f3d68a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M1_pilot.pt": "01c0353b7a7d1d513fbbc8e4e1b4872aaf7ec3ff1280d380049db4460769659a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-M6_pilot.pt": "d4d12da4abe5e0246e570fe61013c1427ef8f2cf4bebd223370199ade0ef9363",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D1_pilot.pt": "b3cb8556315ebac8f2b3169a9d15bae318b08937f99e0c9ab7a3dfa60f7f3911",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/R-D6_pilot.pt": "0f70830d7e604f66058be373610b8a8675445ff70261b5fc19cae02bc3fec33d",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M1_pilot.pt": "de829f3e7750ca7c608a32a9e4dacf073d2e5b49ad48b3e9c58050bb9b6b20a4",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-M6_pilot.pt": "93d5cd7cf4c2d3e94a3a24cd7fe3a7f490e85f5d5777319d0bdc21435611d573",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D1_pilot.pt": "04b5fffb62d2df45d37267eeb2980ebbdb840bca3d3689baf9af289779f8f2ba",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/L-D6_pilot.pt": "e0405950ca9aa4a09f18a826607ddc92c25ddc09813758527e48302adf66541f",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-M1-H0_pilot.pt": "cb11261049cfc9fdfb10d71b1af936cb6b71dc2427e03430ab0c296d76feed66",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/U-D1-H0_pilot.pt": "4cdbbf9e76b97d4a6d3503b5232695e2ef403eb416924dc1c500ab94e9ba3702",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V0_smoke.pt": "61eb5ad043db762e947dcfd86971756dbf1ceb50fc0014a9502a9a134cc144a9",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V0_smoke.pt": "99840d4d54375e9042e1a29dbdd8f1a3d9f5931e77b96cfff4b08649ed925711",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V0_smoke.pt": "2e3328e9602024c2616a2b659d2d644c51f8b26e0e39987581ee157f878cef23",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V1_smoke.pt": "b9e311bbf712dfa00691f04d23983d727bbd6c15e9f15eaf0b01aae15e926fb0",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V1_smoke.pt": "ca2b4cbf1f3d62ea909c2ca9cf1a8ffa07995fe150f8ffb9403865b8e0f82017",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V1_smoke.pt": "4ed76d7680876470610684bd7a8b608851356ec2dc7c100ebfb07590b5414867",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V2_smoke.pt": "b338616eaacfc4ac5a28652e09a548ead859f29a2d7a9a49c4ddca6b5d7b68c2",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V2_smoke.pt": "53034fc37f67b73fd25fff1b1094404e6538281bc474cf3d20e8bf0ec4e5bd12",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V2_smoke.pt": "c475e6864c53dee32ba969280050024698a39700d756649e8841928b72c7f522",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V3_smoke.pt": "5da97864d9c5fbdaaf132022ce6b6c8aef4ebc1e5f1e4aca86c11baabeabacd3",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V3_smoke.pt": "125a9f26ca2bfa889849bcb8dac3337c3f3d06e767362e404015fdb6ce6e1892",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V3_smoke.pt": "5d015e7519dbd765dd45a4e6b5b56544e8b4f5a350c10115cd549ed2f9a17b77",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V4_smoke.pt": "3dc02060e772e660cd2889bb2cd2e856cc01ae4d443ce75c5280add936fbdd11",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V4_smoke.pt": "1f58b584c0a12d81e65b69c384ba06587987124c66b94acb8fb470a099541be6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V4_smoke.pt": "6572491510c9a74ddcf3f8c0d876cb9cd0656eff875fb82543e94ba93286d42f",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V5_smoke.pt": "ac94842abfaa9d29f84488ea8f0d280edaa49eba142c07cb9d593bf50e4c4d24",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V5_smoke.pt": "7dd1710098681ab63ba1c4c09259a4fbb52c4cafbe20753117cec5545d680d72",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V5_smoke.pt": "d26a34eba7c52d0a942b77526f885b83b0cb641f2c4fc290f98b5be3a006a500",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-MaskAll_smoke.pt": "00fbcfb14cc409157dab9d21c5cede2e7e0d4991403777946834c37325af69cc",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-ZOnly_smoke.pt": "9022d68d4ef6fdb3602f11f87297f14aac6ec296bef0bb08f3bcda10277e5fc4",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-ResidualOnly_smoke.pt": "a173af4982faedfdbc6df3502c59982a4744812c2a5380227144a2d7e489be5b",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-ScaleOnly_smoke.pt": "62196d32f724c86c5fc41668930adc4de1ea6161a5ae8949f64bd19c4cc02f02",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V0_pilot.pt": "44aa60db0af671b1ecba18fed0423814eb2a7a409f311fafb20684ccba00e64b",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V0_pilot.pt": "ce79d26be561daee453d209190ec10897ad6835f6fe36b6e56ba8f0604e8fcaf",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V0_pilot.pt": "06f9dbfc80f6f1caf9889c7a7a1413063ddbc892055d9f010d34a11144cc7883",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V1_pilot.pt": "7a94b92c7d7b9a5b55aaa8383d32eb56277abe31c09d7850be745696253481e5",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V1_pilot.pt": "2a0af24bf59932df61543143272ea0315fd5b7a0aef9c8467bc1d9cf77413222",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V1_pilot.pt": "988005ffc7947602faa0e109e779f79d1a700a79f5bf297b91844fcfefb33cdc",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V2_pilot.pt": "d73f0641d3bbb6421dd1b669c7bd2aa1104c69fda68aa4cc2e9c8312596c22ce",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V2_pilot.pt": "44620592246adc121c6681f69cb121763cc96d64added5dba85d141759ac5ea1",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V2_pilot.pt": "71b9b98fa9e0db3d7d00bf318a597011d6e3b6d9b9273f6bbd0417996c733231",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V3_pilot.pt": "5fa46088cdba2fc34c82883983d858adb7b47625d77701b8abfc9889ca5537cb",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V3_pilot.pt": "9076b68a560352c13165633f276e636f89afc5746df49e1cf8530e16fb973773",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V3_pilot.pt": "9d5f9748c06c63e4e43aad7c164d83c06eb77b3d20883eceea6299fb8271afaa",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V4_pilot.pt": "f2d48bd946f01b5a1396d3eb63ab05da10dc37d69b7511d7883229b3f70e4f0d",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V4_pilot.pt": "fa57c5c5cdd28e47effc2bc1372d2b63948dd09cc346284a536ff25c89e29110",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V4_pilot.pt": "c26c974d7529aee56b137fb525be081333006fc377c17b3035fd8a0f3d9f6d79",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-G1-V5_pilot.pt": "d432f332d881db8fa0b04ecf52c905dc14876974df69898b0b2a053712e6cc20",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-M1-V5_pilot.pt": "0c06640dcd25c718c27b4faa2e6ea741a888b7b4c9edd1a7cd5e2a3cde308006",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-V5_pilot.pt": "bae274ac5bf27df630b89e138932b8cbdc865c7690be527aed799fbb03839710",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-MaskAll_pilot.pt": "7e494791871f689af1fcbee6114c4a44f5c107dbec67703c2f326b02b00d762e",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-ZOnly_pilot.pt": "d7836c588d90864a860953264dffedfee25a7b0e9298a9b2f4f2fd3bfe4ecd3e",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-D1-ResidualOnly_pilot.pt": "f12afcca2c132f567e2e6ad2ee5587b35121017176c5594a24d1ae5dc1722ee6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/R-ScaleOnly_pilot.pt": "52bc353b4c95f28b640ea20386b1a1ce58ad2b6196115541e7d363d0e3e748f6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U0.npz": "cb6a346ed0dc4fc960d779d8a1dbcea1e2587e165dd19b35f9e8fb9b11c7bfe8",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-G1.npz": "e2714b86159e92c9bd2389c074914caae9f8a570ad8bda3e9e8a437f06c55ec2",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-G6.npz": "46c314da63e18ebee0d7b710b6b52565983594e5f14cc09bca4704964271f9da",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-M1.npz": "6ee8e0f27981a2ed36ecafba3b4e37147812e5062c74ff820d888e90ebe3d0b0",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-M6.npz": "2647325a5e872dbdbd13cb2d7062755db2d3952947e01c26a7644f47310e424f",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-D1.npz": "7a8f7aef368ec6de6f779a1641c8cdbdae62b2e1c81c6a2eec939f6253ea9e73",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-D6.npz": "6a878edccf524c0e2b01851c4297bcb2f5e197ccc90e6fc5e9d0d08308103d07",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-M1-H0.npz": "8ec2d5e488cf3b6c40bf76a8b519d9da7e01a78f0e3233c1653b0588d906e22a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_U-D1-H0.npz": "fc762dac673464d999a54a59bfbfc88d48a043ce93ae497a55ec140178d19b8c",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_R0.npz": "fdf46a26c5912954f95b8ee62224bfc3d97f8409e09a9e347691532ea8fa6bea",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_R-M1.npz": "c7d7b00aa4582d71da9ae8323ed9d3e4751f871bda4045abe07ebaf032d908f3",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_R-M6.npz": "718cbb8b08fa805d6f8945be85ea5eedcf0ac9a05309176ef0d0561c5a7d5619",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_R-D1.npz": "7d729ae234d43fe207cfc0919b8f0b199e152ebe3f5e9c735f6df8eddaad4ea7",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_R-D6.npz": "f697d5e12cec0ea6dbde502f84c4d7a7e8be4b7352ac9f4f9347580e5a797b19",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_L0.npz": "845b5f957fc34c479394b61225227a25115e63272ddf3d429f53dd7ab2015e8a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_L-M1.npz": "870a491170e95a53d400da74877ceade2051f069962e2c2426a22b2ef8f5f291",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_L-M6.npz": "4f6a79741384611008d2ebbbc7da4b0f41344f921dd4a1758623993f2a800510",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_L-D1.npz": "5f1c13052f1fa88a2a54a45a991e21e2efb126038e8792083d51388220a63ddd",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/TRAIN_L-D6.npz": "2f7c8bdaffd9b67772bbed9efe60483b206c286eaf405890f4c91be9c268a288",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U0.npz": "0af4d4fa11315d286ba88647f45cd2c58bc2f160e051420fdbceadf02ce5b6c4",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-G1.npz": "6a8207b116c403bd385c26a7a30212e1a20bbd2989fb3a9a5c7731ea7ddc11bd",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-G6.npz": "4523d5f27ffe8a773710820091e29b04b15743303eebeafc606d46c1b36080ac",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-M1.npz": "75e38269ad2ac470d00d0eb02be18829d328905e706a3131cb5f01c0f135cff6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-M6.npz": "98e25f48894e697019c36589666ff0908f779e5b2d2a182d8fbc7749933d6f9a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-D1.npz": "dfa8c602f65222b404eeada2f0b021af7f733ab381dad7be9f645e98dcdcd2a3",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-D6.npz": "d5d17eb0dfffb89c56b495a06f6cddb82c240a9413e69b3e317627ec8d53c609",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-M1-H0.npz": "1144a987b252a315ebfa13edb2449d2833cd9d202b9973f34d9c6c1b07ed38ee",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_U-D1-H0.npz": "50ea79836816117771e21c2eac44b727658e4c4ba1ccdbd94b6011d1af789cc1",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_R0.npz": "9c405e93d997090d7754a6582cc4e1948216cb11084e55b1f9a27c8df3c49c0b",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_R-M1.npz": "ea695c4bc5be534edb84771c08f8bf64c5d8e3ef3592eca33a71e8ca80a0bdf7",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_R-M6.npz": "993e469714d6a4d19072c6f98c006f19c85fb73cb1004eda1248b77242156086",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_R-D1.npz": "6540ebe96dc359e2921168d3d4690464acc91af253d4da5a4d1f9e5488bf35a8",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_R-D6.npz": "61c242fa9d2e814b4a2a45d7870ead77cc4d93d333c86c2274289a00d446233e",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_L0.npz": "372837aa004b7327446695c686a75278002cab49ce97a50c4241274543cc7756",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_L-M1.npz": "346b75d6fb62509dc8c18fd58f73941c722ac97f30f0190b9706adcd50c11dde",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_L-M6.npz": "4407e5dfa3c5e915dca78d5587b0452c504dfc14af0006f9e0cabec662f53448",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_L-D1.npz": "2c7339990430873788878623fb39daa16af1e37d2fbebd59c0f446a7a0a2334a",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/VAL_L-D6.npz": "6d7930949beed17a7decf99ff3f0a72f48d187b587ea2af1719ea36a0706313d",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-G1_0.5.npz": "a00a69f604430d22eb35be502c8f92c0f700f873a04fd9d426ca93690d6732c6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-G1_0.75.npz": "158fa8f1555a3c91fc495d267d59fc41a68c8ffadee76ff9754638072d81ccce",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-G1_1.0.npz": "6a8207b116c403bd385c26a7a30212e1a20bbd2989fb3a9a5c7731ea7ddc11bd",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-G1_1.25.npz": "aeb5e1648b5d74d70ac66496b753c03f2841212174667e016a7148c20d6c95e0",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-G1_1.5.npz": "276b75f76936a719b33427bac95aff3f105d24badbc65b8d31bc34f6b9a5a5e4",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-G1_2.0.npz": "9b6f83348574bcf6c76a33329c0a3e1ba11a567718a353617d0d582825989003",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-M1_0.5.npz": "a8695919c55c696315cd1f40e117ccaa8c197872cfdcd7a699e52dcdd6ebc9f0",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-M1_0.75.npz": "916f31af2fde98bea8efef63d6fc34aa718b7e05bf01cae5df061b40274cd93e",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-M1_1.0.npz": "75e38269ad2ac470d00d0eb02be18829d328905e706a3131cb5f01c0f135cff6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-M1_1.25.npz": "9b6f53cd7c8d5aa122aa2ec1a9dc3238ab606c560de70eea826e8c3c83642566",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-M1_1.5.npz": "d3bb9dc80ff10297790908f350887440263454d965410ad307b1c40144a35323",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-M1_2.0.npz": "1d9100f3dd4ca66c04efe689a24236e907aca23c2e9c82c783cc15465ccffeb5",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D1_0.5.npz": "e093dfaedf51cde6c245c79bd43d79679a19aabdef53d8967aeca1e919783049",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D1_0.75.npz": "9ab6dd294ccf2d69c5954da73c69edfd214779d40985cc69c82f4a1182acc55f",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D1_1.0.npz": "dfa8c602f65222b404eeada2f0b021af7f733ab381dad7be9f645e98dcdcd2a3",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D1_1.25.npz": "3c907da8bc5eda45be79130e48a356f115dde0fbaca8c8dac55fe9f8baf5dd01",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D1_1.5.npz": "b1ab22e3ae60168d289797be3f14154136e33609e6d8fde281ee2f74263d159d",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D1_2.0.npz": "334afadbd77168dd27ded9da184d1fd88b0e39a7ed566ac32f3da0f90ffa25b8",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D6_0.5.npz": "531fd5ce58ae9315f5722cf44dc3eb0235356a1f454d42aad7b9826068f86f46",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D6_0.75.npz": "fa3673ae26d5b765a6916b1c60423a1b7028c22464a641f61e560d480ac4129f",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D6_1.0.npz": "d5d17eb0dfffb89c56b495a06f6cddb82c240a9413e69b3e317627ec8d53c609",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D6_1.25.npz": "3ee61f3905ade632e3d0a32c88e3e24d2e5f54e09c4e295204876e09b8be45b4",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D6_1.5.npz": "8315837dbb3b71ad7bde4c93b10b88845e3ad45c0904366b1e86c3b1e2b902a4",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/stress_U-D6_2.0.npz": "e5bcc430fd8367c99ad534d9a75df162b3358a33e0de25df57d172ee2b927d32",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R0.npz": "fdf46a26c5912954f95b8ee62224bfc3d97f8409e09a9e347691532ea8fa6bea",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V0.npz": "e64a83394c26f1794a0f196bfdef5cc918f67f4bc5c63bc3dba2fbce66289b52",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V0.npz": "c7d7b00aa4582d71da9ae8323ed9d3e4751f871bda4045abe07ebaf032d908f3",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V0.npz": "7d729ae234d43fe207cfc0919b8f0b199e152ebe3f5e9c735f6df8eddaad4ea7",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V1.npz": "9b3e2eeff7f11ef40fa97df33c47328844e01f1826a8dc1c550dbc5505300471",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V1.npz": "199a47a68276670ba028c283b6f7247414c94021bfeebe6c5ee8c1b2452a3672",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V1.npz": "4a660e1def9503efa3634edfc2a0105130eefa4f855f8acd92735fc54845a810",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V2.npz": "5ab26484cc7ade523c7646057fce4f6e4e0fcbeb3a6fe4c93f73a78a90cea839",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V2.npz": "925b9b1fe7a1e4d6c6bdd94bb9d1f3a35d98db75caa5b8228760aee8f701c9aa",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V2.npz": "c3e111584297611865324245efe601441adcd291f2070e459423090b625511ce",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V3.npz": "8d46b2648e7ba52649b220f9188322cef1fc76b36a2869b7cec74e710b61bbef",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V3.npz": "f46d003b1e47efbcca37053579873af209242e43b7abad084cf4fc9c9d8b71bd",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V3.npz": "55042d01647bc6f2cbae671cf184bd3c6435cd0e95219bc2aeaabd96ce4e19fd",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V4.npz": "53d54e6e1e2bb2f2900c415ae14a58d250de127b0b4f62732c9bb30770f0e6ff",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V4.npz": "0eabea4c08358b0af69bb98613b35a320e3332a7f78e4282c133bd9516b4c2ab",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V4.npz": "e51b2563f93e2f86abf189bc0ccc790e32c4a22e1ac93203a2127533900c5492",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-G1-V5.npz": "3732e3394051cbbf0348a75cd4dddab362d4767b69d46a16c28039113ac6c819",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-M1-V5.npz": "abbf9cf0a65c6a53ed938707f501ceaf31d005353539ee71885503d9dbf11a5d",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-V5.npz": "f2c818cbdb862590bac1c6bc0a0050ecb660dd211bbbfa7a727e47f70d8a7d74",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-MaskAll.npz": "3b7762ca2f53968e635c192a88ac67fd8b5dd8119ec7a6bc2340d19227395e20",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-ZOnly.npz": "3809261d453a8798e795cdc54cd9f4103000eada858ee46638b369f81eeff0ef",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-D1-ResidualOnly.npz": "f4ced7f5f4e2adb89780d9325d2b8aea9eacb752545fd3cc366681687d726d37",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/TRAIN_R-ScaleOnly.npz": "1da47ea40b53b516183aa2e755762c29c5dbcb725a19b6cdcac634576eaf67bb",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R0.npz": "9c405e93d997090d7754a6582cc4e1948216cb11084e55b1f9a27c8df3c49c0b",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-G1-V0.npz": "52c4703d2ff883d8d580093396ca8b03b5363d0a074dc3eb36c4da2d34a993f2",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-M1-V0.npz": "ea695c4bc5be534edb84771c08f8bf64c5d8e3ef3592eca33a71e8ca80a0bdf7",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-V0.npz": "6540ebe96dc359e2921168d3d4690464acc91af253d4da5a4d1f9e5488bf35a8",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-G1-V1.npz": "154acf9c579849d19890cc88e8ba5269a5a498b141b1a0a2760223c0cb5465b1",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-M1-V1.npz": "2bd2677c3a705157cee5d383f102343d6b290d3918e1025ead78cc788b16870b",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-V1.npz": "55b85bddefd97f355524804209ab048684d70b7392a0e45d8771f3ca85551e51",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-G1-V2.npz": "67b6599d091b2b118b835a9e2d3db0dc3f31c2b248e387c5f9adb646bb69c810",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-M1-V2.npz": "bcd4b624bfaed9c3967013d241fa2229e2672310c840c8cf7db1e66469a6c0e6",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-V2.npz": "19ed2a139fc701f24517c36a6c1e4737233dbd833a44509ac9cc4e6c1a761a86",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-G1-V3.npz": "6fe5e81478c18a56a8854d005d98b53ce694d4a673e00b03289058bdbaa7f406",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-M1-V3.npz": "bb31d30b38c97e3514fd6e8634414d83cc9e76bf68a9c63d8d7638fd561c1195",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-V3.npz": "71b11f007550115d31413cb87f8532482d25e06e3feb933da8105f7138bc0367",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-G1-V4.npz": "5719b863f9a6c10e0dc01c2baa1407f11d6dd364c0be696184262f8e7e0330ad",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-M1-V4.npz": "6eea1c5d0ee74188f43b9c3201c193d966a7106eafdaef110d9df8bd8a94bce0",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-V4.npz": "6045cb2b135b7065c204b6c680dabac263664d9e18efe10fced7380161e034de",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-G1-V5.npz": "ba9b0d74d8392faa29f47de238db95e4a97279b4b6957ca2334c18fc974a0277",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-M1-V5.npz": "4d99bb6319fa9cd62d1d44ecc1df79bd1605b962d5e023f8ebae32e04332942d",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-V5.npz": "9b151f4c40385050889c42c5b4b0ad105f12c0121cc76fec50091a011b4dfa42",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-MaskAll.npz": "f7ae639b5ca64524a1abb15fca2b996aaa5241f0dd3fed1a02a8791b1135b2eb",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-ZOnly.npz": "20fd9a485fb6a6a1906d9d5a0a9d01b6180464c534f94458a138598ff5728fd8",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-D1-ResidualOnly.npz": "02f1e7ffa94b1edcb4e002e7e5c7968793fcf2bfc38ed0089da12500147e2911",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14c/6dof/outputs/step14C_latent_lie_pose_optimization_v1/VAL_R-ScaleOnly.npz": "7a01b927327ff56ec4cebb029ac0ef7958c04a2349d238fad844adf4dbba16da",
+    "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed401/D1_step8000.pt": "88820bfcc387a8aecbfecb4c151b0f70a8f7c425357101068687bfd1d1fc2f82",
+    "/data1/users/zhangqun/projects/LiePoseGS-step14b/6dof/outputs/step14B_direct_vggt_deeplie_v1/schedule.npy": "def430ab0ab04b9ae39a12d75bb5adf867994809643e0b13b9fe10a53dbfd02f"
+  },
+  "prior_VAL_summaries": {
+    "U0": {
+      "translation_rmse_mm": 445.5973249283459,
+      "rotation_rmse_deg": 4.555149636760271,
+      "shape_rmse": 0.1115842343112755,
+      "motion_rmse_mm": 316.54402701960163,
+      "motion_rmse_deg": 3.3690431694293608,
+      "motion_shape_rmse": 0.0986838348010816
+    },
+    "U-G1": {
+      "translation_rmse_mm": 419.70041703551806,
+      "rotation_rmse_deg": 4.662865493757568,
+      "shape_rmse": 0.1307785067549723,
+      "motion_rmse_mm": 298.67650537454244,
+      "motion_rmse_deg": 3.4627162109618284,
+      "motion_shape_rmse": 0.101133546748757
+    },
+    "U-M1": {
+      "translation_rmse_mm": 413.2738729816434,
+      "rotation_rmse_deg": 4.540397198648543,
+      "shape_rmse": 0.1180719326885763,
+      "motion_rmse_mm": 298.44513252607766,
+      "motion_rmse_deg": 3.327413070899936,
+      "motion_shape_rmse": 0.0931157148452323
+    },
+    "U-D1": {
+      "translation_rmse_mm": 418.801010669515,
+      "rotation_rmse_deg": 4.665336251413192,
+      "shape_rmse": 0.1255423421857837,
+      "motion_rmse_mm": 306.40140235643696,
+      "motion_rmse_deg": 3.513471920821123,
+      "motion_shape_rmse": 0.0957453366262914
+    },
+    "U-D6": {
+      "translation_rmse_mm": 417.79168968481656,
+      "rotation_rmse_deg": 4.247977244465189,
+      "shape_rmse": 0.1936543406075501,
+      "motion_rmse_mm": 241.02827254414535,
+      "motion_rmse_deg": 3.026349431593976,
+      "motion_shape_rmse": 0.2211792100429166
+    },
+    "R-G1-V4": {
+      "translation_rmse_mm": 178.84186648027753,
+      "rotation_rmse_deg": 4.183021280908381,
+      "shape_rmse": 0.108635652770755,
+      "motion_rmse_mm": 120.73221373924972,
+      "motion_rmse_deg": 3.1662523107242846,
+      "motion_shape_rmse": 0.1032186782560806
+    },
+    "R-M1-V4": {
+      "translation_rmse_mm": 161.14862725757422,
+      "rotation_rmse_deg": 3.960241664351841,
+      "shape_rmse": 0.1003089972885364,
+      "motion_rmse_mm": 135.48142590201326,
+      "motion_rmse_deg": 2.998469094864036,
+      "motion_shape_rmse": 0.1105048766315811
+    },
+    "R-D1-V4": {
+      "translation_rmse_mm": 142.93063522234712,
+      "rotation_rmse_deg": 3.8829030893087952,
+      "shape_rmse": 0.1032346112278228,
+      "motion_rmse_mm": 116.38719261297392,
+      "motion_rmse_deg": 2.969603188103469,
+      "motion_shape_rmse": 0.1096068343951953
+    }
+  },
+  "historical_checkpoints": 76,
+  "historical_frozen_files": 108
+}
