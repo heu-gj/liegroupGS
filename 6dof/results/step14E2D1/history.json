@@ -1,0 +1,56 @@
+{
+  "parent": "7c623e8ba533cf2bed55df99e6c41f179d614e04",
+  "files": {
+    "scripts/step12a/refine.py": "add06933898f9c798088f78e3f212d64ad6ce32cac44a2f3f53a6e0716990dd9",
+    "src/se3_deeplie_v1/representation.py": "e8a166eb0332f78b207041301d6aa39170016e85da30807435300a9783ff1d67",
+    "scripts/step14cu/inference.py": "a66734a39602a7be8c3369136ad3ae3072e09086d5f84bec8c723fecd2d617a9",
+    "scripts/direct14b/model.py": "b07fc113da3bb1a5c8a09dc19c9b8f033729adf5d98ad7ff2c486462768dd8c4",
+    "scripts/step14e1/global_vggt.py": "16b50811c108c18d7aa26571d80a71a95b3f8788b523730e7343aef7eab1f4c3",
+    "scripts/step14e1/highres_capture.py": "66c720242c8d163511c0f1d5c394347657e4893caccc33016eba540a9b0f6a4e",
+    "scripts/step14e1/prepare.py": "3f4f8dbdcab648ba942e3e38e781cade784ee454a8b70cd4b5d0e672fe0f3965",
+    "scripts/step14e2c/network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+    "scripts/step14e2c/objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+    "scripts/step14e2c/data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6",
+    "results/step14E2C/diagnosis.md": "403642fd20c59e057742029cb695a9acc681879a2619c8207a688172406d6856",
+    "results/step14E2C/folds.json": "fa3a59a991e6e9dcf542d5feee0c3294f74a6ad1feecf573767e4b3cbcd6c543",
+    "results/step14E2C/verification.json": "e63e3510d0576427d8341a028f1200abc81f52621a88761746325eb4d2f0182c"
+  },
+  "inherited_verified": 517,
+  "verified_checkpoints": 152,
+  "prior": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step12a/6dof/outputs/step12A_deeplie_long_horizon_refinement_v1/formal/office_2/seed401/D1_step8000.pt",
+    "sha256": "88820bfcc387a8aecbfecb4c151b0f70a8f7c425357101068687bfd1d1fc2f82",
+    "bytes": 882720
+  },
+  "exposure": "Step12A refine.py uses TRAIN windows and TRAIN normalization for office_2 seed 401 including all fourteen outer tracks. D1 is a shared supervised prior. N2/N3 omit it entirely.",
+  "vggt": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "weights": {
+    "path": "/data1/users/zhangqun/.cache/vggt/model.pt",
+    "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+    "bytes": 5026874952
+  },
+  "A_pose_cache": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/vggt_high160.npz",
+    "sha256": "1c7b9bb69cb433a1c265c995a13442e0b600bb7e80aa202073e8ff57958050e6",
+    "bytes": 108909666
+  },
+  "A_train_rgb": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/highres_train.npz",
+    "sha256": "508163cc7870738261325e55fd168cad082ef5e8a6f3ae80d461b710318a8501",
+    "bytes": 193538484
+  },
+  "A_gt_cache": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/Oracle.npz",
+    "sha256": "0aa7e4b82a0acafa7e2d363ba1ef0a9d969fa8211d28e46fa7496d1231ed57e8",
+    "bytes": 28293140
+  },
+  "devices": "index, name, memory.total [MiB], driver_version\n0, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n1, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n2, NVIDIA A100 80GB PCIe, 81920 MiB, 580.178.04\n",
+  "packages": {
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.8.2",
+    "Pillow": "10.2.0"
+  }
+}
