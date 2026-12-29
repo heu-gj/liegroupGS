@@ -1,0 +1,40 @@
+{
+  "file": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/data.npz",
+    "sha256": "25bd33fd3ff8642ad88e248480393c16304192ae2b3a1b36de96ec454d424791",
+    "bytes": 48587300
+  },
+  "folds": "fa3a59a991e6e9dcf542d5feee0c3294f74a6ad1feecf573767e4b3cbcd6c543",
+  "plan": "6ced2055470a9797d56870926322209623bc28402b9af4692ce6054d6ff99e8b",
+  "right_log_exp_max": 2.9825018610374343e-07,
+  "features": "log fx/fy relative to track median (2), log focal/100 (2), log median depth/2, log mean depth and point confidence, availability bit. Missing confidence in local cache encoded as zeros.",
+  "feature_seconds": {
+    "high": 0.022278226912021637,
+    "low": 0.01998066622763872,
+    "local": 0.016794594936072826
+  },
+  "domain_order": [
+    "high",
+    "low",
+    "local"
+  ],
+  "local_depth_factors": [
+    3.2607665061950684,
+    2.6902637481689453,
+    2.044847249984741,
+    1.7947827577590942,
+    3.2773568630218506,
+    3.1168394088745117,
+    1.297390103340149,
+    3.269090414047241,
+    1.851078987121582,
+    1.8460873365402222,
+    3.082399368286133,
+    2.173626184463501,
+    3.3076107501983643,
+    2.518723964691162
+  ],
+  "held_gt_nan_invariance": true,
+  "anchor": "high predicted first cameras for each local prediction",
+  "domains": "All numerical scales from predicted depth only. Labels from one training-fold fit of the high volume. No per-track GT fitting."
+}
