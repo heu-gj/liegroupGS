@@ -1,0 +1,123 @@
+{
+  "scene": "Replica office_2",
+  "seed_history": 9202,
+  "source_split_sha256": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755",
+  "sets": {
+    "B": {
+      "seed": 2401,
+      "frames": 210,
+      "trajectories": 14,
+      "rejected_before_inference": {
+        "navmesh": 95,
+        "view_coverage": 6,
+        "mesh": 2,
+        "short_sightline": 1
+      },
+      "rgb": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/B_rgb.npz",
+        "bytes": 193538484,
+        "sha256": "99460e5de03fd89cdaa7007ec9ba4b38c18ced63665e95717e678c2262812b2a"
+      },
+      "gt": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/B_gt.npz",
+        "bytes": 29058,
+        "sha256": "93ef29065f1a0f6d44976dbf8ea3b825df726b6966bea3a8e3c9e0da1f31f9f8"
+      }
+    },
+    "Dev": {
+      "seed": 2402,
+      "frames": 60,
+      "trajectories": 4,
+      "rejected_before_inference": {
+        "navmesh": 16,
+        "view_coverage": 2
+      },
+      "rgb": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/Dev_rgb.npz",
+        "bytes": 55297284,
+        "sha256": "980599d20420fc843d9ef428980dccf07f950c85becab853bcbf18810d7b9878"
+      },
+      "gt": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/Dev_gt.npz",
+        "bytes": 8658,
+        "sha256": "bbde4b9adb38bd835b6e96d872bede5101993302155101022a0788c89a3d8a38"
+      }
+    },
+    "C": {
+      "seed": 3401,
+      "frames": 210,
+      "trajectories": 14,
+      "rejected_before_inference": {
+        "navmesh": 94,
+        "view_coverage": 11,
+        "mesh": 1
+      },
+      "rgb": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/C_rgb.npz",
+        "bytes": 193538484,
+        "sha256": "cdc154686a0757790edbbaf5ab3500dad9a323d46eb9ab19e65fb00a48c90f57"
+      },
+      "gt": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/C_gt.npz",
+        "bytes": 29058,
+        "sha256": "d1a0ab6c44cdaab1a29f62c06631382879c0559a3a3ad99fc7d6737462b891df"
+      }
+    }
+  },
+  "verify": {
+    "min_clearance_m": 0.1424328142423778,
+    "min_valid_fraction": 0.9998600260416667,
+    "min_rgb_std": 17.71387430170569,
+    "max_sensor_error": 2.137181063233129e-07
+  },
+  "renderer": "Habitat-Sim PINHOLE",
+  "version": "0.3.3",
+  "gpu": 2,
+  "intrinsics": [
+    [
+      381.3611496301472,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      381.3611496301472,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hfov_deg": 80,
+  "width": 640,
+  "height": 480,
+  "convention": "Canonical Replica +Y up, actual sensor C2W converted to OpenCV by right multiplication by diag(1,-1,-1,1). Metres.",
+  "policies": [
+    "New 15-frame paths from independent RNG seeds. B is training, Dev is held for training diagnosis and C is evaluation only.",
+    "Design and validity checks precede VGGT. Physical checks use simulator depth only for view validity. No depth exported or fed to learned models.",
+    "Reject near-poses within both 8 cm and 8 degrees of any previous accepted track or Step9 TRAIN sensor. No repeated RGB digests.",
+    "Ground floor Y=-1.027 m, navmesh samples spaced at most 2 cm. The swept position clearance conservatively subtracts quad bounding radii and 1 cm interpolation uncertainty, plus 10 micrometres for roundoff. Reject below 12 cm.",
+    "Require forward valid fraction >=98% (0.15 to 20 m), depth P05 >=0.2 m, RGB standard deviation >=15. The wide-view track starts with P75 depth >=3.2 m.",
+    "Pausing means translation pauses for 3 intervals with continuing angular motion. Sparse sampling uses varying increments along a continuous path."
+  ],
+  "files": {
+    "routes_frames.csv": "70bbd303591dc5642fee7fa6235a518daf1b759c9d256de89ab85c006bf137bd",
+    "routes_tracks.csv": "386de7c405ef0bffbdd6d30546f6faa09cf98969f71195767ba3aa333e56b8bf",
+    "routes.py": "b6ff289d6536ef0ee364e7dcff618c7e00bd4be6a82e1a465b34f1c4d3b75fc6"
+  },
+  "assets_sha256": {
+    "mesh.ply": "b5cd58e54584a5f244ea0c8e02e0a0e1853de287acc95327a8c863f7b8c3e4e8",
+    "habitat/mesh_semantic.navmesh": "d97764c479a7159847f31efb315c6b2d62d558ad00910540253634a89878ef6a",
+    "textures/parameters.json": "7ba6d867f40840147b2c3c5ac5d1c1fe7407c0af334966b03b48ec69adece868",
+    "textures/0-color-ptex.hdr": "2a7f26e58818d83db21c390288c480856cdcf75fa4aa658dd2545f849b695dbd",
+    "textures/1-color-ptex.hdr": "c0238815a56b63ed9b45e36d9511e532216532d1ab03442eec4cd1d6c62cbaf2",
+    "textures/2-color-ptex.hdr": "eb305930408625eb231522091851ea0941265d63d816d362a7e0b592692f318f",
+    "textures/3-color-ptex.hdr": "1ebba51a622bc882c41253e49487a49da57417dae90acbd6e62ca1e64dc19813",
+    "textures/4-color-ptex.hdr": "193cc9d36aef627ee7e0a3b04fe2e0028e6755313c631571caf106a09d119e35",
+    "textures/5-color-ptex.hdr": "a51253a1372d1a414d338cd31d977323069994fdc32713dc7dfa86e4cd35d1c6",
+    "textures/6-color-ptex.hdr": "83960ae283a279f805bc03c5487389b7f74041d54bd3c01731ef9fa54a6ee4a0",
+    "textures/7-color-ptex.hdr": "901ba66ca79905f6744dce792abbd0578e8fa94540b61097ab2dbf5317f1a0f5"
+  }
+}

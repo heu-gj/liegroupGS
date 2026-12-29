@@ -1,0 +1,69 @@
+{
+  "sources": {
+    "A": {
+      "poses": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/vggt_high160.npz",
+        "sha256": "1c7b9bb69cb433a1c265c995a13442e0b600bb7e80aa202073e8ff57958050e6",
+        "bytes": 108909666
+      },
+      "reference": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e1/6dof/outputs/step14E1/Oracle.npz",
+        "sha256": "0aa7e4b82a0acafa7e2d363ba1ef0a9d969fa8211d28e46fa7496d1231ed57e8",
+        "bytes": 28293140
+      },
+      "order": "97cad3d29aee90e9262a256fb3eb12f42068fadeee3a020a03facc04b932ac83"
+    },
+    "B": {
+      "poses": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/B_poses.npz",
+        "sha256": "45bcb3f4f510bd8c60a2cdea77635ecefafd442564627038ab944b8826295f34",
+        "bytes": 47184
+      },
+      "reference": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/B_gt.npz",
+        "bytes": 29058,
+        "sha256": "93ef29065f1a0f6d44976dbf8ea3b825df726b6966bea3a8e3c9e0da1f31f9f8"
+      },
+      "order": "6f19423240b4e4e8738fdb453fd049fc56c4a582d34a33a6331c6ec874783105"
+    },
+    "Dev": {
+      "poses": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/Dev_poses.npz",
+        "sha256": "cc4c37c719aad4fcde8eaaa9b0c73f5a3452adf43f3b850654986e343fe2a90c",
+        "bytes": 14184
+      },
+      "reference": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/Dev_gt.npz",
+        "bytes": 8658,
+        "sha256": "bbde4b9adb38bd835b6e96d872bede5101993302155101022a0788c89a3d8a38"
+      },
+      "order": "2ed4ff35d183409610c37cf865c10e08c211c50045f8ad25b35e5235599c746d"
+    },
+    "C": {
+      "poses": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/C_poses.npz",
+        "sha256": "5f5a2e147b960bf208f271b5dd19440ad6eb8ddec11b160a2145422db3f793be",
+        "bytes": 47184
+      },
+      "reference": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/routes/C_gt.npz",
+        "bytes": 29058,
+        "sha256": "d1a0ab6c44cdaab1a29f62c06631382879c0559a3a3ad99fc7d6737462b891df"
+      },
+      "order": "d742aca169b45080542593b116a759d57134d2f520eff37fb204082155cac3c6",
+      "sealed_input": {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/test_input.npz",
+        "sha256": "111c255d51d0344bd713dace25412a73937c3c4ce713a63dd313536fc9cb9225",
+        "bytes": 29060
+      }
+    }
+  },
+  "train": {
+    "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/train.npz",
+    "sha256": "40c3a6dac22c40a486667a7edd6aa9ba9e14671a1ef5db2387715e1877dd3603",
+    "bytes": 128932
+  },
+  "frames": "2d9e0eafdbb903a2755ecf3b60815c481c368d6e81098dc0eb3835c9ea2d832b",
+  "manifest": "9f360b06b994b8de6db819edf25293160e3f4c68606a414b2f9d2ffbff6bbb27",
+  "plan": "7e81ea49dc26133e27093a6bb54a793592784f2d9c3e906a5005d9df8af81810"
+}
