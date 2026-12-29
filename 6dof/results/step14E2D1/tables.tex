@@ -1,0 +1,163 @@
+% Step14E-2D-1. Include in a two-column document. All eight tables are standalone.
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Absolute pose errors on Dataset C in Replica office 2. All 210 cameras share one similarity alignment estimated from the original VGGT centres. A and A+B contain 14 and 28 training paths. All learned models use 1,000 updates. T is translation in mm and R is rotation in degrees.}
+\label{tab:d1-pose}
+\begin{tabular}{lrrrrrrrr}
+\hline
+Model & T RMSE & T med. & T P90 & T P95 & R RMSE & R med. & R P90 & R P95 \\
+\hline
+R0 VGGT & 195.67 & 128.50 & 276.89 & 420.94 & 6.414 & 2.065 & 3.629 & 13.500 \\
+R1 MLP (A) & 211.98 & 154.64 & 288.97 & 429.56 & 6.590 & 2.845 & 6.522 & 11.545 \\
+R2 DeepLie (A) & 218.19 & 156.80 & 322.85 & 469.95 & 6.443 & 2.752 & 5.538 & 11.323 \\
+R3 MLP (A+B) & 217.59 & 151.31 & 314.10 & 404.24 & 6.021 & 2.324 & 4.158 & 13.363 \\
+R4 DeepLie (A+B) & 214.51 & 147.95 & 330.23 & 430.24 & 6.106 & 2.344 & 4.221 & 13.315 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Generalization across disjoint camera paths within one scene. The development split contains four paths. The test split contains 14 paths. Gaps equal test minus training RMSE in mm (T) and degrees (R). The D1 prior used labels from A in pretraining. R0 has no training phase.}
+\label{tab:d1-transfer}
+\begin{tabular}{lrrrrrrrr}
+\hline
+Model & Train T & Train R & Dev T & Dev R & Test T & Test R & Gap T & Gap R \\
+\hline
+R0 VGGT & -- & -- & 380.21 & 7.381 & 195.67 & 6.414 & -- & -- \\
+R1 MLP (A) & 126.28 & 4.194 & 376.05 & 7.484 & 211.98 & 6.590 & 85.70 & 2.397 \\
+R2 DeepLie (A) & 126.24 & 4.195 & 384.46 & 7.320 & 218.19 & 6.443 & 91.96 & 2.248 \\
+R3 MLP (A+B) & 129.89 & 5.298 & 368.63 & 7.644 & 217.59 & 6.021 & 87.70 & 0.723 \\
+R4 DeepLie (A+B) & 129.96 & 5.302 & 367.30 & 7.712 & 214.51 & 6.106 & 84.56 & 0.804 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\caption{Paired test differences in translation (mm) and rotation (degrees). Negative values favour the first model. The 95\% intervals use 10,000 paired trajectory resamples conditional on the fitted models and fixed baseline alignment. Wins count paths with lower error.}
+\label{tab:d1-effects}
+\begin{tabular}{lrrrrrr}
+\hline
+Contrast & $\Delta$ T & T 95\% interval & T wins & $\Delta$ R & R 95\% interval & R wins \\
+\hline
+R2 $-$ R1 & 6.21 & [-5.59, 19.28] & 7/14 & -0.148 & [-0.403, -0.019] & 8/14 \\
+R4 $-$ R3 & -3.08 & [-10.64, 4.53] & 9/14 & 0.085 & [-0.082, 0.165] & 6/14 \\
+R4 $-$ R2 & -3.68 & [-37.09, 22.19] & 6/14 & -0.337 & [-0.972, -0.139] & 10/14 \\
+R3 $-$ R1 & 5.61 & [-15.04, 21.94] & 4/14 & -0.570 & [-1.289, -0.329] & 11/14 \\
+R1 $-$ R0 & 16.31 & [6.79, 28.10] & 4/14 & 0.177 & [-0.352, 1.529] & 2/14 \\
+R2 $-$ R0 & 22.53 & [6.82, 41.05] & 4/14 & 0.029 & [-0.485, 1.226] & 3/14 \\
+R3 $-$ R0 & 21.93 & [0.94, 44.87] & 3/14 & -0.393 & [-0.868, 0.406] & 3/14 \\
+R4 $-$ R0 & 18.85 & [-2.50, 41.69] & 4/14 & -0.308 & [-0.723, 0.431] & 3/14 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Trajectory diagnostics on Dataset C. Local RMSE is relative to each first camera, without fitting per-path scales. Turn is the mean angular error of consecutive motion directions. Shape is centre RMSE after normalization by each path radius. Ratio is the median radius multiplier. Oracle T is an offline GT bound on global RMSE using only attenuation of each predicted centre displacement.}
+\label{tab:d1-shape}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & Local T (mm) & Local R ($^\circ$) & Turn ($^\circ$) & Shape & Ratio & Oracle T (mm) \\
+\hline
+R0 VGGT & 171.14 & 5.154 & 23.44 & 0.2983 & 1.0000 & 195.67 \\
+R1 MLP (A) & 182.27 & 4.639 & 27.04 & 0.3089 & 1.0133 & 184.73 \\
+R2 DeepLie (A) & 204.00 & 4.602 & 27.08 & 0.3294 & 1.0269 & 186.61 \\
+R3 MLP (A+B) & 175.85 & 4.877 & 24.53 & 0.2924 & 1.0094 & 178.29 \\
+R4 DeepLie (A+B) & 174.63 & 5.089 & 23.30 & 0.2856 & 1.0123 & 181.48 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Direction and effectiveness of test corrections on 196 non-anchor cameras. Rotation uses the local SO(3) logarithm. Mean cosines exclude undefined directions. Plus and minus columns count positive and negative cosines. Excess counts positive directions that still increased error. Better, worse and tie include all movable frames.}
+\label{tab:d1-directions}
+\begin{tabular}{llrrrrrrrr}
+\hline
+Model & Axis & Valid & Cosine & Plus & Minus & Excess & Better & Worse & Tie \\
+\hline
+R0 VGGT & Centre & 0 & -- & 0 & 0 & 0 & 0 & 0 & 196 \\
+R0 VGGT & Rotation & 0 & -- & 0 & 0 & 0 & 0 & 0 & 196 \\
+R1 MLP (A) & Centre & 196 & 0.012 & 107 & 89 & 40 & 67 & 129 & 0 \\
+R1 MLP (A) & Rotation & 196 & -0.163 & 78 & 118 & 36 & 42 & 154 & 0 \\
+R2 DeepLie (A) & Centre & 196 & 0.061 & 100 & 96 & 39 & 61 & 135 & 0 \\
+R2 DeepLie (A) & Rotation & 196 & -0.141 & 79 & 117 & 31 & 48 & 148 & 0 \\
+R3 MLP (A+B) & Centre & 196 & -0.049 & 85 & 111 & 19 & 66 & 130 & 0 \\
+R3 MLP (A+B) & Rotation & 196 & 0.013 & 104 & 92 & 38 & 66 & 130 & 0 \\
+R4 DeepLie (A+B) & Centre & 196 & -0.034 & 89 & 107 & 23 & 66 & 130 & 0 \\
+R4 DeepLie (A+B) & Rotation & 196 & 0.055 & 116 & 80 & 34 & 82 & 114 & 0 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{6.0pt}
+\caption{Relative pose RMSE for translation in mm on Dataset C. Offsets count frames. Every motion pair stays within a single path.}
+\label{tab:d1-rpe-position}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & $k=1$ & $k=2$ & $k=3$ & $k=5$ & $k=8$ & $k=10$ \\
+\hline
+R0 VGGT & 93.70 & 139.60 & 169.65 & 191.79 & 229.31 & 243.15 \\
+R1 MLP (A) & 85.77 & 129.28 & 164.40 & 197.52 & 233.57 & 246.84 \\
+R2 DeepLie (A) & 96.72 & 151.45 & 189.63 & 221.87 & 275.84 & 289.73 \\
+R3 MLP (A+B) & 79.11 & 119.83 & 150.77 & 189.17 & 248.43 & 269.53 \\
+R4 DeepLie (A+B) & 83.73 & 127.38 & 161.26 & 191.57 & 243.92 & 260.45 \\
+Pairs & 196 & 182 & 168 & 140 & 98 & 70 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{6.0pt}
+\caption{Relative pose RMSE for rotation in degrees on Dataset C. Offsets count frames. Every motion pair stays within a single path.}
+\label{tab:d1-rpe-rotation}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & $k=1$ & $k=2$ & $k=3$ & $k=5$ & $k=8$ & $k=10$ \\
+\hline
+R0 VGGT & 4.785 & 6.213 & 7.143 & 6.626 & 7.675 & 8.162 \\
+R1 MLP (A) & 3.461 & 4.731 & 5.640 & 5.928 & 7.346 & 7.530 \\
+R2 DeepLie (A) & 3.706 & 5.043 & 5.873 & 5.857 & 6.949 & 7.154 \\
+R3 MLP (A+B) & 3.723 & 5.311 & 6.256 & 6.403 & 7.162 & 7.688 \\
+R4 DeepLie (A+B) & 3.725 & 5.739 & 6.670 & 6.569 & 7.378 & 8.041 \\
+Pairs & 196 & 182 & 168 & 140 & 98 & 70 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Per-path RMSE on the independent test set. T denotes translation in mm and R denotes rotation in degrees. Every path contributes 15 poses.}
+\label{tab:d1-paths}
+\begin{tabular}{lrrrrrrrrrr}
+\hline
+Path & R0 T & R1 T & R2 T & R3 T & R4 T & R0 R & R1 R & R2 R & R3 R & R4 R \\
+\hline
+C00 & 49.05 & 85.28 & 70.20 & 86.13 & 80.92 & 1.915 & 2.682 & 2.697 & 2.177 & 2.180 \\
+C01 & 131.08 & 169.67 & 156.94 & 179.55 & 184.47 & 2.009 & 2.914 & 2.546 & 2.672 & 2.149 \\
+C02 & 126.13 & 123.19 & 127.47 & 131.77 & 134.05 & 2.033 & 2.824 & 2.956 & 1.998 & 1.942 \\
+C03 & 210.58 & 242.64 & 306.63 & 127.32 & 125.77 & 2.305 & 4.675 & 3.521 & 2.842 & 3.325 \\
+C04 & 215.91 & 204.69 & 224.44 & 240.08 & 268.16 & 2.822 & 3.933 & 4.011 & 2.860 & 2.908 \\
+C05 & 123.42 & 141.05 & 106.89 & 170.09 & 148.02 & 2.206 & 2.295 & 2.007 & 2.172 & 2.263 \\
+C06 & 419.49 & 439.18 & 455.42 & 449.38 & 439.03 & 22.575 & 21.379 & 21.173 & 20.584 & 20.905 \\
+C07 & 156.94 & 214.76 & 210.04 & 270.47 & 273.00 & 1.887 & 3.618 & 3.899 & 2.107 & 2.510 \\
+C08 & 185.46 & 193.49 & 177.99 & 187.63 & 176.03 & 3.161 & 4.045 & 4.302 & 3.220 & 3.280 \\
+C09 & 314.34 & 313.77 & 310.56 & 319.16 & 323.85 & 2.052 & 2.462 & 2.341 & 2.537 & 2.513 \\
+C10 & 127.25 & 105.67 & 108.00 & 95.53 & 94.50 & 2.540 & 2.183 & 2.070 & 3.406 & 3.316 \\
+C11 & 98.96 & 158.94 & 148.65 & 192.32 & 160.27 & 1.882 & 3.907 & 3.453 & 2.179 & 1.858 \\
+C12 & 178.89 & 193.64 & 200.57 & 174.82 & 173.82 & 2.185 & 2.225 & 2.252 & 2.354 & 2.334 \\
+C13 & 50.18 & 91.51 & 106.05 & 119.21 & 89.86 & 1.942 & 4.927 & 4.164 & 1.943 & 1.956 \\
+\hline
+\end{tabular}
+\end{table*}
