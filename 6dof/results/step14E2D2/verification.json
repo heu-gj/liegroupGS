@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "verifier_sha256": "870ca23e64467d5deef21ce29d34f75ae59e5ca019a319d9d62b33e11746816e",
+  "complete_sha256": "6460eb5fa0fe0373c7e4606830a09cd3b6ad7a961211f10e0f4ba10eab092722",
+  "sealed_result_files": 49,
+  "fixed_steps": 15000,
+  "snapshots_checked": 15,
+  "train_rows": 1050,
+  "val_rows": 450,
+  "trajectory_summaries": 100,
+  "summary_rows": 10,
+  "paired_rows": 64,
+  "P2_shared": {
+    "scale": 0.982663065523567,
+    "rotation": [
+      [
+        0.999613713147778,
+        0.027460885723347525,
+        0.004280682445843647
+      ],
+      [
+        -0.02746665434574903,
+        0.9996218818769445,
+        0.001294670555562819
+      ],
+      [
+        -0.004243511042056285,
+        -0.0014117464664535283,
+        0.9999899997429732
+      ]
+    ],
+    "translation": [
+      0.0393446582527236,
+      -0.03693827512197345,
+      0.0544419447243053
+    ]
+  },
+  "psnr_tolerance_db": 2e-05,
+  "groups": {
+    "G0": {
+      "fixed_steps": 3000,
+      "snapshots": [
+        600,
+        1500,
+        3000
+      ],
+      "gradient_max": 0.07582578808069229,
+      "nonzero_gradient_steps": 3000,
+      "initial_blank": 0,
+      "cache_sha256": "7d1d318016e7a5fdb59ab291a4a00a3a029a517a410d99549182b6ee7655aec7",
+      "psnr_max_abs_error_db": {
+        "P2_shared": 2.999050636276479e-06,
+        "P2": 2.336597813012986e-06
+      }
+    },
+    "G1": {
+      "fixed_steps": 3000,
+      "snapshots": [
+        600,
+        1500,
+        3000
+      ],
+      "gradient_max": 0.07339461147785187,
+      "nonzero_gradient_steps": 3000,
+      "initial_blank": 0,
+      "cache_sha256": "3242f5b68e7d1a77f8cd05ab62853e140bca11e18d4d8522a552d888cb0d823b",
+      "psnr_max_abs_error_db": {
+        "P2_shared": 2.6792730523084174e-06,
+        "P2": 3.6347462142316544e-06
+      }
+    },
+    "G2": {
+      "fixed_steps": 3000,
+      "snapshots": [
+        600,
+        1500,
+        3000
+      ],
+      "gradient_max": 0.07457160949707031,
+      "nonzero_gradient_steps": 3000,
+      "initial_blank": 0,
+      "cache_sha256": "eb5e46b1d9d3321b07cfdae4bf846ac48f61da2118932647cfcda7bfcaf287a7",
+      "psnr_max_abs_error_db": {
+        "P2_shared": 2.2039745246615894e-06,
+        "P2": 2.4970464735929454e-06
+      }
+    },
+    "G3": {
+      "fixed_steps": 3000,
+      "snapshots": [
+        600,
+        1500,
+        3000
+      ],
+      "gradient_max": 0.0739181712269783,
+      "nonzero_gradient_steps": 3000,
+      "initial_blank": 0,
+      "cache_sha256": "ffefb3fd9bd70fb3312086085899fee68a78d5053bb363007fa31e92546e45db",
+      "psnr_max_abs_error_db": {
+        "P2_shared": 3.6022054956674765e-06,
+        "P2": 2.910928166954818e-06
+      }
+    },
+    "G4": {
+      "fixed_steps": 3000,
+      "snapshots": [
+        600,
+        1500,
+        3000
+      ],
+      "gradient_max": 0.07607615739107132,
+      "nonzero_gradient_steps": 3000,
+      "initial_blank": 0,
+      "cache_sha256": "4a1e3940ea0227f5eb673783ec7e41589ec700e832efb1ce4f255a8531ca867e",
+      "psnr_max_abs_error_db": {
+        "P2_shared": 2.3452328932194177e-06,
+        "P2": 2.3627685656890662e-06
+      }
+    }
+  },
+  "scope": "CPU FP64 VAL PSNR from sealed FP32 render caches. SSIM and LPIPS reaggregated from frame scores, no feature inference, original reference files or training."
+}

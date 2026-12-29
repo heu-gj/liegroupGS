@@ -1,0 +1,66 @@
+test_edges_occlusions_and_missing_depth (step14e2d2.test_cloud.Geometry) ... ok
+test_exact_plane_and_track_boundaries (step14e2d2.test_cloud.Geometry) ... ok
+test_gauge_and_wrong_units (step14e2d2.test_cloud.Geometry) ... ok
+test_invalid_track (step14e2d2.test_cloud.Geometry) ... ok
+test_one_neighbour_is_insufficient (step14e2d2.test_cloud.Geometry) ... ok
+test_outlier_and_held_offsets (step14e2d2.test_cloud.Geometry) ... ok
+test_outside_and_behind (step14e2d2.test_cloud.Geometry) ... ok
+test_pixel_centre_and_rotated_pose (step14e2d2.test_cloud.Geometry) ... ok
+test_e5a_shape_and_pixel_replay (step14e2d2.test_design.Design) ... ok
+test_no_silent_filtering (step14e2d2.test_design.Design) ... ok
+test_pairing_does_not_depend_on_order (step14e2d2.test_design.Design) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.447s
+
+OK
+NVIDIA A100 80GB PCIe
+G0 VGGT initial empty TRAIN 0
+G1 R4 + original cloud initial empty TRAIN 0
+G2 R4 + rebuilt cloud initial empty TRAIN 0
+G3 R4 + rebuilt and fused cloud initial empty TRAIN 0
+G4 VGGT + fused cloud initial empty TRAIN 0
+G0-F 1 0.7 24000 0.054742731153964996
+G0-F 500 2.8 24000 0.03232274204492569
+G0-F 601 3.6 24000 0.03789949789643288
+G0-F 1000 5.4 24000 0.023049864917993546
+G0-F 1500 7.5 24000 0.01887388713657856
+G0-F 2000 9.7 24000 0.02495010569691658
+G0-F 2500 11.8 24000 0.028609683737158775
+G0-F 3000 13.9 24000 0.022046523168683052
+G1-F 1 0.0 24000 0.05479634553194046
+G1-F 500 2.1 24000 0.03496859595179558
+G1-F 601 4.5 24000 0.037568431347608566
+G1-F 1000 6.3 24000 0.031085532158613205
+G1-F 1500 8.4 24000 0.01985972374677658
+G1-F 2000 10.6 24000 0.03090156614780426
+G1-F 2500 12.8 24000 0.03213837370276451
+G1-F 3000 15.0 24000 0.028682086616754532
+G2-F 1 0.0 24000 0.05316286161541939
+G2-F 500 2.2 24000 0.03544098138809204
+G2-F 601 3.0 24000 0.03754913806915283
+G2-F 1000 4.7 24000 0.030878353863954544
+G2-F 1500 6.8 24000 0.01978570595383644
+G2-F 2000 9.0 24000 0.03085692785680294
+G2-F 2500 11.2 24000 0.03183963894844055
+G2-F 3000 13.3 24000 0.028543375432491302
+G3-F 1 0.0 24000 0.052706144750118256
+G3-F 500 2.2 24000 0.03520214930176735
+G3-F 601 4.4 24000 0.037590377032756805
+G3-F 1000 6.2 24000 0.03108964115381241
+G3-F 1500 8.4 24000 0.02011164464056492
+G3-F 2000 10.5 24000 0.03090154007077217
+G3-F 2500 12.7 24000 0.032022446393966675
+G3-F 3000 14.8 24000 0.028816690668463707
+G4-F 1 0.0 24000 0.05460875481367111
+G4-F 500 2.1 24000 0.03221285343170166
+G4-F 601 2.6 24000 0.037953443825244904
+G4-F 1000 4.2 24000 0.023181715980172157
+G4-F 1500 6.4 24000 0.018997980281710625
+G4-F 2000 8.5 24000 0.025113889947533607
+G4-F 2500 10.7 24000 0.028770161792635918
+G4-F 3000 12.9 24000 0.02202659100294113
+/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/data1/users/zhangqun/conda-envs/py310/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)

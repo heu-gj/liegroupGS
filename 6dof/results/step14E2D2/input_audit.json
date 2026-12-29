@@ -1,0 +1,52 @@
+{
+  "start_commit": "8000ea50e5a9a182f557a8295de45314c4383fa2",
+  "train_only": true,
+  "source_frames": 210,
+  "anchors": 14,
+  "original_points": 24000,
+  "input_sha256": {
+    "E5a": "cebfbc648a6c21bbfaca75a35ad0bc763fc144716781d424a3974ce1edaa9f18",
+    "init": "197f13d4fff108cc4fc372e27c3b8e4514402b581d4927db0f8345efadfb9156",
+    "R4": "9edeab64c1b29ebc91aa6faffa14b9d13c72f4f400219c563125d15ae9816a91",
+    "predictions": "c614c66ca2a70fd4d8a0615713094bc9b0d3f04890e01cffd3bd18f17218571f",
+    "scale": 2.889471433489709,
+    "sample_indices": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+    "schedule": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95"
+  },
+  "split_sha256": "696dfe10b95d39432eb8575047719f7634e3a4a2e3d56646c2408bfbe281e755",
+  "vggt_high160_sha256": "1c7b9bb69cb433a1c265c995a13442e0b600bb7e80aa202073e8ff57958050e6",
+  "predictions_keys": [
+    "A_R0_0",
+    "A_R4_1000"
+  ],
+  "raw_sha256": "cebb7a83169b57add330d0d3054bcc8d8ec5e987fc1cf0e1b620934a190c2b81",
+  "frozen_sha256": "f0b3efcfae86767ea32d06872a9690e8dcc5d7255a900ebe1ccb7c973f1a7334",
+  "exact_matches": [
+    "ids",
+    "K",
+    "rgb",
+    "raw",
+    "anchor_poses",
+    "depth_scaled_once",
+    "scene_scale",
+    "source_ids",
+    "initial_color",
+    "schedule",
+    "G0=G1 XYZ"
+  ],
+  "G2_transport_abs_max": 4.5708344131867307e-07,
+  "cloud_sha256": {
+    "G3": "76794d63988e9ac578ced7f537c273c606ccd4c22ba086c428a2c4726ba0c5b6",
+    "G4": "895d2f68e6f6fc51e5ed0f42ad8cb488d69c654e476d5d67eb083203069bbac8",
+    "G0": "c123ba9be335be1be3ac324d7d2c447811237f1de59f1aa5dca4eeda2b414c96",
+    "G1": "c123ba9be335be1be3ac324d7d2c447811237f1de59f1aa5dca4eeda2b414c96",
+    "G2": "068eec2621a7c1ca4067cef6c704651c5ce3a15a1e809fcdd3862cb43828d806"
+  },
+  "versions": {
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "gsplat": "1.4.0",
+    "lpips": "0.1.4",
+    "torchvision": "0.17.2+cu121"
+  }
+}
