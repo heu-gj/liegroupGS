@@ -1,0 +1,25 @@
+{
+  "group": "G1",
+  "description": "R4 + original cloud",
+  "scene_sha": "2ed5291727f3862caefa05f52c7f8e3e3a5415e71329f3171efff1d056639ea2",
+  "init_sha": "ef862a38582badb4cbe83cab75c4ce87613424b62edb36d1cdcb120300ae6761",
+  "camera_sha": "d8602126ac45317f3de35435085844eafb022dca3da457c6d133512a6f5f91f5",
+  "xyz_sha": "c123ba9be335be1be3ac324d7d2c447811237f1de59f1aa5dca4eeda2b414c96",
+  "source_behind": 0,
+  "source_px_median": 1.2971230189252134,
+  "source_px_p90": 9.71002012229993,
+  "initial_empty_train": [],
+  "mean_initial_loss": 0.08977935809109892,
+  "smoke_grad_norms": [
+    0.04452734440565109,
+    0.028271261602640152,
+    0.03372574970126152,
+    0.055346596986055374,
+    0.03322366997599602,
+    0.028958607465028763,
+    0.03929302841424942,
+    0.03085370361804962,
+    0.04101936146616936,
+    0.034859057515859604
+  ]
+}

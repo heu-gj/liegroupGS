@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "E5a": "cebfbc648a6c21bbfaca75a35ad0bc763fc144716781d424a3974ce1edaa9f18",
+    "init": "197f13d4fff108cc4fc372e27c3b8e4514402b581d4927db0f8345efadfb9156",
+    "R4": "9edeab64c1b29ebc91aa6faffa14b9d13c72f4f400219c563125d15ae9816a91",
+    "predictions": "c614c66ca2a70fd4d8a0615713094bc9b0d3f04890e01cffd3bd18f17218571f",
+    "scale": 2.889471433489709,
+    "sample_indices": "78a4799ffaa03ed4d1a505edb33b05d163831cfc0daead5b9a3962d46c962e61",
+    "schedule": "e3bacd9183f321ac95a28699900ee65cfff13a0bdf8777c238994fec2cfb1c95"
+  },
+  "clouds": "935fedc8d886a12ff6f1ae5cc9f90c899b39a6d13b8efb94a8b2380792b928bc",
+  "init_records": {
+    "G0": "162886801c7338c1d953c8d10505198db96f6aaf1bc46011d63dbc182899f73a",
+    "G1": "bb0f741d5da1f93cb24f0885cb5a4353cb3787f3548a071cbe5a6f5a966894fc",
+    "G2": "dc12896e96d06b0c04ac181472230fa38e7e3a5af9369eb6927b4cdc18f83ed3",
+    "G3": "9400a933624217eb56601e872b29af3f69eebadc3ed28b343b11d46096267e62",
+    "G4": "caf05c04b8e9abc588a4f07e3bdc4ad62ceb2bdf7c4b51d64ecb7ae16296678a"
+  },
+  "scripts": {
+    "__init__.py": "129bad44730aec103d27ad076cc66fae6fcd7a9210ce80add02ed6adab6a9772",
+    "cloud.py": "28a0120822129c37ec85daa45622516a7ea23c5d70ed325b2fcf43d715264f56",
+    "experiment.py": "76b047c51aa4725a1468e3d7c127371d9e80ee8da8936a67b2307c460471f3d3",
+    "history.py": "af15e953e4d36b4b7ef0094acf135243340da6f8c0e1eaac761140a7cb407e4b",
+    "preview.py": "ebe94f7256f12d0ca60f6cca5b0ea3f3e3e9326f4ce3a059c44f5c0a09a4864f",
+    "run.py": "66beb987aef3151eef7fabd29170392718dacd01a6ba04779e031ddd9ece03d3",
+    "synthetic.py": "6ef2024212999afb1515ace6198f6a62241a3c3824568c0e41ebb1aaff4edb26",
+    "test_cloud.py": "cc9631a202c0c6fee5085c3ae6b0bb7faaed7d9998e3ba128a6b4b43cdf3bfbf",
+    "test_design.py": "d258f6455722b389684db03c92b805bbfd8333b3f5bf1ed2c3011a4473d71122"
+  },
+  "trainer": "4da05bc2dfb8840991deef39a03e41bcc5999e99356ea0398c1966589ed10f75",
+  "evaluator": "23a9748a660386323007f9f9dcbcf6502e65769c15ec4e75dd1fc5db092438e7"
+}

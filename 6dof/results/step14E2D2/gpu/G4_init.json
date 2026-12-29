@@ -1,0 +1,48 @@
+{
+  "group": "G4",
+  "description": "VGGT + fused cloud",
+  "scene_sha": "263b40ca864f3078a7d73adc68fd3d979a06aa722cabf7405770e2fb92a7db79",
+  "init_sha": "7020d6489df66a55496fefaa37d4b3df3c90577b2d0a6f1636a6d1d39512ca53",
+  "camera_sha": "cd3a92b014899b2fa2d1b4635cbb9d9dc9d27c0a0cf0a2a791161bff05f2796a",
+  "support_histogram": [
+    1051,
+    989,
+    1094,
+    5566,
+    4363,
+    3371,
+    7566
+  ],
+  "points_changed": 18687,
+  "held_offsets": {
+    "common": 66489,
+    "lost": 69,
+    "gained": 71,
+    "median_abs_log_z_before_after": [
+      0.0076237293983756555,
+      0.006081773201076537
+    ],
+    "p90_abs_log_z_before_after": [
+      0.05190743848148272,
+      0.044747883274917036
+    ]
+  },
+  "xyz_sha": "895d2f68e6f6fc51e5ed0f42ad8cb488d69c654e476d5d67eb083203069bbac8",
+  "source_behind": 0,
+  "source_px_median": 5.400937349235762e-06,
+  "source_px_p90": 1.2124886367476355e-05,
+  "initial_empty_train": [],
+  "mean_initial_loss": 0.08905400289666085,
+  "smoke_grad_norms": [
+    0.04673910140991211,
+    0.028726760298013687,
+    0.033511023968458176,
+    0.053026989102363586,
+    0.03285383805632591,
+    0.028887126594781876,
+    0.039376530796289444,
+    0.031268469989299774,
+    0.0452522449195385,
+    0.03284769505262375
+  ]
+}
