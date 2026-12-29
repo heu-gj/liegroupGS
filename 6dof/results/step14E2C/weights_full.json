@@ -1,0 +1,3755 @@
+{
+  "A2": {
+    "phase": "full",
+    "method": "A2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 24198,
+      "trainable": 24198,
+      "frozen": 0,
+      "modules": {
+        "head": 24198
+      },
+      "stored_basis": false
+    },
+    "gate_init": 1.0,
+    "train_s": 2.3444408550858498,
+    "peak_mib": 66.4072265625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A2/curve.npy",
+      "sha256": "40c3d90ffb082c4c6481d390c4a1e3721fb27caacc1a0838448f0e2e5d3e98aa",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A2/1000.pt",
+        "sha256": "afe599e355a54e3487620faa463394a1543c26f3c4719b2ea2039ed26922f6ad",
+        "bytes": 99989,
+        "step": 1000,
+        "train_s": 2.3444408550858498
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A2/record.json",
+      "sha256": "b98837539a9898d9112baf1164c534f4491ba1c7df0d8207db5981fb960a5735",
+      "bytes": 5984
+    }
+  },
+  "A3": {
+    "phase": "full",
+    "method": "A3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.351078358478844,
+    "peak_mib": 66.60791015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A3/curve.npy",
+      "sha256": "4ff56232f11de377927bf61fb1d9b6a565140e5252304cdba65e7bc1f268fa6d",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A3/1000.pt",
+        "sha256": "b993e36e763923658297f006abde721d42e9642700a0c5dd22f9f4467cc45055",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.351078358478844
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A3/record.json",
+      "sha256": "aca1d612af378a4c37a91481ed227e1416504c341a97efd45a7212c78f5db7ee",
+      "bytes": 6035
+    }
+  },
+  "A4": {
+    "phase": "full",
+    "method": "A4",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.249058960005641,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A4/curve.npy",
+      "sha256": "df8359ee2dbf1a8713028140e435571a07162162ee8e90acd826611cf5c03ef6",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A4/1000.pt",
+        "sha256": "da4c321565abb989e6b73bb7f0f6be170106fac17d80470d5c855b570327bb01",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.249058960005641
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A4/record.json",
+      "sha256": "1e57ea0ebc1b161305f568c33f873ada5f93a52f0811cf068b6e6e0f1c4bd687",
+      "bytes": 6013
+    }
+  },
+  "B1": {
+    "phase": "full",
+    "method": "B1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2693386264145374,
+    "peak_mib": 66.60791015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B1/curve.npy",
+      "sha256": "8a9bae6319d5e4478ca6d6f76766879da28b6e520696243ff40413f98ea47680",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B1/1000.pt",
+        "sha256": "f10f822b8b40a20ba6160b8bfe93c3a4ca92d29c16cbdea49c84750a1750ceb2",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2693386264145374
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B1/record.json",
+      "sha256": "ca975a51075322cd33fd8b1f940d48b1e311938a7b7e9f8caba792390a345975",
+      "bytes": 6075
+    }
+  },
+  "B2": {
+    "phase": "full",
+    "method": "B2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2493009017780423,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B2/curve.npy",
+      "sha256": "c8317c0e531eb6bbec785332d2d9eb49e8c1720cd78a1925a77569e83eab62f3",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B2/1000.pt",
+        "sha256": "7f5b71aa074f5955188770f28a7909ab5f8a4ad5384fde56a3f5760a91f1a962",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2493009017780423
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B2/record.json",
+      "sha256": "1f91ee762f5d1c61ccd0faade87c8be4d1d160de039a24f3fa55021524b45ae5",
+      "bytes": 6070
+    }
+  },
+  "B3": {
+    "phase": "full",
+    "method": "B3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.252376452088356,
+    "peak_mib": 66.60791015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B3/curve.npy",
+      "sha256": "ae3a4852d82e90b8dbc87ab2b72fca87669300dcffa9aa953dae9227f7c63b4d",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B3/1000.pt",
+        "sha256": "bfb23e59e5a9eafe057a2a22a049b033c84df0d961e46c69f8616b0e4b6969bc",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.252376452088356
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B3/record.json",
+      "sha256": "89952ad6c5373270ed3542faa981dc43a55d6dcb7e1e16d46f1b55185df90942",
+      "bytes": 6089
+    }
+  },
+  "B4": {
+    "phase": "full",
+    "method": "B4",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.248426673002541,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B4/curve.npy",
+      "sha256": "6704e2c5773ca2e86a9f2ac035d7065d423d7bb20fbe5e51221ee719a225a692",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B4/1000.pt",
+        "sha256": "cac182fd3c328ea637dbe9c25c37bfce8259658950e1f00393c2e51fcf39fbad",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.248426673002541
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B4/record.json",
+      "sha256": "9673acc6c219e0550875eac7ed5cc3597d5894f9d2a3d3cba328e0c5c0e8610c",
+      "bytes": 6138
+    }
+  },
+  "B5": {
+    "phase": "full",
+    "method": "B5",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2672511087730527,
+    "peak_mib": 66.60791015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B5/curve.npy",
+      "sha256": "979c65ce7044b35b76a5113031f43f10326a41aa098dc56ac96a49b3f65554cc",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B5/1000.pt",
+        "sha256": "56d2311e701a731737955b51f2989788f5875d4ef1f4a950105dfc043b02ac2f",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2672511087730527
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B5/record.json",
+      "sha256": "630acaf8bfc3e1206cb57103eca93f81b062ee275edba356bc99c8c3b1a6844c",
+      "bytes": 6172
+    }
+  },
+  "U1": {
+    "phase": "full",
+    "method": "U1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2485416075214744,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/U1/curve.npy",
+      "sha256": "e65962b79502b3050d712ad5f69f2bd1ef54498b8fad00b17e7141946e3873a2",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/U1/1000.pt",
+        "sha256": "4df38cbbe08089a838d10e5a6e9d0d110505745dd85e7dc036cfbc38e6d749b6",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2485416075214744
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/U1/record.json",
+      "sha256": "86a793563a67da71105092ad35188c0d51fc2bc9e8e93a93fdf3e942f82eaa4c",
+      "bytes": 6049
+    }
+  },
+  "C1": {
+    "phase": "full",
+    "method": "C1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40023,
+      "trainable": 33991,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 9921,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.4650251269340515,
+    "train_s": 2.3457539277151227,
+    "peak_mib": 66.9541015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C1/curve.npy",
+      "sha256": "28d273680efde5ddfe9d323e3049a6b22e5304d07337085e1e823ed435de67c1",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C1/1000.pt",
+        "sha256": "f861b53baf62a0a54465e4a0390eb0c608c6f0c4275586341e1e853d8886cea8",
+        "bytes": 166482,
+        "step": 1000,
+        "train_s": 2.3457539277151227
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C1/record.json",
+      "sha256": "6748cd41b51179b0f7e87ca31205feb81868ac9074deca0a14cf5f9f1d71a20e",
+      "bytes": 6067
+    }
+  },
+  "C2": {
+    "phase": "full",
+    "method": "C2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40056,
+      "trainable": 34024,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 9954,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.49957138299942017,
+    "train_s": 2.351126971654594,
+    "peak_mib": 66.9560546875,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C2/curve.npy",
+      "sha256": "a326b404385da74a060d37f349df48f9490d62b79ec0aa57defa716fe57fdccd",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C2/1000.pt",
+        "sha256": "a3d5d9baad482c8b3ffe06743d51f09b8b5914e08e70fe14602ea77795bc8713",
+        "bytes": 166610,
+        "step": 1000,
+        "train_s": 2.351126971654594
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C2/record.json",
+      "sha256": "7dca61acb1d06c709de9c79f9392d96d89624fe602e9dac585a4903112326076",
+      "bytes": 6063
+    }
+  },
+  "C3": {
+    "phase": "full",
+    "method": "C3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40056,
+      "trainable": 34024,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 9954,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.49957138299942017,
+    "train_s": 2.355095379985869,
+    "peak_mib": 67.087890625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C3/curve.npy",
+      "sha256": "0be5f23c22ffc80e2df48d0b31c4880fdf893bfe942e2cdc090d133340c03194",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C3/1000.pt",
+        "sha256": "eaf880919f405d71cffab11bdd689688e5d667be7bb3e7eb73336a11693fb3de",
+        "bytes": 166610,
+        "step": 1000,
+        "train_s": 2.355095379985869
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C3/record.json",
+      "sha256": "7f11687a557a3181b447d3ebec931b54c5faab698f80d55154fddab7fbc751a1",
+      "bytes": 6095
+    }
+  },
+  "C4": {
+    "phase": "full",
+    "method": "C4",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40056,
+      "trainable": 34024,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 9954,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.49957138299942017,
+    "train_s": 2.3751274524256587,
+    "peak_mib": 66.9560546875,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C4/curve.npy",
+      "sha256": "184ee40ee9772d54b626d9d943d27a47031d169af4490a5cb93fc30c43ba65c8",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C4/1000.pt",
+        "sha256": "3872ca39fae62339f84c11c733263c1b82bf98d70fa61136656bc37464792794",
+        "bytes": 166610,
+        "step": 1000,
+        "train_s": 2.3751274524256587
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C4/record.json",
+      "sha256": "8d42b13c3d4b7b4a18e160632634eb06b34293dda1c2df930ed18e4f0d2c8953",
+      "bytes": 6147
+    }
+  },
+  "C5": {
+    "phase": "full",
+    "method": "C5",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.48244646191596985,
+    "train_s": 2.338358181528747,
+    "peak_mib": 66.97119140625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C5/curve.npy",
+      "sha256": "28269dbedbaf78457b97b7fa8e0d484e4ea887b296a09119d43660e4e64440b4",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C5/1000.pt",
+        "sha256": "70f1c61c54b10b8d7207687df9cd4415c3dc1525963e42a31ab4a8fcf8957074",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.338358181528747
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C5/record.json",
+      "sha256": "06196637204a7910961e8973e3c922e9c0dbf385d02e9dcbb983a77919abd710",
+      "bytes": 6061
+    }
+  },
+  "G2M": {
+    "phase": "full",
+    "method": "G2M",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40056,
+      "trainable": 34024,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 9954,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.49959030747413635,
+    "train_s": 2.357285760343075,
+    "peak_mib": 66.9560546875,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/G2M/curve.npy",
+      "sha256": "0f4e349d648dfac969239ef6adf692badbb1a4ba5ce1cc14ae032e8a2fb80380",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/G2M/1000.pt",
+        "sha256": "a34a81aa6867ef32ea4461e04efff06be709984f0847f4b53bfc8b8d351225d3",
+        "bytes": 166610,
+        "step": 1000,
+        "train_s": 2.357285760343075
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/G2M/record.json",
+      "sha256": "5d5eed01b2ab9a75153730c65e21bc51a56145a56ceafb226c3ad36a64b38352",
+      "bytes": 6084
+    }
+  },
+  "V1": {
+    "phase": "full",
+    "method": "V1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.48246097564697266,
+    "train_s": 2.336171993985772,
+    "peak_mib": 66.97119140625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/V1/curve.npy",
+      "sha256": "35c3a67cf0a86990f3fd0b0ca1a2d5fac9bb6d1ccf5d335e6eaf64ceab0c55da",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/V1/1000.pt",
+        "sha256": "747c81d4d620cc6865e95ccb1396cc56b5ad52d66f5ad5c100587a8c9b3e880b",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.336171993985772
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/V1/record.json",
+      "sha256": "29428854a569a5b50ea6fad5b68cc683755f716954ee49bdab30b4c3da24f985",
+      "bytes": 6065
+    }
+  },
+  "D1": {
+    "phase": "full",
+    "method": "D1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 29907,
+      "trainable": 23875,
+      "frozen": 6032,
+      "modules": {
+        "head": 23875,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2823507487773895,
+    "peak_mib": 66.60400390625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1/curve.npy",
+      "sha256": "512e0070726ee19e5899eae297074d4703bf248aa6720434a9cb27457999dbd9",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1/1000.pt",
+        "sha256": "c649b26b484f2ef757b434b5157c20a94b284dd97cc154ab5e6eac3fb8ccd73b",
+        "bytes": 125226,
+        "step": 1000,
+        "train_s": 2.2823507487773895
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1/record.json",
+      "sha256": "c46a42586799e09ed030f69c5ff5c054da82e61041d45c88093bd368e3204555",
+      "bytes": 5950
+    }
+  },
+  "D1M": {
+    "phase": "full",
+    "method": "D1M",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 29907,
+      "trainable": 23875,
+      "frozen": 6032,
+      "modules": {
+        "head": 23875,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.255022145807743,
+    "peak_mib": 66.60400390625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1M/curve.npy",
+      "sha256": "1a4bedf2f6c45ed6e04a08528650ff0e1d664c24662bd7469c865fd394bb068f",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1M/1000.pt",
+        "sha256": "f28d6ea8b3440bd2ba402f39df8ae4695a7590cb87e77a45b2e99a860f1a15f7",
+        "bytes": 125226,
+        "step": 1000,
+        "train_s": 2.255022145807743
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1M/record.json",
+      "sha256": "edbe49403def8878a2ce5123078ea73dea10e86c5d5754ccb535c60353d3b972",
+      "bytes": 5937
+    }
+  },
+  "D2": {
+    "phase": "full",
+    "method": "D2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 29907,
+      "trainable": 23875,
+      "frozen": 6032,
+      "modules": {
+        "head": 23875,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2596239587292075,
+    "peak_mib": 66.60400390625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D2/curve.npy",
+      "sha256": "06f467efd1e51bf2e13d4a86b5f903fabe433c81b314494c4bd35d1b7f418ef1",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D2/1000.pt",
+        "sha256": "64a5de5c27371f121a0d73773fa04fc4e5dbbd3682706c0cef16d3bfbf41ebf1",
+        "bytes": 125226,
+        "step": 1000,
+        "train_s": 2.2596239587292075
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D2/record.json",
+      "sha256": "0e4bb5736b8ef676bfad4d6b101d8c9faec09a022036ce23445b37a2736ce424",
+      "bytes": 6025
+    }
+  },
+  "D3": {
+    "phase": "full",
+    "method": "D3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30118,
+      "trainable": 24086,
+      "frozen": 6032,
+      "modules": {
+        "tower_t": 12043,
+        "tower_r": 12043,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.3775408463552594,
+    "peak_mib": 66.64404296875,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D3/curve.npy",
+      "sha256": "50666f44442483e521c5f9594528052728475676e6ea379a6ca0a945aa12eac9",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D3/1000.pt",
+        "sha256": "0731aaa80545062421b5bbd0fce99e16e5d23b69b216f296722eb1e9a9e75b51",
+        "bytes": 127622,
+        "step": 1000,
+        "train_s": 2.3775408463552594
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D3/record.json",
+      "sha256": "46895f60495723ca7f31fd0ddaff50e49cf07a0cd82e3ab823af7763987f0fe0",
+      "bytes": 6071
+    }
+  },
+  "D4": {
+    "phase": "full",
+    "method": "D4",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40072,
+      "trainable": 34040,
+      "frozen": 6032,
+      "modules": {
+        "tower_t": 12043,
+        "tower_r": 12043,
+        "gates": 9954,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.5018449425697327,
+    "train_s": 2.464382356032729,
+    "peak_mib": 66.9921875,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D4/curve.npy",
+      "sha256": "8c582d59e9eb304c1af8fbe243d3c611b0c98d226afe6818d5e73f1af097e2bc",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D4/1000.pt",
+        "sha256": "570f16460d8468c598d08ff6076964349a4b8c1c10c2ee320c610a9129c97ac4",
+        "bytes": 168302,
+        "step": 1000,
+        "train_s": 2.464382356032729
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D4/record.json",
+      "sha256": "79d00a6acce762a07d7ff24ad1dd92fc355c4c090826d9bf780750f896b562c5",
+      "bytes": 6067
+    }
+  },
+  "E1": {
+    "phase": "full",
+    "method": "E1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2701267637312412,
+    "peak_mib": 66.60791015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E1/curve.npy",
+      "sha256": "33fe39368744f6989322d261c537479e62f8fed23037616a621fe0918ac144d0",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E1/1000.pt",
+        "sha256": "bccd3af313c552e10d0b0f3a928243ad2ecd1a940a2fb3d56b513ac251412d53",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2701267637312412
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E1/record.json",
+      "sha256": "f4f4b6ce86360158b3de45d04342893eee67bca369bec553747f817fe0631781",
+      "bytes": 5751
+    }
+  },
+  "E2": {
+    "phase": "full",
+    "method": "E2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2565527157858014,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E2/curve.npy",
+      "sha256": "c78c59de3d674611c326984eb170df9f761511458c706297d138f5ac7fda3c31",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E2/1000.pt",
+        "sha256": "afa745d524a1627b769d2c04bda420a95966eb821d917d4a9e1d777296a854fb",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2565527157858014
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E2/record.json",
+      "sha256": "9cbc0d05f0dc6c681e5edd8029b3682b7abcf096dd3ac9988fc990a7d1b30f3f",
+      "bytes": 5824
+    }
+  },
+  "E3": {
+    "phase": "full",
+    "method": "E3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.255435012280941,
+    "peak_mib": 66.60791015625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ],
+        [
+          0.10000000149011612,
+          0.0872664600610733
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E3/curve.npy",
+      "sha256": "2998ac623d12fbd69ab08c42c57ae4d28fd345362e3cb1fa677a639587f65431",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E3/1000.pt",
+        "sha256": "5f40e200ab91011d74357ac7599cfdfeedc0f47f4899c522ff8ee06d0eecffc0",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.255435012280941
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E3/record.json",
+      "sha256": "28f06a462a8113a09cf4dfbf3285d21933f9bde0d31926faa68ea2594840b7e4",
+      "bytes": 6014
+    }
+  },
+  "E5": {
+    "phase": "full",
+    "method": "E5",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2604543762281537,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E5/curve.npy",
+      "sha256": "1a4922fb0688f840c3f0370977e944dca2b858f31c49f4ba31790da8ebaacc43",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E5/1000.pt",
+        "sha256": "8b3ee22ec58f8182df8aa863942f38681b20ea3362d6152479c97dc18632812b",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2604543762281537
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E5/record.json",
+      "sha256": "bc0f2801ea8caa48745391fc09815d91ca4cb5763dc172c9c3908d59c4bc95fb",
+      "bytes": 6048
+    }
+  },
+  "X1": {
+    "phase": "full",
+    "method": "X1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.2060483070090413,
+    "peak_mib": 66.59326171875,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X1/curve.npy",
+      "sha256": "9c5c781d1701d98b94b986a81a27b70b99117121b8a0f22f976a196ca9e3fd40",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X1/1000.pt",
+        "sha256": "68cb2874659a051a64092c7e85883ad252838168048f8dd64f06b2f042cf898c",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.2060483070090413
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X1/record.json",
+      "sha256": "4e692e0ae3ee1f7eae09968a4a4f4f04d9549a1ae4764745bea68e9146b98037",
+      "bytes": 6023
+    }
+  },
+  "X2": {
+    "phase": "full",
+    "method": "X2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.250896162353456,
+    "peak_mib": 66.60791015625,
+    "device": "0",
+    "caps": [
+      [
+        1.2834335565567017,
+        0.5688907504081726
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X2/curve.npy",
+      "sha256": "79dd869b3d77a16b975f1139c6fcaa09d349f37a1d024ca6bd3d1c7a7d721b26",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X2/1000.pt",
+        "sha256": "551b3e1fb749e082ca12c6f97559a6bb1fed40d7941a32c1880318237db2dbdc",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.250896162353456
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X2/record.json",
+      "sha256": "92d6d99322c7fbee947d7b8cb5ce6d751165645142b3969dda74b63a6c0dfe85",
+      "bytes": 6005
+    }
+  },
+  "X3": {
+    "phase": "full",
+    "method": "X3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 24070,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.327377057634294,
+    "peak_mib": 66.6220703125,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.12402947247028351,
+          0.0872664600610733
+        ],
+        [
+          0.2476828247308731,
+          0.09191945940256119
+        ],
+        [
+          0.3708767294883728,
+          0.13616281747817993
+        ],
+        [
+          0.6161546111106873,
+          0.22026968002319336
+        ],
+        [
+          0.9789783358573914,
+          0.3338092267513275
+        ],
+        [
+          1.2188063859939575,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X3/curve.npy",
+      "sha256": "a380b351b6fb5216db4bf265257cabd80b0a0a91879fcd9944a5c0673058192c",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X3/1000.pt",
+        "sha256": "984419a3618806239ff7ac14881062d33a535c855e953830e029d70f6d4c0744",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.327377057634294
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X3/record.json",
+      "sha256": "4f1491e951e8a8fa461b6b2d5586d2290af485e19458b7031ade31496b25a2e1",
+      "bytes": 6051
+    }
+  },
+  "X4": {
+    "phase": "full",
+    "method": "X4",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 30102,
+      "trainable": 30102,
+      "frozen": 0,
+      "modules": {
+        "head": 24070,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 1.0,
+    "train_s": 2.515184302814305,
+    "peak_mib": 67.31103515625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X4/curve.npy",
+      "sha256": "7432193511782aa5c9c46efb06b2827d41c357cd967fcc1493b6ab3a8fb6c721",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X4/1000.pt",
+        "sha256": "1a777714460e0f3fff4a0e96b3a3ec7d927bd4810c298781c5c1566cc50321a5",
+        "bytes": 125994,
+        "step": 1000,
+        "train_s": 2.515184302814305
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X4/record.json",
+      "sha256": "33d13f3ce81cba103aeea01ee767b8dd8755924b631e8ca3beb5c2cf5eb1c114",
+      "bytes": 6026
+    }
+  },
+  "F1": {
+    "phase": "full",
+    "method": "F1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 34345,
+      "trainable": 34345,
+      "frozen": 0,
+      "modules": {
+        "head": 30791,
+        "gates": 3554
+      },
+      "stored_basis": false
+    },
+    "gate_init": 0.5225368738174438,
+    "train_s": 2.366897533647716,
+    "peak_mib": 66.83837890625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F1/curve.npy",
+      "sha256": "be6a29cb4ce9d89a19c1ed62cf1230022d7d8e082db9269786522bcccacb76f7",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F1/1000.pt",
+        "sha256": "2d784d1c7035f66f2141cfdad547f0466f186a072e08e66b5af44b87364f2243",
+        "bytes": 141564,
+        "step": 1000,
+        "train_s": 2.366897533647716
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F1/record.json",
+      "sha256": "7d63524935f513c4c714be21d402b250b6242de2f05809b3045ff416ce8f3450",
+      "bytes": 6208
+    }
+  },
+  "F2": {
+    "phase": "full",
+    "method": "F2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.48246097564697266,
+    "train_s": 2.3462436329573393,
+    "peak_mib": 66.97119140625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F2/curve.npy",
+      "sha256": "09a57d3fe820c005bc4d9b5a4a2f54857f67537a9d4983a65a0b0961e7a5d7f5",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F2/1000.pt",
+        "sha256": "c49a76236ed22a6869606eac4033ef2e798121ac138dfd89a6e475659f8f528a",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.3462436329573393
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F2/record.json",
+      "sha256": "635ffce59e3056a7694be357c95de0bad5fee6438351c6f77c0c20f663b0c2b8",
+      "bytes": 6267
+    }
+  },
+  "F3": {
+    "phase": "full",
+    "method": "F3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.48244646191596985,
+    "train_s": 2.3257788503542542,
+    "peak_mib": 66.97119140625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F3/curve.npy",
+      "sha256": "cd45e77f4b5bd06a786841cd123dcb91560b123c5000d37625fb8e13912283eb",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F3/1000.pt",
+        "sha256": "94918afd955b6771b9ac62dd27ff23743228d270a6a1e3910387c50d06fb2b04",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.3257788503542542
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F3/record.json",
+      "sha256": "376d9300a856939880edc33e795a07aea5a8e50b078a82dc800e05b845d9f23a",
+      "bytes": 6242
+    }
+  },
+  "N2": {
+    "phase": "full",
+    "method": "N2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.4818863570690155,
+    "train_s": 2.346591097302735,
+    "peak_mib": 66.97119140625,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N2/curve.npy",
+      "sha256": "d36c29f9ae27faec95ce304abb82dd4e58c1e3d4528a90a422f557a484a89d9a",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N2/1000.pt",
+        "sha256": "17acc896c942dc13f61f888d5a967b5722dc4e59007e35bc1a1c5094b4cf9b0b",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.346591097302735
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N2/record.json",
+      "sha256": "160d88cda791852d24f908e67284596dc5b113647a2f53e2fad8207812519a3d",
+      "bytes": 6278
+    }
+  },
+  "N3": {
+    "phase": "full",
+    "method": "N3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.4818871021270752,
+    "train_s": 2.328679855912924,
+    "peak_mib": 66.97119140625,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N3/curve.npy",
+      "sha256": "32861aeef9616a59bee22b067a5c2f85a8ccf85b63677a4b0a4af39b83c20198",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N3/1000.pt",
+        "sha256": "4041d8fae29df25bb25323ca8d55c90b6fa2c248230e29d2ee2315fa4ac1f9e9",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.328679855912924
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N3/record.json",
+      "sha256": "221a52d57aedcde4bfd7b8793602baad8c1bab2d80aa6995ae84b0378b06f3e1",
+      "bytes": 6257
+    }
+  },
+  "M1": {
+    "phase": "full",
+    "method": "M1",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.48146307468414307,
+    "train_s": 2.422604019753635,
+    "peak_mib": 68.90283203125,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.400592178106308
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M1/curve.npy",
+      "sha256": "5042682a087b3cf1a45301b855a2bfbc1db68c764c5de7bf68ba5542e04be726",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M1/1000.pt",
+        "sha256": "80241cc11a3af3a326b9d932eecf2b753888f447d549f8e86a3d251c202a4edf",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.422604019753635
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M1/record.json",
+      "sha256": "13d200c39467ffa6d0de14c165f1093630059178646f1e70b5b7c66af0ce4d8b",
+      "bytes": 6218
+    }
+  },
+  "M2": {
+    "phase": "full",
+    "method": "M2",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.4799130856990814,
+    "train_s": 2.439286886714399,
+    "peak_mib": 68.90283203125,
+    "device": "1",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.451751708984375,
+          0.400592178106308
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M2/curve.npy",
+      "sha256": "16fa97516b835a5fc74dd522be875444b518b986489cf0d1af5d5d36020468c9",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M2/1000.pt",
+        "sha256": "3d7e2945bbcdf0e4ca17316616df50246abbeddfe70bbd3663e8d53789f86372",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.439286886714399
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M2/record.json",
+      "sha256": "1f0966739861d8158d815da92a3e5bb9d4b141a4fc972889972ba11c0c750cbf",
+      "bytes": 6242
+    }
+  },
+  "M3": {
+    "phase": "full",
+    "method": "M3",
+    "steps": 1000,
+    "folds": [
+      -1
+    ],
+    "held": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "counts": {
+      "params": 40312,
+      "trainable": 34280,
+      "frozen": 6032,
+      "modules": {
+        "head": 24070,
+        "gates": 10210,
+        "encoder": 6032
+      },
+      "stored_basis": true
+    },
+    "gate_init": 0.48010197281837463,
+    "train_s": 2.497101287357509,
+    "peak_mib": 70.88623046875,
+    "device": "0",
+    "caps": [
+      [
+        0.800000011920929,
+        1.0471975803375244
+      ]
+    ],
+    "normalization": [
+      [
+        [
+          0.14787863194942474,
+          0.0872664600610733
+        ],
+        [
+          0.2953623831272125,
+          0.09191945940256119
+        ],
+        [
+          0.44234663248062134,
+          0.13616281747817993
+        ],
+        [
+          0.7349041700363159,
+          0.22026968002319336
+        ],
+        [
+          1.166646122932434,
+          0.3338092267513275
+        ],
+        [
+          1.4517518281936646,
+          0.40059220790863037
+        ]
+      ]
+    ],
+    "scripts": {
+      "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+      "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+      "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+      "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+      "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+    },
+    "data": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "curve": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M3/curve.npy",
+      "sha256": "cb0f182a70493792c79385d0ea05443fcf041f1c6eb1beb942507288581e3254",
+      "bytes": 60128
+    },
+    "checkpoints": [
+      {
+        "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M3/1000.pt",
+        "sha256": "345fcbdda7ba2b39a47c95ac48ae13791955de24d3191fb1024a8b79d5896c28",
+        "bytes": 167634,
+        "step": 1000,
+        "train_s": 2.497101287357509
+      }
+    ],
+    "record": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M3/record.json",
+      "sha256": "e1a5e6a4621dbca036c20c27065e2f9dccb1d8c90f598bf0fa4d0e6fb2bbbf47",
+      "bytes": 6224
+    }
+  }
+}

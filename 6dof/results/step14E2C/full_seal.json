@@ -1,0 +1,367 @@
+{
+  "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full_bank.npz",
+  "sha256": "8de2f53ed9a31b8bdcc394cad0b46a14bf1ef656f1c6d118b9966838b047ceea",
+  "bytes": 1248034,
+  "rows": [
+    {
+      "phase": "full",
+      "method": "A0",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_A0_1000_high",
+      "pose_sha": "cd3a92b014899b2fa2d1b4635cbb9d9dc9d27c0a0cf0a2a791161bff05f2796a",
+      "gate_sha": "9241b6b24a7b1989dc2b0722965f992ae6ca0335aadce2f4af2942378eaf7685"
+    },
+    {
+      "phase": "full",
+      "method": "A1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_A1_1000_high",
+      "pose_sha": "584e23fbafb93aae1c0b2b8956465ece1e7b8a396e034289b8a277d850d3f817",
+      "gate_sha": "9241b6b24a7b1989dc2b0722965f992ae6ca0335aadce2f4af2942378eaf7685"
+    },
+    {
+      "phase": "full",
+      "method": "S5",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_S5_1000_high",
+      "pose_sha": "2e117e225ff757c89cec1d04f869d2c331420bf31ed324ec6312baf437a236d8",
+      "gate_sha": "9241b6b24a7b1989dc2b0722965f992ae6ca0335aadce2f4af2942378eaf7685"
+    },
+    {
+      "phase": "full",
+      "method": "A2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_A2_1000_high",
+      "pose_sha": "cacb9a327ed2a297416f15e48cd58c70d3531f2ca41ba8edf7a3ed2e3fdf1e9a",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "A3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_A3_1000_high",
+      "pose_sha": "fc88b88a3f6d6c5f8998fbc4bfbbc4c4ca3ac7f9cea5ace914fcef77d319b4be",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "A4",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_A4_1000_high",
+      "pose_sha": "61bde55331248336175bc4cf89c83bc1468fc5effd4c758500543f7c73a9be96",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "B1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_B1_1000_high",
+      "pose_sha": "0b052a6132ffc9055c004139ca6ccaf33047a77074519e0407a27c7a967fd21a",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "B2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_B2_1000_high",
+      "pose_sha": "1bdefd944e49a7bc4e1b9d25583c6502896e47ae7c3e841ff1f23b0ac82d6c2c",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "B3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_B3_1000_high",
+      "pose_sha": "d9e10a6847acec85275eb4c455b9d6e11f28f628b83c3c3323881ca8037a793b",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "B4",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_B4_1000_high",
+      "pose_sha": "76c595c219e3d9a9c1d6045b54576647bb1592f4363a71869600730535a2d4ce",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "B5",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_B5_1000_high",
+      "pose_sha": "6b7bfde7c8995ad73da470042c7d3add7a0e824956b9b1238f375b8451699c57",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "U1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_U1_1000_high",
+      "pose_sha": "2a4d9fff7b32750aa591e724e24c956ff34dc2ee78dabb3f13e8956e985ef223",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "C1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_C1_1000_high",
+      "pose_sha": "76bf1fa8e780ad15b6c8ec26d9bf7dbb9ee82d67f0abc5a548a5d1ab5951c4dd",
+      "gate_sha": "b2b348f269d1b2f20d04ec7bbf439c31112f4dc3458a813ee74a33375b0c3dc9"
+    },
+    {
+      "phase": "full",
+      "method": "C2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_C2_1000_high",
+      "pose_sha": "75e33fbeaacd0420bcfded6fa67d98b7d8397e56b0006b517e75d47f02be259c",
+      "gate_sha": "85d8ee036ce7c5c8e02e747f3f40798656761be76d321428c985d825f2407c6a"
+    },
+    {
+      "phase": "full",
+      "method": "C3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_C3_1000_high",
+      "pose_sha": "9c642909c2889eb5571f330cb0ae42a134923f265e64e00884682fcf6d12f358",
+      "gate_sha": "8d6544f5414f74cfe303f6d85dde5d1e0d2c21ef078b2dacbd328ae09a9bb20d"
+    },
+    {
+      "phase": "full",
+      "method": "C4",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_C4_1000_high",
+      "pose_sha": "1908d9ff01cc0c042d525738d67bfea61f9a6d43151f26f6806d9683feeadd31",
+      "gate_sha": "566fc18085f9f62a948ee37916c331c63f1cb9906812b984f90149c21026e987"
+    },
+    {
+      "phase": "full",
+      "method": "C5",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_C5_1000_high",
+      "pose_sha": "a4571258c643a898ef71b64bd76951636ae944bde022f19a9f65d32b9cb057e9",
+      "gate_sha": "161456b002f1a0c4fd08cb9332efda2dc1f4163796c953345d127e888c066e73"
+    },
+    {
+      "phase": "full",
+      "method": "G2M",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_G2M_1000_high",
+      "pose_sha": "23c9b237dbbae863551fd8710b14e960da2ee4eeb9525758999ea5226fe94a88",
+      "gate_sha": "3238fba3d86e6ca09fbda5a11657183c189bd575f2483860b6cb2480ca769817"
+    },
+    {
+      "phase": "full",
+      "method": "V1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_V1_1000_high",
+      "pose_sha": "8ff0c908d84dc165a772dfe3190be1bcd4d506afb673aa719de4fdc654f629d2",
+      "gate_sha": "bbb9575edb412c75630dff4ca34b03bc6277afa590aa47bf8cdb16540b0a6fee"
+    },
+    {
+      "phase": "full",
+      "method": "D1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_D1_1000_high",
+      "pose_sha": "da4c2ec0707cfb1749168ef40e989de687abf77faa5abdbb8924e2022af41f00",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "D1M",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_D1M_1000_high",
+      "pose_sha": "cae9ee1e66e1bca6dd620326d7688851b302f74deb44b866b03fbb228576800f",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "D2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_D2_1000_high",
+      "pose_sha": "3b9ecbd690ff93cbda42aa735cb6d2ac8d96b80845c3e8379c05b4bc2b313405",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "D3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_D3_1000_high",
+      "pose_sha": "db1d62263e2cd71d8b6fb8b3d9f1f15c9052a4723a291fbd9abc4e4449f5c2fa",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "D4",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_D4_1000_high",
+      "pose_sha": "f672e0a6790e65291907f91e601cd81c05004f231e3b186132bf78066041eab5",
+      "gate_sha": "bf9b73bb2b852f2ad055be5d6a4333d09e5aef8368a227b9349bb04ab50cac2c"
+    },
+    {
+      "phase": "full",
+      "method": "E1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_E1_1000_high",
+      "pose_sha": "c92d3ea1b18f3f0ed6096059cd21719ab7bdf206e5bbd03057015c5b215b1591",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "E2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_E2_1000_high",
+      "pose_sha": "bf503d4687ecb0b2de5268507e63985324fb7ac20f2d63c3625b4a7e73fa8378",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "E3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_E3_1000_high",
+      "pose_sha": "1f727a2b0527444fc3745ecb4a4bbe646bd2241cef856510461584a8d2c7831b",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "E5",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_E5_1000_high",
+      "pose_sha": "3bce49a6059ba3a6e88601496f479c4e410c959736ae8f4646d44ccc34c02100",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "X1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_X1_1000_high",
+      "pose_sha": "689c508c5be51d056c7139bce42e1cbe0e0e9623342fee5905455b96ef9f8203",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "X2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_X2_1000_high",
+      "pose_sha": "9ce9c684fa9663aea4fdedfe453d134d654e893c72dc31c3b7d5c82b0db4bdd2",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "X3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_X3_1000_high",
+      "pose_sha": "9b21a0e0aa17d1e178d218ff8d177311c373b2e9ad00569a83ce59e2357c1878",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "X4",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_X4_1000_high",
+      "pose_sha": "8069ef30c64691e1786f456f17c521a25e630051e117fcc4a6f03c3fe62dbab0",
+      "gate_sha": "d13ef5fc0a2e9eebda940d8b0f48a7957cf116ca87908b3ac1039affa9991561"
+    },
+    {
+      "phase": "full",
+      "method": "F1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_F1_1000_high",
+      "pose_sha": "a61543573b32e01b808ff803aba4cc42f32a5bc655b78634e131ad2866e27905",
+      "gate_sha": "b6fc64f10da2ae062ee6348cec8d8dddbec89d9f9c1261981a5c34bd866a324a"
+    },
+    {
+      "phase": "full",
+      "method": "F2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_F2_1000_high",
+      "pose_sha": "e48acd65458acfe129e89b4f2c3344c31a9c6998614bb1e429feb14607f0723f",
+      "gate_sha": "da0170a00620085cbdea6ab83a66b12609dcbf39df2fd8252cc9e499c43749a7"
+    },
+    {
+      "phase": "full",
+      "method": "F3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_F3_1000_high",
+      "pose_sha": "486547919982083170ca9f42341b1b4db0a26743577fd041340a344ede8f67df",
+      "gate_sha": "68ae706f6348bc5f6022f657ca693d94b2474bd2c7e364b9445c61191c183343"
+    },
+    {
+      "phase": "full",
+      "method": "N2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_N2_1000_high",
+      "pose_sha": "9cc8d72589a1bdd531b691a50b229d3b4f8a094e8c292f7ec9c8712fbe1efcdb",
+      "gate_sha": "0f3989b158e81cbc070bc921347b008ab459cf9eab7e777a7801ad1c42475ad8"
+    },
+    {
+      "phase": "full",
+      "method": "N3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_N3_1000_high",
+      "pose_sha": "4a1ba980f6bb177928e668c23081ce58f4c44840494e1eda4cebac1f7a7a9be6",
+      "gate_sha": "6d4255b8606b288fe72184029a8006e8f0f3263a2707c7cda2c64afe8d83ab43"
+    },
+    {
+      "phase": "full",
+      "method": "M1",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_M1_1000_high",
+      "pose_sha": "11abbba3e000d2fd320d82dd3c1da86a1f737ae74b285a8bb4551112897d3171",
+      "gate_sha": "364fa2aa9ea0136856d53398ed54346ca415f69cc29bea01aea6dea5b9876e99"
+    },
+    {
+      "phase": "full",
+      "method": "M2",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_M2_1000_high",
+      "pose_sha": "15fd9a9a385b001c8fa3bfcd528667ae0ea4204c2c8327c2fa7677a9607a20fb",
+      "gate_sha": "4aba1f48a727d4e95d28a1fe93486bc41c45ae0f65c595c2f76b5a27529004c7"
+    },
+    {
+      "phase": "full",
+      "method": "M3",
+      "step": 1000,
+      "domain": "high",
+      "key": "full_M3_1000_high",
+      "pose_sha": "d710207741357ae3dca29ae19ce2774604ee362c1d39c51fb42a9c1e14cacb72",
+      "gate_sha": "d94b5254a176135e296d6490a70b565d9f7327015de775c21222399511542308"
+    }
+  ]
+}

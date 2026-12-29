@@ -1,0 +1,1287 @@
+{
+  "models": {
+    "A2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A2/1000.pt",
+      "sha256": "afe599e355a54e3487620faa463394a1543c26f3c4719b2ea2039ed26922f6ad",
+      "bytes": 99989,
+      "step": 1000,
+      "train_s": 2.3444408550858498,
+      "features": {
+        "kind": "G",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 24198,
+        "trainable": 24198,
+        "frozen": 0,
+        "modules": {
+          "head": 24198
+        },
+        "stored_basis": false
+      },
+      "api_replay": true
+    },
+    "A3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A3/1000.pt",
+      "sha256": "b993e36e763923658297f006abde721d42e9642700a0c5dd22f9f4467cc45055",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.351078358478844,
+      "features": {
+        "kind": "M",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "A4": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/A4/1000.pt",
+      "sha256": "da4c321565abb989e6b73bb7f0f6be170106fac17d80470d5c855b570327bb01",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.249058960005641,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "B1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B1/1000.pt",
+      "sha256": "f10f822b8b40a20ba6160b8bfe93c3a4ca92d29c16cbdea49c84750a1750ceb2",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2693386264145374,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 2,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "B2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B2/1000.pt",
+      "sha256": "7f5b71aa074f5955188770f28a7909ab5f8a4ad5384fde56a3f5760a91f1a962",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2493009017780423,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "B3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B3/1000.pt",
+      "sha256": "bfb23e59e5a9eafe057a2a22a049b033c84df0d961e46c69f8616b0e4b6969bc",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.252376452088356,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": true,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "B4": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B4/1000.pt",
+      "sha256": "cac182fd3c328ea637dbe9c25c37bfce8259658950e1f00393c2e51fcf39fbad",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.248426673002541,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 2,
+        "scale": true,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "B5": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/B5/1000.pt",
+      "sha256": "56d2311e701a731737955b51f2989788f5875d4ef1f4a950105dfc043b02ac2f",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2672511087730527,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "U1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/U1/1000.pt",
+      "sha256": "4df38cbbe08089a838d10e5a6e9d0d110505745dd85e7dc036cfbc38e6d749b6",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2485416075214744,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 1,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "C1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C1/1000.pt",
+      "sha256": "f861b53baf62a0a54465e4a0390eb0c608c6f0c4275586341e1e853d8886cea8",
+      "bytes": 166482,
+      "step": 1000,
+      "train_s": 2.3457539277151227,
+      "features": {
+        "kind": "D",
+        "gate": 1,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40023,
+        "trainable": 33991,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 9921,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "C2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C2/1000.pt",
+      "sha256": "a3d5d9baad482c8b3ffe06743d51f09b8b5914e08e70fe14602ea77795bc8713",
+      "bytes": 166610,
+      "step": 1000,
+      "train_s": 2.351126971654594,
+      "features": {
+        "kind": "D",
+        "gate": 2,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40056,
+        "trainable": 34024,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 9954,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "C3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C3/1000.pt",
+      "sha256": "eaf880919f405d71cffab11bdd689688e5d667be7bb3e7eb73336a11693fb3de",
+      "bytes": 166610,
+      "step": 1000,
+      "train_s": 2.355095379985869,
+      "features": {
+        "kind": "D",
+        "gate": 2,
+        "identity": 2,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40056,
+        "trainable": 34024,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 9954,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "C4": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C4/1000.pt",
+      "sha256": "3872ca39fae62339f84c11c733263c1b82bf98d70fa61136656bc37464792794",
+      "bytes": 166610,
+      "step": 1000,
+      "train_s": 2.3751274524256587,
+      "features": {
+        "kind": "D",
+        "gate": 2,
+        "identity": 2,
+        "scale": true,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40056,
+        "trainable": 34024,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 9954,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "C5": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/C5/1000.pt",
+      "sha256": "70f1c61c54b10b8d7207687df9cd4415c3dc1525963e42a31ab4a8fcf8957074",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.338358181528747,
+      "features": {
+        "kind": "D",
+        "gate": 3,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "G2M": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/G2M/1000.pt",
+      "sha256": "a34a81aa6867ef32ea4461e04efff06be709984f0847f4b53bfc8b8d351225d3",
+      "bytes": 166610,
+      "step": 1000,
+      "train_s": 2.357285760343075,
+      "features": {
+        "kind": "M",
+        "gate": 2,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40056,
+        "trainable": 34024,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 9954,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "V1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/V1/1000.pt",
+      "sha256": "747c81d4d620cc6865e95ccb1396cc56b5ad52d66f5ad5c100587a8c9b3e880b",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.336171993985772,
+      "features": {
+        "kind": "M",
+        "gate": 3,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "D1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1/1000.pt",
+      "sha256": "c649b26b484f2ef757b434b5157c20a94b284dd97cc154ab5e6eac3fb8ccd73b",
+      "bytes": 125226,
+      "step": 1000,
+      "train_s": 2.2823507487773895,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "rot",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 29907,
+        "trainable": 23875,
+        "frozen": 6032,
+        "modules": {
+          "head": 23875,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "D1M": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D1M/1000.pt",
+      "sha256": "f28d6ea8b3440bd2ba402f39df8ae4695a7590cb87e77a45b2e99a860f1a15f7",
+      "bytes": 125226,
+      "step": 1000,
+      "train_s": 2.255022145807743,
+      "features": {
+        "kind": "M",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "rot",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 29907,
+        "trainable": 23875,
+        "frozen": 6032,
+        "modules": {
+          "head": 23875,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "D2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D2/1000.pt",
+      "sha256": "64a5de5c27371f121a0d73773fa04fc4e5dbbd3682706c0cef16d3bfbf41ebf1",
+      "bytes": 125226,
+      "step": 1000,
+      "train_s": 2.2596239587292075,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "trans",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 29907,
+        "trainable": 23875,
+        "frozen": 6032,
+        "modules": {
+          "head": 23875,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "D3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D3/1000.pt",
+      "sha256": "0731aaa80545062421b5bbd0fce99e16e5d23b69b216f296722eb1e9a9e75b51",
+      "bytes": 127622,
+      "step": 1000,
+      "train_s": 2.3775408463552594,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "split",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30118,
+        "trainable": 24086,
+        "frozen": 6032,
+        "modules": {
+          "tower_t": 12043,
+          "tower_r": 12043,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "D4": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/D4/1000.pt",
+      "sha256": "570f16460d8468c598d08ff6076964349a4b8c1c10c2ee320c610a9129c97ac4",
+      "bytes": 168302,
+      "step": 1000,
+      "train_s": 2.464382356032729,
+      "features": {
+        "kind": "D",
+        "gate": 2,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "split",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40072,
+        "trainable": 34040,
+        "frozen": 6032,
+        "modules": {
+          "tower_t": 12043,
+          "tower_r": 12043,
+          "gates": 9954,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "E1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E1/1000.pt",
+      "sha256": "bccd3af313c552e10d0b0f3a928243ad2ecd1a940a2fb3d56b513ac251412d53",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2701267637312412,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 1,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "E2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E2/1000.pt",
+      "sha256": "afa745d524a1627b769d2c04bda420a95966eb821d917d4a9e1d777296a854fb",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2565527157858014,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 2,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "E3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E3/1000.pt",
+      "sha256": "5f40e200ab91011d74357ac7599cfdfeedc0f47f4899c522ff8ee06d0eecffc0",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.255435012280941,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 3,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "E5": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/E5/1000.pt",
+      "sha256": "8b3ee22ec58f8182df8aa863942f38681b20ea3362d6152479c97dc18632812b",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2604543762281537,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 5,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "X1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X1/1000.pt",
+      "sha256": "68cb2874659a051a64092c7e85883ad252838168048f8dd64f06b2f042cf898c",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.2060483070090413,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "none",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "X2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X2/1000.pt",
+      "sha256": "551b3e1fb749e082ca12c6f97559a6bb1fed40d7941a32c1880318237db2dbdc",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.250896162353456,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "adaptive",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "X3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X3/1000.pt",
+      "sha256": "984419a3618806239ff7ac14881062d33a535c855e953830e029d70f6d4c0744",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.327377057634294,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": true,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 24070,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "X4": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/X4/1000.pt",
+      "sha256": "1a777714460e0f3fff4a0e96b3a3ec7d927bd4810c298781c5c1566cc50321a5",
+      "bytes": 125994,
+      "step": 1000,
+      "train_s": 2.515184302814305,
+      "features": {
+        "kind": "D",
+        "gate": 0,
+        "identity": 0,
+        "scale": false,
+        "shape": false,
+        "corr": false,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "tune",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 30102,
+        "trainable": 30102,
+        "frozen": 0,
+        "modules": {
+          "head": 24070,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "F1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F1/1000.pt",
+      "sha256": "2d784d1c7035f66f2141cfdad547f0466f186a072e08e66b5af44b87364f2243",
+      "bytes": 141564,
+      "step": 1000,
+      "train_s": 2.366897533647716,
+      "features": {
+        "kind": "G",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 34345,
+        "trainable": 34345,
+        "frozen": 0,
+        "modules": {
+          "head": 30791,
+          "gates": 3554
+        },
+        "stored_basis": false
+      },
+      "api_replay": true
+    },
+    "F2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F2/1000.pt",
+      "sha256": "c49a76236ed22a6869606eac4033ef2e798121ac138dfd89a6e475659f8f528a",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.3462436329573393,
+      "features": {
+        "kind": "M",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "F3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/F3/1000.pt",
+      "sha256": "94918afd955b6771b9ac62dd27ff23743228d270a6a1e3910387c50d06fb2b04",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.3257788503542542,
+      "features": {
+        "kind": "D",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "N2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N2/1000.pt",
+      "sha256": "17acc896c942dc13f61f888d5a967b5722dc4e59007e35bc1a1c5094b4cf9b0b",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.346591097302735,
+      "features": {
+        "kind": "M",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "random",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "N3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/N3/1000.pt",
+      "sha256": "4041d8fae29df25bb25323ca8d55c90b6fa2c248230e29d2ee2315fa4ac1f9e9",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.328679855912924,
+      "features": {
+        "kind": "D",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "random",
+        "dimensionless": false,
+        "domains": [
+          0
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "M1": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M1/1000.pt",
+      "sha256": "80241cc11a3af3a326b9d932eecf2b753888f447d549f8e86a3d251c202a4edf",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.422604019753635,
+      "features": {
+        "kind": "D",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0,
+          1
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "M2": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M2/1000.pt",
+      "sha256": "3d7e2945bbcdf0e4ca17316616df50246abbeddfe70bbd3663e8d53789f86372",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.439286886714399,
+      "features": {
+        "kind": "D",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0,
+          2
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    },
+    "M3": {
+      "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2c/6dof/outputs/step14E2C/full/M3/1000.pt",
+      "sha256": "345fcbdda7ba2b39a47c95ac48ae13791955de24d3191fb1024a8b79d5896c28",
+      "bytes": 167634,
+      "step": 1000,
+      "train_s": 2.497101287357509,
+      "features": {
+        "kind": "D",
+        "gate": 3,
+        "identity": 2,
+        "scale": true,
+        "shape": true,
+        "corr": true,
+        "task": "joint",
+        "span": 4,
+        "cap": "fixed",
+        "prior": "D1",
+        "dimensionless": false,
+        "domains": [
+          0,
+          1,
+          2
+        ]
+      },
+      "parameters": {
+        "params": 40312,
+        "trainable": 34280,
+        "frozen": 6032,
+        "modules": {
+          "head": 24070,
+          "gates": 10210,
+          "encoder": 6032
+        },
+        "stored_basis": true
+      },
+      "api_replay": true
+    }
+  },
+  "device": "NVIDIA A100 80GB PCIe",
+  "timing": "End-to-end frozen API wall ms including transfers and checks, 3 warm-ups + 12 repeats, median. Single-frame time amortized over 210. Features timed on CPU once, excluding cache reads and VGGT.",
+  "basis": "16x16 fixed D1 gauge stored as a buffer. No decoder. Encoder weight counts exclude buffers.",
+  "jacobian": "Central differences and JVP for all 210 inputs, right tangents, relative singular threshold 1e-6. Gauge buffer originally FP32. Composition tested on all consecutive triples.",
+  "conflicts": "Cosines between unweighted endpoint gradients on the training data only. Joint optimization does not imply a negative gradient cosine at all times."
+}
