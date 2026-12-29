@@ -1,0 +1,39 @@
+{
+  "scope": "Synthetic CPU smoke only. Exact oracle correction, one plane, no VGGT, DeepLie, Replica or 3DGS training.",
+  "rendering": "One unseen camera, normalized 2D Gaussian weights, sigma 0.6 px, full RGB [0,1] MAE including black holes. No visibility model.",
+  "controls": "Before training, changing only source cameras leaves the target render of an unchanged cloud identical.",
+  "seed": 401,
+  "views": 15,
+  "size_wh": [
+    64,
+    48
+  ],
+  "points": 46080,
+  "fraction_supported": 0.969140625,
+  "metrics": {
+    "raw": {
+      "source_median_px": 3.552713678800501e-15,
+      "target_rmse_px": 1.0311492056760734,
+      "target_rgb_mae": 0.06536985859498448,
+      "target_coverage": 1.0
+    },
+    "camera_only": {
+      "source_median_px": 0.6829003561314484,
+      "target_rmse_px": 1.0311492056760734,
+      "target_rgb_mae": 0.06536985859498448,
+      "target_coverage": 1.0
+    },
+    "rebuild": {
+      "source_median_px": 1.7763568394002505e-15,
+      "target_rmse_px": 0.03382626661060105,
+      "target_rgb_mae": 0.029619269142022137,
+      "target_coverage": 1.0
+    },
+    "rebuild_fused": {
+      "source_median_px": 1.7763568394002505e-15,
+      "target_rmse_px": 0.015009218430656677,
+      "target_rgb_mae": 0.029571753937103165,
+      "target_coverage": 1.0
+    }
+  }
+}
