@@ -1,0 +1,72 @@
+{
+  "files": {
+    "pose_summary.csv": {
+      "rows": 140,
+      "sha256": "8cb3059927b874951cdf92ebc6559e45f88f99d730f381f07442503e7b7df240"
+    },
+    "pose_trajectory.csv": {
+      "rows": 1610,
+      "sha256": "14de1f563e485e5a966d0a164cd75dccc7ca33649eaf6e8961a92a435bce15d6"
+    },
+    "pose_bins.csv": {
+      "rows": 1400,
+      "sha256": "53463b38b8e1faef9808fed3fe364c6e7b4659bf58136b3fc23cba23f013646f"
+    },
+    "pose_rpe.csv": {
+      "rows": 840,
+      "sha256": "6aba863f6c830401ba1be636dd5410a6e7120a9acce6ea573eb635a50e0ec7a8"
+    },
+    "paired_summary.csv": {
+      "rows": 32,
+      "sha256": "2d37e33a7238824a7c13cb34ae53053ec8b78b95647dd13569e082a8f1a55a19"
+    },
+    "paired_trajectory.csv": {
+      "rows": 368,
+      "sha256": "965e534626838ef130e51ebbcacef5f9414d3ee214982ae91659a8eb7c6f3cba"
+    },
+    "paired_sensitivity.csv": {
+      "rows": 368,
+      "sha256": "1872c205e0768e1637195f606d7846fa56d395da2b6ea12e07c512db8e97e654"
+    },
+    "paired_rpe.csv": {
+      "rows": 192,
+      "sha256": "d9fb1d9cf3770145c0bbe75663823aba17c5c2a9cfb88ed71a601818b929dcde"
+    },
+    "generalization.csv": {
+      "rows": 35,
+      "sha256": "3572ac1313eae318099dd2f7b2950474a1a5096df3bd6135157b770c53a321ea"
+    },
+    "pose_frames.csv": {
+      "rows": 24150,
+      "sha256": "3eec011d81888994ccce843add81a42c7d3226b8777bf6c7ad35a233928b3538"
+    }
+  },
+  "alignment_sha256": "ac4d9d4dd2c9254f6877520419024592077d3860597d6331b7578c9c9784f817",
+  "frame_manifest_sha256": "2d9e0eafdbb903a2755ecf3b60815c481c368d6e81098dc0eb3835c9ea2d832b",
+  "indexing": "frame is a zero-based index within each dataset. source_frame is the globally unique original frame ID in frame_manifest.csv.",
+  "scripts": {
+    "eval.py": "035ddf913d4a5a70bec9ebbc2dd1302e75d88d5dd89f048566433e627a6d43bb",
+    "eval_pose.py": "02a77c42df3cb90ed06324b347c40541380dfc536143fad37d3ee2ca2f2303d4"
+  },
+  "explicit_units": "OpenCV C2W. ATE and xyz centres in metres. All length errors and radii in mm. Rotations in degrees.",
+  "scoring": "All 15 cameras enter RMSE and win counts. Corrections leave the first fixed. The 1000-step scores are primary. R0 is repeated only for presentation across checkpoints.",
+  "scope": "A and B each contain 14 paths. R1/R2 fit A. R3/R4 fit A+B. R0 has no training. Its train columns are baseline references on A, train_ab gives the A+B reference. Gap = test minus training RMSE.",
+  "relative": "local_ evaluates inv(T0) @ T on both prediction and GT after the same global alignment. No scale per track. Shape is trajectory-radius-normalized local centre RMSE. Ratio is the median per-path multiplier in RMS radius about each first centre.",
+  "motion": "RPE uses within-path inv(Ti) @ Tj, centre-distance and SO(3) angle of the corresponding error. direction_deg averages nonzero-both motion angles for k=1 in their initial camera coordinates. Each lag records valid direction counts.",
+  "direction": "Non-anchor cameras only. Compare actual centre changes with GT minus original VGGT. Rotation vectors use Log(R0^T R) at the same frame. The _rate columns use all active cameras. _valid_rate uses only directions defined on both sides. Near-zero vectors are counted separately and their cosines are blank. Forward = positive cosine, opposite = negative. Overshoot = forward yet worse error. Improved = actual error reduction.",
+  "tolerance": {
+    "translation_mm": 0.0001,
+    "rotation_deg": 1e-06
+  },
+  "oracle": "Offline only. alpha = clip(dot(goal, displacement) / squared displacement, 0, 1). Set alpha=0 for zero displacement. oracle_mm is the resulting minimum centre error on this segment, aggregated by RMSE including fixed anchors.",
+  "bins": "Half-open bins of initial global error. The last interval is open-ended. All frames included. Empty bins retained with blank statistics.",
+  "paired": {
+    "draws": 10000,
+    "seed": 401,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "protocol": "Matched complete 15-frame paths sampled with replacement. Pool squared errors before the root. Conditional on the fixed R0 alignment, one scene and trained models. No fitting is repeated. Descriptive intervals. Delta = candidate minus reference. Gain = reference minus candidate."
+  }
+}
