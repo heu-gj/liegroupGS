@@ -1,0 +1,35 @@
+{
+  "inputs": {
+    "results/step14E2C/plan.json": "6ced2055470a9797d56870926322209623bc28402b9af4692ce6054d6ff99e8b",
+    "results/step14E2C/folds.json": "fa3a59a991e6e9dcf542d5feee0c3294f74a6ad1feecf573767e4b3cbcd6c543",
+    "results/step14E2C/numerical.json": "99e916e1ac310cb4046a2409fc5aaa27e2cd2d61c0f2d5d9f9bfcbedc1e44063",
+    "results/step14E2C/history.json": "cbd8acdfd60fde217c14e046ae1b496d76d80c74a5c2ebf4b1a673b23d2425a2",
+    "results/step14E2C/data.json": "85a18dac848a76094bf17f63406020678b2143da0c15c4d2e252d571665a3faa",
+    "outputs/step14E2C/pilot/A2/1000.pt": "da6503af3d140c5724e121d5c80aa694b5629c62fccc043bec76ce586753e26d",
+    "outputs/step14E2C/pilot/A2/curve.npy": "4c24177ac2950ea4da3c19355cf95fece688204272b1b85e275efba5701a048a",
+    "outputs/step14E2C/pilot/A2/record.json": "27dd9733dde8aa3d4bd36e340ca6b130c4d19c194776f264d98987938e95b25c",
+    "outputs/step14E2C/pilot/A3/1000.pt": "94473056af9e6ac2ec3ae76dda84a894c582782960ffb9a03725aefd492f00ac",
+    "outputs/step14E2C/pilot/A3/curve.npy": "f87f75731d3219e684b73ae609b8d88c1fec1677e1f2f4082360bd5cd4362cd4",
+    "outputs/step14E2C/pilot/A3/record.json": "e2bdd18e5eff7dca6c551d23f11c2c2ba752d21eaa132ea86214e8f6327aac5d",
+    "outputs/step14E2C/pilot/A4/1000.pt": "c73d8ccd4ba3dd4f03b19818e4ff99c1d86ce9e72822e65dfedcce0b34ddb614",
+    "outputs/step14E2C/pilot/A4/curve.npy": "38d16386b95d4882072742333dc90dcef9b9c691af6127686ea22176fdc65cb8",
+    "outputs/step14E2C/pilot/A4/record.json": "4f24938c4735e9bbb436a1cb55f1bd4bdd98be475d60430d2853c265fa342950",
+    "outputs/step14E2C/pilot/F2/1000.pt": "24444b97e74eb91f5f3b5ae7de550e921131d1c18659f1ba6b1181958499ebfc",
+    "outputs/step14E2C/pilot/F2/curve.npy": "93925e6150a2bc4b093d7b5683ddc8722e62b19618393b9c21b0c9b8dc31af03",
+    "outputs/step14E2C/pilot/F2/record.json": "823bd2c2c1908853980526c06796cb6c9ae36515ec79445aec5a075cdfad065b",
+    "outputs/step14E2C/pilot/F3/1000.pt": "471076a2812e8933853beec628295d22f455145d20b2afd5b0df8a7104b40020",
+    "outputs/step14E2C/pilot/F3/curve.npy": "96442e28121f2c04183859360380ab37af59c1108724e92497de0d675130c9dc",
+    "outputs/step14E2C/pilot/F3/record.json": "e989870d642ed3ae523f441eee739e49e186cb31489debca94306f193f3afb3f"
+  },
+  "scripts": {
+    "network.py": "a2792c7293c6656ddeab9b12c5ff676768168c45be835dfc39339f2768d5302d",
+    "objective.py": "a8680bde1a594b88dec31532e922cd7ad59fd68e0b3a828de9961a40b6244419",
+    "train.py": "6369013c77a4db5c29d00025e5f300e9d2d6845e871c697513ee14ced401c3cd",
+    "plan.py": "97d23395c0b78cada2659ae3b63020f5b7971aeb2a116a7a4937c06e1c596862",
+    "data.py": "e9d59a18d41573e00e2dbfce437d47a3f8f360b69ecf1acfef8fa542cd8b61d6"
+  },
+  "csv": "4a30042a44a49682624d63110044170b6eedcc3cb8c627b6e67a201d038d279d",
+  "checked_against_seal": true,
+  "prior": "Step12A refine.py uses TRAIN windows and TRAIN normalization for office_2 seed 401 including all fourteen outer tracks. D1 is a shared supervised prior. N2/N3 omit it entirely.",
+  "purpose": "Numerical integrity only. Read pilot_acceptance.md before assigning any further folds. Never select a model from held scores."
+}

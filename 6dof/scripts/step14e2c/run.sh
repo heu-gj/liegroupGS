@@ -4,6 +4,9 @@ cd "$(dirname "$0")/../.."
 source scripts/step14d/cuda.sh
 phase="${1:?smoke pilot oof mix full}"
 shift
+if [[ "$phase" == oof || "$phase" == mix ]]; then
+  python -m step14e2c.pilot_review --check
+fi
 read -r -a devices <<<"${GPUS:-0 1}"
 pids=()
 for slot in "${!devices[@]}"; do
