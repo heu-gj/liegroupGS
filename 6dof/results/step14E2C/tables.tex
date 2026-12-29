@@ -1,0 +1,249 @@
+% Step14E-2C. Include via \input in a two-column article. Standard LaTeX only.
+% Every table is standalone. OOF = leave one full 15-frame trajectory out.
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Camera errors in Replica office 2, seed 401. Each fold holds out one of 14 paths and aligns the input on the other 13. All paths share VGGT image context. D1 pretraining used this scene. N2 and N3 use frozen random encoders. A1 and S5 are historical references. Medians and 95th percentiles describe frame errors. Translations are in mm and rotations in degrees. Reprojection uses held image pairs on a $160\times120$ grid.}
+\label{tab:e2c-pose}
+\begin{tabular}{llrrrrrrr}
+\hline
+Arm & Design & T RMSE & T med. & T P95 & R RMSE & R med. & R P95 & Reproj. (px) \\
+\hline
+A0 & Original VGGT & 185.71 & 96.27 & 265.03 & 5.731 & 1.769 & 7.306 & 0.741 \\
+A1 & Historical DeepLie & 1020.27 & 579.56 & 2138.41 & 6.192 & 3.018 & 8.589 & 14.088 \\
+A2 & Geometry & 292.22 & 178.41 & 567.35 & 6.473 & 2.879 & 12.778 & 5.613 \\
+A3 & 16D MLP & 290.61 & 168.69 & 566.56 & 6.517 & 2.854 & 12.142 & 5.939 \\
+A4 & DeepLie, normalized spans & 305.31 & 182.57 & 522.08 & 6.256 & 2.917 & 12.116 & 5.702 \\
+B1 & Continuous identity & 289.81 & 170.05 & 512.56 & 5.953 & 2.483 & 10.949 & 5.161 \\
+C2 & Dual gates & 303.18 & 168.83 & 499.37 & 6.399 & 2.807 & 12.907 & 6.003 \\
+D1M & MLP, rotation only & 185.71 & 96.27 & 265.03 & 6.640 & 3.027 & 12.631 & 5.494 \\
+D1 & Rotation only & 185.71 & 96.27 & 265.03 & 6.232 & 3.079 & 12.267 & 5.493 \\
+F1 & Full design, geometry & 267.81 & 133.71 & 427.53 & 5.975 & 2.219 & 10.128 & 3.145 \\
+F2 & Full design, MLP & 259.06 & 132.05 & 392.87 & 6.044 & 2.096 & 10.771 & 3.762 \\
+F3 & Full design, DeepLie & 263.63 & 128.63 & 401.41 & 6.080 & 2.176 & 11.215 & 3.116 \\
+N2 & Random encoder, MLP & 260.71 & 115.25 & 484.29 & 6.089 & 2.088 & 12.356 & 3.065 \\
+N3 & Random encoder, DeepLie & 259.73 & 123.76 & 424.22 & 5.963 & 2.122 & 9.813 & 3.474 \\
+S5 & Visual solver & 169.96 & 52.23 & 220.72 & 5.666 & 2.054 & 5.815 & 0.433 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Paired changes in pooled RMSE under 14-fold evaluation, candidate minus reference. Lower values favour the candidate. Wins count improved paths out of 14. A1 and S5 are historical references. Descriptive 95\% intervals use 10,000 paired bootstrap draws of entire trajectories within office 2.}
+\label{tab:e2c-pairs}
+\begin{tabular}{lrrrrrr}
+\hline
+Comparison & $\Delta$T (mm) & T interval & T wins & $\Delta$R ($^\circ$) & R interval & R wins \\
+\hline
+A4 $-$ A1 & -714.96 & [-985.33, -410.77] & 13 & +0.063 & [-1.113, +2.015] & 8 \\
+A4 $-$ A0 & +119.59 & [+62.85, +173.19] & 2 & +0.524 & [-0.940, +3.148] & 2 \\
+A4 $-$ A3 & +14.70 & [-5.34, +30.07] & 7 & -0.262 & [-0.886, +0.256] & 7 \\
+B1 $-$ A4 & -15.50 & [-31.42, -7.04] & 12 & -0.303 & [-0.779, +0.030] & 8 \\
+C2 $-$ A4 & -2.13 & [-19.04, +17.77] & 9 & +0.143 & [-0.316, +0.611] & 6 \\
+C2 $-$ G2M & +11.35 & [-7.14, +25.55] & 5 & -0.204 & [-0.550, +0.075] & 7 \\
+C5 $-$ V1 & +6.14 & [-5.73, +15.40] & 7 & +0.128 & [-0.304, +0.460] & 7 \\
+D1 $-$ D1M & +0.00 & [+0.00, +0.00] & 0 & -0.407 & [-1.267, +0.313] & 7 \\
+A4 $-$ E1 & +7.09 & [+0.18, +12.48] & 4 & -0.107 & [-0.245, +0.063] & 7 \\
+F3 $-$ F1 & -4.18 & [-18.60, +16.67] & 7 & +0.105 & [-0.370, +0.730] & 5 \\
+F3 $-$ F2 & +4.57 & [-13.14, +14.38] & 5 & +0.036 & [-0.214, +0.261] & 4 \\
+F3 $-$ A0 & +77.92 & [+30.08, +115.24] & 2 & +0.349 & [-0.377, +1.930] & 3 \\
+F3 $-$ S5 & +93.67 & [+61.38, +126.15] & 0 & +0.414 & [-0.311, +1.983] & 3 \\
+N3 $-$ N2 & -0.98 & [-9.58, +6.54] & 5 & -0.127 & [-0.745, +0.265] & 6 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Translation relative pose RMSE in mm for six temporal offsets in the 14-fold evaluation. Pairs stay within a single trajectory. The training-fold baseline alignment is shared across arms. A4 also denotes E4.}
+\label{tab:e2c-rt}
+\begin{tabular}{llrrrrrr}
+\hline
+Arm & Design & $k=1$ & $k=2$ & $k=3$ & $k=5$ & $k=8$ & $k=10$ \\
+\hline
+A0 & Original VGGT & 74.23 & 110.24 & 136.63 & 178.39 & 241.48 & 260.01 \\
+A3 & 16D MLP & 86.50 & 134.84 & 178.06 & 251.46 & 345.96 & 389.65 \\
+A4 & DeepLie, normalized spans & 92.65 & 139.53 & 181.23 & 252.24 & 350.97 & 403.88 \\
+D1 & Rotation only & 75.37 & 112.76 & 140.53 & 184.58 & 248.73 & 267.71 \\
+D1M & MLP, rotation only & 75.24 & 112.61 & 140.24 & 183.67 & 246.64 & 266.47 \\
+E1 & Single span & 92.61 & 137.04 & 177.10 & 247.17 & 339.12 & 391.19 \\
+E2 & Short spans & 92.60 & 138.61 & 178.68 & 250.18 & 342.22 & 392.11 \\
+E3 & Six equal spans & 90.56 & 140.29 & 182.14 & 256.36 & 353.23 & 402.47 \\
+E5 & Hierarchical spans & 92.40 & 139.21 & 180.79 & 251.91 & 352.24 & 405.47 \\
+F2 & Full design, MLP & 91.66 & 129.14 & 161.99 & 220.20 & 305.13 & 348.52 \\
+F3 & Full design, DeepLie & 93.69 & 133.33 & 167.84 & 230.99 & 318.26 & 367.61 \\
+N2 & Random encoder, MLP & 83.54 & 123.71 & 160.31 & 221.26 & 313.12 & 360.18 \\
+N3 & Random encoder, DeepLie & 81.83 & 121.38 & 155.97 & 218.16 & 308.55 & 354.85 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Rotation relative pose RMSE in degrees for six temporal offsets in the 14-fold evaluation. Pairs stay within a single trajectory. The training-fold baseline alignment is shared across arms. A4 also denotes E4.}
+\label{tab:e2c-rr}
+\begin{tabular}{llrrrrrr}
+\hline
+Arm & Design & $k=1$ & $k=2$ & $k=3$ & $k=5$ & $k=8$ & $k=10$ \\
+\hline
+A0 & Original VGGT & 2.879 & 4.184 & 5.206 & 6.180 & 7.524 & 8.741 \\
+A3 & 16D MLP & 2.397 & 3.728 & 4.834 & 6.458 & 8.597 & 9.843 \\
+A4 & DeepLie, normalized spans & 2.388 & 3.658 & 4.736 & 6.320 & 8.446 & 9.556 \\
+D1 & Rotation only & 2.330 & 3.579 & 4.595 & 6.094 & 8.180 & 9.346 \\
+D1M & MLP, rotation only & 2.277 & 3.697 & 4.805 & 6.513 & 8.844 & 10.279 \\
+E1 & Single span & 2.381 & 3.623 & 4.706 & 6.314 & 8.449 & 9.586 \\
+E2 & Short spans & 2.345 & 3.592 & 4.688 & 6.300 & 8.506 & 9.703 \\
+E3 & Six equal spans & 2.231 & 3.379 & 4.396 & 5.886 & 7.868 & 8.908 \\
+E5 & Hierarchical spans & 2.372 & 3.644 & 4.720 & 6.291 & 8.391 & 9.477 \\
+F2 & Full design, MLP & 2.454 & 3.775 & 4.876 & 6.418 & 8.219 & 9.357 \\
+F3 & Full design, DeepLie & 2.491 & 3.666 & 4.730 & 6.187 & 8.087 & 9.227 \\
+N2 & Random encoder, MLP & 2.593 & 3.927 & 5.010 & 6.519 & 8.370 & 9.493 \\
+N3 & Random encoder, DeepLie & 2.521 & 3.826 & 4.925 & 6.329 & 8.124 & 9.266 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Predefined held-out subsets. Tail denotes frames 232--239 of trajectory 015. T is translation RMSE in mm and R is rotation RMSE in degrees. Reversals denote incoming steps more than 90 degrees from the reference direction. Wins denote lower errors on both axes among the other 202 frames.}
+\label{tab:e2c-tail}
+\begin{tabular}{llrrrrrr}
+\hline
+Arm & Design & Tail T & Tail R & Reversals & Other T & Other R & Wins \\
+\hline
+A0 & Original VGGT & 762.97 & 24.555 & 4 & 113.14 & 3.204 & 0 \\
+A1 & Historical DeepLie & 541.01 & 24.385 & 5 & 1034.70 & 4.039 & 1 \\
+A2 & Geometry & 994.16 & 20.259 & 3 & 222.78 & 5.225 & 21 \\
+A3 & 16D MLP & 980.61 & 21.160 & 3 & 222.97 & 5.141 & 13 \\
+A4 & DeepLie, normalized spans & 1045.59 & 20.438 & 3 & 231.53 & 4.913 & 21 \\
+B1 & Continuous identity & 1040.25 & 20.746 & 3 & 210.85 & 4.449 & 21 \\
+C2 & Dual gates & 1064.94 & 21.079 & 5 & 225.04 & 4.997 & 12 \\
+D1M & MLP, rotation only & 762.97 & 21.792 & 4 & 113.14 & 5.198 & 0 \\
+D1 & Rotation only & 762.97 & 20.842 & 4 & 113.14 & 4.814 & 0 \\
+F1 & Full design, geometry & 1057.84 & 23.346 & 5 & 173.92 & 3.941 & 31 \\
+F2 & Full design, MLP & 985.20 & 22.739 & 5 & 177.01 & 4.183 & 15 \\
+F3 & Full design, DeepLie & 1016.53 & 22.682 & 4 & 177.00 & 4.249 & 15 \\
+N2 & Random encoder, MLP & 1009.29 & 23.027 & 4 & 174.13 & 4.189 & 27 \\
+N3 & Random encoder, DeepLie & 1007.81 & 23.003 & 5 & 172.94 & 4.001 & 19 \\
+S5 & Visual solver & 757.17 & 24.479 & 3 & 85.59 & 3.105 & 62 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Ablation results, part 1. Columns 3 and 14 are grouped and leave-one-path-out evaluations. Full reports in-sample fits under the historical shared E5a alignment. T and R denote RMSE in mm and degrees. Reprojection (px) and path-radius ratio are 14-fold medians. A dash marks an untested split. E4, F4 and M0 reuse A4, F2 and F3.}
+\label{tab:e2c-grid-1}
+\begin{tabular}{llrrrrrrrr}
+\hline
+Arm & Design & 3-T & 3-R & 14-T & 14-R & Reproj. & Radius & Full T & Full R \\
+\hline
+A0 & Original VGGT & 187.61 & 5.701 & 185.71 & 5.731 & 0.741 & 1.000 & 171.46 & 5.759 \\
+A1 & Historical DeepLie & 1024.81 & 6.171 & 1020.27 & 6.192 & 14.088 & 1.772 & 1016.98 & 6.222 \\
+S5 & Visual solver & 175.20 & 5.625 & 169.96 & 5.666 & 0.433 & 1.012 & 157.92 & 5.694 \\
+A2 & Geometry & 394.34 & 9.878 & 292.22 & 6.473 & 5.613 & 0.997 & 128.05 & 3.015 \\
+A3 & 16D MLP & 406.25 & 10.007 & 290.61 & 6.517 & 5.939 & 0.985 & 128.45 & 3.031 \\
+A4 & DeepLie, normalized spans & 404.58 & 9.586 & 305.31 & 6.256 & 5.702 & 0.991 & 128.16 & 3.022 \\
+U1 & Uniform identity & 295.17 & 7.366 & 227.43 & 5.637 & 3.642 & 0.996 & 147.93 & 4.470 \\
+B1 & Continuous identity & 373.74 & 7.893 & 289.81 & 5.953 & 5.161 & 0.982 & 120.98 & 2.839 \\
+B2 & Correction magnitude & 400.14 & 9.522 & 301.32 & 6.226 & 5.578 & 0.993 & 126.85 & 3.007 \\
+B3 & Scale & 397.70 & 9.759 & 291.03 & 6.167 & 5.565 & 0.997 & 131.03 & 3.029 \\
+B4 & Identity + scale & 370.56 & 8.148 & 276.85 & 5.877 & 4.975 & 0.992 & 124.24 & 2.839 \\
+B5 & Identity + scale + shape & 363.72 & 8.230 & 271.27 & 5.841 & 4.745 & 0.992 & 123.85 & 2.840 \\
+C1 & Shared gate & 386.04 & 7.425 & 299.68 & 6.359 & 5.951 & 0.991 & 128.56 & 3.055 \\
+C2 & Dual gates & 368.37 & 11.897 & 303.18 & 6.399 & 6.003 & 0.991 & 127.86 & 3.030 \\
+C3 & Dual + identity & 360.04 & 10.517 & 291.25 & 6.023 & 4.589 & 0.989 & 121.80 & 2.860 \\
+C4 & Dual + identity + scale & 359.48 & 10.377 & 271.42 & 6.032 & 4.667 & 0.989 & 124.26 & 2.847 \\
+C5 & Dual + visual & 359.00 & 9.896 & 289.81 & 6.583 & 3.708 & 0.996 & 129.66 & 3.029 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Ablation results, part 2. Columns 3 and 14 are grouped and leave-one-path-out evaluations. Full reports in-sample fits under the historical shared E5a alignment. T and R denote RMSE in mm and degrees. Reprojection (px) and path-radius ratio are 14-fold medians. A dash marks an untested split. E4, F4 and M0 reuse A4, F2 and F3.}
+\label{tab:e2c-grid-2}
+\begin{tabular}{llrrrrrrrr}
+\hline
+Arm & Design & 3-T & 3-R & 14-T & 14-R & Reproj. & Radius & Full T & Full R \\
+\hline
+G2M & MLP, dual gates & 374.18 & 13.607 & 291.82 & 6.603 & 5.719 & 0.978 & 129.13 & 3.031 \\
+V1 & MLP, dual + visual & 358.59 & 11.377 & 283.67 & 6.455 & 3.898 & 0.994 & 129.78 & 3.042 \\
+D1 & Rotation only & 187.61 & 7.358 & 185.71 & 6.232 & 5.493 & 1.000 & 171.46 & 3.020 \\
+D1M & MLP, rotation only & 187.61 & 9.131 & 185.71 & 6.640 & 5.494 & 1.000 & 171.46 & 3.019 \\
+D2 & Translation only & 408.94 & 5.701 & 301.46 & 5.731 & 3.273 & 0.984 & 128.19 & 5.759 \\
+D3 & Two heads & 426.59 & 7.953 & 313.97 & 6.020 & 6.850 & 1.009 & 128.40 & 3.026 \\
+D4 & Two heads + dual gates & 383.69 & 8.834 & 302.50 & 6.407 & 6.392 & 0.998 & 128.34 & 3.052 \\
+E1 & Single span & 401.32 & 9.173 & 298.22 & 6.363 & 5.836 & 0.993 & 128.31 & 3.025 \\
+E2 & Short spans & 391.75 & 9.451 & 299.96 & 6.396 & 5.961 & 1.006 & 128.95 & 3.063 \\
+E3 & Six equal spans & 381.84 & 9.997 & 293.99 & 5.969 & 5.107 & 0.999 & 128.47 & 3.031 \\
+E5 & Hierarchical spans & 403.43 & 9.510 & 305.96 & 6.265 & 5.847 & 0.990 & 128.35 & 3.023 \\
+X1 & Unbounded correction & 552.40 & 9.993 & 297.89 & 6.216 & 5.989 & 1.001 & 125.42 & 3.019 \\
+X2 & Adaptive limits & 466.30 & 8.579 & 301.28 & 6.960 & 6.299 & 1.003 & 127.47 & 3.177 \\
+X3 & Dimensionless motion & 309.84 & 8.246 & 270.05 & 6.257 & 5.308 & 1.011 & 171.83 & 3.027 \\
+X4 & Fine-tuned D1 & 395.37 & 8.241 & -- & -- & -- & -- & 128.36 & 3.027 \\
+F1 & Full design, geometry & 346.27 & 8.795 & 267.81 & 5.975 & 3.145 & 0.999 & 123.84 & 2.824 \\
+F2 & Full design, MLP & 346.63 & 10.294 & 259.06 & 6.044 & 3.762 & 0.996 & 126.18 & 2.865 \\
+F3 & Full design, DeepLie & 342.51 & 8.830 & 263.63 & 6.080 & 3.116 & 0.993 & 126.37 & 2.855 \\
+N2 & Random encoder, MLP & 335.95 & 9.832 & 260.71 & 6.089 & 3.065 & 0.995 & 127.72 & 2.883 \\
+N3 & Random encoder, DeepLie & 323.07 & 8.924 & 259.73 & 5.963 & 3.474 & 0.998 & 126.18 & 2.872 \\
+M1 & High + low global & -- & -- & 248.95 & 5.603 & 3.000 & 1.000 & 115.41 & 2.880 \\
+M2 & Global + local & -- & -- & 250.74 & 5.248 & 2.060 & 1.000 & 114.26 & 2.880 \\
+M3 & Three input sources & -- & -- & 297.76 & 6.244 & 2.062 & 1.000 & 117.84 & 2.913 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Training on measured VGGT errors. The same path is held out across all three input sources. Each domain has a training-fold baseline alignment. T and R denote translation RMSE in mm and rotation RMSE in degrees.}
+\label{tab:e2c-mix}
+\begin{tabular}{llrrrrrr}
+\hline
+Arm & Training inputs & High T & High R & Low T & Low R & Local T & Local R \\
+\hline
+A0 & Unchanged input & 185.71 & 5.731 & 447.65 & 8.298 & 363.24 & 5.273 \\
+M0 & High global only & 263.63 & 6.080 & 511.63 & 9.305 & 348.26 & 6.550 \\
+M1 & High and low global & 248.95 & 5.603 & 528.86 & 9.418 & 330.33 & 6.276 \\
+M2 & High global and local & 250.74 & 5.248 & 540.54 & 9.159 & 456.83 & 5.797 \\
+M3 & All three sources & 297.76 & 6.244 & 543.91 & 9.645 & 438.41 & 6.957 \\
+\hline
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Resource use of full TRAIN fits on the A100. Inference times in ms are medians of 12 synchronized calls after three warm-ups, including transfers. Frame time is the 210-camera time divided by 210. Visual feature preparation on CPU is timed separately for 210 cameras. All methods reuse the VGGT cache. Training time is in seconds and peak GPU allocation in MiB.}
+\label{tab:e2c-cost}
+\begin{tabular}{lrrrrrrrrr}
+\hline
+Arm & Total & Trainable & Frozen & Frame & 15 views & 210 views & Visual & Train & Peak \\
+\hline
+A2 & 24198 & 24198 & 0 & 0.0283 & 5.843 & 5.948 & 0.00 & 2.34 & 66.4 \\
+A3 & 30102 & 24070 & 6032 & 0.0309 & 6.367 & 6.481 & 0.00 & 2.35 & 66.6 \\
+A4 & 30102 & 24070 & 6032 & 0.0352 & 7.283 & 7.391 & 0.00 & 2.25 & 66.6 \\
+B1 & 30102 & 24070 & 6032 & 0.0352 & 7.256 & 7.384 & 0.00 & 2.27 & 66.6 \\
+C2 & 40056 & 34024 & 6032 & 0.0361 & 7.497 & 7.587 & 0.00 & 2.35 & 67.0 \\
+D1M & 29907 & 23875 & 6032 & 0.0334 & 6.917 & 7.016 & 0.00 & 2.26 & 66.6 \\
+D1 & 29907 & 23875 & 6032 & 0.0352 & 7.327 & 7.392 & 0.00 & 2.28 & 66.6 \\
+F1 & 34345 & 34345 & 0 & 0.0320 & 6.589 & 6.710 & 22.28 & 2.37 & 66.8 \\
+F2 & 40312 & 34280 & 6032 & 0.0346 & 7.145 & 7.274 & 22.28 & 2.35 & 67.0 \\
+F3 & 40312 & 34280 & 6032 & 0.0367 & 7.537 & 7.698 & 22.28 & 2.33 & 67.0 \\
+N2 & 40312 & 34280 & 6032 & 0.0347 & 7.132 & 7.287 & 22.28 & 2.35 & 67.0 \\
+N3 & 40312 & 34280 & 6032 & 0.0368 & 7.555 & 7.730 & 22.28 & 2.33 & 67.0 \\
+C5 & 40312 & 34280 & 6032 & 0.0365 & 7.600 & 7.658 & 22.28 & 2.34 & 67.0 \\
+D3 & 30118 & 24086 & 6032 & 0.0372 & 7.666 & 7.803 & 0.00 & 2.38 & 66.6 \\
+D4 & 40072 & 34040 & 6032 & 0.0385 & 7.962 & 8.081 & 0.00 & 2.46 & 67.0 \\
+X4 & 30102 & 30102 & 0 & 0.0353 & 7.351 & 7.412 & 0.00 & 2.52 & 67.3 \\
+\hline
+\end{tabular}
+\end{table*}

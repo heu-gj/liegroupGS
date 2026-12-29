@@ -1,0 +1,57 @@
+{
+  "source": {
+    "pose_summary.csv": "60c782060549480284b15c008325fcd637a20cd0a49e44a734a8a9d173a61001",
+    "pose_trajectory.csv": "36c938982cdabc4829ad071578e806cc6bc183c136191120cd418342840ac17d",
+    "pose_frames.csv": "221714e294efea9df39fd9b3862966112d8e6f6ce23c1ac8b5753d5f6ae2a5cf"
+  },
+  "predictions": "515e61b61b6f3d3a0c12e7b727bb9f7dad2b32d44eca5a2aa311e4e8b72dfdc1",
+  "script_sha256": "a7bf35e677f173df441c780cab56f61233687f4846487afad77abf347801ad29",
+  "cluster": "Complete 15-frame trajectory, matched across arms",
+  "seed": 401,
+  "draws": 10000,
+  "weights_sha256": "828aa00e45a7cd392ae0596fbdb2d84c0f6111712216a0256e3fab6662f5b719",
+  "percentiles": [
+    2.5,
+    97.5
+  ],
+  "uncertainty": "Paired empirical cluster bootstrap conditional on fitted predictions and alignments. Shared context and training folds. No model refit or cross-scene inference.",
+  "errors": "Pooled position RMSE in mm and orientation RMSE in degrees. RPE nodes belong to one path. Delta = candidate minus reference. Gain = reference minus candidate. Percent gain undefined if denominator <= 1e-12.",
+  "tie_tolerance": [
+    0.0001,
+    1e-06
+  ],
+  "counts": {
+    "paired_summary.csv": 369,
+    "paired_frames_pilot.csv": 27720,
+    "paired_frames_oof.csv": 27300,
+    "paired_frames_stability.csv": 1680,
+    "paired_frames_mix.csv": 6300,
+    "paired_frames_full.csv": 14490,
+    "paired_trajectory.csv": 5166,
+    "paired_subsets.csv": 1845,
+    "paired_sensitivity.csv": 5166,
+    "paired_rpe.csv": 2214,
+    "paired_protocols.csv": 150
+  },
+  "phases": {
+    "pilot": 132,
+    "oof": 130,
+    "full": 69,
+    "mix": 30,
+    "stability": 8
+  },
+  "outputs": {
+    "paired_summary.csv": "1107e68885a5e5bd9b44afb2303535eaf4319eba630a33b12b178b3c0460ca43",
+    "paired_frames_pilot.csv": "faff48a525d541b052a9b93d39aa84732aba062493644ecc2ea763a56c7cfbe6",
+    "paired_frames_oof.csv": "038e04df592f739416f34b1878f21c5872b6788fffd3d9ec7a4453570dd876cc",
+    "paired_frames_stability.csv": "31d8572e2a447176d08ab1660bb8b0ad070b8ee02d4fdeac2649e376eca261a0",
+    "paired_frames_mix.csv": "159df83e2dbc78d98c377eaaef4ac30f6c0b01415c62180840c867fcb36a6c69",
+    "paired_frames_full.csv": "2ac9f32bae5f436fa014480eb98fb58df182976d2dc57a590db7151bb924866e",
+    "paired_trajectory.csv": "f050a8341476841cf04512f43e985bc140a479eb4a8f446af4ce5c622c49e37a",
+    "paired_subsets.csv": "24b7ae604d7bc5a20e888c383ef0cd07cc9b1aa4142215b05552914a4d0f5be4",
+    "paired_sensitivity.csv": "e5fbb99c3994d9ee70070c3569545656c10bb24db9fd1472b3d9e6d1e3bfa56c",
+    "paired_rpe.csv": "e0c803caf50c7fe69cef32301add3d1e6d32d89b761ebd7753413fd0d24bc18e",
+    "paired_protocols.csv": "9977708fbce19fa1ece436578a2d6fd8c08013f867a9ccea9bf7fbc32d5b7fd2",
+    "paired.md": "f846eeaf8a6670998ae54d10a9499b9a69bd2f526907dcb369ea0940b8df3b2b"
+  }
+}

@@ -1,4 +1,4 @@
-"""Cross-check independent fold batching with reference execution and perturbed training labels."""
+"""Cross-check vectorized fold inference and zero gradients across independent folds."""
 
 from .train import *
 from .inference import load, refine

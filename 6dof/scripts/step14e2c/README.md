@@ -4,6 +4,10 @@
 
 父版本为 `143e91f903c9fefb9955256e212bdf64101edf02`。所有计算均为 office_2、种子 401。仅研究第一阶段，未训练高斯模型。运行时进入 6dof，防止仓库根目录的同名 src 发生冲突。历史模型、VGGT 原始缓存和原始数据保存在服务器，Git 只发布校验值、日志和研究产物。环境见 [history.json](../../results/step14E2C/history.json)，设备为 A100 80GB，脚本沿用 Step14D 的 py310。
 
+[三折验收](../../results/step14E2C/pilot_acceptance.md) · [全结果表](../../results/step14E2C/tables.md) · [权重 SHA256](../../results/step14E2C/model_sha256.csv)
+
+主结果是共享 D1 表示的修正头折外验证。D1 在历史预训练和归一化时使用了全部 TRAIN，A2/F1 也使用其尺度常数。N2/N3 采用固定随机表示与单位尺度。所有主配置的 VGGT 联合预测共享 TRAIN RGB。A1、S5 为历史参考，不参与独立验证主张。fold_train 对齐仅用本折训练轨迹。P2_shared 使用全体 TRAIN 的原始相机与 GT 拟合的共享参考变换，仅用于事后历史比较。FULL 是训练内评价。
+
 ## 使用冻结模型
 
 在原服务器目录中执行。下面只读缓存中的两个部署输入，不加载监督数组。模型、超参数和初始 D1 基底均在导出的权重内。应用到新的输入时需要遵守相同的单位和帧序。未使用视觉门控的模型可省略 visual 参数。
@@ -24,10 +28,13 @@ with np.load("outputs/step14E2C/data.npz") as z:
 pose, twist, gate = refine(model, x, features)
 print(pose.shape, twist.shape, gate.shape)
 PY
-python -m step14e2c.verify
 ```
 
 FULL 每个配置单独一个文件。pilot、oof、mix 将同配置各折的独立参数沿首维打包。加载非 FULL 文件时向 load 传入具体 fold 索引。文件路径和 SHA256 见 weights_*.json。推理不需要拟合任何 GT 相似变换。输出仍在输入的视觉坐标系。首帧强制不动，门控列为乘上首帧固定掩码之前的值。
+
+## 只读核验
+
+在 6dof 目录执行 `python -m step14e2c.verify` 复核所有历史文件、权重、逐帧指标和图表。它检查服务器私有资产及已发布产物，与无 GT 的部署接口相互独立。
 
 ## 独立重跑
 
@@ -53,6 +60,12 @@ bash scripts/step14e2c/run.sh smoke
 python -m step14e2c.collect smoke
 bash scripts/step14e2c/run.sh pilot PILOT_D
 python -m step14e2c.collect pilotD
+python -m step14e2c.pilot_review
+```
+
+此处是追加的阶段验收点。检查 pilot_core.csv 的训练与留出差距、半径、其余 202 帧与异常末 8 帧。按 [验收记录](../../results/step14E2C/pilot_acceptance.md) 的十项规则判断，提交并核验新实验的记录后才派发大规模折任务。当前已完成实验的验收是在 H 后追加的，没有再次训练。
+
+```bash
 bash scripts/step14e2c/run.sh pilot PILOT_E
 python -m step14e2c.collect pilotE
 python -m step14e2c.isolation
@@ -66,11 +79,16 @@ bash scripts/step14e2c/run.sh full
 python -m step14e2c.collect full
 python -m step14e2c.predict full
 python -m step14e2c.structure
+python -m step14e2c.stability
 python -m step14e2c.metrics
+python -m step14e2c.diagnose
 python -m step14e2c.pairs
 python -m step14e2c.plots
-python -m step14e2c.verify
+python -m step14e2c.summary_tables
+python -m step14e2c.verify --publish
 ```
+
+表格预览可在 results/step14E2C 目录下用带 IEEEtran 的 pdflatex 两次编译 tables_ieee.tex。独立副本的该模板可从 outputs/published/results 复制。复核命令带 --publish 时会生成新副本的 model_sha256.csv 和 verification.json，计算耗时和物理路径随机器变化。
 
 ## 输入和监督
 
