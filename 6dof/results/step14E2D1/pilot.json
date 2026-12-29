@@ -1,0 +1,283 @@
+{
+  "stage": "pilot",
+  "passed": true,
+  "scripts": {
+    "model.py": "5b993e8ffd84ea4cef14510da9e3001a3446cad556d8d997482acee09f896f2f",
+    "objective.py": "82632ed7559d15a5d8c07b8d84034cb514acd25515240866da85c881c973ab84",
+    "common.py": "f4494524dc7e5c3e7147a45d97548d29f49dc45a98c61e1855781c4093e41e9a",
+    "check.py": "ce889152f7d264b950804a35bf7b7165549443c85ad4895d3fca9abf4eb443ba",
+    "train.py": "925c9be8073179822ddeefcf14ac9ef13b1475bf11687af68c868c47114fe597"
+  },
+  "models": {
+    "R1": {
+      "method": "R1",
+      "stage": "pilot",
+      "split": "A",
+      "steps": 1000,
+      "batch": 14,
+      "batch_sha": "c9a77ebcb691a5fcfe8cebbc5263eed078e096fd8f95cdbbec8716e523ddb6d5",
+      "initial": "bf73410a7901a662803ca3106d3c38e7a0a1bef04a8a18801e9c8f7ca4cc118b",
+      "scripts": {
+        "model.py": "5b993e8ffd84ea4cef14510da9e3001a3446cad556d8d997482acee09f896f2f",
+        "objective.py": "82632ed7559d15a5d8c07b8d84034cb514acd25515240866da85c881c973ab84",
+        "common.py": "f4494524dc7e5c3e7147a45d97548d29f49dc45a98c61e1855781c4093e41e9a",
+        "check.py": "ce889152f7d264b950804a35bf7b7165549443c85ad4895d3fca9abf4eb443ba",
+        "train.py": "925c9be8073179822ddeefcf14ac9ef13b1475bf11687af68c868c47114fe597"
+      },
+      "numerical": "32a44e23f94236f94735982aa73365c4db64945cdb47ce2e88e4235129125bf6",
+      "checkpoints": [
+        {
+          "step": 0,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/0.pt",
+          "sha256": "49dd374975b9b5918f2708029936a706c89fc1de07e96702332edfd4ecffb8f0",
+          "bytes": 129245
+        },
+        {
+          "step": 50,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/50.pt",
+          "sha256": "566e0e3c081233ad4e2252bc05aabe157aba26d40bffeed91f4aa169dcaa84ae",
+          "bytes": 129245
+        },
+        {
+          "step": 100,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/100.pt",
+          "sha256": "31362f2de4aa0ca48d62d77acd801d536ec54e1cc22082289ce5fc0e52761cb7",
+          "bytes": 129245
+        },
+        {
+          "step": 200,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/200.pt",
+          "sha256": "92ade1a37b1b9741b2e8f79a7b7b886b37b95881de789a490e22cc69c353e3b9",
+          "bytes": 129245
+        },
+        {
+          "step": 300,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/300.pt",
+          "sha256": "72c3b4ea2952b85d5acef7a8aebf1f4c408dbf0b6c07202cec0ea41e4c5ed3d3",
+          "bytes": 129245
+        },
+        {
+          "step": 500,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/500.pt",
+          "sha256": "cc43adc3338e714acb3467c270f2b4652c7a5e7128c0f2c68a86ee7e1e33621b",
+          "bytes": 129245
+        },
+        {
+          "step": 1000,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R1/1000.pt",
+          "sha256": "dbd2fc1b746682d1ce21ef4601af4b3806001adbad2698ed385a6e7e136dacce",
+          "bytes": 129245
+        }
+      ],
+      "trainable": 24070,
+      "frozen": 6032,
+      "seconds_including_monitor": 29.13483285717666,
+      "peak_allocated_mib": 66.333984375,
+      "gpu": "2",
+      "device": "NVIDIA A100 80GB PCIe"
+    },
+    "R2": {
+      "method": "R2",
+      "stage": "pilot",
+      "split": "A",
+      "steps": 1000,
+      "batch": 14,
+      "batch_sha": "c9a77ebcb691a5fcfe8cebbc5263eed078e096fd8f95cdbbec8716e523ddb6d5",
+      "initial": "bf73410a7901a662803ca3106d3c38e7a0a1bef04a8a18801e9c8f7ca4cc118b",
+      "scripts": {
+        "model.py": "5b993e8ffd84ea4cef14510da9e3001a3446cad556d8d997482acee09f896f2f",
+        "objective.py": "82632ed7559d15a5d8c07b8d84034cb514acd25515240866da85c881c973ab84",
+        "common.py": "f4494524dc7e5c3e7147a45d97548d29f49dc45a98c61e1855781c4093e41e9a",
+        "check.py": "ce889152f7d264b950804a35bf7b7165549443c85ad4895d3fca9abf4eb443ba",
+        "train.py": "925c9be8073179822ddeefcf14ac9ef13b1475bf11687af68c868c47114fe597"
+      },
+      "numerical": "32a44e23f94236f94735982aa73365c4db64945cdb47ce2e88e4235129125bf6",
+      "checkpoints": [
+        {
+          "step": 0,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/0.pt",
+          "sha256": "aabcfd60298edf008f298d7ece29aeb0988a11b50fc4fdc24f971e555300c0eb",
+          "bytes": 129245
+        },
+        {
+          "step": 50,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/50.pt",
+          "sha256": "1e483f918e65b684099196ee56d2fe13b04daaf6d3989ac853033f74aec2a44d",
+          "bytes": 129245
+        },
+        {
+          "step": 100,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/100.pt",
+          "sha256": "ba6f8538663d0ad231fd9cc6ca0e2a3fab1e1bfc36ee06d7372030664b19b17b",
+          "bytes": 129245
+        },
+        {
+          "step": 200,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/200.pt",
+          "sha256": "2e68ebade5edce5f8394a571855580e2836be4ef9efe8639559f74a96b0c8a33",
+          "bytes": 129245
+        },
+        {
+          "step": 300,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/300.pt",
+          "sha256": "e9ab64ee5d6b37c59a53f457849c73f14e769874cdb0629aba1fbc3c09ac84b0",
+          "bytes": 129245
+        },
+        {
+          "step": 500,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/500.pt",
+          "sha256": "361758ce6b70d5e90064d8c36b0276aa8ef8adc1d939c53ddd49e1b382ccd8c7",
+          "bytes": 129245
+        },
+        {
+          "step": 1000,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R2/1000.pt",
+          "sha256": "9c55562a09cb42e9660ba629d6ab2a305240fdbe6dddf798b201e6d00ef77c66",
+          "bytes": 129245
+        }
+      ],
+      "trainable": 24070,
+      "frozen": 6032,
+      "seconds_including_monitor": 42.887670629657805,
+      "peak_allocated_mib": 66.333984375,
+      "gpu": "2",
+      "device": "NVIDIA A100 80GB PCIe"
+    },
+    "R3": {
+      "method": "R3",
+      "stage": "pilot",
+      "split": "AB",
+      "steps": 1000,
+      "batch": 14,
+      "batch_sha": "5e9ea1f3b94e7e66562a8516acbcac80ff089c6760e56eb21909ca262f50632a",
+      "initial": "bf73410a7901a662803ca3106d3c38e7a0a1bef04a8a18801e9c8f7ca4cc118b",
+      "scripts": {
+        "model.py": "5b993e8ffd84ea4cef14510da9e3001a3446cad556d8d997482acee09f896f2f",
+        "objective.py": "82632ed7559d15a5d8c07b8d84034cb514acd25515240866da85c881c973ab84",
+        "common.py": "f4494524dc7e5c3e7147a45d97548d29f49dc45a98c61e1855781c4093e41e9a",
+        "check.py": "ce889152f7d264b950804a35bf7b7165549443c85ad4895d3fca9abf4eb443ba",
+        "train.py": "925c9be8073179822ddeefcf14ac9ef13b1475bf11687af68c868c47114fe597"
+      },
+      "numerical": "32a44e23f94236f94735982aa73365c4db64945cdb47ce2e88e4235129125bf6",
+      "checkpoints": [
+        {
+          "step": 0,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/0.pt",
+          "sha256": "91e66006b1ea1bb54fb7fb11d5d251286530ba72ec517a8ec81eeb9aaaf5892c",
+          "bytes": 129245
+        },
+        {
+          "step": 50,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/50.pt",
+          "sha256": "48e5aec62386d0c0d0498a96ace1f04861f0fcf496b7c12b32925a8b33111aed",
+          "bytes": 129245
+        },
+        {
+          "step": 100,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/100.pt",
+          "sha256": "b2513d2ece0f168c4aa8dcf1eff125415a111ea9788d34f8249b7880454873f5",
+          "bytes": 129245
+        },
+        {
+          "step": 200,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/200.pt",
+          "sha256": "22fd7d2ebdd59b307829101187b718a9e430489485a58df54a819503bc17a258",
+          "bytes": 129245
+        },
+        {
+          "step": 300,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/300.pt",
+          "sha256": "8e7fe5b854201e189ead30dded690d9cd0052b6475f31842bb3f31de23955621",
+          "bytes": 129245
+        },
+        {
+          "step": 500,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/500.pt",
+          "sha256": "93ccac4ae6eed74814f4734abf330519c3dcafee4093fb6244062cf4783bf291",
+          "bytes": 129245
+        },
+        {
+          "step": 1000,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R3/1000.pt",
+          "sha256": "3c6c99c777600ce4d646d37c63fbb89b2f2620964a13098159fef2e6aa37481d",
+          "bytes": 129245
+        }
+      ],
+      "trainable": 24070,
+      "frozen": 6032,
+      "seconds_including_monitor": 23.368524852208793,
+      "peak_allocated_mib": 66.69091796875,
+      "gpu": "2",
+      "device": "NVIDIA A100 80GB PCIe"
+    },
+    "R4": {
+      "method": "R4",
+      "stage": "pilot",
+      "split": "AB",
+      "steps": 1000,
+      "batch": 14,
+      "batch_sha": "5e9ea1f3b94e7e66562a8516acbcac80ff089c6760e56eb21909ca262f50632a",
+      "initial": "bf73410a7901a662803ca3106d3c38e7a0a1bef04a8a18801e9c8f7ca4cc118b",
+      "scripts": {
+        "model.py": "5b993e8ffd84ea4cef14510da9e3001a3446cad556d8d997482acee09f896f2f",
+        "objective.py": "82632ed7559d15a5d8c07b8d84034cb514acd25515240866da85c881c973ab84",
+        "common.py": "f4494524dc7e5c3e7147a45d97548d29f49dc45a98c61e1855781c4093e41e9a",
+        "check.py": "ce889152f7d264b950804a35bf7b7165549443c85ad4895d3fca9abf4eb443ba",
+        "train.py": "925c9be8073179822ddeefcf14ac9ef13b1475bf11687af68c868c47114fe597"
+      },
+      "numerical": "32a44e23f94236f94735982aa73365c4db64945cdb47ce2e88e4235129125bf6",
+      "checkpoints": [
+        {
+          "step": 0,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/0.pt",
+          "sha256": "abd56ef1b5bfaefaa036953a96435aa7a637a3f76217de5a77a7ad0d0aa1c0d1",
+          "bytes": 129245
+        },
+        {
+          "step": 50,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/50.pt",
+          "sha256": "acf1dc1fa6e8d07bd7ec88fe5c4a2aeec53c1eaf7dfb4a0fc28e9d731d136628",
+          "bytes": 129245
+        },
+        {
+          "step": 100,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/100.pt",
+          "sha256": "4804b061f0b506923ce9f1c5bfaa410978e92a4d9672d7cd73add83721e53afa",
+          "bytes": 129245
+        },
+        {
+          "step": 200,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/200.pt",
+          "sha256": "b783b45bd092cfe7c48f204c28d654c2ce179b4ef08fede85749d998eab00b68",
+          "bytes": 129245
+        },
+        {
+          "step": 300,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/300.pt",
+          "sha256": "53ccf44d41f6579a04c01cd66d985ff765bbad2281ae3f856d3f27efc1af5cc4",
+          "bytes": 129245
+        },
+        {
+          "step": 500,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/500.pt",
+          "sha256": "16326dfd1c86874cc1a86d60ced2fff50627e1eadc3e785a8b17cb420cfdc5ad",
+          "bytes": 129245
+        },
+        {
+          "step": 1000,
+          "path": "/data1/users/zhangqun/projects/LiePoseGS-step14e2d1/6dof/outputs/step14E2D1/pilot/R4/1000.pt",
+          "sha256": "4a4398982a654c18d44550f42b2dad7234db7e0bcd1edf45d0187e30ff6d2c4d",
+          "bytes": 129245
+        }
+      ],
+      "trainable": 24070,
+      "frozen": 6032,
+      "seconds_including_monitor": 29.277255681343377,
+      "peak_allocated_mib": 66.69091796875,
+      "gpu": "2",
+      "device": "NVIDIA A100 80GB PCIe"
+    }
+  },
+  "curves": "56bac3b3aafeb36a046f0754a6180912d30913eedbc48732cc87230898ed6dd9",
+  "trend": "ee402217c9b771a1be0ea6cf286d83e8600e65094ff69d6ab64541aef25b9185"
+}
